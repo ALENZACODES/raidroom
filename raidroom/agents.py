@@ -139,6 +139,8 @@ class Squad:
             for a in mres[:4]:
                 self.add_evidence(a["evidence"], a["text"], "oracle")
 
+        if not svc and lres["erroring_services"]:
+            svc = lres["erroring_services"][0][0]
         onset = lres["onset"] or (mres[0]["onset"] if mres else None)
         services = {svc} | {s for s, _ in lres["erroring_services"][:2]}
         ranked = []

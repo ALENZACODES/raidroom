@@ -4,6 +4,8 @@ const Q = new URLSearchParams(location.search);
 const CAPTURE = Q.has("capture");
 if (CAPTURE) document.body.classList.add("capture");
 const cv = document.getElementById("stage"), ctx = cv.getContext("2d");
+const HD = Q.has("hd") ? 1.5 : 1;
+if (HD > 1) { cv.width = 1920; cv.height = 1080; }
 const Wd = 1280, Ht = 720, S = 5;
 const AG = {};
 const POS = {
@@ -158,6 +160,7 @@ function drawHUD() {
   const st = window.__stats; if (st) pxText(st, 24, 52, 8, "#9c95c9", "left", false);
 }
 function draw() {
+  ctx.setTransform(HD, 0, 0, HD, 0, 0);
   ctx.save();
   if (shake > 0) ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
   drawBg(); drawStations();

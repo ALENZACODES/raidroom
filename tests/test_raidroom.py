@@ -195,15 +195,17 @@ class ServerTests(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.srv.shutdown()
+        cls.srv.server_close()
 
     def req(self, path, body=None):
         url = "http://127.0.0.1:%d%s" % (self.port, path)
         data = json.dumps(body).encode() if body is not None else None
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"}), timeout=10)
-            return r.status, r.read()
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"}), timeout=10) as r:
+                return r.status, r.read()
         except urllib.error.HTTPError as e:
-            return e.code, e.read()
+            with e:
+                return e.code, e.read()
 
     def test_health_and_index(self):
         self.assertEqual(self.req("/api/health")[0], 200)
