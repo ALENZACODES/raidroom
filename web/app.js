@@ -174,8 +174,18 @@ function draw() {
   if (stamp) { ctx.save(); ctx.translate(1010, 250); ctx.rotate(-0.15); ctx.globalAlpha = Math.min(1, stamp.life * 3); ctx.strokeStyle = stamp.col; ctx.lineWidth = 8; ctx.strokeRect(-190, -48, 380, 96); pxText(stamp.text, 0, 18, 38, stamp.col, "center"); ctx.font = "600 15px 'JetBrains Mono'"; ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.fillText(stamp.sub.slice(0, 40), 0, 76); ctx.restore(); }
   if (banner) { const a = Math.min(1, banner.life * 3); ctx.globalAlpha = a; ctx.font = "26px 'Press Start 2P'"; const w = ctx.measureText(banner.text).width + 60; const g = ctx.createLinearGradient(Wd / 2 - w / 2, 0, Wd / 2 + w / 2, 0); g.addColorStop(0, "#ff3d6e"); g.addColorStop(1, "#ffd23f"); ctx.fillStyle = g; ctx.fillRect(Wd / 2 - w / 2, 92, w, 64); ctx.strokeStyle = "#0a0718"; ctx.lineWidth = 4; ctx.strokeRect(Wd / 2 - w / 2, 92, w, 64); pxText(banner.text, Wd / 2, 137, 26, "#fff", "center"); ctx.globalAlpha = 1; }
   drawHUD();
+  if (introOn) {
+    const a = Math.min(1, simT / 900);
+    ctx.globalAlpha = a; ctx.fillStyle = "rgba(10,7,24,.72)"; ctx.fillRect(0, 250, Wd, 230);
+    ctx.font = "84px 'Press Start 2P'"; const w1 = ctx.measureText("RAID").width, w2 = ctx.measureText("ROOM").width; const x0 = Wd / 2 - (w1 + w2) / 2;
+    pxText("RAID", x0, 380, 84, "#ffd23f", "left"); pxText("ROOM", x0 + w1, 380, 84, "#ff3d6e", "left");
+    pxText("SIX AGENTS. ONE ROOT CAUSE. EVERY CLAIM CHECKED.", Wd / 2, 440, 16, "#ece9ff", "center");
+    ctx.globalAlpha = 1;
+  }
   ctx.restore();
 }
+let introOn = false;
+window.intro = () => { introOn = true; boss.active = true; boss.appear = 1; boss.shown = 100; window.__title = "production incident"; };
 
 // ---------- DOM side ----------
 const $ = id => document.getElementById(id);
@@ -248,6 +258,7 @@ async function startRun(body) {
 window.startCapture = (scenario, m, chaos) => startRun({scenario, mode: m || "offline", chaos: chaos || 0});
 window.seek = (ms) => { const stepMs = 1000 / 30; while (simT + stepMs <= ms) update(stepMs); draw(); };
 window.setSpeed = (v) => { speed = v; };
+window.planLen = () => queue.reduce((t, e) => t + (BASE_DELAY[e.kind] || 1150), 200);
 window.simTime = () => simT; window.queueLen = () => queue.length; window.isDone = () => done && !queue.length;
 
 async function init() {

@@ -37,6 +37,10 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 | --- | --- | --- | --- |
 | dev (offline engine) | 12 | 12 | 12 |
 | holdout (offline engine) | 12 | 12 | 12 |
+| dev (live models) | 12 | 12 | 12 |
+| holdout (live models) | 12 | 12 | 12 |
+
+In the live runs, free providers wrote the notes, hypotheses and postmortems (134 model calls; 4 steps fell back to the offline engine after provider errors or budget limits). The final call is still gated by evidence, so the live numbers say the gate holds, not that the models are right on their own.
 
 Chaos run: each of the 24 bundles raided 5 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 120 of 120 runs finished with the same answer as the clean run, after 288 injected faults and 288 retries.
 
