@@ -1,0 +1,1762 @@
+2026-12-10T14:00:06.492Z INFO gateway cache hit key=user:41372
+2026-12-10T14:00:11.957Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:00:16.699Z INFO profile GET /health 200 65ms
+2026-12-10T14:00:20.368Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:00:24.808Z INFO profile request handled path=/api/session status=200 dur=71ms
+2026-12-10T14:00:29.267Z DEBUG billing pool stats active=3 idle=4
+2026-12-10T14:00:35.972Z INFO notify cache hit key=user:57245
+2026-12-10T14:00:38.309Z INFO billing GET /health 200 40ms
+2026-12-10T14:00:48.141Z DEBUG shipping pool stats active=3 idle=9
+2026-12-10T14:00:55.882Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:00:58.169Z DEBUG notify pool stats active=1 idle=9
+2026-12-10T14:01:05.035Z INFO billing GET /health 200 39ms
+2026-12-10T14:01:14.284Z INFO billing scheduled job sync_prices finished in 57ms
+2026-12-10T14:01:15.877Z INFO billing request handled path=/api/orders status=200 dur=71ms
+2026-12-10T14:01:18.328Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:01:23.471Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:01:27.994Z INFO shipping request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:01:28.928Z INFO billing GET /health 200 68ms
+2026-12-10T14:01:31.278Z INFO gateway GET /health 200 71ms
+2026-12-10T14:01:34.945Z INFO notify request handled path=/api/search status=200 dur=10ms
+2026-12-10T14:01:40.855Z INFO gateway cache hit key=user:8358
+2026-12-10T14:01:46.020Z INFO shipping cache hit key=user:85072
+2026-12-10T14:01:50.315Z INFO shipping request handled path=/api/search status=200 dur=11ms
+2026-12-10T14:01:51.125Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:02:03.308Z INFO shipping cache hit key=user:5651
+2026-12-10T14:02:05.347Z INFO inventory GET /health 200 61ms
+2026-12-10T14:02:10.020Z INFO billing request handled path=/api/session status=200 dur=66ms
+2026-12-10T14:02:15.167Z INFO notify request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:02:16.784Z INFO inventory request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:02:18.458Z INFO billing cache hit key=user:93684
+2026-12-10T14:02:21.768Z INFO gateway request handled path=/api/session status=200 dur=72ms
+2026-12-10T14:02:23.682Z INFO gateway GET /health 200 7ms
+2026-12-10T14:02:27.131Z INFO profile cache hit key=user:76487
+2026-12-10T14:02:33.510Z INFO gateway GET /health 200 44ms
+2026-12-10T14:02:40.221Z INFO notify GET /health 200 48ms
+2026-12-10T14:02:43.326Z INFO shipping request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:02:51.204Z INFO notify request handled path=/api/orders status=200 dur=59ms
+2026-12-10T14:02:59.118Z INFO profile request handled path=/api/search status=200 dur=61ms
+2026-12-10T14:03:04.397Z DEBUG shipping pool stats active=4 idle=4
+2026-12-10T14:03:09.661Z INFO profile request handled path=/api/search status=200 dur=48ms
+2026-12-10T14:03:11.516Z DEBUG gateway pool stats active=6 idle=6
+2026-12-10T14:03:19.731Z INFO inventory scheduled job sync_prices finished in 74ms
+2026-12-10T14:03:20.135Z INFO shipping GET /health 200 7ms
+2026-12-10T14:03:24.911Z INFO billing cache hit key=user:68030
+2026-12-10T14:03:27.436Z INFO billing request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:03:27.839Z INFO profile cache hit key=user:34528
+2026-12-10T14:03:32.885Z DEBUG billing pool stats active=5 idle=2
+2026-12-10T14:03:36.391Z INFO shipping GET /health 200 53ms
+2026-12-10T14:03:39.763Z INFO profile request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T14:03:51.033Z INFO billing request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T14:03:56.538Z INFO inventory cache hit key=user:84454
+2026-12-10T14:04:05.294Z WARN billing slow request path=/api/items dur=1251ms
+2026-12-10T14:04:07.351Z INFO profile request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T14:04:10.569Z INFO gateway request handled path=/api/cart status=200 dur=69ms
+2026-12-10T14:04:33.079Z INFO profile GET /health 200 13ms
+2026-12-10T14:04:35.508Z INFO notify cache hit key=user:19967
+2026-12-10T14:04:37.468Z INFO profile request handled path=/api/orders status=200 dur=29ms
+2026-12-10T14:04:37.638Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:04:46.518Z INFO shipping request handled path=/api/orders status=200 dur=87ms
+2026-12-10T14:04:50.649Z INFO gateway cache hit key=user:29613
+2026-12-10T14:05:03.472Z INFO shipping scheduled job sync_prices finished in 21ms
+2026-12-10T14:05:05.556Z WARN billing slow request path=/api/items dur=1200ms
+2026-12-10T14:05:22.841Z INFO profile request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:05:31.078Z INFO notify request handled path=/api/session status=200 dur=5ms
+2026-12-10T14:05:35.047Z INFO shipping request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:05:40.269Z INFO inventory request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:05:45.423Z INFO gateway request handled path=/api/cart status=200 dur=9ms
+2026-12-10T14:05:48.267Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:05:48.424Z INFO profile cache hit key=user:19035
+2026-12-10T14:05:59.594Z DEBUG inventory pool stats active=0 idle=1
+2026-12-10T14:06:00.578Z INFO inventory scheduled job sync_prices finished in 78ms
+2026-12-10T14:06:03.229Z INFO notify GET /health 200 65ms
+2026-12-10T14:06:04.557Z INFO inventory cache hit key=user:68815
+2026-12-10T14:06:09.483Z INFO notify request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:06:11.965Z INFO shipping request handled path=/api/search status=200 dur=4ms
+2026-12-10T14:06:24.400Z INFO shipping request handled path=/api/session status=200 dur=42ms
+2026-12-10T14:06:33.903Z INFO shipping request handled path=/api/search status=200 dur=76ms
+2026-12-10T14:06:43.474Z INFO profile request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T14:06:46.331Z INFO shipping request handled path=/api/users/me status=200 dur=34ms
+2026-12-10T14:06:47.676Z INFO notify request handled path=/api/search status=200 dur=28ms
+2026-12-10T14:06:55.461Z INFO shipping request handled path=/api/search status=200 dur=56ms
+2026-12-10T14:06:59.541Z INFO profile request handled path=/api/prices status=200 dur=52ms
+2026-12-10T14:07:01.224Z INFO gateway request handled path=/api/orders status=200 dur=79ms
+2026-12-10T14:07:02.790Z INFO notify cache hit key=user:55713
+2026-12-10T14:07:04.971Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:07:08.269Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:07:11.590Z INFO shipping GET /health 200 74ms
+2026-12-10T14:07:13.626Z INFO shipping GET /health 200 74ms
+2026-12-10T14:07:17.907Z INFO billing request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:07:23.073Z INFO profile request handled path=/api/cart status=200 dur=84ms
+2026-12-10T14:07:30.463Z INFO notify cache hit key=user:22641
+2026-12-10T14:07:35.687Z INFO billing request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:07:35.825Z INFO notify request handled path=/api/search status=200 dur=83ms
+2026-12-10T14:08:08.973Z DEBUG gateway pool stats active=8 idle=8
+2026-12-10T14:08:18.770Z INFO billing scheduled job sync_prices finished in 6ms
+2026-12-10T14:08:19.301Z INFO inventory cache hit key=user:98948
+2026-12-10T14:08:25.251Z INFO billing cache hit key=user:4377
+2026-12-10T14:08:30.342Z INFO shipping GET /health 200 77ms
+2026-12-10T14:08:42.210Z INFO profile cache hit key=user:22001
+2026-12-10T14:08:45.158Z INFO gateway request handled path=/api/orders status=200 dur=18ms
+2026-12-10T14:08:46.800Z INFO billing scheduled job sync_prices finished in 30ms
+2026-12-10T14:08:46.905Z INFO shipping request handled path=/api/items status=200 dur=49ms
+2026-12-10T14:08:51.091Z WARN shipping slow request path=/api/prices dur=1581ms
+2026-12-10T14:08:54.946Z DEBUG shipping pool stats active=1 idle=9
+2026-12-10T14:08:58.088Z INFO profile GET /health 200 6ms
+2026-12-10T14:08:59.818Z INFO notify request handled path=/api/prices status=200 dur=9ms
+2026-12-10T14:09:01.324Z INFO notify request handled path=/api/orders status=200 dur=41ms
+2026-12-10T14:09:07.050Z INFO billing GET /health 200 32ms
+2026-12-10T14:09:11.559Z INFO profile scheduled job sync_prices finished in 72ms
+2026-12-10T14:09:15.777Z INFO billing cache hit key=user:4562
+2026-12-10T14:09:18.061Z INFO inventory GET /health 200 62ms
+2026-12-10T14:09:24.514Z INFO inventory scheduled job sync_prices finished in 19ms
+2026-12-10T14:09:31.490Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:09:42.376Z INFO inventory request handled path=/api/cart status=200 dur=52ms
+2026-12-10T14:09:53.474Z INFO notify GET /health 200 86ms
+2026-12-10T14:09:55.072Z DEBUG gateway pool stats active=1 idle=7
+2026-12-10T14:09:56.622Z INFO profile GET /health 200 88ms
+2026-12-10T14:10:08.131Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:10:33.292Z WARN notify slow request path=/api/search dur=1123ms
+2026-12-10T14:10:41.235Z INFO billing request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T14:10:42.682Z INFO gateway GET /health 200 85ms
+2026-12-10T14:10:58.755Z INFO inventory request handled path=/api/items status=200 dur=19ms
+2026-12-10T14:11:05.610Z INFO profile GET /health 200 38ms
+2026-12-10T14:11:24.257Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:11:29.105Z INFO notify cache hit key=user:15148
+2026-12-10T14:11:33.400Z INFO billing scheduled job sync_prices finished in 36ms
+2026-12-10T14:11:37.430Z INFO shipping GET /health 200 14ms
+2026-12-10T14:11:45.402Z INFO inventory cache hit key=user:16656
+2026-12-10T14:11:46.164Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:11:51.926Z INFO shipping scheduled job sync_prices finished in 12ms
+2026-12-10T14:11:57.149Z INFO shipping request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:12:03.981Z INFO gateway request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:12:10.373Z INFO profile cache hit key=user:49299
+2026-12-10T14:12:12.894Z INFO profile request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:12:13.963Z INFO profile request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:12:16.101Z INFO notify cache hit key=user:8005
+2026-12-10T14:12:23.048Z INFO inventory request handled path=/api/prices status=200 dur=25ms
+2026-12-10T14:12:23.814Z INFO notify request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:12:25.485Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T14:12:25.894Z INFO notify cache hit key=user:53527
+2026-12-10T14:12:29.119Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:12:45.151Z INFO billing cache hit key=user:43677
+2026-12-10T14:12:47.441Z WARN inventory slow request path=/api/cart dur=1473ms
+2026-12-10T14:12:50.538Z INFO profile GET /health 200 88ms
+2026-12-10T14:12:52.740Z INFO profile request handled path=/api/orders status=200 dur=39ms
+2026-12-10T14:13:04.355Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:13:07.574Z INFO billing request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T14:13:33.663Z INFO billing GET /health 200 31ms
+2026-12-10T14:13:35.769Z INFO shipping request handled path=/api/session status=200 dur=38ms
+2026-12-10T14:13:51.753Z DEBUG notify pool stats active=9 idle=5
+2026-12-10T14:13:57.310Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:14:05.480Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:14:11.623Z INFO profile request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:14:22.297Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:14:24.289Z INFO billing request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:14:26.763Z INFO billing request handled path=/api/orders status=200 dur=83ms
+2026-12-10T14:14:30.601Z INFO gateway scheduled job sync_prices finished in 30ms
+2026-12-10T14:14:41.342Z INFO shipping request handled path=/api/orders status=200 dur=30ms
+2026-12-10T14:14:42.344Z DEBUG profile pool stats active=8 idle=9
+2026-12-10T14:14:47.420Z DEBUG profile pool stats active=2 idle=2
+2026-12-10T14:14:48.241Z INFO profile request handled path=/api/items status=200 dur=10ms
+2026-12-10T14:14:48.802Z INFO billing request handled path=/api/search status=200 dur=18ms
+2026-12-10T14:14:56.578Z INFO notify cache hit key=user:43076
+2026-12-10T14:15:10.944Z DEBUG profile pool stats active=2 idle=1
+2026-12-10T14:15:13.129Z INFO notify request handled path=/api/orders status=200 dur=76ms
+2026-12-10T14:15:13.247Z INFO billing request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:15:16.533Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:15:25.673Z INFO inventory cache hit key=user:70602
+2026-12-10T14:15:28.039Z INFO profile scheduled job sync_prices finished in 5ms
+2026-12-10T14:15:31.595Z INFO billing request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:15:37.216Z INFO inventory request handled path=/api/orders status=200 dur=50ms
+2026-12-10T14:15:42.081Z INFO shipping GET /health 200 51ms
+2026-12-10T14:15:45.223Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:15:46.546Z INFO gateway request handled path=/api/search status=200 dur=28ms
+2026-12-10T14:15:57.683Z INFO gateway request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:16:23.559Z INFO shipping cache hit key=user:44920
+2026-12-10T14:16:23.899Z INFO inventory request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:16:29.118Z INFO notify cache hit key=user:68387
+2026-12-10T14:16:29.892Z INFO profile request handled path=/api/cart status=200 dur=46ms
+2026-12-10T14:16:52.771Z INFO billing GET /health 200 48ms
+2026-12-10T14:16:58.507Z INFO inventory GET /health 200 59ms
+2026-12-10T14:17:12.142Z INFO shipping request handled path=/api/cart status=200 dur=63ms
+2026-12-10T14:17:20.286Z INFO notify request handled path=/api/items status=200 dur=69ms
+2026-12-10T14:17:21.052Z INFO notify request handled path=/api/session status=200 dur=47ms
+2026-12-10T14:17:21.750Z INFO shipping request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:17:27.599Z WARN notify slow request path=/api/orders dur=1370ms
+2026-12-10T14:17:30.522Z WARN shipping slow request path=/api/search dur=1212ms
+2026-12-10T14:17:37.095Z INFO notify request handled path=/api/cart status=200 dur=16ms
+2026-12-10T14:17:37.118Z INFO notify request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:17:57.777Z INFO shipping GET /health 200 14ms
+2026-12-10T14:18:00.044Z INFO profile scheduled job sync_prices finished in 44ms
+2026-12-10T14:18:01.747Z INFO billing request handled path=/api/users/me status=200 dur=55ms
+2026-12-10T14:18:12.214Z INFO inventory request handled path=/api/items status=200 dur=55ms
+2026-12-10T14:18:15.851Z INFO gateway GET /health 200 71ms
+2026-12-10T14:18:21.029Z INFO inventory GET /health 200 67ms
+2026-12-10T14:18:22.065Z DEBUG shipping pool stats active=5 idle=1
+2026-12-10T14:18:23.179Z INFO profile request handled path=/api/orders status=200 dur=66ms
+2026-12-10T14:18:42.275Z INFO shipping request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:19:00.395Z INFO gateway GET /health 200 65ms
+2026-12-10T14:19:01.312Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:19:06.964Z DEBUG notify pool stats active=7 idle=9
+2026-12-10T14:19:13.204Z INFO notify GET /health 200 23ms
+2026-12-10T14:19:27.071Z INFO shipping request handled path=/api/items status=200 dur=18ms
+2026-12-10T14:19:28.720Z INFO profile GET /health 200 7ms
+2026-12-10T14:19:35.815Z INFO shipping request handled path=/api/search status=200 dur=49ms
+2026-12-10T14:19:37.691Z INFO profile request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:19:55.253Z INFO gateway request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:19:55.736Z INFO profile request handled path=/api/search status=200 dur=59ms
+2026-12-10T14:20:07.920Z INFO inventory request handled path=/api/search status=200 dur=63ms
+2026-12-10T14:20:10.199Z INFO profile GET /health 200 58ms
+2026-12-10T14:20:14.731Z INFO billing cache hit key=user:7256
+2026-12-10T14:20:16.626Z INFO shipping GET /health 200 22ms
+2026-12-10T14:20:18.565Z INFO gateway cache hit key=user:26278
+2026-12-10T14:20:18.690Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:20:22.916Z INFO billing cache hit key=user:91707
+2026-12-10T14:20:25.077Z INFO inventory cache hit key=user:29660
+2026-12-10T14:20:28.336Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:20:30.129Z INFO notify request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:20:30.618Z INFO gateway GET /health 200 69ms
+2026-12-10T14:20:36.609Z INFO inventory cache hit key=user:95365
+2026-12-10T14:20:41.697Z INFO gateway GET /health 200 22ms
+2026-12-10T14:20:57.166Z INFO billing scheduled job sync_prices finished in 15ms
+2026-12-10T14:21:03.490Z INFO inventory cache hit key=user:70991
+2026-12-10T14:21:09.070Z INFO profile cache hit key=user:35760
+2026-12-10T14:21:16.191Z INFO billing scheduled job sync_prices finished in 37ms
+2026-12-10T14:21:19.903Z INFO shipping cache hit key=user:66024
+2026-12-10T14:21:39.254Z WARN billing slow request path=/api/users/me dur=1038ms
+2026-12-10T14:21:40.021Z INFO shipping GET /health 200 51ms
+2026-12-10T14:21:42.089Z INFO notify request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:21:47.677Z DEBUG inventory pool stats active=8 idle=4
+2026-12-10T14:21:58.007Z INFO notify request handled path=/api/search status=200 dur=70ms
+2026-12-10T14:22:10.678Z INFO inventory request handled path=/api/orders status=200 dur=6ms
+2026-12-10T14:22:14.367Z DEBUG gateway pool stats active=0 idle=1
+2026-12-10T14:22:14.546Z INFO notify request handled path=/api/prices status=200 dur=74ms
+2026-12-10T14:22:19.539Z INFO inventory request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:22:22.610Z INFO notify request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:22:35.897Z INFO profile request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T14:22:52.968Z INFO inventory request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:22:55.023Z INFO notify GET /health 200 55ms
+2026-12-10T14:23:00.228Z INFO notify request handled path=/api/items status=200 dur=62ms
+2026-12-10T14:23:01.767Z INFO billing request handled path=/api/session status=200 dur=13ms
+2026-12-10T14:23:09.596Z INFO shipping GET /health 200 70ms
+2026-12-10T14:23:14.285Z INFO billing request handled path=/api/search status=200 dur=34ms
+2026-12-10T14:23:23.321Z INFO inventory request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:23:28.079Z INFO gateway cache hit key=user:33859
+2026-12-10T14:23:34.056Z INFO inventory GET /health 200 90ms
+2026-12-10T14:23:35.664Z INFO shipping GET /health 200 38ms
+2026-12-10T14:23:35.998Z INFO notify request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:23:50.607Z INFO gateway GET /health 200 5ms
+2026-12-10T14:23:50.918Z INFO notify cache hit key=user:95336
+2026-12-10T14:23:58.881Z INFO notify cache hit key=user:14880
+2026-12-10T14:24:04.899Z INFO notify cache hit key=user:67209
+2026-12-10T14:24:09.569Z INFO billing cache hit key=user:95292
+2026-12-10T14:24:24.858Z INFO notify GET /health 200 14ms
+2026-12-10T14:24:33.711Z INFO billing request handled path=/api/orders status=200 dur=70ms
+2026-12-10T14:24:47.298Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:24:52.354Z DEBUG inventory pool stats active=0 idle=9
+2026-12-10T14:25:02.145Z WARN gateway slow request path=/api/prices dur=1334ms
+2026-12-10T14:25:06.009Z INFO shipping GET /health 200 74ms
+2026-12-10T14:25:09.870Z INFO inventory cache hit key=user:15954
+2026-12-10T14:25:12.592Z DEBUG inventory pool stats active=2 idle=7
+2026-12-10T14:25:13.422Z INFO profile request handled path=/api/prices status=200 dur=43ms
+2026-12-10T14:25:20.481Z INFO gateway request handled path=/api/search status=200 dur=33ms
+2026-12-10T14:25:25.335Z INFO billing scheduled job sync_prices finished in 64ms
+2026-12-10T14:25:32.045Z INFO notify request handled path=/api/items status=200 dur=79ms
+2026-12-10T14:25:37.355Z INFO inventory request handled path=/api/users/me status=200 dur=54ms
+2026-12-10T14:25:47.676Z DEBUG profile pool stats active=5 idle=1
+2026-12-10T14:25:57.395Z INFO inventory request handled path=/api/session status=200 dur=89ms
+2026-12-10T14:26:00.482Z INFO gateway cache hit key=user:94510
+2026-12-10T14:26:03.263Z INFO profile cache hit key=user:4411
+2026-12-10T14:26:09.901Z DEBUG gateway pool stats active=0 idle=2
+2026-12-10T14:26:11.883Z INFO gateway GET /health 200 32ms
+2026-12-10T14:26:13.191Z INFO profile GET /health 200 45ms
+2026-12-10T14:26:15.726Z INFO notify cache hit key=user:67549
+2026-12-10T14:26:24.913Z INFO gateway request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:26:27.326Z INFO profile cache hit key=user:21082
+2026-12-10T14:26:50.778Z INFO shipping request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:27:00.339Z DEBUG gateway pool stats active=6 idle=9
+2026-12-10T14:27:00.356Z INFO billing scheduled job sync_prices finished in 12ms
+2026-12-10T14:27:02.358Z WARN billing slow request path=/api/search dur=1170ms
+2026-12-10T14:27:17.322Z INFO billing GET /health 200 64ms
+2026-12-10T14:27:24.278Z INFO billing request handled path=/api/search status=200 dur=90ms
+2026-12-10T14:27:26.887Z INFO gateway cache hit key=user:89546
+2026-12-10T14:27:30.857Z INFO profile cache hit key=user:74331
+2026-12-10T14:27:33.387Z INFO profile GET /health 200 22ms
+2026-12-10T14:27:37.315Z INFO shipping request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:27:39.201Z INFO notify GET /health 200 70ms
+2026-12-10T14:27:42.742Z INFO shipping GET /health 200 42ms
+2026-12-10T14:27:45.639Z INFO inventory request handled path=/api/prices status=200 dur=16ms
+2026-12-10T14:27:57.915Z INFO profile scheduled job sync_prices finished in 40ms
+2026-12-10T14:28:01.106Z INFO billing GET /health 200 16ms
+2026-12-10T14:28:20.368Z INFO inventory GET /health 200 53ms
+2026-12-10T14:28:25.427Z INFO notify request handled path=/api/cart status=200 dur=86ms
+2026-12-10T14:28:29.510Z INFO shipping cache hit key=user:61699
+2026-12-10T14:28:40.065Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:28:41.399Z INFO profile cache hit key=user:8424
+2026-12-10T14:28:50.829Z INFO billing cache hit key=user:94722
+2026-12-10T14:28:53.039Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:28:55.486Z INFO inventory request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T14:28:57.208Z DEBUG profile pool stats active=3 idle=5
+2026-12-10T14:28:57.328Z INFO notify GET /health 200 70ms
+2026-12-10T14:29:05.476Z INFO profile request handled path=/api/cart status=200 dur=37ms
+2026-12-10T14:29:13.916Z DEBUG billing pool stats active=3 idle=7
+2026-12-10T14:29:19.774Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:29:24.240Z INFO inventory request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:29:30.892Z INFO gateway request handled path=/api/users/me status=200 dur=55ms
+2026-12-10T14:29:38.178Z INFO shipping request handled path=/api/prices status=200 dur=66ms
+2026-12-10T14:30:02.342Z WARN billing slow request path=/api/session dur=1199ms
+2026-12-10T14:30:02.491Z INFO notify request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:30:15.306Z INFO profile request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:30:18.027Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:30:21.536Z INFO profile GET /health 200 58ms
+2026-12-10T14:30:23.231Z INFO profile request handled path=/api/session status=200 dur=8ms
+2026-12-10T14:30:33.262Z INFO profile request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T14:30:38.861Z INFO gateway request handled path=/api/items status=200 dur=78ms
+2026-12-10T14:30:48.038Z INFO shipping cache hit key=user:34281
+2026-12-10T14:30:50.066Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:30:59.055Z INFO shipping request handled path=/api/session status=200 dur=5ms
+2026-12-10T14:31:08.634Z DEBUG billing pool stats active=6 idle=4
+2026-12-10T14:31:11.611Z INFO inventory GET /health 200 26ms
+2026-12-10T14:31:15.548Z INFO shipping GET /health 200 80ms
+2026-12-10T14:31:29.792Z INFO profile scheduled job sync_prices finished in 66ms
+2026-12-10T14:31:34.854Z INFO notify request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:31:36.023Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:31:39.962Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:31:43.283Z INFO billing request handled path=/api/session status=200 dur=13ms
+2026-12-10T14:31:52.873Z INFO gateway request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:31:59.151Z DEBUG gateway pool stats active=0 idle=4
+2026-12-10T14:32:10.837Z INFO notify cache hit key=user:49582
+2026-12-10T14:32:20.271Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:32:49.210Z INFO gateway request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:32:56.072Z INFO shipping cache hit key=user:19947
+2026-12-10T14:32:59.519Z INFO inventory cache hit key=user:65081
+2026-12-10T14:33:07.396Z INFO profile request handled path=/api/prices status=200 dur=20ms
+2026-12-10T14:33:07.980Z INFO billing GET /health 200 55ms
+2026-12-10T14:33:08.887Z INFO inventory cache hit key=user:56215
+2026-12-10T14:33:21.932Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T14:33:26.168Z INFO notify cache hit key=user:84890
+2026-12-10T14:33:28.379Z DEBUG profile pool stats active=0 idle=8
+2026-12-10T14:33:33.525Z INFO notify request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:33:38.990Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:33:40.747Z INFO billing GET /health 200 45ms
+2026-12-10T14:33:42.316Z INFO inventory request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:33:43.648Z INFO billing scheduled job sync_prices finished in 35ms
+2026-12-10T14:33:47.726Z INFO profile request handled path=/api/orders status=200 dur=29ms
+2026-12-10T14:33:50.019Z WARN inventory slow request path=/api/items dur=1345ms
+2026-12-10T14:33:58.613Z INFO shipping request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:34:03.153Z INFO inventory request handled path=/api/cart status=200 dur=57ms
+2026-12-10T14:34:08.112Z INFO profile request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:34:19.578Z INFO gateway request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:34:23.275Z INFO shipping request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:34:24.923Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:34:44.617Z INFO notify request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:34:45.027Z DEBUG notify pool stats active=0 idle=2
+2026-12-10T14:34:58.965Z INFO shipping request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T14:35:03.365Z INFO gateway GET /health 200 45ms
+2026-12-10T14:35:04.934Z INFO gateway request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:35:06.467Z INFO billing cache hit key=user:40176
+2026-12-10T14:35:08.704Z INFO shipping GET /health 200 79ms
+2026-12-10T14:35:09.278Z INFO inventory cache hit key=user:7751
+2026-12-10T14:35:22.120Z DEBUG shipping pool stats active=0 idle=2
+2026-12-10T14:35:24.900Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:35:34.566Z INFO gateway request handled path=/api/orders status=200 dur=48ms
+2026-12-10T14:35:39.278Z INFO gateway request handled path=/api/prices status=200 dur=48ms
+2026-12-10T14:35:45.333Z INFO profile cache hit key=user:79894
+2026-12-10T14:35:47.056Z INFO profile GET /health 200 58ms
+2026-12-10T14:36:01.307Z INFO shipping GET /health 200 15ms
+2026-12-10T14:36:05.447Z INFO gateway cache hit key=user:5990
+2026-12-10T14:36:09.649Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:36:12.959Z INFO billing request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:36:27.310Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:36:34.755Z INFO inventory GET /health 200 21ms
+2026-12-10T14:36:36.429Z INFO notify GET /health 200 49ms
+2026-12-10T14:36:38.433Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:36:41.109Z INFO shipping request handled path=/api/cart status=200 dur=76ms
+2026-12-10T14:36:47.617Z INFO profile cache hit key=user:18262
+2026-12-10T14:36:48.335Z INFO inventory cache hit key=user:24952
+2026-12-10T14:36:55.373Z INFO inventory GET /health 200 67ms
+2026-12-10T14:37:12.725Z DEBUG profile pool stats active=3 idle=3
+2026-12-10T14:37:23.196Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:37:41.166Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:37:41.242Z INFO notify request handled path=/api/cart status=200 dur=7ms
+2026-12-10T14:37:41.910Z DEBUG notify pool stats active=8 idle=9
+2026-12-10T14:37:42.887Z INFO inventory GET /health 200 6ms
+2026-12-10T14:37:46.208Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:37:52.623Z INFO profile request handled path=/api/cart status=200 dur=9ms
+2026-12-10T14:38:05.310Z INFO gateway request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:38:16.162Z INFO billing GET /health 200 33ms
+2026-12-10T14:38:24.820Z INFO shipping GET /health 200 11ms
+2026-12-10T14:38:29.650Z INFO notify request handled path=/api/search status=200 dur=24ms
+2026-12-10T14:38:37.686Z INFO gateway request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:38:38.149Z INFO billing cache hit key=user:8854
+2026-12-10T14:38:41.430Z INFO billing cache hit key=user:33505
+2026-12-10T14:38:43.919Z INFO shipping GET /health 200 33ms
+2026-12-10T14:38:46.903Z INFO shipping GET /health 200 51ms
+2026-12-10T14:38:48.915Z INFO profile cache hit key=user:21416
+2026-12-10T14:38:54.429Z INFO inventory cache hit key=user:43800
+2026-12-10T14:38:58.978Z INFO billing request handled path=/api/orders status=200 dur=33ms
+2026-12-10T14:39:00.876Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:39:03.251Z INFO inventory GET /health 200 58ms
+2026-12-10T14:39:05.392Z INFO notify request handled path=/api/orders status=200 dur=18ms
+2026-12-10T14:39:06.510Z INFO billing GET /health 200 65ms
+2026-12-10T14:39:08.713Z INFO billing request handled path=/api/items status=200 dur=15ms
+2026-12-10T14:39:42.026Z INFO shipping cache hit key=user:49172
+2026-12-10T14:39:43.148Z INFO inventory request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:39:45.922Z INFO notify cache hit key=user:5546
+2026-12-10T14:39:46.165Z INFO gateway GET /health 200 22ms
+2026-12-10T14:39:51.401Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:39:57.547Z INFO billing request handled path=/api/users/me status=200 dur=34ms
+2026-12-10T14:39:59.429Z INFO billing request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:40:12.442Z INFO billing request handled path=/api/cart status=200 dur=40ms
+2026-12-10T14:40:24.821Z INFO shipping GET /health 200 44ms
+2026-12-10T14:40:40.205Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T14:41:00.671Z INFO shipping cache hit key=user:21982
+2026-12-10T14:41:09.414Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:41:19.349Z INFO profile scheduled job sync_prices finished in 79ms
+2026-12-10T14:41:35.063Z INFO notify request handled path=/api/search status=200 dur=37ms
+2026-12-10T14:41:38.965Z INFO shipping GET /health 200 74ms
+2026-12-10T14:42:31.667Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:42:46.106Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:42:56.818Z INFO inventory cache hit key=user:20344
+2026-12-10T14:43:07.278Z INFO notify request handled path=/api/orders status=200 dur=26ms
+2026-12-10T14:43:09.818Z DEBUG gateway pool stats active=8 idle=4
+2026-12-10T14:43:14.151Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:43:15.857Z INFO gateway GET /health 200 54ms
+2026-12-10T14:43:18.596Z INFO inventory request handled path=/api/users/me status=200 dur=62ms
+2026-12-10T14:43:19.618Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:43:21.125Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:43:25.596Z INFO notify GET /health 200 85ms
+2026-12-10T14:43:25.840Z INFO profile GET /health 200 81ms
+2026-12-10T14:43:28.943Z INFO shipping request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:43:29.535Z WARN shipping slow request path=/api/items dur=1394ms
+2026-12-10T14:43:34.772Z INFO gateway request handled path=/api/orders status=200 dur=78ms
+2026-12-10T14:43:45.293Z INFO notify request handled path=/api/cart status=200 dur=36ms
+2026-12-10T14:43:47.000Z INFO shipping scheduled job sync_prices finished in 30ms
+2026-12-10T14:43:51.970Z INFO billing cache hit key=user:88751
+2026-12-10T14:43:54.214Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T14:44:00.018Z INFO gateway GET /health 200 86ms
+2026-12-10T14:44:04.697Z INFO notify cache hit key=user:74850
+2026-12-10T14:44:09.369Z INFO inventory GET /health 200 50ms
+2026-12-10T14:44:09.643Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:44:17.787Z DEBUG shipping pool stats active=7 idle=1
+2026-12-10T14:44:21.201Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:44:21.405Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:44:33.396Z INFO profile GET /health 200 90ms
+2026-12-10T14:44:39.287Z INFO billing request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:44:43.196Z INFO gateway request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T14:44:49.333Z INFO notify request handled path=/api/cart status=200 dur=6ms
+2026-12-10T14:44:56.522Z INFO shipping GET /health 200 78ms
+2026-12-10T14:45:09.917Z INFO profile GET /health 200 88ms
+2026-12-10T14:45:17.918Z WARN billing slow request path=/api/orders dur=1469ms
+2026-12-10T14:45:19.933Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:45:20.493Z INFO gateway request handled path=/api/orders status=200 dur=35ms
+2026-12-10T14:45:32.666Z INFO billing request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:45:35.284Z INFO profile GET /health 200 90ms
+2026-12-10T14:45:51.289Z INFO billing request handled path=/api/orders status=200 dur=16ms
+2026-12-10T14:45:57.572Z INFO notify request handled path=/api/items status=200 dur=33ms
+2026-12-10T14:46:04.760Z INFO inventory request handled path=/api/orders status=200 dur=80ms
+2026-12-10T14:46:09.245Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:46:28.840Z INFO gateway request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:46:39.276Z INFO billing request handled path=/api/items status=200 dur=67ms
+2026-12-10T14:46:55.113Z INFO gateway GET /health 200 70ms
+2026-12-10T14:47:03.619Z INFO profile GET /health 200 55ms
+2026-12-10T14:47:06.416Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:47:12.998Z INFO shipping request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T14:47:18.565Z INFO shipping GET /health 200 38ms
+2026-12-10T14:47:25.474Z INFO gateway request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:47:46.688Z INFO gateway request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:47:49.124Z DEBUG profile pool stats active=4 idle=9
+2026-12-10T14:47:49.705Z INFO billing request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:47:51.856Z DEBUG billing pool stats active=7 idle=8
+2026-12-10T14:47:56.084Z INFO billing GET /health 200 68ms
+2026-12-10T14:48:05.772Z INFO billing scheduled job sync_prices finished in 39ms
+2026-12-10T14:48:10.025Z INFO inventory GET /health 200 43ms
+2026-12-10T14:48:18.728Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:48:21.941Z DEBUG inventory pool stats active=5 idle=2
+2026-12-10T14:48:26.316Z INFO profile request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:48:30.823Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:48:35.672Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:48:37.459Z INFO billing GET /health 200 16ms
+2026-12-10T14:48:42.352Z INFO notify cache hit key=user:20462
+2026-12-10T14:48:45.745Z INFO notify cache hit key=user:77074
+2026-12-10T14:48:47.159Z DEBUG profile pool stats active=3 idle=6
+2026-12-10T14:48:48.882Z WARN shipping slow request path=/api/items dur=902ms
+2026-12-10T14:48:52.601Z DEBUG notify pool stats active=5 idle=0
+2026-12-10T14:48:53.395Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:49:07.077Z INFO notify cache hit key=user:57128
+2026-12-10T14:49:07.855Z INFO profile request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:49:13.921Z INFO billing request handled path=/api/search status=200 dur=81ms
+2026-12-10T14:49:18.481Z INFO gateway GET /health 200 6ms
+2026-12-10T14:49:27.285Z INFO shipping request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T14:49:28.918Z INFO shipping request handled path=/api/search status=200 dur=51ms
+2026-12-10T14:49:36.121Z INFO billing cache hit key=user:89653
+2026-12-10T14:49:44.066Z INFO notify scheduled job sync_prices finished in 23ms
+2026-12-10T14:49:45.404Z DEBUG profile pool stats active=4 idle=6
+2026-12-10T14:49:54.325Z INFO profile cache hit key=user:41063
+2026-12-10T14:49:58.359Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:50:02.299Z INFO gateway GET /health 200 83ms
+2026-12-10T14:50:10.450Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:50:10.640Z INFO profile request handled path=/api/orders status=200 dur=85ms
+2026-12-10T14:50:16.450Z DEBUG billing pool stats active=2 idle=1
+2026-12-10T14:50:18.384Z INFO gateway request handled path=/api/prices status=200 dur=62ms
+2026-12-10T14:50:24.652Z INFO notify cache hit key=user:37937
+2026-12-10T14:50:27.462Z INFO billing cache hit key=user:61026
+2026-12-10T14:50:29.086Z INFO inventory GET /health 200 59ms
+2026-12-10T14:50:35.170Z INFO billing cache hit key=user:74440
+2026-12-10T14:50:52.342Z INFO shipping cache hit key=user:58752
+2026-12-10T14:50:55.442Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:50:59.635Z DEBUG profile pool stats active=2 idle=9
+2026-12-10T14:51:04.036Z INFO shipping cache hit key=user:3651
+2026-12-10T14:51:05.193Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:51:12.580Z INFO gateway GET /health 200 63ms
+2026-12-10T14:51:27.567Z INFO notify cache hit key=user:75063
+2026-12-10T14:51:30.144Z INFO notify request handled path=/api/cart status=200 dur=65ms
+2026-12-10T14:51:33.183Z INFO inventory request handled path=/api/session status=200 dur=63ms
+2026-12-10T14:51:38.499Z INFO inventory request handled path=/api/items status=200 dur=74ms
+2026-12-10T14:51:47.425Z WARN gateway slow request path=/api/items dur=1163ms
+2026-12-10T14:51:51.519Z INFO profile GET /health 200 4ms
+2026-12-10T14:51:54.546Z INFO billing GET /health 200 62ms
+2026-12-10T14:52:00.117Z INFO notify request handled path=/api/users/me status=200 dur=76ms
+2026-12-10T14:52:09.028Z INFO notify scheduled job sync_prices finished in 47ms
+2026-12-10T14:52:18.458Z INFO profile request handled path=/api/users/me status=200 dur=89ms
+2026-12-10T14:52:23.550Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:52:28.839Z INFO inventory GET /health 200 59ms
+2026-12-10T14:52:37.081Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:52:44.206Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:52:46.976Z INFO shipping request handled path=/api/search status=200 dur=29ms
+2026-12-10T14:52:48.148Z INFO shipping request handled path=/api/session status=200 dur=67ms
+2026-12-10T14:52:49.668Z INFO inventory cache hit key=user:42008
+2026-12-10T14:53:02.064Z INFO profile request handled path=/api/items status=200 dur=21ms
+2026-12-10T14:53:05.722Z INFO shipping GET /health 200 49ms
+2026-12-10T14:53:11.745Z INFO billing scheduled job sync_prices finished in 79ms
+2026-12-10T14:53:22.982Z INFO shipping GET /health 200 35ms
+2026-12-10T14:53:34.886Z INFO profile request handled path=/api/cart status=200 dur=85ms
+2026-12-10T14:53:44.639Z INFO profile cache hit key=user:83372
+2026-12-10T14:53:48.462Z INFO billing cache hit key=user:44323
+2026-12-10T14:53:50.370Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:53:54.195Z INFO profile cache hit key=user:3263
+2026-12-10T14:54:02.655Z DEBUG profile pool stats active=6 idle=2
+2026-12-10T14:54:10.424Z WARN profile slow request path=/api/items dur=1331ms
+2026-12-10T14:54:11.310Z INFO gateway request handled path=/api/search status=200 dur=81ms
+2026-12-10T14:54:23.965Z INFO inventory GET /health 200 30ms
+2026-12-10T14:54:25.721Z DEBUG billing pool stats active=8 idle=1
+2026-12-10T14:54:31.976Z INFO gateway GET /health 200 64ms
+2026-12-10T14:54:54.840Z INFO notify request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:55:17.666Z INFO inventory request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:55:21.372Z DEBUG profile pool stats active=8 idle=2
+2026-12-10T14:55:30.941Z INFO profile cache hit key=user:18739
+2026-12-10T14:55:35.606Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:55:39.078Z INFO shipping request handled path=/api/session status=200 dur=66ms
+2026-12-10T14:55:48.981Z INFO billing GET /health 200 73ms
+2026-12-10T14:55:54.526Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:56:02.872Z INFO billing GET /health 200 20ms
+2026-12-10T14:56:05.411Z INFO notify request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:56:06.275Z DEBUG inventory pool stats active=9 idle=8
+2026-12-10T14:56:06.893Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:56:13.312Z INFO notify request handled path=/api/prices status=200 dur=70ms
+2026-12-10T14:56:15.658Z DEBUG inventory pool stats active=0 idle=4
+2026-12-10T14:56:20.206Z INFO profile request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T14:56:32.079Z INFO billing request handled path=/api/orders status=200 dur=5ms
+2026-12-10T14:56:53.991Z INFO notify scheduled job sync_prices finished in 81ms
+2026-12-10T14:56:56.958Z INFO notify request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T14:57:11.705Z INFO shipping scheduled job sync_prices finished in 25ms
+2026-12-10T14:57:20.049Z DEBUG gateway pool stats active=5 idle=0
+2026-12-10T14:57:25.908Z INFO billing GET /health 200 43ms
+2026-12-10T14:57:39.969Z INFO billing request handled path=/api/prices status=200 dur=14ms
+2026-12-10T14:57:44.541Z INFO notify scheduled job sync_prices finished in 65ms
+2026-12-10T14:57:56.706Z INFO shipping cache hit key=user:24081
+2026-12-10T14:57:58.448Z INFO billing request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:58:00.723Z INFO inventory cache hit key=user:33630
+2026-12-10T14:58:03.193Z INFO gateway scheduled job sync_prices finished in 37ms
+2026-12-10T14:58:05.176Z INFO notify GET /health 200 11ms
+2026-12-10T14:58:06.066Z INFO notify request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:58:06.225Z DEBUG profile pool stats active=9 idle=0
+2026-12-10T14:58:12.594Z INFO gateway request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:58:13.153Z INFO inventory GET /health 200 90ms
+2026-12-10T14:58:20.481Z INFO profile request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:58:25.930Z INFO profile GET /health 200 56ms
+2026-12-10T14:58:27.958Z INFO notify cache hit key=user:8435
+2026-12-10T14:58:34.272Z DEBUG gateway pool stats active=7 idle=8
+2026-12-10T14:58:38.991Z INFO profile GET /health 200 20ms
+2026-12-10T14:58:45.511Z INFO shipping scheduled job sync_prices finished in 86ms
+2026-12-10T14:58:55.301Z INFO shipping GET /health 200 66ms
+2026-12-10T14:58:57.589Z INFO billing request handled path=/api/users/me status=200 dur=79ms
+2026-12-10T14:59:00.027Z INFO profile request handled path=/api/orders status=200 dur=51ms
+2026-12-10T14:59:01.052Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:04.757Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:05.032Z INFO profile scheduled job sync_prices finished in 59ms
+2026-12-10T14:59:05.266Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:06.032Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:09.985Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:11.641Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:12.610Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:12.719Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:12.762Z INFO shipping request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T14:59:13.570Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:15.988Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:16.005Z INFO notify request handled path=/api/prices status=200 dur=8ms
+2026-12-10T14:59:19.399Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:19.403Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:20.528Z INFO notify cache hit key=user:58030
+2026-12-10T14:59:20.597Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:22.039Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:22.576Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:25.025Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:25.030Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:26.850Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:28.737Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:29.782Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:59:30.632Z INFO inventory cache hit key=user:39933
+2026-12-10T14:59:30.942Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:31.080Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:31.276Z INFO shipping GET /health 200 83ms
+2026-12-10T14:59:35.351Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:35.788Z INFO inventory GET /health 200 73ms
+2026-12-10T14:59:38.192Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:38.674Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:41.777Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:42.168Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:42.627Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:42.904Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:43.288Z INFO inventory request handled path=/api/cart status=200 dur=17ms
+2026-12-10T14:59:44.081Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:48.549Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:48.991Z INFO profile cache hit key=user:41445
+2026-12-10T14:59:50.920Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:59:52.650Z INFO notify request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:59:53.457Z WARN billing slow request path=/api/search dur=1139ms
+2026-12-10T14:59:53.740Z INFO billing GET /health 200 32ms
+2026-12-10T14:59:53.795Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:54.936Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:55.197Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:57.598Z DEBUG billing pool stats active=9 idle=6
+2026-12-10T14:59:58.153Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T14:59:58.584Z WARN inventory too many clients waiting for a database connection
+2026-12-10T14:59:59.819Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:00.466Z INFO profile request handled path=/api/cart status=200 dur=81ms
+2026-12-10T15:00:00.533Z INFO notify request handled path=/api/search status=200 dur=62ms
+2026-12-10T15:00:01.216Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:02.096Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:05.552Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:05.800Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:06.008Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:06.832Z INFO gateway request handled path=/api/prices status=200 dur=38ms
+2026-12-10T15:00:07.845Z INFO inventory request handled path=/api/cart status=200 dur=52ms
+2026-12-10T15:00:08.945Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:00:09.149Z INFO inventory request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T15:00:09.539Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:13.300Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:13.755Z INFO gateway request handled path=/api/users/me status=200 dur=26ms
+2026-12-10T15:00:17.202Z INFO gateway GET /health 200 57ms
+2026-12-10T15:00:18.182Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:21.382Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:00:24.732Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:27.196Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:28.473Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:00:30.479Z WARN shipping slow request path=/api/session dur=1317ms
+2026-12-10T15:00:32.825Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:00:38.290Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:39.786Z INFO profile request handled path=/api/search status=200 dur=31ms
+2026-12-10T15:00:41.135Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:43.164Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:45.732Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:00:46.884Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:00:55.902Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:00:57.389Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:00:58.581Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:00.202Z INFO gateway GET /health 200 74ms
+2026-12-10T15:01:02.461Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:02.469Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:02.677Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:03.152Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:04.304Z INFO billing cache hit key=user:48692
+2026-12-10T15:01:06.573Z INFO inventory request handled path=/api/cart status=200 dur=49ms
+2026-12-10T15:01:08.183Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:14.260Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:15.879Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:18.728Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:22.281Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:25.894Z INFO profile GET /health 200 76ms
+2026-12-10T15:01:27.496Z INFO shipping request handled path=/api/orders status=200 dur=89ms
+2026-12-10T15:01:28.167Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:01:28.173Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:29.062Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:01:30.834Z INFO profile cache hit key=user:1718
+2026-12-10T15:01:31.746Z INFO billing cache hit key=user:92821
+2026-12-10T15:01:31.770Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:33.454Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:34.820Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:36.039Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:36.813Z DEBUG inventory pool stats active=5 idle=4
+2026-12-10T15:01:37.023Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:38.515Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:39.944Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:39.949Z INFO notify cache hit key=user:82311
+2026-12-10T15:01:39.972Z WARN billing slow request path=/api/users/me dur=1345ms
+2026-12-10T15:01:41.438Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:43.164Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:43.193Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:45.423Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:45.729Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:46.575Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:01:47.470Z INFO billing request handled path=/api/prices status=200 dur=81ms
+2026-12-10T15:01:47.491Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:47.533Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:49.983Z INFO shipping scheduled job sync_prices finished in 67ms
+2026-12-10T15:01:50.824Z INFO billing scheduled job sync_prices finished in 59ms
+2026-12-10T15:01:52.945Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:53.096Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:53.154Z INFO billing cache hit key=user:31859
+2026-12-10T15:01:53.639Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:56.169Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:01:57.498Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:02.418Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:04.763Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:05.236Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T15:02:05.691Z INFO inventory cache hit key=user:85550
+2026-12-10T15:02:08.324Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:08.769Z INFO profile request handled path=/api/items status=200 dur=83ms
+2026-12-10T15:02:12.602Z INFO shipping cache hit key=user:91451
+2026-12-10T15:02:12.656Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:14.906Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:15.017Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:15.170Z INFO gateway scheduled job sync_prices finished in 31ms
+2026-12-10T15:02:17.297Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:19.593Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:20.403Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:24.091Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:24.335Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:26.232Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:29.420Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:31.155Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:31.623Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:32.630Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:35.678Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:35.824Z INFO billing cache hit key=user:65734
+2026-12-10T15:02:36.308Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:40.137Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:40.939Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:41.081Z INFO gateway request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:02:41.210Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:41.597Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:43.166Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:43.175Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:43.324Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:43.472Z INFO gateway GET /health 200 25ms
+2026-12-10T15:02:43.723Z INFO notify request handled path=/api/session status=200 dur=57ms
+2026-12-10T15:02:45.936Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:47.377Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:48.481Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:02:53.990Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:02:55.804Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:02:56.712Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:58.317Z INFO inventory GET /health 200 89ms
+2026-12-10T15:02:58.650Z WARN profile slow request path=/api/users/me dur=916ms
+2026-12-10T15:02:59.408Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:02:59.640Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T15:02:59.716Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:00.740Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:01.008Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:02.934Z DEBUG inventory pool stats active=7 idle=3
+2026-12-10T15:03:02.942Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:03.480Z INFO profile cache hit key=user:12854
+2026-12-10T15:03:03.815Z INFO inventory request handled path=/api/orders status=200 dur=7ms
+2026-12-10T15:03:05.440Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:06.755Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:07.804Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:07.854Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:08.046Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:03:09.521Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:09.558Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:12.799Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:14.079Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:14.842Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:16.363Z INFO shipping request handled path=/api/cart status=200 dur=28ms
+2026-12-10T15:03:17.982Z WARN profile slow request path=/api/items dur=1337ms
+2026-12-10T15:03:18.003Z INFO notify scheduled job sync_prices finished in 10ms
+2026-12-10T15:03:18.490Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:19.946Z INFO gateway request handled path=/api/cart status=200 dur=57ms
+2026-12-10T15:03:19.968Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:20.877Z INFO inventory request handled path=/api/cart status=200 dur=82ms
+2026-12-10T15:03:24.965Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:27.206Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:31.498Z INFO shipping request handled path=/api/prices status=200 dur=80ms
+2026-12-10T15:03:33.624Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:34.435Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:35.534Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:35.757Z INFO notify request handled path=/api/items status=200 dur=40ms
+2026-12-10T15:03:38.818Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:40.520Z INFO inventory request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T15:03:42.941Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:43.935Z INFO shipping request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T15:03:44.514Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:45.453Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:46.380Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:46.775Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:49.911Z INFO billing request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T15:03:51.118Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:51.290Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:03:51.831Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:56.475Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:03:58.924Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:00.708Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:03.437Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:05.884Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:08.204Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:09.735Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T15:04:11.690Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:12.944Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:14.123Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:04:14.515Z INFO gateway request handled path=/api/items status=200 dur=75ms
+2026-12-10T15:04:14.855Z INFO inventory GET /health 200 53ms
+2026-12-10T15:04:16.467Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:18.320Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:20.863Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:25.386Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:29.321Z DEBUG notify pool stats active=6 idle=3
+2026-12-10T15:04:32.671Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:33.598Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:36.055Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:36.073Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:37.052Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:38.400Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:38.949Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:04:39.279Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:41.172Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:04:41.486Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:45.636Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:04:45.765Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:04:50.421Z INFO profile cache hit key=user:18330
+2026-12-10T15:04:52.911Z INFO profile scheduled job sync_prices finished in 80ms
+2026-12-10T15:04:52.925Z INFO billing cache hit key=user:58457
+2026-12-10T15:04:54.701Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:04:55.774Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:57.204Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:04:58.127Z INFO inventory GET /health 200 17ms
+2026-12-10T15:04:58.743Z WARN profile slow request path=/api/session dur=1318ms
+2026-12-10T15:05:02.171Z INFO notify cache hit key=user:33667
+2026-12-10T15:05:03.996Z INFO notify GET /health 200 50ms
+2026-12-10T15:05:06.167Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:06.307Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:08.633Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:09.906Z INFO profile request handled path=/api/orders status=200 dur=53ms
+2026-12-10T15:05:12.663Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:13.822Z INFO gateway GET /health 200 58ms
+2026-12-10T15:05:15.304Z INFO shipping GET /health 200 49ms
+2026-12-10T15:05:16.840Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:16.991Z INFO notify cache hit key=user:30045
+2026-12-10T15:05:17.258Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:17.286Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:17.491Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:20.275Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:20.509Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:21.581Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:21.850Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:22.718Z INFO shipping request handled path=/api/items status=200 dur=47ms
+2026-12-10T15:05:29.912Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:30.036Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:31.172Z INFO billing GET /health 200 52ms
+2026-12-10T15:05:32.630Z INFO shipping cache hit key=user:82347
+2026-12-10T15:05:32.791Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:35.264Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:35.331Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:35.674Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:37.457Z INFO inventory request handled path=/api/search status=200 dur=72ms
+2026-12-10T15:05:38.258Z INFO profile GET /health 200 48ms
+2026-12-10T15:05:38.261Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:40.335Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:44.903Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:47.380Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:05:47.505Z INFO billing request handled path=/api/orders status=200 dur=83ms
+2026-12-10T15:05:47.834Z WARN profile slow request path=/api/items dur=1445ms
+2026-12-10T15:05:51.507Z INFO gateway cache hit key=user:47739
+2026-12-10T15:05:53.119Z INFO shipping cache hit key=user:68676
+2026-12-10T15:05:53.555Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:53.626Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:56.217Z INFO gateway GET /health 200 30ms
+2026-12-10T15:05:57.545Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:05:59.222Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T15:06:00.730Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:02.212Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:02.279Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:02.649Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:06.515Z DEBUG inventory pool stats active=4 idle=4
+2026-12-10T15:06:08.039Z INFO profile GET /health 200 59ms
+2026-12-10T15:06:08.084Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:09.546Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:10.184Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:15.994Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:17.188Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:18.594Z INFO shipping GET /health 200 29ms
+2026-12-10T15:06:19.199Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:23.937Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:25.715Z INFO notify scheduled job sync_prices finished in 72ms
+2026-12-10T15:06:29.686Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:30.509Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:31.529Z INFO inventory cache hit key=user:20460
+2026-12-10T15:06:32.857Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:35.853Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:38.817Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:40.786Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:41.091Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:41.955Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:42.077Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:42.443Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:43.084Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:44.140Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:44.954Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:45.102Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:49.661Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:50.151Z INFO inventory request handled path=/api/session status=200 dur=66ms
+2026-12-10T15:06:54.841Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:55.241Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:56.614Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:06:57.067Z INFO inventory request handled path=/api/search status=200 dur=63ms
+2026-12-10T15:06:58.069Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:06:59.526Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:00.552Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:01.120Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:01.191Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:01.742Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:02.563Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:03.602Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:04.078Z INFO gateway request handled path=/api/session status=200 dur=32ms
+2026-12-10T15:07:09.685Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:11.653Z INFO profile request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T15:07:13.167Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:13.935Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T15:07:19.506Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:20.496Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:20.654Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:20.937Z INFO profile request handled path=/api/items status=200 dur=50ms
+2026-12-10T15:07:21.751Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:22.289Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:22.332Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:23.040Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:35.628Z DEBUG billing pool stats active=9 idle=5
+2026-12-10T15:07:36.269Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:07:38.686Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:39.590Z INFO billing cache hit key=user:46507
+2026-12-10T15:07:42.732Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:44.193Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:44.386Z INFO gateway GET /health 200 39ms
+2026-12-10T15:07:45.433Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:45.746Z INFO inventory cache hit key=user:34383
+2026-12-10T15:07:49.956Z INFO notify cache hit key=user:66397
+2026-12-10T15:07:53.944Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:54.033Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:07:57.989Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:01.269Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:02.790Z INFO profile request handled path=/api/session status=200 dur=83ms
+2026-12-10T15:08:12.441Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:08:13.631Z INFO profile GET /health 200 10ms
+2026-12-10T15:08:14.559Z INFO shipping request handled path=/api/orders status=200 dur=49ms
+2026-12-10T15:08:15.888Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:08:18.056Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:18.293Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:20.562Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:21.231Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:08:22.497Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:23.679Z INFO notify GET /health 200 72ms
+2026-12-10T15:08:28.212Z INFO notify request handled path=/api/items status=200 dur=54ms
+2026-12-10T15:08:29.862Z INFO shipping request handled path=/api/prices status=200 dur=7ms
+2026-12-10T15:08:30.728Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:08:32.798Z INFO profile request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T15:08:33.145Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:33.977Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:37.886Z INFO profile request handled path=/api/items status=200 dur=34ms
+2026-12-10T15:08:39.203Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:08:39.734Z INFO notify request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T15:08:47.432Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:50.110Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:08:51.158Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:52.843Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:56.024Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:56.863Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:57.080Z DEBUG gateway pool stats active=4 idle=5
+2026-12-10T15:08:57.244Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:57.837Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:57.881Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:08:59.242Z INFO profile GET /health 200 9ms
+2026-12-10T15:09:00.402Z INFO billing cache hit key=user:85851
+2026-12-10T15:09:01.853Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:05.033Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T15:09:07.098Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:11.516Z INFO shipping request handled path=/api/cart status=200 dur=75ms
+2026-12-10T15:09:11.873Z INFO shipping request handled path=/api/items status=200 dur=26ms
+2026-12-10T15:09:13.084Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:13.256Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:16.157Z INFO gateway GET /health 200 10ms
+2026-12-10T15:09:16.683Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:19.829Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:19.880Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:24.961Z INFO profile GET /health 200 17ms
+2026-12-10T15:09:25.916Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:26.538Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:27.115Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:28.864Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:32.021Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:38.121Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:43.880Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:44.545Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:45.493Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:45.830Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:45.831Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:47.505Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:09:53.896Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:09:55.340Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T15:09:55.650Z INFO notify GET /health 200 69ms
+2026-12-10T15:09:58.860Z INFO profile request handled path=/api/orders status=200 dur=55ms
+2026-12-10T15:10:00.732Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:02.641Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:03.254Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T15:10:03.945Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:05.583Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:06.583Z INFO shipping GET /health 200 73ms
+2026-12-10T15:10:06.748Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:08.812Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:08.852Z INFO profile request handled path=/api/users/me status=200 dur=17ms
+2026-12-10T15:10:11.341Z INFO profile GET /health 200 23ms
+2026-12-10T15:10:13.356Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:13.549Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:15.365Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:16.825Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:17.210Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:17.588Z INFO notify GET /health 200 57ms
+2026-12-10T15:10:18.925Z INFO inventory request handled path=/api/search status=200 dur=44ms
+2026-12-10T15:10:19.397Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:10:24.594Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:24.647Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:25.744Z INFO profile request handled path=/api/search status=200 dur=32ms
+2026-12-10T15:10:26.583Z INFO profile request handled path=/api/prices status=200 dur=38ms
+2026-12-10T15:10:26.815Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:27.754Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:29.557Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:29.767Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:30.551Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:32.191Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:35.066Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:40.282Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:41.070Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:44.495Z INFO billing request handled path=/api/search status=200 dur=34ms
+2026-12-10T15:10:47.285Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:10:55.385Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:10:56.816Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T15:10:57.896Z INFO gateway GET /health 200 42ms
+2026-12-10T15:10:58.749Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:00.289Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:01.263Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:05.455Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:07.200Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:08.262Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:09.215Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:10.079Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:11.703Z INFO notify request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:11:12.156Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:13.981Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:17.143Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:18.839Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:19.758Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:20.590Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:21.374Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:24.029Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:29.027Z INFO profile request handled path=/api/session status=200 dur=49ms
+2026-12-10T15:11:31.204Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:31.372Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:32.754Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:35.349Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:35.801Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:37.406Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:41.667Z INFO profile request handled path=/api/session status=200 dur=47ms
+2026-12-10T15:11:41.864Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:48.926Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:11:50.024Z INFO profile request handled path=/api/orders status=200 dur=64ms
+2026-12-10T15:11:50.529Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:52.508Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:54.132Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:57.008Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:11:59.497Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:04.009Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:04.800Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:06.914Z WARN notify slow request path=/api/session dur=1259ms
+2026-12-10T15:12:07.580Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:07.671Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:10.677Z INFO billing GET /health 200 69ms
+2026-12-10T15:12:11.588Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:13.894Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:14.850Z INFO inventory request handled path=/api/users/me status=200 dur=11ms
+2026-12-10T15:12:26.221Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:27.452Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:27.649Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:28.696Z INFO notify request handled path=/api/cart status=200 dur=17ms
+2026-12-10T15:12:30.520Z DEBUG gateway pool stats active=0 idle=5
+2026-12-10T15:12:33.761Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:12:36.870Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:42.162Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T15:12:45.825Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:45.925Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:47.424Z INFO inventory cache hit key=user:59439
+2026-12-10T15:12:49.402Z INFO profile GET /health 200 8ms
+2026-12-10T15:12:50.362Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:54.727Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:12:56.985Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:57.786Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:58.184Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:12:58.291Z INFO profile cache hit key=user:64659
+2026-12-10T15:12:59.244Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:01.367Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:01.622Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:03.568Z INFO gateway request handled path=/api/prices status=200 dur=19ms
+2026-12-10T15:13:07.488Z INFO shipping GET /health 200 37ms
+2026-12-10T15:13:08.857Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T15:13:10.662Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:12.148Z DEBUG profile pool stats active=1 idle=8
+2026-12-10T15:13:13.758Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:14.294Z INFO billing cache hit key=user:89606
+2026-12-10T15:13:15.080Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:16.370Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:16.783Z INFO profile GET /health 200 54ms
+2026-12-10T15:13:17.260Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:18.508Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:19.076Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:21.758Z DEBUG notify pool stats active=2 idle=3
+2026-12-10T15:13:24.013Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T15:13:25.493Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:28.144Z INFO inventory request handled path=/api/prices status=200 dur=90ms
+2026-12-10T15:13:28.146Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:28.984Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:29.258Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:29.822Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:31.891Z DEBUG gateway pool stats active=2 idle=5
+2026-12-10T15:13:32.974Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:34.397Z DEBUG inventory pool stats active=6 idle=5
+2026-12-10T15:13:35.629Z INFO gateway request handled path=/api/prices status=200 dur=85ms
+2026-12-10T15:13:35.900Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:39.306Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:13:40.431Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:41.277Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:42.370Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:13:43.122Z INFO shipping cache hit key=user:7762
+2026-12-10T15:13:52.218Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:13:54.703Z INFO gateway request handled path=/api/items status=200 dur=55ms
+2026-12-10T15:13:55.374Z INFO profile GET /health 200 21ms
+2026-12-10T15:13:56.158Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:00.745Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:01.233Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:01.274Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:02.858Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:05.307Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:05.767Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:05.948Z INFO gateway request handled path=/api/session status=200 dur=90ms
+2026-12-10T15:14:07.391Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:07.557Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:08.611Z INFO inventory request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:14:09.177Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:10.626Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:10.645Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:12.947Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:13.706Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:15.512Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:16.457Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:17.425Z INFO shipping request handled path=/api/prices status=200 dur=34ms
+2026-12-10T15:14:18.784Z INFO notify cache hit key=user:92945
+2026-12-10T15:14:20.055Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:22.577Z INFO notify request handled path=/api/orders status=200 dur=20ms
+2026-12-10T15:14:23.933Z INFO shipping request handled path=/api/search status=200 dur=68ms
+2026-12-10T15:14:24.371Z INFO billing request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T15:14:26.133Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:26.462Z INFO shipping cache hit key=user:68041
+2026-12-10T15:14:29.212Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:29.575Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:29.932Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:30.490Z DEBUG inventory pool stats active=5 idle=3
+2026-12-10T15:14:31.752Z INFO shipping request handled path=/api/items status=200 dur=13ms
+2026-12-10T15:14:34.172Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:40.646Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:41.576Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:41.735Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:43.842Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:44.145Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:47.762Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:48.240Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:49.521Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:14:50.485Z INFO inventory GET /health 200 54ms
+2026-12-10T15:14:51.052Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:53.536Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:54.803Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:57.746Z INFO shipping request handled path=/api/search status=200 dur=42ms
+2026-12-10T15:14:59.485Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:14:59.766Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:01.706Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:03.872Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:04.594Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:05.238Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:05.833Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:07.646Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:10.201Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:12.945Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:13.331Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:15.957Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:16.474Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:18.994Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:19.153Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:20.328Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:20.376Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:24.319Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:27.225Z INFO inventory cache hit key=user:12511
+2026-12-10T15:15:27.962Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:28.297Z INFO shipping GET /health 200 62ms
+2026-12-10T15:15:29.399Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:29.451Z INFO inventory request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T15:15:31.071Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:31.101Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:37.562Z INFO inventory GET /health 200 46ms
+2026-12-10T15:15:41.738Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:41.913Z INFO inventory GET /health 200 14ms
+2026-12-10T15:15:43.601Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:43.962Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:44.638Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:45.584Z INFO gateway request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:15:45.992Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:47.537Z INFO profile request handled path=/api/orders status=200 dur=78ms
+2026-12-10T15:15:49.620Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:49.938Z INFO notify GET /health 200 27ms
+2026-12-10T15:15:51.032Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:51.341Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:52.259Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:52.305Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:52.534Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:53.348Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:53.780Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:55.087Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:15:55.740Z INFO profile request handled path=/api/items status=200 dur=83ms
+2026-12-10T15:15:55.874Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:57.458Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:59.276Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:15:59.807Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:01.127Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:01.162Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:01.344Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:01.350Z INFO inventory GET /health 200 61ms
+2026-12-10T15:16:02.770Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:05.636Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:10.287Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:11.988Z INFO billing request handled path=/api/prices status=200 dur=20ms
+2026-12-10T15:16:12.478Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:15.277Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:15.378Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:15.966Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:16.891Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:18.623Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:21.256Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:24.055Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:27.672Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:28.140Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:29.642Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:36.747Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:36.995Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:43.077Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:43.439Z INFO billing request handled path=/api/search status=200 dur=88ms
+2026-12-10T15:16:44.772Z INFO shipping request handled path=/api/users/me status=200 dur=62ms
+2026-12-10T15:16:46.623Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:46.722Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:47.063Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:47.420Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:47.836Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:49.266Z INFO profile GET /health 200 73ms
+2026-12-10T15:16:50.789Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:52.262Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:16:53.806Z INFO inventory scheduled job sync_prices finished in 38ms
+2026-12-10T15:16:56.926Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T15:16:57.624Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:16:59.187Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:00.348Z INFO shipping GET /health 200 21ms
+2026-12-10T15:17:00.546Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:01.002Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T15:17:03.219Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:04.408Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:08.552Z INFO gateway cache hit key=user:44921
+2026-12-10T15:17:10.041Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:10.149Z DEBUG shipping pool stats active=4 idle=1
+2026-12-10T15:17:10.162Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:10.920Z INFO shipping scheduled job sync_prices finished in 60ms
+2026-12-10T15:17:15.025Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:16.354Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:16.459Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:17.455Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:19.752Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:22.221Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:26.226Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:27.213Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:17:33.785Z INFO billing GET /health 200 9ms
+2026-12-10T15:17:36.017Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:36.347Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:37.304Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:39.317Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:40.446Z INFO billing scheduled job sync_prices finished in 56ms
+2026-12-10T15:17:40.860Z INFO shipping cache hit key=user:98249
+2026-12-10T15:17:41.262Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:46.986Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:47.938Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:51.157Z INFO shipping GET /health 200 84ms
+2026-12-10T15:17:52.583Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:17:53.456Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:57.026Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:17:58.506Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:01.798Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:07.584Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:09.913Z DEBUG notify pool stats active=5 idle=4
+2026-12-10T15:18:10.752Z INFO inventory scheduled job sync_prices finished in 86ms
+2026-12-10T15:18:11.417Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:13.900Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:14.480Z INFO profile scheduled job sync_prices finished in 14ms
+2026-12-10T15:18:15.255Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:15.423Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:15.754Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:16.134Z INFO billing request handled path=/api/cart status=200 dur=35ms
+2026-12-10T15:18:18.558Z INFO profile cache hit key=user:94307
+2026-12-10T15:18:20.097Z INFO notify request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:18:25.681Z DEBUG notify pool stats active=6 idle=0
+2026-12-10T15:18:26.052Z INFO inventory request handled path=/api/prices status=200 dur=84ms
+2026-12-10T15:18:27.736Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:28.695Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:31.157Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T15:18:31.668Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:31.766Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:33.991Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:40.436Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:41.942Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:42.043Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:42.215Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:45.693Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:46.996Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:48.742Z DEBUG gateway pool stats active=4 idle=5
+2026-12-10T15:18:50.165Z INFO gateway cache hit key=user:40719
+2026-12-10T15:18:50.209Z WARN gateway slow request path=/api/items dur=1057ms
+2026-12-10T15:18:53.430Z INFO profile GET /health 200 29ms
+2026-12-10T15:18:53.556Z DEBUG billing pool stats active=8 idle=1
+2026-12-10T15:18:55.279Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:18:55.315Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:56.372Z INFO gateway request handled path=/api/prices status=200 dur=80ms
+2026-12-10T15:18:57.437Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:18:58.534Z INFO inventory GET /health 200 58ms
+2026-12-10T15:18:59.423Z INFO billing request handled path=/api/users/me status=200 dur=33ms
+2026-12-10T15:19:02.130Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:19:03.132Z DEBUG billing pool stats active=7 idle=0
+2026-12-10T15:19:04.322Z INFO inventory request handled path=/api/prices status=200 dur=57ms
+2026-12-10T15:19:05.110Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:19:07.936Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:08.748Z INFO inventory GET /health 200 40ms
+2026-12-10T15:19:12.058Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:13.008Z INFO billing request handled path=/api/search status=200 dur=36ms
+2026-12-10T15:19:13.426Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:14.235Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:15.858Z INFO billing request handled path=/api/cart status=200 dur=42ms
+2026-12-10T15:19:17.251Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:17.587Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:19:17.752Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:17.966Z INFO shipping request handled path=/api/cart status=200 dur=77ms
+2026-12-10T15:19:18.547Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:19:20.458Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:21.493Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:19:21.973Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:22.860Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:27.266Z INFO shipping cache hit key=user:62761
+2026-12-10T15:19:28.749Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:28.866Z INFO inventory scheduled job sync_prices finished in 23ms
+2026-12-10T15:19:29.609Z INFO profile request handled path=/api/orders status=200 dur=56ms
+2026-12-10T15:19:29.673Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:30.516Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:19:31.233Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:32.331Z INFO shipping request handled path=/api/session status=200 dur=42ms
+2026-12-10T15:19:32.923Z INFO shipping GET /health 200 80ms
+2026-12-10T15:19:38.465Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:39.778Z INFO profile GET /health 200 37ms
+2026-12-10T15:19:40.138Z INFO gateway GET /health 200 39ms
+2026-12-10T15:19:40.399Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:40.848Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:42.545Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:45.915Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:47.756Z INFO notify cache hit key=user:70209
+2026-12-10T15:19:49.657Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:19:51.328Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:19:57.636Z INFO inventory cache hit key=user:95248
+2026-12-10T15:20:02.709Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:20:03.636Z WARN notify slow request path=/api/users/me dur=1219ms
+2026-12-10T15:20:03.983Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:04.192Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:04.241Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:05.452Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:05.584Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:08.639Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:09.162Z INFO profile GET /health 200 32ms
+2026-12-10T15:20:11.629Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:12.676Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:12.676Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:13.147Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:15.486Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:16.781Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:18.572Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:25.027Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:27.506Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:30.670Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:31.059Z INFO inventory request handled path=/api/items status=200 dur=45ms
+2026-12-10T15:20:32.225Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:35.451Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:35.503Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:35.875Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:36.629Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:37.324Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:39.915Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:40.737Z INFO shipping request handled path=/api/cart status=200 dur=56ms
+2026-12-10T15:20:45.603Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:47.629Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:49.974Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:51.555Z INFO shipping cache hit key=user:3221
+2026-12-10T15:20:52.379Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:52.638Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:55.005Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:20:56.481Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:56.520Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:57.123Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:20:59.761Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:05.015Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:07.574Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:21:10.723Z INFO inventory request handled path=/api/orders status=200 dur=57ms
+2026-12-10T15:21:12.418Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:16.112Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:21:18.719Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:21:22.598Z INFO profile cache hit key=user:92725
+2026-12-10T15:21:24.254Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:25.267Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:21:26.388Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:29.004Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:32.958Z INFO notify scheduled job sync_prices finished in 15ms
+2026-12-10T15:21:35.129Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:35.942Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:36.332Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:39.909Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:41.846Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:44.725Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:50.760Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:52.518Z INFO gateway cache hit key=user:94310
+2026-12-10T15:21:54.371Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:21:55.374Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:56.772Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:57.405Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:21:59.190Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:01.274Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:01.567Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:01.909Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:07.091Z DEBUG inventory pool stats active=7 idle=2
+2026-12-10T15:22:12.266Z INFO billing request handled path=/api/users/me status=200 dur=49ms
+2026-12-10T15:22:15.060Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:16.473Z INFO gateway cache hit key=user:48192
+2026-12-10T15:22:22.488Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:22.528Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:22.860Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:23.510Z INFO gateway cache hit key=user:8567
+2026-12-10T15:22:24.814Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:25.290Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:25.301Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:26.544Z INFO profile GET /health 200 78ms
+2026-12-10T15:22:26.655Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:28.612Z INFO shipping request handled path=/api/search status=200 dur=4ms
+2026-12-10T15:22:29.757Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:30.224Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:30.674Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:31.300Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:32.702Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:33.198Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:34.160Z DEBUG inventory pool stats active=0 idle=8
+2026-12-10T15:22:37.751Z INFO gateway request handled path=/api/prices status=200 dur=5ms
+2026-12-10T15:22:38.203Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:38.355Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:38.524Z INFO profile GET /health 200 17ms
+2026-12-10T15:22:38.584Z INFO notify GET /health 200 66ms
+2026-12-10T15:22:38.701Z DEBUG inventory pool stats active=5 idle=8
+2026-12-10T15:22:39.793Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:41.430Z INFO billing request handled path=/api/items status=200 dur=22ms
+2026-12-10T15:22:41.564Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:43.393Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:44.563Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:45.955Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:48.768Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:49.292Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:50.346Z INFO inventory cache hit key=user:43108
+2026-12-10T15:22:50.350Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:22:56.214Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:22:58.871Z INFO gateway request handled path=/api/session status=200 dur=78ms
+2026-12-10T15:22:59.213Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:00.276Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T15:23:01.231Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:02.047Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:03.034Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:04.096Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:06.501Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:06.555Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:07.852Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:08.444Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:08.580Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:09.854Z INFO profile request handled path=/api/prices status=200 dur=21ms
+2026-12-10T15:23:15.725Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:17.182Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:18.420Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T15:23:19.132Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:21.898Z INFO notify cache hit key=user:50121
+2026-12-10T15:23:25.246Z INFO shipping GET /health 200 52ms
+2026-12-10T15:23:25.946Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:27.429Z WARN gateway slow request path=/api/cart dur=1470ms
+2026-12-10T15:23:28.059Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:28.664Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:29.088Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:29.257Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:29.830Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:29.966Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:32.092Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:32.620Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:35.182Z INFO shipping request handled path=/api/search status=200 dur=19ms
+2026-12-10T15:23:35.783Z INFO billing GET /health 200 15ms
+2026-12-10T15:23:36.259Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:38.485Z INFO notify cache hit key=user:45084
+2026-12-10T15:23:44.634Z INFO gateway GET /health 200 29ms
+2026-12-10T15:23:44.757Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:47.353Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:53.914Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:56.104Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:23:56.215Z INFO notify request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T15:23:57.099Z INFO profile request handled path=/api/session status=200 dur=38ms
+2026-12-10T15:23:58.351Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:23:58.850Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:01.585Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:02.483Z INFO inventory request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T15:24:03.618Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:05.834Z INFO profile cache hit key=user:93780
+2026-12-10T15:24:07.453Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:07.879Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:10.845Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T15:24:11.006Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:12.896Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:13.898Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:15.357Z INFO billing GET /health 200 26ms
+2026-12-10T15:24:16.641Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:19.870Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T15:24:21.289Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:21.952Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:25.242Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:24:25.325Z INFO notify GET /health 200 8ms
+2026-12-10T15:24:29.310Z INFO shipping request handled path=/api/session status=200 dur=12ms
+2026-12-10T15:24:32.452Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:33.531Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:33.862Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:33.895Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:34.570Z INFO notify GET /health 200 84ms
+2026-12-10T15:24:34.815Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:35.084Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:36.072Z DEBUG notify pool stats active=8 idle=0
+2026-12-10T15:24:37.328Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:38.662Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:39.673Z INFO billing request handled path=/api/items status=200 dur=39ms
+2026-12-10T15:24:40.042Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:42.081Z INFO inventory GET /health 200 26ms
+2026-12-10T15:24:50.819Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:50.856Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:51.118Z INFO notify cache hit key=user:27195
+2026-12-10T15:24:51.425Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:24:53.438Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:53.635Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:55.095Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:56.384Z INFO notify request handled path=/api/items status=200 dur=26ms
+2026-12-10T15:24:57.648Z INFO shipping GET /health 200 27ms
+2026-12-10T15:24:57.677Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:57.836Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:24:58.928Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:24:59.797Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:01.689Z INFO inventory scheduled job sync_prices finished in 36ms
+2026-12-10T15:25:02.909Z INFO notify cache hit key=user:98488
+2026-12-10T15:25:03.480Z INFO billing GET /health 200 19ms
+2026-12-10T15:25:05.476Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:05.864Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T15:25:05.879Z INFO profile cache hit key=user:17848
+2026-12-10T15:25:08.634Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:11.017Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:11.998Z INFO inventory cache hit key=user:19411
+2026-12-10T15:25:13.011Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:13.503Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:17.237Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:20.908Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:21.207Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:21.560Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:22.126Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:22.923Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:23.458Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:26.153Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:28.799Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:28.924Z INFO billing GET /health 200 51ms
+2026-12-10T15:25:29.685Z INFO shipping request handled path=/api/cart status=200 dur=39ms
+2026-12-10T15:25:29.973Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:30.917Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:32.902Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:33.036Z WARN gateway slow request path=/api/search dur=1442ms
+2026-12-10T15:25:33.605Z INFO gateway scheduled job sync_prices finished in 27ms
+2026-12-10T15:25:33.888Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:36.477Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:36.610Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:38.664Z DEBUG notify pool stats active=7 idle=3
+2026-12-10T15:25:38.852Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:40.788Z INFO billing GET /health 200 61ms
+2026-12-10T15:25:43.017Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:44.007Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:44.684Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:47.258Z INFO notify cache hit key=user:54500
+2026-12-10T15:25:52.155Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:52.457Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:54.419Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:54.635Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:56.917Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:25:56.985Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:25:57.930Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:26:01.958Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:02.141Z INFO gateway request handled path=/api/orders status=200 dur=80ms
+2026-12-10T15:26:07.619Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:08.541Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:09.392Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:09.454Z INFO notify request handled path=/api/orders status=200 dur=87ms
+2026-12-10T15:26:11.640Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:26:15.764Z DEBUG inventory pool stats active=8 idle=8
+2026-12-10T15:26:17.124Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:18.451Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:19.351Z DEBUG shipping pool stats active=1 idle=8
+2026-12-10T15:26:20.218Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:26:21.740Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:26:22.886Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:24.912Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:26:25.999Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:26.763Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:26:32.986Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:32.989Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:34.331Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:34.580Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:36.987Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:37.762Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:38.313Z INFO shipping request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T15:26:40.810Z INFO profile GET /health 200 80ms
+2026-12-10T15:26:42.359Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:43.761Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:44.621Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:48.895Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:51.086Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:52.471Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:52.853Z INFO notify GET /health 200 80ms
+2026-12-10T15:26:55.272Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:56.144Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:26:57.651Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:00.610Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T15:27:02.720Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:02.731Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:03.645Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:04.414Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:06.983Z INFO notify GET /health 200 84ms
+2026-12-10T15:27:09.013Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:09.593Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:13.254Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:13.425Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:13.577Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:14.380Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:19.221Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:19.815Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:21.544Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:21.948Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:26.410Z INFO notify GET /health 200 28ms
+2026-12-10T15:27:26.473Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:28.209Z INFO billing request handled path=/api/cart status=200 dur=65ms
+2026-12-10T15:27:32.569Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:34.252Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:34.873Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:35.200Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:38.972Z DEBUG inventory pool stats active=8 idle=9
+2026-12-10T15:27:40.859Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:41.054Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:42.464Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:42.711Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:44.745Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:45.610Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:47.479Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:48.090Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:49.482Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T15:27:51.555Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:51.695Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:27:51.705Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:27:54.091Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:01.312Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:01.490Z INFO notify request handled path=/api/prices status=200 dur=21ms
+2026-12-10T15:28:03.387Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:04.603Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:12.204Z INFO notify GET /health 200 22ms
+2026-12-10T15:28:14.748Z INFO shipping request handled path=/api/items status=200 dur=72ms
+2026-12-10T15:28:15.660Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:17.437Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:18.519Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T15:28:18.647Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:19.163Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:21.331Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:21.544Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:21.747Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:23.281Z INFO shipping GET /health 200 76ms
+2026-12-10T15:28:23.363Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:24.430Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:24.857Z INFO billing cache hit key=user:82847
+2026-12-10T15:28:26.265Z INFO profile request handled path=/api/orders status=200 dur=14ms
+2026-12-10T15:28:27.619Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:27.644Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:28.227Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T15:28:29.935Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:31.475Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:33.842Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T15:28:34.025Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:36.243Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:39.612Z INFO shipping request handled path=/api/cart status=200 dur=83ms
+2026-12-10T15:28:39.662Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:42.619Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T15:28:45.140Z INFO notify request handled path=/api/cart status=200 dur=42ms
+2026-12-10T15:28:45.712Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:28:48.535Z INFO inventory GET /health 200 72ms
+2026-12-10T15:28:49.973Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:28:51.822Z INFO profile GET /health 200 51ms
+2026-12-10T15:28:53.646Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:00.124Z INFO billing cache hit key=user:3359
+2026-12-10T15:29:00.157Z INFO gateway request handled path=/api/session status=200 dur=87ms
+2026-12-10T15:29:00.936Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:01.862Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:29:02.174Z INFO shipping cache hit key=user:79648
+2026-12-10T15:29:02.541Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:03.364Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:04.893Z INFO gateway cache hit key=user:87989
+2026-12-10T15:29:09.749Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:14.154Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:14.844Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:15.023Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:17.742Z INFO inventory request handled path=/api/items status=200 dur=62ms
+2026-12-10T15:29:19.198Z DEBUG notify pool stats active=8 idle=8
+2026-12-10T15:29:22.028Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:23.914Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:25.459Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:25.693Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:28.121Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:30.428Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:31.270Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:33.382Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:29:35.815Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:36.690Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T15:29:37.737Z INFO profile request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T15:29:41.216Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:42.784Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:29:45.321Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:46.847Z INFO notify cache hit key=user:33608
+2026-12-10T15:29:52.123Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:53.883Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:57.631Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:29:59.272Z WARN inventory too many clients waiting for a database connection
+2026-12-10T15:30:00.135Z ERROR inventory HikariPool-1 - Connection is not available, request timed out after 30001ms
+2026-12-10T15:30:09.730Z INFO billing request handled path=/api/session status=200 dur=13ms

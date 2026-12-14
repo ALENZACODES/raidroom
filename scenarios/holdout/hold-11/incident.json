@@ -1,0 +1,7 @@
+{
+ "id": "hold-11",
+ "title": "billing: pods restarting",
+ "alert": "PagerDuty: billing error budget burn above 10x",
+ "service": "billing",
+ "opened_at": "2026-12-10T15:03:00Z"
+}

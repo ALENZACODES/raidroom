@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CHG-600",
+  "ts": "2026-12-10T14:06:00Z",
+  "kind": "deploy",
+  "service": "billing",
+  "summary": "billing routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-603",
+  "ts": "2026-12-10T14:39:00Z",
+  "kind": "config",
+  "service": "gateway",
+  "summary": "raise gateway worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-605",
+  "ts": "2026-12-10T15:02:00Z",
+  "kind": "deploy",
+  "service": "shipping",
+  "summary": "shipping routine release",
+  "diff": "minor fixes"
+ }
+]

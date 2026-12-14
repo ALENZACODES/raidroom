@@ -1,0 +1,7 @@
+{
+ "id": "hold-08",
+ "title": "shipping: failed external calls",
+ "alert": "PagerDuty: shipping error budget burn above 10x",
+ "service": "shipping",
+ "opened_at": "2026-12-10T15:01:00Z"
+}

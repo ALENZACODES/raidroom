@@ -1,0 +1,1760 @@
+2026-12-10T14:00:15.835Z INFO payments scheduled job sync_prices finished in 15ms
+2026-12-10T14:00:28.518Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T14:00:35.487Z INFO checkout scheduled job sync_prices finished in 36ms
+2026-12-10T14:00:47.888Z INFO search request handled path=/api/session status=200 dur=59ms
+2026-12-10T14:00:48.253Z INFO auth GET /health 200 18ms
+2026-12-10T14:00:48.383Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T14:00:57.450Z INFO auth GET /health 200 75ms
+2026-12-10T14:00:59.192Z INFO catalog request handled path=/api/session status=200 dur=42ms
+2026-12-10T14:01:07.971Z INFO catalog cache hit key=user:16005
+2026-12-10T14:01:12.494Z INFO search scheduled job sync_prices finished in 62ms
+2026-12-10T14:01:13.464Z INFO search GET /health 200 39ms
+2026-12-10T14:01:27.669Z WARN auth slow request path=/api/users/me dur=1436ms
+2026-12-10T14:01:31.623Z INFO payments request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:01:35.240Z INFO search request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:01:39.774Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:01:48.013Z INFO checkout cache hit key=user:92304
+2026-12-10T14:01:53.762Z DEBUG checkout pool stats active=3 idle=9
+2026-12-10T14:01:59.153Z INFO checkout cache hit key=user:98020
+2026-12-10T14:02:09.104Z WARN search slow request path=/api/prices dur=1171ms
+2026-12-10T14:02:17.685Z DEBUG orders pool stats active=1 idle=8
+2026-12-10T14:02:28.246Z INFO search request handled path=/api/search status=200 dur=78ms
+2026-12-10T14:02:32.431Z DEBUG payments pool stats active=2 idle=8
+2026-12-10T14:02:35.427Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:02:35.455Z INFO orders request handled path=/api/orders status=200 dur=31ms
+2026-12-10T14:02:46.451Z INFO auth request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:02:51.406Z INFO catalog request handled path=/api/search status=200 dur=73ms
+2026-12-10T14:02:59.706Z INFO payments GET /health 200 22ms
+2026-12-10T14:03:00.300Z DEBUG payments pool stats active=2 idle=1
+2026-12-10T14:03:02.594Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:03:09.430Z INFO auth GET /health 200 62ms
+2026-12-10T14:03:10.164Z INFO payments GET /health 200 44ms
+2026-12-10T14:03:20.999Z INFO search GET /health 200 57ms
+2026-12-10T14:03:28.170Z INFO auth cache hit key=user:67435
+2026-12-10T14:03:28.839Z INFO orders scheduled job sync_prices finished in 27ms
+2026-12-10T14:03:36.263Z INFO checkout GET /health 200 29ms
+2026-12-10T14:03:37.120Z DEBUG search pool stats active=8 idle=8
+2026-12-10T14:03:38.342Z INFO search request handled path=/api/search status=200 dur=21ms
+2026-12-10T14:03:39.426Z INFO auth request handled path=/api/prices status=200 dur=70ms
+2026-12-10T14:03:48.046Z INFO orders request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:03:49.483Z DEBUG auth pool stats active=9 idle=7
+2026-12-10T14:03:50.400Z INFO checkout request handled path=/api/prices status=200 dur=48ms
+2026-12-10T14:04:03.653Z WARN catalog slow request path=/api/items dur=1094ms
+2026-12-10T14:04:11.581Z INFO orders request handled path=/api/cart status=200 dur=59ms
+2026-12-10T14:04:18.228Z INFO auth GET /health 200 90ms
+2026-12-10T14:04:23.083Z INFO payments GET /health 200 5ms
+2026-12-10T14:04:25.037Z INFO search cache hit key=user:99700
+2026-12-10T14:04:31.607Z INFO checkout request handled path=/api/items status=200 dur=18ms
+2026-12-10T14:04:35.713Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:04:38.398Z INFO checkout request handled path=/api/search status=200 dur=45ms
+2026-12-10T14:04:48.117Z INFO auth cache hit key=user:8567
+2026-12-10T14:05:03.929Z INFO payments request handled path=/api/session status=200 dur=83ms
+2026-12-10T14:05:09.224Z INFO payments GET /health 200 24ms
+2026-12-10T14:05:09.998Z INFO search cache hit key=user:8864
+2026-12-10T14:05:26.667Z INFO payments cache hit key=user:59689
+2026-12-10T14:05:31.621Z INFO orders scheduled job sync_prices finished in 16ms
+2026-12-10T14:05:52.084Z INFO catalog request handled path=/api/users/me status=200 dur=73ms
+2026-12-10T14:06:00.187Z INFO payments request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:06:20.107Z INFO payments cache hit key=user:51700
+2026-12-10T14:06:29.628Z INFO catalog request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:06:41.533Z INFO orders scheduled job sync_prices finished in 23ms
+2026-12-10T14:06:45.687Z INFO payments GET /health 200 33ms
+2026-12-10T14:07:07.114Z INFO auth request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:07:14.412Z INFO payments cache hit key=user:25836
+2026-12-10T14:07:27.856Z INFO orders scheduled job sync_prices finished in 37ms
+2026-12-10T14:07:29.880Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:07:37.814Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:07:42.144Z INFO checkout GET /health 200 11ms
+2026-12-10T14:07:48.610Z INFO orders request handled path=/api/search status=200 dur=23ms
+2026-12-10T14:07:50.253Z INFO checkout cache hit key=user:22423
+2026-12-10T14:07:55.799Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T14:08:04.432Z INFO orders cache hit key=user:26132
+2026-12-10T14:08:07.971Z INFO catalog cache hit key=user:4870
+2026-12-10T14:08:09.568Z INFO checkout request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:08:10.429Z INFO search GET /health 200 59ms
+2026-12-10T14:08:17.523Z INFO checkout cache hit key=user:54788
+2026-12-10T14:08:23.631Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T14:08:32.395Z INFO checkout request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:08:39.532Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:08:41.503Z INFO orders request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T14:08:41.823Z INFO catalog cache hit key=user:18686
+2026-12-10T14:08:48.781Z INFO search request handled path=/api/items status=200 dur=5ms
+2026-12-10T14:08:53.451Z INFO orders GET /health 200 24ms
+2026-12-10T14:09:09.805Z INFO auth request handled path=/api/cart status=200 dur=64ms
+2026-12-10T14:09:11.413Z INFO catalog cache hit key=user:28631
+2026-12-10T14:09:11.532Z INFO orders request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:09:22.021Z INFO checkout GET /health 200 54ms
+2026-12-10T14:09:30.768Z INFO search request handled path=/api/orders status=200 dur=24ms
+2026-12-10T14:09:30.922Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T14:09:32.128Z DEBUG auth pool stats active=0 idle=5
+2026-12-10T14:09:33.313Z INFO auth request handled path=/api/cart status=200 dur=38ms
+2026-12-10T14:09:34.826Z INFO payments GET /health 200 44ms
+2026-12-10T14:09:36.728Z WARN orders slow request path=/api/orders dur=1102ms
+2026-12-10T14:09:41.722Z INFO checkout GET /health 200 87ms
+2026-12-10T14:09:44.064Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:09:47.225Z INFO catalog request handled path=/api/prices status=200 dur=7ms
+2026-12-10T14:09:57.012Z INFO orders request handled path=/api/orders status=200 dur=8ms
+2026-12-10T14:10:02.666Z INFO payments GET /health 200 81ms
+2026-12-10T14:10:04.606Z INFO orders request handled path=/api/prices status=200 dur=7ms
+2026-12-10T14:10:09.351Z INFO orders request handled path=/api/orders status=200 dur=7ms
+2026-12-10T14:10:19.926Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:10:24.444Z INFO payments GET /health 200 17ms
+2026-12-10T14:10:28.755Z INFO auth GET /health 200 11ms
+2026-12-10T14:10:33.461Z INFO payments request handled path=/api/cart status=200 dur=11ms
+2026-12-10T14:10:40.325Z DEBUG payments pool stats active=5 idle=1
+2026-12-10T14:10:41.700Z INFO orders request handled path=/api/prices status=200 dur=46ms
+2026-12-10T14:10:52.413Z INFO checkout request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:10:54.728Z DEBUG checkout pool stats active=2 idle=4
+2026-12-10T14:11:01.277Z INFO catalog request handled path=/api/items status=200 dur=35ms
+2026-12-10T14:11:02.582Z INFO checkout GET /health 200 32ms
+2026-12-10T14:11:14.314Z INFO auth request handled path=/api/cart status=200 dur=8ms
+2026-12-10T14:11:15.413Z INFO orders request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:11:19.682Z INFO orders cache hit key=user:41093
+2026-12-10T14:11:24.317Z INFO checkout GET /health 200 40ms
+2026-12-10T14:11:28.431Z DEBUG catalog pool stats active=3 idle=5
+2026-12-10T14:11:36.793Z INFO orders request handled path=/api/items status=200 dur=15ms
+2026-12-10T14:11:42.091Z INFO checkout cache hit key=user:73728
+2026-12-10T14:11:49.307Z INFO checkout request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:11:53.974Z INFO catalog request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:11:54.991Z INFO catalog request handled path=/api/prices status=200 dur=67ms
+2026-12-10T14:11:59.526Z INFO search GET /health 200 22ms
+2026-12-10T14:12:04.344Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T14:12:06.028Z INFO catalog GET /health 200 29ms
+2026-12-10T14:12:19.563Z INFO catalog request handled path=/api/session status=200 dur=40ms
+2026-12-10T14:12:20.635Z INFO auth cache hit key=user:60263
+2026-12-10T14:12:22.588Z INFO search GET /health 200 7ms
+2026-12-10T14:12:26.617Z INFO catalog request handled path=/api/orders status=200 dur=77ms
+2026-12-10T14:12:29.050Z INFO checkout GET /health 200 86ms
+2026-12-10T14:12:39.335Z INFO checkout cache hit key=user:32127
+2026-12-10T14:12:43.491Z INFO orders worker heartbeat ok queue_depth=5
+2026-12-10T14:12:57.034Z INFO checkout GET /health 200 12ms
+2026-12-10T14:12:57.435Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:13:00.858Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:13:03.961Z INFO payments request handled path=/api/search status=200 dur=56ms
+2026-12-10T14:13:08.661Z INFO orders request handled path=/api/items status=200 dur=79ms
+2026-12-10T14:13:13.313Z INFO orders cache hit key=user:40330
+2026-12-10T14:13:16.046Z INFO auth cache hit key=user:54583
+2026-12-10T14:13:23.256Z INFO search request handled path=/api/items status=200 dur=24ms
+2026-12-10T14:13:27.765Z INFO search request handled path=/api/session status=200 dur=68ms
+2026-12-10T14:13:41.106Z INFO checkout cache hit key=user:3381
+2026-12-10T14:13:43.148Z INFO payments request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:13:46.119Z INFO catalog GET /health 200 84ms
+2026-12-10T14:13:48.680Z INFO search GET /health 200 51ms
+2026-12-10T14:13:51.054Z INFO auth request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:13:53.528Z INFO auth cache hit key=user:15667
+2026-12-10T14:13:54.864Z INFO auth GET /health 200 55ms
+2026-12-10T14:14:06.907Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:14:12.653Z INFO orders request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:14:17.713Z INFO orders request handled path=/api/session status=200 dur=8ms
+2026-12-10T14:14:20.316Z INFO auth request handled path=/api/prices status=200 dur=14ms
+2026-12-10T14:14:23.284Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:14:34.184Z DEBUG catalog pool stats active=6 idle=5
+2026-12-10T14:14:38.363Z INFO checkout request handled path=/api/items status=200 dur=51ms
+2026-12-10T14:14:38.593Z INFO catalog request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:14:38.613Z INFO catalog request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:14:40.415Z INFO search cache hit key=user:82433
+2026-12-10T14:14:41.616Z INFO checkout GET /health 200 65ms
+2026-12-10T14:14:51.958Z DEBUG auth pool stats active=6 idle=8
+2026-12-10T14:14:52.017Z INFO checkout cache hit key=user:66332
+2026-12-10T14:15:02.121Z INFO orders GET /health 200 15ms
+2026-12-10T14:15:05.354Z INFO checkout cache hit key=user:42107
+2026-12-10T14:15:10.236Z DEBUG payments pool stats active=2 idle=3
+2026-12-10T14:15:30.289Z INFO catalog GET /health 200 42ms
+2026-12-10T14:15:37.236Z DEBUG search pool stats active=1 idle=5
+2026-12-10T14:15:37.334Z INFO checkout scheduled job sync_prices finished in 23ms
+2026-12-10T14:15:39.453Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T14:15:41.528Z INFO orders request handled path=/api/search status=200 dur=20ms
+2026-12-10T14:15:46.385Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:15:48.915Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:15:57.595Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:15:57.626Z INFO catalog scheduled job sync_prices finished in 72ms
+2026-12-10T14:16:05.422Z INFO catalog scheduled job sync_prices finished in 19ms
+2026-12-10T14:16:05.881Z INFO payments cache hit key=user:9078
+2026-12-10T14:16:11.819Z INFO auth worker heartbeat ok queue_depth=1
+2026-12-10T14:16:12.654Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:16:12.731Z INFO search request handled path=/api/items status=200 dur=62ms
+2026-12-10T14:16:16.191Z INFO auth GET /health 200 19ms
+2026-12-10T14:16:17.552Z INFO auth cache hit key=user:10351
+2026-12-10T14:16:18.655Z INFO payments request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:16:37.049Z DEBUG orders pool stats active=3 idle=4
+2026-12-10T14:16:40.190Z INFO search request handled path=/api/prices status=200 dur=83ms
+2026-12-10T14:16:42.143Z INFO auth GET /health 200 84ms
+2026-12-10T14:16:48.216Z INFO search GET /health 200 77ms
+2026-12-10T14:16:59.128Z INFO catalog GET /health 200 11ms
+2026-12-10T14:17:19.081Z INFO payments cache hit key=user:83909
+2026-12-10T14:17:28.557Z DEBUG auth pool stats active=9 idle=4
+2026-12-10T14:17:29.834Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:17:32.303Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:18:12.279Z INFO search GET /health 200 36ms
+2026-12-10T14:18:14.253Z INFO orders request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:18:14.547Z DEBUG payments pool stats active=1 idle=6
+2026-12-10T14:18:15.233Z DEBUG auth pool stats active=1 idle=5
+2026-12-10T14:18:20.527Z INFO orders request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T14:18:22.058Z INFO catalog request handled path=/api/prices status=200 dur=87ms
+2026-12-10T14:18:27.218Z DEBUG auth pool stats active=5 idle=2
+2026-12-10T14:18:32.583Z INFO search GET /health 200 33ms
+2026-12-10T14:18:42.388Z INFO catalog request handled path=/api/session status=200 dur=59ms
+2026-12-10T14:18:43.312Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:18:53.692Z INFO payments GET /health 200 10ms
+2026-12-10T14:19:18.861Z INFO search request handled path=/api/cart status=200 dur=23ms
+2026-12-10T14:19:20.874Z INFO orders cache hit key=user:13786
+2026-12-10T14:19:24.296Z INFO catalog request handled path=/api/users/me status=200 dur=31ms
+2026-12-10T14:19:25.158Z INFO search GET /health 200 33ms
+2026-12-10T14:19:27.692Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:19:29.153Z DEBUG catalog pool stats active=5 idle=2
+2026-12-10T14:19:37.850Z INFO checkout request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:19:40.157Z INFO checkout cache hit key=user:36672
+2026-12-10T14:19:41.266Z WARN auth slow request path=/api/orders dur=1571ms
+2026-12-10T14:19:45.630Z INFO catalog request handled path=/api/cart status=200 dur=55ms
+2026-12-10T14:19:49.308Z INFO payments request handled path=/api/orders status=200 dur=75ms
+2026-12-10T14:19:49.638Z INFO orders request handled path=/api/cart status=200 dur=67ms
+2026-12-10T14:19:51.050Z INFO auth cache hit key=user:73783
+2026-12-10T14:20:00.410Z INFO checkout request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T14:20:03.755Z DEBUG payments pool stats active=3 idle=4
+2026-12-10T14:20:06.514Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:20:06.564Z INFO payments cache hit key=user:86220
+2026-12-10T14:20:20.350Z INFO orders cache hit key=user:2592
+2026-12-10T14:20:20.428Z INFO checkout cache hit key=user:21888
+2026-12-10T14:20:22.554Z INFO search request handled path=/api/cart status=200 dur=53ms
+2026-12-10T14:20:22.943Z INFO orders cache hit key=user:27573
+2026-12-10T14:20:24.238Z DEBUG payments pool stats active=0 idle=0
+2026-12-10T14:20:25.337Z INFO orders request handled path=/api/orders status=200 dur=88ms
+2026-12-10T14:20:28.217Z INFO catalog GET /health 200 41ms
+2026-12-10T14:20:32.006Z INFO search request handled path=/api/session status=200 dur=32ms
+2026-12-10T14:20:38.257Z INFO search GET /health 200 23ms
+2026-12-10T14:20:40.177Z INFO auth cache hit key=user:44509
+2026-12-10T14:20:46.196Z INFO catalog cache hit key=user:78317
+2026-12-10T14:20:57.275Z INFO orders GET /health 200 38ms
+2026-12-10T14:21:00.969Z INFO catalog request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:21:01.753Z INFO search GET /health 200 61ms
+2026-12-10T14:21:03.203Z INFO search request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:21:06.662Z INFO auth scheduled job sync_prices finished in 42ms
+2026-12-10T14:21:18.608Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:21:19.488Z INFO payments cache hit key=user:41265
+2026-12-10T14:21:41.353Z INFO orders request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:21:41.397Z INFO checkout scheduled job sync_prices finished in 7ms
+2026-12-10T14:21:46.532Z INFO orders scheduled job sync_prices finished in 88ms
+2026-12-10T14:21:49.677Z DEBUG orders pool stats active=5 idle=5
+2026-12-10T14:21:54.806Z INFO catalog GET /health 200 80ms
+2026-12-10T14:21:56.439Z INFO auth cache hit key=user:76259
+2026-12-10T14:21:59.297Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:22:00.862Z INFO catalog GET /health 200 25ms
+2026-12-10T14:22:10.344Z DEBUG auth pool stats active=0 idle=8
+2026-12-10T14:22:11.734Z INFO auth request handled path=/api/session status=200 dur=15ms
+2026-12-10T14:22:22.829Z INFO checkout request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T14:22:25.500Z DEBUG search pool stats active=4 idle=9
+2026-12-10T14:22:27.363Z INFO search GET /health 200 79ms
+2026-12-10T14:22:33.157Z INFO payments request handled path=/api/orders status=200 dur=18ms
+2026-12-10T14:22:40.833Z INFO search cache hit key=user:73005
+2026-12-10T14:22:44.856Z WARN auth slow request path=/api/items dur=1078ms
+2026-12-10T14:22:50.584Z INFO catalog GET /health 200 41ms
+2026-12-10T14:22:59.925Z INFO payments GET /health 200 88ms
+2026-12-10T14:23:18.319Z INFO catalog request handled path=/api/search status=200 dur=60ms
+2026-12-10T14:23:28.946Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:23:30.797Z INFO payments GET /health 200 65ms
+2026-12-10T14:23:47.616Z INFO search request handled path=/api/cart status=200 dur=15ms
+2026-12-10T14:23:48.788Z INFO payments request handled path=/api/cart status=200 dur=76ms
+2026-12-10T14:23:55.086Z INFO checkout GET /health 200 50ms
+2026-12-10T14:23:58.298Z INFO auth GET /health 200 71ms
+2026-12-10T14:23:59.750Z INFO orders request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:24:20.491Z INFO auth GET /health 200 55ms
+2026-12-10T14:24:22.374Z INFO checkout request handled path=/api/users/me status=200 dur=70ms
+2026-12-10T14:24:25.884Z INFO payments request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:24:27.904Z INFO catalog GET /health 200 51ms
+2026-12-10T14:24:40.379Z INFO payments cache hit key=user:46091
+2026-12-10T14:24:51.062Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:24:51.782Z DEBUG search pool stats active=5 idle=0
+2026-12-10T14:24:57.940Z INFO catalog cache hit key=user:71686
+2026-12-10T14:25:00.214Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:25:00.226Z INFO orders worker heartbeat ok queue_depth=4
+2026-12-10T14:25:02.279Z DEBUG checkout pool stats active=1 idle=2
+2026-12-10T14:25:16.432Z WARN checkout slow request path=/api/items dur=908ms
+2026-12-10T14:25:17.524Z INFO payments request handled path=/api/users/me status=200 dur=31ms
+2026-12-10T14:25:34.390Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T14:25:42.278Z INFO orders cache hit key=user:81205
+2026-12-10T14:25:42.401Z INFO search GET /health 200 36ms
+2026-12-10T14:25:49.740Z INFO search request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:25:50.633Z INFO catalog request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:25:57.773Z INFO orders request handled path=/api/cart status=200 dur=53ms
+2026-12-10T14:26:00.866Z INFO orders cache hit key=user:85250
+2026-12-10T14:26:15.634Z INFO checkout cache hit key=user:50857
+2026-12-10T14:26:31.887Z DEBUG catalog pool stats active=6 idle=1
+2026-12-10T14:26:34.195Z INFO payments request handled path=/api/search status=200 dur=62ms
+2026-12-10T14:26:34.618Z INFO orders request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:26:38.582Z INFO payments GET /health 200 74ms
+2026-12-10T14:26:39.172Z INFO auth cache hit key=user:26199
+2026-12-10T14:26:39.196Z INFO checkout request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:26:44.113Z INFO orders cache hit key=user:23985
+2026-12-10T14:26:45.190Z INFO catalog GET /health 200 12ms
+2026-12-10T14:26:53.665Z INFO orders GET /health 200 59ms
+2026-12-10T14:26:55.144Z WARN orders slow request path=/api/cart dur=1176ms
+2026-12-10T14:26:58.890Z INFO orders GET /health 200 65ms
+2026-12-10T14:27:17.208Z INFO search request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T14:27:20.601Z INFO search request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:27:30.307Z INFO catalog GET /health 200 18ms
+2026-12-10T14:27:33.002Z INFO search GET /health 200 60ms
+2026-12-10T14:27:38.255Z INFO catalog request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T14:27:39.203Z INFO search GET /health 200 62ms
+2026-12-10T14:27:40.190Z INFO checkout request handled path=/api/session status=200 dur=5ms
+2026-12-10T14:27:40.871Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:27:45.839Z INFO orders request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:28:00.746Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:28:07.430Z INFO payments request handled path=/api/session status=200 dur=28ms
+2026-12-10T14:28:14.463Z INFO orders request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:28:15.371Z INFO orders cache hit key=user:36224
+2026-12-10T14:28:20.671Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:28:21.479Z INFO payments request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:28:25.640Z INFO auth request handled path=/api/prices status=200 dur=4ms
+2026-12-10T14:28:38.347Z INFO search cache hit key=user:25246
+2026-12-10T14:28:43.710Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T14:28:56.184Z INFO checkout request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T14:29:03.421Z INFO payments request handled path=/api/search status=200 dur=79ms
+2026-12-10T14:29:03.896Z INFO catalog request handled path=/api/cart status=200 dur=30ms
+2026-12-10T14:29:07.917Z INFO checkout request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:29:17.888Z INFO auth GET /health 200 55ms
+2026-12-10T14:29:25.136Z INFO payments GET /health 200 13ms
+2026-12-10T14:29:25.445Z INFO search request handled path=/api/cart status=200 dur=84ms
+2026-12-10T14:29:35.162Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T14:29:41.375Z INFO checkout GET /health 200 17ms
+2026-12-10T14:29:46.642Z INFO auth request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:30:03.846Z INFO payments cache hit key=user:30274
+2026-12-10T14:30:09.423Z INFO search GET /health 200 18ms
+2026-12-10T14:30:09.901Z DEBUG checkout pool stats active=8 idle=9
+2026-12-10T14:30:11.055Z INFO auth request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:30:16.851Z INFO search cache hit key=user:2084
+2026-12-10T14:30:17.580Z INFO orders request handled path=/api/items status=200 dur=52ms
+2026-12-10T14:30:25.037Z INFO checkout request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:30:28.050Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:30:32.584Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:30:32.838Z INFO catalog scheduled job sync_prices finished in 52ms
+2026-12-10T14:30:43.730Z INFO checkout cache hit key=user:32688
+2026-12-10T14:30:44.332Z INFO payments cache hit key=user:10615
+2026-12-10T14:30:48.003Z INFO checkout cache hit key=user:25527
+2026-12-10T14:30:55.483Z INFO catalog GET /health 200 51ms
+2026-12-10T14:30:58.806Z INFO search cache hit key=user:84071
+2026-12-10T14:30:59.426Z INFO checkout cache hit key=user:82669
+2026-12-10T14:31:00.866Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:31:10.000Z INFO payments request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:31:14.012Z INFO search cache hit key=user:40012
+2026-12-10T14:31:34.276Z INFO payments cache hit key=user:60342
+2026-12-10T14:31:35.391Z INFO orders request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:31:36.825Z INFO auth GET /health 200 56ms
+2026-12-10T14:31:37.914Z INFO catalog cache hit key=user:67594
+2026-12-10T14:31:38.877Z INFO catalog GET /health 200 84ms
+2026-12-10T14:31:39.457Z INFO checkout request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T14:31:39.772Z INFO auth request handled path=/api/orders status=200 dur=51ms
+2026-12-10T14:31:41.355Z DEBUG catalog pool stats active=7 idle=4
+2026-12-10T14:31:42.331Z INFO catalog request handled path=/api/prices status=200 dur=39ms
+2026-12-10T14:31:42.414Z INFO orders request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:31:55.056Z INFO search cache hit key=user:1793
+2026-12-10T14:31:56.416Z INFO payments request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T14:31:59.236Z INFO catalog request handled path=/api/users/me status=200 dur=24ms
+2026-12-10T14:32:02.737Z INFO checkout request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:32:22.321Z INFO payments request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T14:32:44.994Z INFO checkout request handled path=/api/users/me status=200 dur=69ms
+2026-12-10T14:32:49.432Z INFO auth cache hit key=user:63238
+2026-12-10T14:32:55.022Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:32:56.452Z DEBUG auth pool stats active=8 idle=4
+2026-12-10T14:33:13.435Z DEBUG auth pool stats active=2 idle=5
+2026-12-10T14:33:16.288Z INFO auth GET /health 200 39ms
+2026-12-10T14:33:21.361Z INFO checkout request handled path=/api/search status=200 dur=18ms
+2026-12-10T14:33:22.229Z DEBUG payments pool stats active=1 idle=4
+2026-12-10T14:33:22.456Z INFO auth cache hit key=user:49072
+2026-12-10T14:33:22.467Z INFO search GET /health 200 55ms
+2026-12-10T14:33:23.256Z INFO catalog request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T14:33:25.382Z INFO auth cache hit key=user:17451
+2026-12-10T14:33:35.964Z INFO auth request handled path=/api/prices status=200 dur=84ms
+2026-12-10T14:33:41.917Z INFO checkout GET /health 200 58ms
+2026-12-10T14:33:44.129Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:34:01.434Z INFO orders request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:34:06.682Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:34:07.675Z INFO search GET /health 200 23ms
+2026-12-10T14:34:07.780Z WARN catalog slow request path=/api/prices dur=1193ms
+2026-12-10T14:34:18.380Z INFO catalog request handled path=/api/search status=200 dur=84ms
+2026-12-10T14:34:24.309Z INFO search GET /health 200 90ms
+2026-12-10T14:34:26.541Z INFO payments request handled path=/api/session status=200 dur=43ms
+2026-12-10T14:34:29.700Z INFO orders request handled path=/api/search status=200 dur=5ms
+2026-12-10T14:34:31.908Z INFO payments GET /health 200 15ms
+2026-12-10T14:34:34.511Z WARN checkout slow request path=/api/search dur=963ms
+2026-12-10T14:34:35.561Z DEBUG auth pool stats active=7 idle=8
+2026-12-10T14:34:46.293Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:34:52.533Z INFO auth request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:34:59.236Z INFO checkout request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:35:14.521Z INFO orders request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:35:15.588Z INFO auth scheduled job sync_prices finished in 51ms
+2026-12-10T14:35:17.670Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T14:35:24.965Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:35:28.777Z INFO search GET /health 200 19ms
+2026-12-10T14:35:30.150Z INFO auth cache hit key=user:20239
+2026-12-10T14:35:45.401Z DEBUG checkout pool stats active=0 idle=9
+2026-12-10T14:35:47.538Z INFO auth GET /health 200 82ms
+2026-12-10T14:35:50.711Z INFO orders request handled path=/api/search status=200 dur=63ms
+2026-12-10T14:35:51.703Z INFO catalog scheduled job sync_prices finished in 69ms
+2026-12-10T14:35:51.948Z INFO payments GET /health 200 56ms
+2026-12-10T14:36:00.809Z INFO orders request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:36:17.180Z INFO search cache hit key=user:45898
+2026-12-10T14:36:21.002Z DEBUG orders pool stats active=2 idle=1
+2026-12-10T14:36:24.740Z INFO orders scheduled job sync_prices finished in 45ms
+2026-12-10T14:36:40.100Z INFO search request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:36:44.359Z DEBUG orders pool stats active=9 idle=0
+2026-12-10T14:36:45.312Z INFO search request handled path=/api/orders status=200 dur=10ms
+2026-12-10T14:36:56.207Z WARN checkout slow request path=/api/search dur=1241ms
+2026-12-10T14:37:02.083Z INFO checkout request handled path=/api/orders status=200 dur=50ms
+2026-12-10T14:37:11.324Z INFO orders request handled path=/api/items status=200 dur=61ms
+2026-12-10T14:37:12.599Z INFO checkout request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:37:22.237Z INFO auth request handled path=/api/prices status=200 dur=51ms
+2026-12-10T14:37:24.238Z INFO checkout cache hit key=user:98010
+2026-12-10T14:37:29.816Z INFO catalog cache hit key=user:62091
+2026-12-10T14:37:31.112Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:37:56.229Z INFO payments GET /health 200 8ms
+2026-12-10T14:37:57.047Z INFO orders GET /health 200 59ms
+2026-12-10T14:37:58.884Z INFO checkout cache hit key=user:47755
+2026-12-10T14:38:03.016Z INFO catalog cache hit key=user:72874
+2026-12-10T14:38:04.798Z INFO payments request handled path=/api/items status=200 dur=79ms
+2026-12-10T14:38:09.995Z WARN search slow request path=/api/items dur=1289ms
+2026-12-10T14:38:20.797Z DEBUG orders pool stats active=4 idle=9
+2026-12-10T14:38:24.746Z INFO checkout cache hit key=user:12304
+2026-12-10T14:38:47.428Z INFO catalog scheduled job sync_prices finished in 9ms
+2026-12-10T14:38:51.875Z INFO checkout cache hit key=user:80689
+2026-12-10T14:38:58.975Z INFO checkout request handled path=/api/items status=200 dur=5ms
+2026-12-10T14:39:00.581Z INFO auth GET /health 200 59ms
+2026-12-10T14:39:06.330Z INFO payments GET /health 200 32ms
+2026-12-10T14:39:08.626Z DEBUG orders pool stats active=2 idle=5
+2026-12-10T14:39:18.279Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:39:19.769Z INFO catalog GET /health 200 60ms
+2026-12-10T14:39:23.063Z DEBUG payments pool stats active=6 idle=6
+2026-12-10T14:39:25.086Z WARN search slow request path=/api/prices dur=1110ms
+2026-12-10T14:39:26.695Z INFO auth request handled path=/api/cart status=200 dur=18ms
+2026-12-10T14:39:46.381Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:39:58.206Z INFO checkout GET /health 200 7ms
+2026-12-10T14:40:05.746Z INFO catalog cache hit key=user:11081
+2026-12-10T14:40:14.343Z INFO search cache hit key=user:38791
+2026-12-10T14:40:15.123Z INFO search cache hit key=user:70404
+2026-12-10T14:40:15.379Z INFO checkout cache hit key=user:4791
+2026-12-10T14:40:24.819Z INFO checkout GET /health 200 58ms
+2026-12-10T14:40:33.286Z INFO orders cache hit key=user:50450
+2026-12-10T14:40:49.508Z INFO checkout scheduled job sync_prices finished in 59ms
+2026-12-10T14:40:58.809Z DEBUG search pool stats active=3 idle=3
+2026-12-10T14:41:03.015Z INFO payments request handled path=/api/prices status=200 dur=84ms
+2026-12-10T14:41:11.784Z INFO payments GET /health 200 47ms
+2026-12-10T14:41:12.955Z INFO payments request handled path=/api/orders status=200 dur=47ms
+2026-12-10T14:41:14.168Z INFO orders GET /health 200 61ms
+2026-12-10T14:41:35.099Z INFO search request handled path=/api/orders status=200 dur=71ms
+2026-12-10T14:41:40.862Z INFO auth scheduled job sync_prices finished in 13ms
+2026-12-10T14:41:45.780Z INFO checkout GET /health 200 56ms
+2026-12-10T14:41:47.151Z INFO checkout request handled path=/api/search status=200 dur=65ms
+2026-12-10T14:41:50.027Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:42:28.531Z INFO checkout cache hit key=user:77032
+2026-12-10T14:42:36.974Z INFO payments cache hit key=user:13572
+2026-12-10T14:42:38.926Z INFO checkout request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:42:39.452Z INFO auth cache hit key=user:12550
+2026-12-10T14:42:45.328Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:42:48.908Z INFO orders request handled path=/api/cart status=200 dur=30ms
+2026-12-10T14:42:49.250Z INFO checkout request handled path=/api/cart status=200 dur=5ms
+2026-12-10T14:42:50.645Z INFO orders request handled path=/api/session status=200 dur=45ms
+2026-12-10T14:42:52.198Z INFO payments cache hit key=user:42693
+2026-12-10T14:43:01.284Z DEBUG auth pool stats active=2 idle=8
+2026-12-10T14:43:05.687Z INFO search cache hit key=user:19919
+2026-12-10T14:43:06.148Z INFO orders cache hit key=user:75496
+2026-12-10T14:43:13.233Z INFO auth request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T14:43:16.234Z DEBUG payments pool stats active=1 idle=7
+2026-12-10T14:43:17.241Z INFO checkout request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:43:20.335Z INFO catalog GET /health 200 23ms
+2026-12-10T14:43:23.342Z INFO checkout request handled path=/api/orders status=200 dur=27ms
+2026-12-10T14:43:24.438Z DEBUG orders pool stats active=2 idle=4
+2026-12-10T14:43:30.596Z INFO payments request handled path=/api/prices status=200 dur=46ms
+2026-12-10T14:43:36.197Z INFO checkout cache hit key=user:4734
+2026-12-10T14:43:41.404Z INFO checkout cache hit key=user:29565
+2026-12-10T14:43:42.600Z INFO checkout GET /health 200 56ms
+2026-12-10T14:43:44.681Z INFO search cache hit key=user:72566
+2026-12-10T14:43:48.174Z INFO search request handled path=/api/cart status=200 dur=67ms
+2026-12-10T14:43:56.993Z INFO payments request handled path=/api/items status=200 dur=18ms
+2026-12-10T14:44:15.436Z DEBUG payments pool stats active=1 idle=2
+2026-12-10T14:44:19.716Z DEBUG auth pool stats active=0 idle=2
+2026-12-10T14:44:20.401Z INFO search request handled path=/api/prices status=200 dur=87ms
+2026-12-10T14:44:31.280Z INFO search request handled path=/api/prices status=200 dur=20ms
+2026-12-10T14:44:37.357Z INFO auth cache hit key=user:78463
+2026-12-10T14:44:40.660Z INFO payments cache hit key=user:86482
+2026-12-10T14:44:41.671Z INFO catalog request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:44:47.124Z INFO auth request handled path=/api/session status=200 dur=17ms
+2026-12-10T14:44:47.823Z INFO auth cache hit key=user:50466
+2026-12-10T14:44:58.729Z INFO catalog cache hit key=user:15809
+2026-12-10T14:45:03.045Z INFO auth cache hit key=user:15428
+2026-12-10T14:45:06.948Z INFO checkout GET /health 200 66ms
+2026-12-10T14:45:10.031Z INFO payments cache hit key=user:44160
+2026-12-10T14:45:10.187Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:45:16.981Z INFO auth scheduled job sync_prices finished in 76ms
+2026-12-10T14:45:23.512Z INFO payments request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:45:29.696Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:45:32.697Z INFO checkout GET /health 200 37ms
+2026-12-10T14:45:39.400Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:45:40.450Z INFO checkout GET /health 200 36ms
+2026-12-10T14:45:43.941Z INFO catalog cache hit key=user:3561
+2026-12-10T14:45:48.188Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:45:55.537Z INFO checkout request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:46:02.542Z INFO checkout request handled path=/api/session status=200 dur=68ms
+2026-12-10T14:46:07.180Z INFO orders GET /health 200 53ms
+2026-12-10T14:46:12.752Z INFO checkout GET /health 200 16ms
+2026-12-10T14:46:13.165Z WARN search slow request path=/api/users/me dur=1105ms
+2026-12-10T14:46:15.698Z INFO payments scheduled job sync_prices finished in 15ms
+2026-12-10T14:46:46.160Z INFO orders request handled path=/api/items status=200 dur=87ms
+2026-12-10T14:46:51.420Z INFO auth GET /health 200 47ms
+2026-12-10T14:46:52.948Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:47:08.215Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:47:11.943Z INFO checkout request handled path=/api/orders status=200 dur=11ms
+2026-12-10T14:47:16.345Z INFO orders cache hit key=user:4105
+2026-12-10T14:47:19.707Z INFO auth request handled path=/api/search status=200 dur=26ms
+2026-12-10T14:47:26.161Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:47:32.701Z DEBUG checkout pool stats active=2 idle=9
+2026-12-10T14:47:54.477Z INFO auth GET /health 200 82ms
+2026-12-10T14:47:58.192Z INFO orders GET /health 200 64ms
+2026-12-10T14:47:59.165Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:48:08.644Z INFO auth cache hit key=user:98548
+2026-12-10T14:48:17.345Z INFO checkout request handled path=/api/prices status=200 dur=7ms
+2026-12-10T14:48:23.862Z INFO payments cache hit key=user:15652
+2026-12-10T14:48:25.891Z INFO search request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:48:29.343Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:48:31.288Z INFO catalog GET /health 200 51ms
+2026-12-10T14:48:36.591Z INFO checkout request handled path=/api/prices status=200 dur=34ms
+2026-12-10T14:48:36.795Z INFO search request handled path=/api/items status=200 dur=19ms
+2026-12-10T14:48:38.862Z INFO catalog cache hit key=user:6684
+2026-12-10T14:48:44.250Z DEBUG search pool stats active=7 idle=5
+2026-12-10T14:48:52.134Z INFO auth request handled path=/api/search status=200 dur=52ms
+2026-12-10T14:48:52.559Z INFO auth cache hit key=user:63644
+2026-12-10T14:48:55.982Z INFO catalog GET /health 200 43ms
+2026-12-10T14:48:56.286Z INFO catalog GET /health 200 78ms
+2026-12-10T14:48:57.597Z DEBUG search pool stats active=5 idle=1
+2026-12-10T14:49:07.444Z INFO checkout request handled path=/api/items status=200 dur=75ms
+2026-12-10T14:49:07.735Z WARN checkout slow request path=/api/items dur=1216ms
+2026-12-10T14:49:08.455Z DEBUG orders pool stats active=9 idle=6
+2026-12-10T14:49:08.602Z INFO auth request handled path=/api/search status=200 dur=79ms
+2026-12-10T14:49:09.499Z INFO payments scheduled job sync_prices finished in 81ms
+2026-12-10T14:49:29.475Z INFO search request handled path=/api/items status=200 dur=74ms
+2026-12-10T14:49:44.149Z INFO search request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:49:54.220Z DEBUG orders pool stats active=1 idle=8
+2026-12-10T14:49:55.119Z INFO auth cache hit key=user:42370
+2026-12-10T14:49:56.169Z INFO search request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:50:01.574Z INFO payments scheduled job sync_prices finished in 84ms
+2026-12-10T14:50:03.543Z INFO catalog GET /health 200 12ms
+2026-12-10T14:50:18.768Z INFO auth cache hit key=user:18227
+2026-12-10T14:50:27.357Z INFO search GET /health 200 77ms
+2026-12-10T14:50:30.458Z INFO catalog request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:50:32.526Z INFO search request handled path=/api/users/me status=200 dur=56ms
+2026-12-10T14:50:38.080Z INFO checkout cache hit key=user:12946
+2026-12-10T14:50:38.962Z INFO auth GET /health 200 19ms
+2026-12-10T14:50:46.755Z INFO checkout request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:50:49.663Z INFO checkout request handled path=/api/orders status=200 dur=39ms
+2026-12-10T14:50:51.959Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:50:58.653Z INFO catalog cache hit key=user:61334
+2026-12-10T14:51:02.692Z INFO checkout GET /health 200 62ms
+2026-12-10T14:51:07.023Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T14:51:09.111Z INFO orders request handled path=/api/search status=200 dur=62ms
+2026-12-10T14:51:10.507Z INFO orders cache hit key=user:59743
+2026-12-10T14:51:16.751Z INFO auth cache hit key=user:42520
+2026-12-10T14:51:18.547Z INFO payments GET /health 200 62ms
+2026-12-10T14:51:22.231Z INFO auth GET /health 200 73ms
+2026-12-10T14:51:24.129Z INFO checkout request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:51:27.861Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:51:28.115Z DEBUG catalog pool stats active=4 idle=9
+2026-12-10T14:51:30.448Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:51:31.788Z INFO checkout request handled path=/api/cart status=200 dur=63ms
+2026-12-10T14:51:36.724Z INFO payments GET /health 200 39ms
+2026-12-10T14:51:45.262Z DEBUG auth pool stats active=5 idle=2
+2026-12-10T14:51:47.478Z INFO catalog request handled path=/api/session status=200 dur=26ms
+2026-12-10T14:51:53.652Z INFO checkout GET /health 200 58ms
+2026-12-10T14:52:00.653Z INFO payments request handled path=/api/search status=200 dur=13ms
+2026-12-10T14:52:04.106Z INFO search request handled path=/api/users/me status=200 dur=54ms
+2026-12-10T14:52:06.749Z DEBUG catalog pool stats active=6 idle=1
+2026-12-10T14:52:09.326Z WARN checkout slow request path=/api/session dur=934ms
+2026-12-10T14:52:10.024Z INFO checkout cache hit key=user:18976
+2026-12-10T14:52:23.731Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:52:47.378Z INFO payments request handled path=/api/search status=200 dur=73ms
+2026-12-10T14:52:56.596Z WARN payments slow request path=/api/search dur=1102ms
+2026-12-10T14:52:58.355Z INFO orders request handled path=/api/prices status=200 dur=83ms
+2026-12-10T14:53:06.204Z INFO checkout GET /health 200 8ms
+2026-12-10T14:53:10.755Z INFO orders request handled path=/api/orders status=200 dur=21ms
+2026-12-10T14:53:22.403Z INFO catalog worker heartbeat ok queue_depth=2
+2026-12-10T14:53:26.484Z INFO search cache hit key=user:39807
+2026-12-10T14:53:26.716Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:53:39.079Z INFO checkout request handled path=/api/cart status=200 dur=73ms
+2026-12-10T14:53:43.277Z INFO orders request handled path=/api/prices status=200 dur=24ms
+2026-12-10T14:53:56.656Z INFO catalog scheduled job sync_prices finished in 23ms
+2026-12-10T14:54:03.027Z INFO auth request handled path=/api/cart status=200 dur=15ms
+2026-12-10T14:54:04.354Z DEBUG orders pool stats active=3 idle=5
+2026-12-10T14:54:17.226Z INFO checkout request handled path=/api/items status=200 dur=22ms
+2026-12-10T14:54:17.728Z INFO orders request handled path=/api/users/me status=200 dur=33ms
+2026-12-10T14:54:27.455Z INFO payments GET /health 200 59ms
+2026-12-10T14:54:32.102Z INFO payments GET /health 200 74ms
+2026-12-10T14:54:34.117Z INFO auth request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:54:41.338Z INFO auth GET /health 200 23ms
+2026-12-10T14:54:43.337Z DEBUG auth pool stats active=9 idle=9
+2026-12-10T14:54:45.207Z DEBUG catalog pool stats active=3 idle=7
+2026-12-10T14:54:45.484Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T14:54:45.654Z INFO orders GET /health 200 32ms
+2026-12-10T14:54:47.747Z INFO orders scheduled job sync_prices finished in 24ms
+2026-12-10T14:54:54.399Z INFO search cache hit key=user:58633
+2026-12-10T14:54:59.721Z INFO search GET /health 200 49ms
+2026-12-10T14:55:12.415Z INFO search request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:55:15.350Z INFO auth request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:55:16.642Z INFO auth GET /health 200 23ms
+2026-12-10T14:55:25.348Z DEBUG checkout pool stats active=8 idle=4
+2026-12-10T14:55:26.111Z DEBUG payments pool stats active=8 idle=1
+2026-12-10T14:55:26.817Z INFO catalog request handled path=/api/search status=200 dur=26ms
+2026-12-10T14:55:34.482Z INFO checkout request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:55:41.017Z INFO catalog cache hit key=user:10321
+2026-12-10T14:55:51.899Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:55:52.413Z INFO auth request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:55:53.375Z DEBUG catalog pool stats active=1 idle=3
+2026-12-10T14:55:57.358Z INFO payments GET /health 200 18ms
+2026-12-10T14:55:57.908Z INFO payments scheduled job sync_prices finished in 67ms
+2026-12-10T14:56:13.767Z INFO catalog request handled path=/api/orders status=200 dur=30ms
+2026-12-10T14:56:21.038Z INFO payments request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:56:21.898Z DEBUG catalog pool stats active=5 idle=0
+2026-12-10T14:56:28.036Z INFO catalog GET /health 200 58ms
+2026-12-10T14:56:32.982Z INFO search cache hit key=user:74492
+2026-12-10T14:56:33.776Z INFO checkout GET /health 200 57ms
+2026-12-10T14:56:35.290Z INFO payments request handled path=/api/cart status=200 dur=21ms
+2026-12-10T14:56:37.574Z INFO search request handled path=/api/search status=200 dur=33ms
+2026-12-10T14:56:43.614Z INFO orders GET /health 200 34ms
+2026-12-10T14:56:51.457Z WARN checkout slow request path=/api/items dur=1407ms
+2026-12-10T14:57:03.869Z WARN search slow request path=/api/session dur=1333ms
+2026-12-10T14:57:28.034Z INFO payments GET /health 200 32ms
+2026-12-10T14:57:28.837Z INFO checkout request handled path=/api/session status=200 dur=79ms
+2026-12-10T14:57:33.056Z INFO checkout cache hit key=user:64201
+2026-12-10T14:57:36.031Z INFO checkout request handled path=/api/items status=200 dur=58ms
+2026-12-10T14:57:36.579Z INFO search request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:57:38.824Z INFO search request handled path=/api/session status=200 dur=55ms
+2026-12-10T14:57:41.563Z INFO payments request handled path=/api/session status=200 dur=85ms
+2026-12-10T14:57:43.114Z INFO orders GET /health 200 81ms
+2026-12-10T14:57:43.730Z INFO search request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:57:56.120Z INFO catalog GET /health 200 66ms
+2026-12-10T14:57:57.413Z INFO auth GET /health 200 34ms
+2026-12-10T14:57:59.348Z WARN checkout slow request path=/api/items dur=1085ms
+2026-12-10T14:58:04.293Z INFO catalog GET /health 200 90ms
+2026-12-10T14:58:08.245Z INFO auth request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:58:08.537Z INFO orders request handled path=/api/items status=200 dur=19ms
+2026-12-10T14:58:09.338Z INFO orders request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:58:18.789Z INFO search cache hit key=user:51426
+2026-12-10T14:58:18.880Z INFO orders GET /health 200 23ms
+2026-12-10T14:58:19.018Z INFO auth request handled path=/api/prices status=200 dur=79ms
+2026-12-10T14:58:22.639Z INFO search request handled path=/api/orders status=200 dur=88ms
+2026-12-10T14:58:23.229Z INFO search request handled path=/api/search status=200 dur=56ms
+2026-12-10T14:58:29.069Z INFO search cache hit key=user:72838
+2026-12-10T14:58:29.828Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:58:29.963Z INFO search request handled path=/api/orders status=200 dur=35ms
+2026-12-10T14:58:34.376Z INFO search GET /health 200 53ms
+2026-12-10T14:58:42.015Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T14:58:43.583Z INFO checkout GET /health 200 44ms
+2026-12-10T14:58:47.995Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:59:27.608Z DEBUG payments pool stats active=2 idle=2
+2026-12-10T14:59:31.470Z INFO catalog request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:59:32.876Z INFO orders cache hit key=user:19761
+2026-12-10T15:00:02.480Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:02.677Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:03.729Z INFO search GET /health 200 9ms
+2026-12-10T15:00:04.534Z INFO checkout cache hit key=user:25962
+2026-12-10T15:00:04.842Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:05.209Z INFO payments request handled path=/api/orders status=200 dur=27ms
+2026-12-10T15:00:08.091Z INFO checkout cache hit key=user:39563
+2026-12-10T15:00:08.987Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:09.312Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:09.401Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:10.574Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:11.341Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:14.614Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:15.554Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:16.902Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:22.912Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:23.162Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:25.486Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:25.576Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:26.254Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:26.517Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:28.609Z DEBUG orders pool stats active=1 idle=8
+2026-12-10T15:00:29.046Z DEBUG checkout pool stats active=7 idle=4
+2026-12-10T15:00:30.008Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:30.219Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:30.285Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:30.488Z INFO search request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T15:00:33.127Z INFO orders cache hit key=user:62424
+2026-12-10T15:00:33.176Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:36.106Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:36.586Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:37.294Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:45.165Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:00:46.262Z INFO search request handled path=/api/search status=200 dur=22ms
+2026-12-10T15:00:48.384Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:49.762Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:00:55.135Z INFO payments scheduled job sync_prices finished in 88ms
+2026-12-10T15:00:57.959Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:02.207Z DEBUG catalog pool stats active=4 idle=1
+2026-12-10T15:01:02.437Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:03.826Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:04.183Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:07.853Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:08.624Z INFO auth request handled path=/api/cart status=200 dur=36ms
+2026-12-10T15:01:08.683Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:09.855Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:10.633Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:11.844Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:12.339Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T15:01:15.284Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:15.544Z INFO checkout request handled path=/api/orders status=200 dur=7ms
+2026-12-10T15:01:15.923Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:16.444Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:17.518Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:18.239Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:19.746Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T15:01:20.724Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:22.314Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:22.922Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:25.946Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:26.563Z INFO search cache hit key=user:62379
+2026-12-10T15:01:28.193Z INFO checkout cache hit key=user:95083
+2026-12-10T15:01:28.384Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:29.356Z INFO search request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T15:01:30.490Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:33.298Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:35.445Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:35.647Z INFO checkout request handled path=/api/orders status=200 dur=18ms
+2026-12-10T15:01:36.852Z INFO orders cache hit key=user:34006
+2026-12-10T15:01:41.255Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:41.337Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:41.611Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:42.004Z WARN auth slow request path=/api/orders dur=1286ms
+2026-12-10T15:01:43.662Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:44.747Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:50.134Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:01:52.153Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:54.249Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:54.366Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:55.289Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:56.144Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:59.368Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:01:59.871Z INFO auth request handled path=/api/search status=200 dur=83ms
+2026-12-10T15:01:59.970Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:01.640Z INFO checkout request handled path=/api/session status=200 dur=73ms
+2026-12-10T15:02:04.811Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:04.873Z INFO orders request handled path=/api/prices status=200 dur=51ms
+2026-12-10T15:02:06.909Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:10.541Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:11.842Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:11.965Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:13.570Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:15.406Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:15.555Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:16.075Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:19.565Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:21.818Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:23.427Z INFO orders request handled path=/api/prices status=200 dur=37ms
+2026-12-10T15:02:23.469Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:24.706Z INFO checkout request handled path=/api/prices status=200 dur=23ms
+2026-12-10T15:02:29.723Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:32.522Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:33.595Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:33.890Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:33.916Z INFO catalog request handled path=/api/items status=200 dur=16ms
+2026-12-10T15:02:36.385Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:39.193Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:39.399Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:40.662Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:41.001Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:41.345Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:42.118Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:43.904Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:44.537Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:45.154Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:48.034Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:48.836Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:50.249Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:51.238Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:53.191Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:54.562Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:56.434Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:58.365Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:02:58.576Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:02:58.935Z INFO auth scheduled job sync_prices finished in 79ms
+2026-12-10T15:02:59.189Z INFO catalog GET /health 200 85ms
+2026-12-10T15:03:00.846Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:01.643Z INFO search GET /health 200 39ms
+2026-12-10T15:03:02.593Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:03.172Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:03.596Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:08.727Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:09.948Z INFO checkout cache hit key=user:17163
+2026-12-10T15:03:11.449Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:12.083Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:13.850Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:16.255Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:16.348Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:19.581Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:30.926Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:31.058Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:31.605Z INFO auth GET /health 200 33ms
+2026-12-10T15:03:32.076Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:32.532Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:35.519Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:36.445Z INFO search request handled path=/api/orders status=200 dur=53ms
+2026-12-10T15:03:36.497Z INFO checkout GET /health 200 20ms
+2026-12-10T15:03:37.787Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:38.767Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:39.178Z INFO auth request handled path=/api/prices status=200 dur=39ms
+2026-12-10T15:03:40.203Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:41.034Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:42.391Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:42.991Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:44.004Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:45.312Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:46.008Z INFO payments scheduled job sync_prices finished in 58ms
+2026-12-10T15:03:46.213Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:48.461Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:48.882Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:49.217Z INFO catalog request handled path=/api/items status=200 dur=71ms
+2026-12-10T15:03:50.925Z INFO payments GET /health 200 66ms
+2026-12-10T15:03:51.615Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:52.413Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:53.690Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:55.109Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:03:55.808Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:57.968Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:03:58.298Z INFO search request handled path=/api/orders status=200 dur=85ms
+2026-12-10T15:04:04.440Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:07.712Z DEBUG orders pool stats active=0 idle=2
+2026-12-10T15:04:09.831Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:11.558Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:13.368Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:19.019Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:19.322Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:19.780Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:22.411Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:22.869Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:24.735Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:27.917Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:29.817Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:30.268Z INFO catalog request handled path=/api/prices status=200 dur=60ms
+2026-12-10T15:04:30.351Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:30.372Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:35.590Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:35.635Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:38.274Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:38.973Z INFO search GET /health 200 28ms
+2026-12-10T15:04:39.220Z INFO checkout GET /health 200 36ms
+2026-12-10T15:04:40.194Z DEBUG auth pool stats active=0 idle=0
+2026-12-10T15:04:40.226Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:46.078Z INFO auth request handled path=/api/orders status=200 dur=63ms
+2026-12-10T15:04:48.587Z INFO search request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T15:04:50.532Z INFO checkout GET /health 200 78ms
+2026-12-10T15:04:52.933Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:54.604Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:55.855Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:04:55.923Z INFO auth request handled path=/api/search status=200 dur=39ms
+2026-12-10T15:04:57.264Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:59.146Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:04:59.256Z INFO catalog cache hit key=user:13853
+2026-12-10T15:04:59.573Z INFO orders GET /health 200 83ms
+2026-12-10T15:05:00.799Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:01.992Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:04.432Z INFO payments request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T15:05:04.720Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:04.940Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:06.419Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:07.370Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:09.500Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:11.034Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:19.495Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:21.578Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:21.829Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:22.941Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:05:28.439Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:32.637Z INFO auth cache hit key=user:89926
+2026-12-10T15:05:33.157Z INFO orders request handled path=/api/cart status=200 dur=67ms
+2026-12-10T15:05:33.981Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:37.693Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:38.130Z INFO auth request handled path=/api/prices status=200 dur=51ms
+2026-12-10T15:05:40.638Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:05:40.873Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:40.935Z INFO auth GET /health 200 65ms
+2026-12-10T15:05:44.171Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:05:45.045Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:45.455Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:45.758Z INFO payments cache hit key=user:19921
+2026-12-10T15:05:47.076Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:05:50.264Z INFO catalog GET /health 200 19ms
+2026-12-10T15:05:53.383Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:05:56.532Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:05:56.910Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:01.587Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:02.276Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:06:02.468Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:03.420Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:03.833Z WARN orders slow request path=/api/session dur=1543ms
+2026-12-10T15:06:04.640Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:06:05.550Z INFO search cache hit key=user:32718
+2026-12-10T15:06:06.823Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:07.153Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:07.922Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:08.278Z WARN payments slow request path=/api/orders dur=1276ms
+2026-12-10T15:06:08.358Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:10.476Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:11.500Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:13.586Z INFO orders request handled path=/api/items status=200 dur=10ms
+2026-12-10T15:06:15.960Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:16.035Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:17.472Z INFO orders GET /health 200 13ms
+2026-12-10T15:06:18.946Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:21.216Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:06:21.520Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:06:22.855Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:24.389Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:26.909Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:27.162Z INFO checkout GET /health 200 27ms
+2026-12-10T15:06:29.261Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:06:29.727Z DEBUG search pool stats active=2 idle=4
+2026-12-10T15:06:31.613Z INFO search cache hit key=user:9344
+2026-12-10T15:06:34.174Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:36.012Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:06:36.194Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:42.567Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:43.830Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:45.782Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:45.906Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:46.428Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:50.291Z INFO catalog GET /health 200 22ms
+2026-12-10T15:06:51.332Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:52.184Z INFO payments request handled path=/api/prices status=200 dur=8ms
+2026-12-10T15:06:52.595Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:06:56.879Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T15:07:00.470Z INFO catalog request handled path=/api/cart status=200 dur=30ms
+2026-12-10T15:07:02.268Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:07:02.666Z INFO search request handled path=/api/prices status=200 dur=39ms
+2026-12-10T15:07:02.751Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:04.240Z INFO catalog GET /health 200 9ms
+2026-12-10T15:07:06.893Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:07.132Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:07.180Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:08.186Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:08.986Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:11.114Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:12.320Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:14.318Z INFO catalog cache hit key=user:2927
+2026-12-10T15:07:15.888Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:07:20.011Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:23.492Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:24.538Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:07:27.327Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:07:28.363Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:28.810Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:32.849Z INFO checkout request handled path=/api/cart status=200 dur=64ms
+2026-12-10T15:07:35.053Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:36.239Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:36.989Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:07:37.388Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T15:07:37.719Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:07:41.542Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:54.870Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:07:55.703Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:02.068Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:03.411Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:04.005Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T15:08:05.492Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:07.030Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:08.370Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:09.181Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:12.822Z INFO catalog GET /health 200 44ms
+2026-12-10T15:08:13.679Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:15.988Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:16.618Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:16.993Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:17.074Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:19.242Z INFO payments cache hit key=user:19257
+2026-12-10T15:08:24.092Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:26.423Z INFO search request handled path=/api/orders status=200 dur=24ms
+2026-12-10T15:08:31.835Z INFO catalog request handled path=/api/users/me status=200 dur=84ms
+2026-12-10T15:08:33.230Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:34.439Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:36.934Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:36.957Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:39.496Z INFO payments cache hit key=user:98528
+2026-12-10T15:08:39.855Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:43.042Z DEBUG auth pool stats active=1 idle=6
+2026-12-10T15:08:43.988Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:47.577Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:47.667Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:49.113Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:08:49.161Z INFO auth request handled path=/api/search status=200 dur=89ms
+2026-12-10T15:08:55.210Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:08:56.334Z DEBUG catalog pool stats active=3 idle=6
+2026-12-10T15:09:02.994Z INFO catalog cache hit key=user:95495
+2026-12-10T15:09:04.631Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:06.660Z INFO auth request handled path=/api/search status=200 dur=45ms
+2026-12-10T15:09:07.110Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:07.221Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:09:07.953Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:08.297Z WARN checkout slow request path=/api/users/me dur=1030ms
+2026-12-10T15:09:08.902Z INFO auth cache hit key=user:71341
+2026-12-10T15:09:09.356Z INFO checkout request handled path=/api/orders status=200 dur=33ms
+2026-12-10T15:09:12.200Z INFO auth cache hit key=user:32328
+2026-12-10T15:09:12.495Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:13.258Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:15.504Z INFO payments request handled path=/api/items status=200 dur=26ms
+2026-12-10T15:09:15.634Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:17.120Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:19.470Z INFO orders GET /health 200 29ms
+2026-12-10T15:09:21.885Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:23.282Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:25.474Z INFO checkout GET /health 200 23ms
+2026-12-10T15:09:27.701Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:09:27.956Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:29.617Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:09:31.254Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:37.405Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:09:37.535Z INFO orders request handled path=/api/search status=200 dur=13ms
+2026-12-10T15:09:39.669Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:43.892Z DEBUG orders pool stats active=7 idle=9
+2026-12-10T15:09:46.778Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:48.688Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:09:50.558Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:50.676Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:09:51.560Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:09:54.165Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:09:56.158Z INFO auth GET /health 200 38ms
+2026-12-10T15:09:59.877Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:02.346Z INFO payments GET /health 200 53ms
+2026-12-10T15:10:04.436Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T15:10:04.879Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:05.053Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:07.907Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:10.793Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:11.188Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:11.199Z INFO auth GET /health 200 59ms
+2026-12-10T15:10:11.347Z INFO checkout cache hit key=user:14229
+2026-12-10T15:10:11.601Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:13.212Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:13.227Z INFO checkout cache hit key=user:45915
+2026-12-10T15:10:13.324Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:14.091Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:15.300Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:16.550Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:17.096Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:17.663Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:17.886Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:18.780Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:19.891Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T15:10:20.918Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:21.030Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:23.325Z INFO orders cache hit key=user:16673
+2026-12-10T15:10:23.950Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:24.523Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:24.957Z INFO search request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T15:10:25.948Z INFO orders cache hit key=user:55073
+2026-12-10T15:10:26.896Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:27.489Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:28.223Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:32.778Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:33.077Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:35.645Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:36.508Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:37.914Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:38.350Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:39.557Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:41.502Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:42.508Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:43.064Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:43.318Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:49.165Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:51.741Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:52.023Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:52.695Z INFO orders request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:10:53.079Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:53.820Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:53.891Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:10:57.465Z INFO auth request handled path=/api/items status=200 dur=18ms
+2026-12-10T15:10:57.521Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:58.833Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:59.064Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:10:59.715Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:02.343Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:04.864Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:05.832Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:06.296Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:07.885Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:09.413Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:10.949Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:13.644Z DEBUG search pool stats active=2 idle=1
+2026-12-10T15:11:13.697Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:18.514Z INFO orders request handled path=/api/search status=200 dur=75ms
+2026-12-10T15:11:18.951Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:21.183Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T15:11:22.490Z INFO search request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T15:11:22.902Z INFO auth request handled path=/api/orders status=200 dur=45ms
+2026-12-10T15:11:23.029Z INFO payments GET /health 200 90ms
+2026-12-10T15:11:23.668Z INFO search scheduled job sync_prices finished in 21ms
+2026-12-10T15:11:26.318Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:27.956Z INFO auth request handled path=/api/orders status=200 dur=64ms
+2026-12-10T15:11:28.475Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:28.603Z INFO search request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:11:32.749Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:33.024Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:33.986Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:36.080Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:36.538Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:37.616Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:38.473Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:38.603Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:40.618Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:40.622Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:40.740Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:43.035Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:45.260Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:49.152Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:49.834Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:50.350Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:50.603Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:53.409Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:55.331Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:55.618Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:11:58.397Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:11:59.586Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:03.814Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:05.293Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:09.770Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:11.940Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:12.211Z INFO checkout request handled path=/api/prices status=200 dur=40ms
+2026-12-10T15:12:14.625Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:19.254Z INFO search request handled path=/api/items status=200 dur=35ms
+2026-12-10T15:12:19.662Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:20.295Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:12:21.680Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T15:12:21.938Z INFO search request handled path=/api/prices status=200 dur=6ms
+2026-12-10T15:12:22.514Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:12:24.441Z INFO orders request handled path=/api/items status=200 dur=67ms
+2026-12-10T15:12:24.482Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:24.765Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:27.902Z INFO payments GET /health 200 13ms
+2026-12-10T15:12:29.731Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:30.199Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:31.798Z INFO payments GET /health 200 17ms
+2026-12-10T15:12:32.664Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:32.836Z INFO orders GET /health 200 63ms
+2026-12-10T15:12:32.940Z DEBUG auth pool stats active=1 idle=8
+2026-12-10T15:12:36.472Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:39.088Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:12:43.528Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:44.133Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:45.723Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:48.124Z INFO search cache hit key=user:29815
+2026-12-10T15:12:48.335Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:48.827Z DEBUG search pool stats active=6 idle=4
+2026-12-10T15:12:51.642Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T15:12:52.712Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:53.453Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:53.692Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:12:56.356Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:12:56.969Z INFO checkout request handled path=/api/items status=200 dur=48ms
+2026-12-10T15:12:57.761Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:12:58.478Z INFO search GET /health 200 85ms
+2026-12-10T15:13:03.087Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:03.586Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:03.834Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:05.393Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:08.063Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:08.549Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:08.687Z INFO checkout request handled path=/api/session status=200 dur=49ms
+2026-12-10T15:13:09.617Z INFO checkout request handled path=/api/session status=200 dur=33ms
+2026-12-10T15:13:09.809Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:10.007Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:10.122Z INFO search scheduled job sync_prices finished in 88ms
+2026-12-10T15:13:12.234Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:12.515Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:14.351Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T15:13:16.439Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:18.335Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:19.105Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:21.431Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:24.088Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:25.824Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:26.074Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:26.107Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:26.673Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:35.366Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:35.395Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:38.133Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:40.131Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:41.003Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:42.274Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:42.795Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:43.547Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:48.281Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:49.193Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:49.638Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:13:56.608Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:13:57.794Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:00.037Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:04.011Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:05.329Z INFO payments cache hit key=user:78272
+2026-12-10T15:14:07.913Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:09.387Z DEBUG checkout pool stats active=2 idle=2
+2026-12-10T15:14:09.459Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:14.687Z INFO checkout request handled path=/api/orders status=200 dur=6ms
+2026-12-10T15:14:16.792Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T15:14:17.523Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:17.776Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:18.322Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:19.624Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:22.023Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:25.325Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:28.367Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:33.482Z INFO search request handled path=/api/items status=200 dur=37ms
+2026-12-10T15:14:33.866Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:36.048Z INFO search request handled path=/api/cart status=200 dur=5ms
+2026-12-10T15:14:37.046Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:39.899Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:40.753Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:42.535Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:42.769Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T15:14:49.771Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:50.137Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:51.273Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:51.662Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:51.752Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:52.375Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:52.578Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:53.778Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:55.562Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:14:56.287Z INFO orders request handled path=/api/prices status=200 dur=25ms
+2026-12-10T15:14:57.060Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:14:57.709Z INFO orders request handled path=/api/prices status=200 dur=77ms
+2026-12-10T15:15:08.688Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:09.492Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:10.642Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T15:15:12.393Z DEBUG checkout pool stats active=2 idle=7
+2026-12-10T15:15:13.660Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:15:15.432Z INFO catalog request handled path=/api/session status=200 dur=77ms
+2026-12-10T15:15:16.872Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:17.307Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:15:22.470Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:26.079Z INFO auth request handled path=/api/prices status=200 dur=26ms
+2026-12-10T15:15:26.621Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:15:26.628Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:26.869Z INFO search request handled path=/api/cart status=200 dur=60ms
+2026-12-10T15:15:27.133Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:27.203Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:33.174Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:33.572Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:35.346Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:35.713Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:15:35.792Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:37.387Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:44.740Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:45.304Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:45.601Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:51.103Z INFO catalog request handled path=/api/prices status=200 dur=17ms
+2026-12-10T15:15:51.804Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:52.647Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:52.857Z INFO catalog request handled path=/api/prices status=200 dur=59ms
+2026-12-10T15:15:54.751Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:56.949Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:57.158Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:15:58.990Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:01.673Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:04.545Z INFO search scheduled job sync_prices finished in 67ms
+2026-12-10T15:16:08.620Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:09.534Z INFO payments GET /health 200 61ms
+2026-12-10T15:16:12.327Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:15.057Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:28.078Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:29.763Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:30.894Z INFO payments GET /health 200 83ms
+2026-12-10T15:16:33.993Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:35.454Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:36.631Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:38.173Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:39.580Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:39.928Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:39.978Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:42.894Z INFO payments cache hit key=user:81671
+2026-12-10T15:16:46.441Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:46.590Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:46.792Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:51.148Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:16:53.741Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:54.550Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:55.540Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:57.158Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:16:57.345Z INFO checkout GET /health 200 13ms
+2026-12-10T15:17:01.779Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:04.093Z INFO search GET /health 200 13ms
+2026-12-10T15:17:08.116Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:09.168Z INFO payments GET /health 200 85ms
+2026-12-10T15:17:10.844Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:12.310Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:13.601Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:15.046Z DEBUG payments pool stats active=8 idle=0
+2026-12-10T15:17:18.239Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:18.474Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:19.463Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:20.227Z INFO orders scheduled job sync_prices finished in 66ms
+2026-12-10T15:17:21.624Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:22.780Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:23.099Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:26.997Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:31.522Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:31.649Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:37.921Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:39.297Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:40.282Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:41.905Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:43.127Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:43.211Z INFO orders GET /health 200 62ms
+2026-12-10T15:17:45.453Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:48.521Z DEBUG auth pool stats active=7 idle=6
+2026-12-10T15:17:56.490Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:17:58.594Z INFO orders request handled path=/api/search status=200 dur=90ms
+2026-12-10T15:17:58.692Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:17:59.968Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:05.807Z INFO search GET /health 200 5ms
+2026-12-10T15:18:09.821Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:12.386Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:12.426Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:12.446Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:13.020Z INFO checkout request handled path=/api/session status=200 dur=80ms
+2026-12-10T15:18:13.672Z DEBUG catalog pool stats active=4 idle=2
+2026-12-10T15:18:14.469Z INFO catalog cache hit key=user:50803
+2026-12-10T15:18:15.170Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:15.764Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:16.741Z INFO payments request handled path=/api/search status=200 dur=23ms
+2026-12-10T15:18:20.441Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:24.245Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:26.595Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:28.114Z INFO checkout scheduled job sync_prices finished in 85ms
+2026-12-10T15:18:29.573Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:35.799Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:42.114Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:43.266Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:43.773Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:51.448Z INFO orders GET /health 200 22ms
+2026-12-10T15:18:52.008Z INFO payments request handled path=/api/search status=200 dur=39ms
+2026-12-10T15:18:52.289Z INFO payments request handled path=/api/users/me status=200 dur=59ms
+2026-12-10T15:18:52.415Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:52.764Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:18:53.645Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:18:56.300Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:00.057Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:01.840Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:02.205Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:03.466Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:04.646Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:06.914Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:08.586Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:11.259Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:12.248Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:14.415Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:14.804Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:15.326Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:16.442Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:16.520Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T15:19:17.386Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:18.327Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:18.632Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:18.883Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:24.815Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:26.872Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:27.303Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:28.954Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:28.972Z INFO search GET /health 200 59ms
+2026-12-10T15:19:29.532Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:31.407Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:32.252Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:32.263Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:32.475Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:32.714Z INFO payments GET /health 200 27ms
+2026-12-10T15:19:36.211Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:36.868Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:38.986Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:40.277Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:40.530Z DEBUG auth pool stats active=1 idle=6
+2026-12-10T15:19:44.605Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:47.151Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:47.674Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:47.766Z INFO catalog GET /health 200 9ms
+2026-12-10T15:19:49.655Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:50.316Z INFO payments GET /health 200 58ms
+2026-12-10T15:19:53.305Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:54.430Z INFO search scheduled job sync_prices finished in 65ms
+2026-12-10T15:19:55.123Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:55.140Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:57.513Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:19:57.826Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:19:59.219Z INFO orders GET /health 200 36ms
+2026-12-10T15:20:03.206Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:03.970Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:05.685Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:09.164Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:20:10.158Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:12.556Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:20:14.230Z INFO catalog request handled path=/api/orders status=200 dur=42ms
+2026-12-10T15:20:14.769Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:16.376Z DEBUG checkout pool stats active=4 idle=5
+2026-12-10T15:20:17.818Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:18.441Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T15:20:19.178Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:19.534Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:20:21.305Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:26.150Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:20:28.991Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T15:20:29.158Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:31.523Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:33.496Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:20:33.963Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:34.431Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:35.395Z INFO checkout GET /health 200 55ms
+2026-12-10T15:20:36.614Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:41.390Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:41.845Z WARN catalog slow request path=/api/orders dur=1557ms
+2026-12-10T15:20:46.349Z INFO orders GET /health 200 47ms
+2026-12-10T15:20:49.384Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:49.670Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:52.003Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:53.610Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:20:55.076Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:20:58.979Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T15:21:00.363Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:01.769Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:02.271Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:03.096Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:04.727Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:09.474Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:10.589Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:16.646Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:16.964Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:17.354Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:21.274Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:21.920Z INFO auth cache hit key=user:46688
+2026-12-10T15:21:22.735Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:26.047Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:27.000Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:27.508Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:31.455Z INFO checkout request handled path=/api/session status=200 dur=27ms
+2026-12-10T15:21:34.270Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:36.527Z INFO payments request handled path=/api/orders status=200 dur=62ms
+2026-12-10T15:21:37.056Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:37.103Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:38.631Z INFO auth GET /health 200 26ms
+2026-12-10T15:21:41.344Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:45.165Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:45.681Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:47.398Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:47.583Z DEBUG orders pool stats active=8 idle=7
+2026-12-10T15:21:47.877Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:48.320Z INFO checkout cache hit key=user:68939
+2026-12-10T15:21:49.219Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:50.646Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:51.475Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:52.696Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:54.104Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:54.593Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:21:56.086Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:21:59.823Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:01.620Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:01.800Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:01.887Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:02.316Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:03.271Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:04.290Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:04.440Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:06.581Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:06.607Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:06.980Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:11.207Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:11.231Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:12.766Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:14.668Z INFO search scheduled job sync_prices finished in 65ms
+2026-12-10T15:22:14.799Z INFO auth GET /health 200 61ms
+2026-12-10T15:22:18.509Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:19.666Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:20.081Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:20.122Z INFO payments cache hit key=user:91521
+2026-12-10T15:22:21.130Z INFO auth GET /health 200 87ms
+2026-12-10T15:22:24.690Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:29.873Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:32.128Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:33.418Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:34.446Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:43.457Z INFO catalog GET /health 200 19ms
+2026-12-10T15:22:45.012Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:45.034Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T15:22:48.922Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:50.820Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:52.247Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:22:54.369Z INFO payments scheduled job sync_prices finished in 58ms
+2026-12-10T15:22:55.249Z INFO search request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T15:22:56.703Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:57.525Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:22:59.915Z INFO payments request handled path=/api/prices status=200 dur=37ms
+2026-12-10T15:23:12.847Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:12.876Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:13.029Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:17.314Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:18.249Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:19.815Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:23.219Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:27.276Z INFO catalog GET /health 200 18ms
+2026-12-10T15:23:27.662Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:28.707Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:29.636Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:30.161Z INFO orders GET /health 200 81ms
+2026-12-10T15:23:30.680Z DEBUG search pool stats active=3 idle=7
+2026-12-10T15:23:32.880Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:34.516Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:35.798Z INFO checkout request handled path=/api/search status=200 dur=89ms
+2026-12-10T15:23:35.840Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:36.433Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:36.535Z INFO auth GET /health 200 26ms
+2026-12-10T15:23:36.930Z INFO auth cache hit key=user:3638
+2026-12-10T15:23:38.834Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:40.112Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:41.515Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:41.938Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:42.482Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:42.935Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T15:23:45.356Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:49.065Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:50.132Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:50.680Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:50.853Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:51.849Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:52.357Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:52.558Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:53.283Z INFO checkout request handled path=/api/items status=200 dur=46ms
+2026-12-10T15:23:53.784Z INFO auth request handled path=/api/search status=200 dur=76ms
+2026-12-10T15:23:56.078Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:23:57.138Z INFO search request handled path=/api/items status=200 dur=50ms
+2026-12-10T15:23:58.641Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:23:59.939Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:00.157Z DEBUG auth pool stats active=5 idle=3
+2026-12-10T15:24:02.352Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:03.653Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:04.196Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:06.120Z WARN orders slow request path=/api/prices dur=998ms
+2026-12-10T15:24:09.474Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:10.508Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:10.748Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:12.071Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:12.646Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:13.120Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:13.183Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:13.509Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:13.946Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:14.375Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:16.683Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:17.971Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:18.438Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:18.738Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:18.937Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:21.726Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:21.983Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:23.866Z DEBUG payments pool stats active=4 idle=9
+2026-12-10T15:24:24.118Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:27.850Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:29.481Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:29.867Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:30.373Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:32.962Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:33.786Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:33.961Z INFO orders GET /health 200 16ms
+2026-12-10T15:24:35.407Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:38.049Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:38.990Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:39.955Z INFO catalog GET /health 200 44ms
+2026-12-10T15:24:40.589Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:40.681Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:43.020Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:43.359Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:44.623Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:49.154Z INFO auth request handled path=/api/users/me status=200 dur=54ms
+2026-12-10T15:24:49.938Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:50.814Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:52.008Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:53.000Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:53.753Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:24:54.861Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:54.863Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:24:55.364Z INFO catalog cache hit key=user:77227
+2026-12-10T15:24:56.554Z INFO checkout cache hit key=user:20189
+2026-12-10T15:25:02.668Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:03.245Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:03.702Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:05.132Z INFO auth request handled path=/api/users/me status=200 dur=44ms
+2026-12-10T15:25:06.991Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:08.581Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:10.314Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:11.185Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:12.817Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:12.847Z INFO checkout GET /health 200 57ms
+2026-12-10T15:25:12.943Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:14.503Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T15:25:18.865Z WARN orders slow request path=/api/prices dur=1427ms
+2026-12-10T15:25:21.332Z INFO auth cache hit key=user:90252
+2026-12-10T15:25:21.537Z INFO auth cache hit key=user:22932
+2026-12-10T15:25:24.034Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:24.602Z INFO orders request handled path=/api/session status=200 dur=27ms
+2026-12-10T15:25:24.890Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:25.602Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:26.302Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:26.770Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:27.142Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:27.570Z INFO payments request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T15:25:27.725Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:27.986Z INFO checkout request handled path=/api/search status=200 dur=74ms
+2026-12-10T15:25:28.424Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:28.537Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:30.166Z INFO checkout request handled path=/api/session status=200 dur=64ms
+2026-12-10T15:25:30.427Z INFO orders request handled path=/api/session status=200 dur=50ms
+2026-12-10T15:25:32.177Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:35.087Z INFO auth cache hit key=user:51074
+2026-12-10T15:25:35.158Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:35.763Z INFO checkout GET /health 200 23ms
+2026-12-10T15:25:35.822Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:42.121Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:45.745Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:49.213Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:49.493Z INFO orders GET /health 200 16ms
+2026-12-10T15:25:51.737Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:52.120Z WARN payments slow request path=/api/session dur=1579ms
+2026-12-10T15:25:54.491Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:55.451Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:25:56.835Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:25:58.078Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:01.608Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:05.952Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:07.628Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:08.415Z INFO catalog request handled path=/api/items status=200 dur=88ms
+2026-12-10T15:26:09.189Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:10.037Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:10.861Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:10.946Z INFO search request handled path=/api/users/me status=200 dur=89ms
+2026-12-10T15:26:11.693Z INFO catalog request handled path=/api/prices status=200 dur=50ms
+2026-12-10T15:26:14.982Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:17.027Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:21.070Z DEBUG catalog pool stats active=0 idle=1
+2026-12-10T15:26:21.169Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:21.263Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:21.889Z INFO orders scheduled job sync_prices finished in 44ms
+2026-12-10T15:26:22.933Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:23.224Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:25.628Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T15:26:26.133Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:27.185Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:27.717Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:26:30.463Z INFO payments request handled path=/api/cart status=200 dur=46ms
+2026-12-10T15:26:33.995Z INFO search request handled path=/api/session status=200 dur=8ms
+2026-12-10T15:26:35.653Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:36.173Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:26:42.128Z WARN checkout slow request path=/api/prices dur=1129ms
+2026-12-10T15:26:42.816Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:43.971Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:48.273Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:50.634Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T15:26:52.260Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:54.442Z INFO payments request handled path=/api/prices status=200 dur=64ms
+2026-12-10T15:26:55.501Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:26:55.951Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:02.698Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:02.782Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:03.112Z INFO payments request handled path=/api/prices status=200 dur=65ms
+2026-12-10T15:27:03.280Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:08.535Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:10.516Z INFO search request handled path=/api/users/me status=200 dur=55ms
+2026-12-10T15:27:11.588Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:15.879Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:16.013Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:19.076Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:19.210Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:20.876Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:21.303Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:22.426Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:23.426Z INFO orders cache hit key=user:32667
+2026-12-10T15:27:25.147Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:26.658Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:29.365Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:32.065Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:38.179Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:39.200Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:41.194Z INFO payments cache hit key=user:97224
+2026-12-10T15:27:41.517Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T15:27:42.027Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:44.068Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:44.222Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:44.874Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:44.887Z INFO auth request handled path=/api/cart status=200 dur=65ms
+2026-12-10T15:27:49.735Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:51.475Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:27:52.066Z WARN auth slow request path=/api/cart dur=1193ms
+2026-12-10T15:27:52.660Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:53.109Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:55.385Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:27:58.201Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:01.129Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:02.266Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:05.819Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:11.416Z INFO catalog scheduled job sync_prices finished in 45ms
+2026-12-10T15:28:12.226Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:16.624Z INFO orders scheduled job sync_prices finished in 14ms
+2026-12-10T15:28:19.336Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:21.688Z INFO auth cache hit key=user:66329
+2026-12-10T15:28:23.543Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:24.200Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:24.566Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:24.720Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:27.271Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:29.566Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:30.368Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:31.881Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:33.092Z INFO checkout request handled path=/api/search status=200 dur=21ms
+2026-12-10T15:28:38.685Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:38.988Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:39.841Z INFO search cache hit key=user:14257
+2026-12-10T15:28:45.648Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:46.375Z INFO checkout request handled path=/api/orders status=200 dur=20ms
+2026-12-10T15:28:47.094Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:47.174Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:47.810Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:28:48.195Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:28:50.741Z INFO checkout request handled path=/api/cart status=200 dur=30ms
+2026-12-10T15:28:55.886Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:05.295Z INFO search request handled path=/api/prices status=200 dur=59ms
+2026-12-10T15:29:09.040Z DEBUG search pool stats active=8 idle=3
+2026-12-10T15:29:10.994Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:14.261Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:16.675Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:17.688Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:19.111Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:20.697Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:20.833Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:24.179Z INFO checkout request handled path=/api/orders status=200 dur=84ms
+2026-12-10T15:29:32.743Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:34.278Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:35.024Z INFO checkout GET /health 200 18ms
+2026-12-10T15:29:36.119Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:37.138Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:37.142Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:40.230Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:40.531Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:41.284Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:41.286Z INFO search GET /health 200 22ms
+2026-12-10T15:29:41.426Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:43.371Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:44.025Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:45.758Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:49.362Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:49.910Z WARN orders slow request path=/api/session dur=1134ms
+2026-12-10T15:29:50.782Z INFO catalog cache hit key=user:95201
+2026-12-10T15:29:51.158Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T15:29:52.813Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:53.852Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:54.250Z WARN payments falling back to safe defaults after config reload failure
+2026-12-10T15:29:54.370Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:57.175Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:29:58.623Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:30:01.813Z ERROR payments invalid config value for payments.retry_policy: 'exponentail' (expected one of fixed, exponential)
+2026-12-10T15:30:02.283Z INFO catalog GET /health 200 28ms

@@ -1,0 +1,5 @@
+{
+ "category": "cache_stampede",
+ "culprit_change": "CHG-655",
+ "twist": null
+}

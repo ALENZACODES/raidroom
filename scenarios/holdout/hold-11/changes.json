@@ -1,0 +1,42 @@
+[
+ {
+  "id": "CHG-670",
+  "ts": "2026-12-10T14:18:00Z",
+  "kind": "deploy",
+  "service": "inventory",
+  "summary": "inventory routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-677",
+  "ts": "2026-12-10T14:19:52Z",
+  "kind": "deploy",
+  "service": "billing",
+  "summary": "billing v3.18.4 release",
+  "diff": "add in-process response cache for recommendations (no eviction)"
+ },
+ {
+  "id": "CHG-676",
+  "ts": "2026-12-10T14:29:00Z",
+  "kind": "config",
+  "service": "gateway",
+  "summary": "raise gateway worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-678",
+  "ts": "2026-12-10T14:57:00Z",
+  "kind": "config",
+  "service": "profile",
+  "summary": "profile banner text",
+  "diff": "banner.text: winter sale -> holiday sale"
+ },
+ {
+  "id": "CHG-686",
+  "ts": "2026-12-10T15:20:00Z",
+  "kind": "deploy",
+  "service": "shipping",
+  "summary": "shipping routine release",
+  "diff": "minor fixes"
+ }
+]

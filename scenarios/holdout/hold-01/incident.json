@@ -1,0 +1,7 @@
+{
+ "id": "hold-01",
+ "title": "billing: 5xx spike",
+ "alert": "PagerDuty: billing error budget burn above 10x",
+ "service": "billing",
+ "opened_at": "2026-12-10T14:55:00Z"
+}

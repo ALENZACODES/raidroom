@@ -1,0 +1,1871 @@
+2026-12-10T14:00:19.668Z INFO auth request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:00:29.059Z INFO catalog request handled path=/api/search status=200 dur=66ms
+2026-12-10T14:00:30.018Z INFO payments request handled path=/api/orders status=200 dur=33ms
+2026-12-10T14:00:32.359Z INFO auth cache hit key=user:55464
+2026-12-10T14:00:32.727Z INFO auth request handled path=/api/orders status=200 dur=61ms
+2026-12-10T14:00:37.490Z INFO auth request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:00:44.346Z INFO payments GET /health 200 44ms
+2026-12-10T14:00:55.432Z DEBUG catalog pool stats active=5 idle=4
+2026-12-10T14:00:59.651Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:01:07.192Z INFO catalog request handled path=/api/cart status=200 dur=24ms
+2026-12-10T14:01:12.628Z DEBUG checkout pool stats active=6 idle=4
+2026-12-10T14:01:13.775Z WARN catalog slow request path=/api/search dur=1291ms
+2026-12-10T14:01:19.525Z INFO search GET /health 200 22ms
+2026-12-10T14:01:27.022Z INFO catalog request handled path=/api/session status=200 dur=20ms
+2026-12-10T14:01:48.551Z INFO checkout request handled path=/api/items status=200 dur=89ms
+2026-12-10T14:01:49.968Z INFO catalog GET /health 200 54ms
+2026-12-10T14:01:53.926Z INFO orders request handled path=/api/orders status=200 dur=80ms
+2026-12-10T14:02:00.101Z INFO search cache hit key=user:8112
+2026-12-10T14:02:17.867Z INFO search cache hit key=user:97393
+2026-12-10T14:02:18.934Z INFO auth cache hit key=user:57778
+2026-12-10T14:02:20.489Z INFO payments cache hit key=user:85680
+2026-12-10T14:02:21.782Z INFO payments GET /health 200 59ms
+2026-12-10T14:02:21.897Z INFO payments request handled path=/api/session status=200 dur=45ms
+2026-12-10T14:02:28.991Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T14:02:32.831Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:02:37.378Z INFO search request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:02:39.461Z INFO checkout request handled path=/api/session status=200 dur=75ms
+2026-12-10T14:02:40.531Z INFO checkout request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:02:49.579Z INFO orders cache hit key=user:37999
+2026-12-10T14:02:52.297Z DEBUG orders pool stats active=2 idle=1
+2026-12-10T14:02:57.066Z INFO catalog GET /health 200 77ms
+2026-12-10T14:02:57.375Z INFO orders cache hit key=user:1205
+2026-12-10T14:03:05.957Z INFO auth request handled path=/api/items status=200 dur=59ms
+2026-12-10T14:03:09.873Z INFO orders request handled path=/api/items status=200 dur=9ms
+2026-12-10T14:03:13.865Z INFO auth request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:03:26.668Z INFO catalog cache hit key=user:86985
+2026-12-10T14:03:45.665Z INFO orders cache hit key=user:91718
+2026-12-10T14:03:48.711Z INFO search request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:03:57.590Z INFO catalog GET /health 200 42ms
+2026-12-10T14:03:58.146Z INFO search request handled path=/api/prices status=200 dur=86ms
+2026-12-10T14:04:05.057Z DEBUG orders pool stats active=1 idle=7
+2026-12-10T14:04:07.316Z DEBUG catalog pool stats active=5 idle=1
+2026-12-10T14:04:21.584Z DEBUG orders pool stats active=5 idle=6
+2026-12-10T14:04:23.104Z INFO payments request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T14:04:24.652Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:04:38.720Z INFO checkout GET /health 200 32ms
+2026-12-10T14:04:42.412Z INFO orders GET /health 200 25ms
+2026-12-10T14:04:43.262Z INFO search cache hit key=user:61353
+2026-12-10T14:04:46.518Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:04:49.291Z DEBUG search pool stats active=9 idle=3
+2026-12-10T14:04:49.493Z INFO payments cache hit key=user:54913
+2026-12-10T14:04:57.812Z INFO checkout GET /health 200 65ms
+2026-12-10T14:05:01.773Z INFO catalog cache hit key=user:40063
+2026-12-10T14:05:06.196Z INFO payments request handled path=/api/orders status=200 dur=31ms
+2026-12-10T14:05:06.630Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:05:09.157Z INFO auth GET /health 200 54ms
+2026-12-10T14:05:09.469Z INFO checkout GET /health 200 46ms
+2026-12-10T14:05:16.464Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:05:18.577Z INFO catalog request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:05:24.895Z INFO auth request handled path=/api/search status=200 dur=5ms
+2026-12-10T14:05:31.161Z INFO search request handled path=/api/prices status=200 dur=8ms
+2026-12-10T14:05:31.175Z INFO auth request handled path=/api/items status=200 dur=75ms
+2026-12-10T14:05:31.376Z INFO checkout request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:05:33.296Z INFO search request handled path=/api/session status=200 dur=52ms
+2026-12-10T14:05:37.106Z INFO catalog cache hit key=user:92954
+2026-12-10T14:05:39.530Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T14:05:50.162Z INFO checkout request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:05:50.915Z INFO search GET /health 200 80ms
+2026-12-10T14:06:03.890Z INFO auth cache hit key=user:15298
+2026-12-10T14:06:05.745Z INFO payments cache hit key=user:57380
+2026-12-10T14:06:11.075Z DEBUG catalog pool stats active=9 idle=7
+2026-12-10T14:06:14.373Z INFO auth GET /health 200 60ms
+2026-12-10T14:06:16.462Z DEBUG orders pool stats active=7 idle=8
+2026-12-10T14:06:17.101Z DEBUG checkout pool stats active=8 idle=0
+2026-12-10T14:06:21.894Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:06:22.061Z INFO payments request handled path=/api/prices status=200 dur=19ms
+2026-12-10T14:06:28.857Z INFO auth request handled path=/api/items status=200 dur=21ms
+2026-12-10T14:06:35.956Z INFO auth cache hit key=user:43754
+2026-12-10T14:06:39.738Z INFO orders GET /health 200 28ms
+2026-12-10T14:06:39.986Z INFO checkout GET /health 200 78ms
+2026-12-10T14:06:44.875Z INFO payments GET /health 200 5ms
+2026-12-10T14:06:49.307Z INFO checkout cache hit key=user:45145
+2026-12-10T14:06:52.314Z INFO orders worker heartbeat ok queue_depth=4
+2026-12-10T14:06:59.220Z INFO orders GET /health 200 30ms
+2026-12-10T14:07:03.877Z INFO orders request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:07:08.316Z INFO catalog request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:07:15.395Z DEBUG orders pool stats active=8 idle=7
+2026-12-10T14:07:30.373Z INFO checkout cache hit key=user:29830
+2026-12-10T14:07:46.920Z INFO auth cache hit key=user:52829
+2026-12-10T14:07:49.416Z INFO search request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:07:50.092Z DEBUG payments pool stats active=6 idle=2
+2026-12-10T14:07:54.807Z INFO search request handled path=/api/cart status=200 dur=78ms
+2026-12-10T14:08:10.019Z INFO orders GET /health 200 49ms
+2026-12-10T14:08:10.929Z INFO orders GET /health 200 58ms
+2026-12-10T14:08:12.982Z INFO search GET /health 200 53ms
+2026-12-10T14:08:27.857Z INFO checkout scheduled job sync_prices finished in 83ms
+2026-12-10T14:08:27.957Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:08:31.136Z INFO auth request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:08:47.367Z INFO orders request handled path=/api/users/me status=200 dur=26ms
+2026-12-10T14:08:52.009Z INFO auth cache hit key=user:70323
+2026-12-10T14:09:03.390Z INFO checkout GET /health 200 45ms
+2026-12-10T14:09:04.880Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T14:09:12.402Z INFO search GET /health 200 55ms
+2026-12-10T14:09:34.784Z INFO catalog GET /health 200 71ms
+2026-12-10T14:09:35.224Z DEBUG catalog pool stats active=9 idle=1
+2026-12-10T14:09:35.855Z INFO search GET /health 200 51ms
+2026-12-10T14:09:41.365Z INFO checkout request handled path=/api/orders status=200 dur=59ms
+2026-12-10T14:09:47.616Z INFO orders GET /health 200 53ms
+2026-12-10T14:09:58.499Z INFO auth request handled path=/api/orders status=200 dur=44ms
+2026-12-10T14:10:08.030Z INFO search GET /health 200 10ms
+2026-12-10T14:10:11.814Z INFO catalog request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:10:22.723Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:10:28.836Z INFO orders scheduled job sync_prices finished in 42ms
+2026-12-10T14:10:36.899Z INFO catalog request handled path=/api/orders status=200 dur=54ms
+2026-12-10T14:10:38.198Z INFO auth request handled path=/api/search status=200 dur=36ms
+2026-12-10T14:10:54.265Z INFO catalog GET /health 200 73ms
+2026-12-10T14:11:07.469Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:11:17.797Z INFO orders worker heartbeat ok queue_depth=5
+2026-12-10T14:11:18.397Z DEBUG search pool stats active=2 idle=2
+2026-12-10T14:11:26.638Z INFO auth cache hit key=user:5601
+2026-12-10T14:11:33.518Z INFO payments scheduled job sync_prices finished in 73ms
+2026-12-10T14:11:35.682Z INFO payments request handled path=/api/search status=200 dur=58ms
+2026-12-10T14:11:40.709Z INFO checkout request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:11:51.676Z INFO catalog request handled path=/api/search status=200 dur=6ms
+2026-12-10T14:11:59.135Z INFO auth GET /health 200 31ms
+2026-12-10T14:12:10.997Z INFO checkout GET /health 200 28ms
+2026-12-10T14:12:15.741Z DEBUG search pool stats active=0 idle=4
+2026-12-10T14:12:37.077Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:12:38.866Z INFO orders GET /health 200 39ms
+2026-12-10T14:12:42.202Z INFO payments request handled path=/api/users/me status=200 dur=77ms
+2026-12-10T14:12:42.364Z INFO orders cache hit key=user:63583
+2026-12-10T14:12:53.446Z DEBUG catalog pool stats active=0 idle=3
+2026-12-10T14:12:54.772Z DEBUG payments pool stats active=2 idle=8
+2026-12-10T14:12:58.447Z INFO catalog request handled path=/api/prices status=200 dur=43ms
+2026-12-10T14:13:00.742Z INFO auth request handled path=/api/users/me status=200 dur=79ms
+2026-12-10T14:13:07.143Z INFO orders request handled path=/api/session status=200 dur=67ms
+2026-12-10T14:13:11.186Z DEBUG orders pool stats active=2 idle=5
+2026-12-10T14:13:17.657Z INFO search GET /health 200 20ms
+2026-12-10T14:14:02.677Z INFO search cache hit key=user:78494
+2026-12-10T14:14:04.503Z INFO search request handled path=/api/session status=200 dur=70ms
+2026-12-10T14:14:10.594Z INFO search GET /health 200 53ms
+2026-12-10T14:14:20.694Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:14:22.808Z INFO auth request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T14:14:48.676Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:14:56.753Z INFO catalog GET /health 200 38ms
+2026-12-10T14:15:04.671Z INFO catalog request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:15:06.991Z INFO catalog request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:15:07.815Z INFO payments request handled path=/api/search status=200 dur=28ms
+2026-12-10T14:15:08.334Z INFO search request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:15:45.247Z INFO checkout request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:15:47.628Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:15:49.689Z INFO auth GET /health 200 48ms
+2026-12-10T14:16:05.925Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:16:19.632Z INFO payments request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:16:19.793Z INFO payments request handled path=/api/items status=200 dur=19ms
+2026-12-10T14:16:22.842Z DEBUG catalog pool stats active=8 idle=2
+2026-12-10T14:16:29.639Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T14:16:30.791Z INFO orders request handled path=/api/prices status=200 dur=29ms
+2026-12-10T14:16:31.936Z INFO checkout GET /health 200 44ms
+2026-12-10T14:16:35.669Z DEBUG orders pool stats active=9 idle=2
+2026-12-10T14:16:38.366Z INFO catalog worker heartbeat ok queue_depth=2
+2026-12-10T14:16:47.052Z INFO search GET /health 200 71ms
+2026-12-10T14:16:51.885Z INFO orders request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:17:16.869Z DEBUG catalog pool stats active=0 idle=8
+2026-12-10T14:17:18.176Z INFO search cache hit key=user:66309
+2026-12-10T14:17:42.712Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:17:43.266Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:18:06.668Z INFO auth GET /health 200 35ms
+2026-12-10T14:18:09.952Z INFO checkout GET /health 200 63ms
+2026-12-10T14:18:23.568Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:18:24.452Z INFO auth cache hit key=user:24443
+2026-12-10T14:18:27.860Z INFO search request handled path=/api/session status=200 dur=75ms
+2026-12-10T14:18:29.432Z INFO search request handled path=/api/search status=200 dur=10ms
+2026-12-10T14:18:29.555Z INFO payments request handled path=/api/users/me status=200 dur=64ms
+2026-12-10T14:18:35.542Z INFO search request handled path=/api/prices status=200 dur=34ms
+2026-12-10T14:18:36.364Z INFO orders request handled path=/api/cart status=200 dur=88ms
+2026-12-10T14:18:39.582Z INFO search request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:18:41.579Z INFO catalog request handled path=/api/users/me status=200 dur=55ms
+2026-12-10T14:18:41.795Z INFO orders scheduled job sync_prices finished in 73ms
+2026-12-10T14:18:50.134Z DEBUG search pool stats active=4 idle=2
+2026-12-10T14:18:52.029Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T14:18:53.202Z DEBUG payments pool stats active=0 idle=8
+2026-12-10T14:18:54.863Z INFO checkout GET /health 200 17ms
+2026-12-10T14:18:57.592Z INFO payments GET /health 200 16ms
+2026-12-10T14:19:00.128Z INFO auth request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T14:19:10.088Z INFO search request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:19:13.592Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T14:19:14.332Z WARN payments slow request path=/api/orders dur=1248ms
+2026-12-10T14:19:14.722Z INFO search GET /health 200 19ms
+2026-12-10T14:19:18.091Z INFO catalog cache hit key=user:65919
+2026-12-10T14:19:30.209Z INFO orders request handled path=/api/search status=200 dur=23ms
+2026-12-10T14:19:37.305Z INFO catalog GET /health 200 12ms
+2026-12-10T14:19:44.830Z INFO payments request handled path=/api/orders status=200 dur=76ms
+2026-12-10T14:20:13.181Z INFO search scheduled job sync_prices finished in 53ms
+2026-12-10T14:20:17.126Z INFO payments request handled path=/api/items status=200 dur=7ms
+2026-12-10T14:20:21.850Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:20:39.230Z INFO orders request handled path=/api/items status=200 dur=21ms
+2026-12-10T14:20:45.700Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:20:46.605Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T14:20:59.423Z INFO payments request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:21:02.909Z INFO search request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:21:03.700Z INFO auth request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:21:16.064Z INFO catalog request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:21:18.886Z INFO payments cache hit key=user:91241
+2026-12-10T14:21:19.195Z INFO checkout request handled path=/api/prices status=200 dur=54ms
+2026-12-10T14:21:19.456Z WARN search slow request path=/api/session dur=1074ms
+2026-12-10T14:21:22.850Z INFO orders cache hit key=user:77212
+2026-12-10T14:21:25.779Z INFO catalog cache hit key=user:92844
+2026-12-10T14:21:42.166Z INFO search request handled path=/api/orders status=200 dur=8ms
+2026-12-10T14:21:49.227Z DEBUG catalog pool stats active=3 idle=7
+2026-12-10T14:21:52.132Z INFO payments cache hit key=user:17174
+2026-12-10T14:22:02.047Z INFO catalog GET /health 200 71ms
+2026-12-10T14:22:12.353Z INFO checkout request handled path=/api/users/me status=200 dur=57ms
+2026-12-10T14:22:12.906Z INFO checkout request handled path=/api/orders status=200 dur=34ms
+2026-12-10T14:22:18.912Z DEBUG auth pool stats active=4 idle=0
+2026-12-10T14:22:19.439Z INFO auth request handled path=/api/cart status=200 dur=69ms
+2026-12-10T14:22:24.461Z INFO search GET /health 200 70ms
+2026-12-10T14:22:26.602Z INFO search cache hit key=user:80688
+2026-12-10T14:22:35.300Z INFO catalog request handled path=/api/search status=200 dur=28ms
+2026-12-10T14:22:39.762Z INFO orders request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:22:42.721Z INFO payments request handled path=/api/search status=200 dur=66ms
+2026-12-10T14:22:43.749Z INFO orders GET /health 200 17ms
+2026-12-10T14:22:47.090Z INFO checkout request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:22:49.863Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T14:22:49.957Z INFO orders worker heartbeat ok queue_depth=5
+2026-12-10T14:22:51.737Z INFO search scheduled job sync_prices finished in 49ms
+2026-12-10T14:22:53.651Z INFO payments GET /health 200 54ms
+2026-12-10T14:23:01.285Z INFO catalog scheduled job sync_prices finished in 87ms
+2026-12-10T14:23:07.121Z INFO search request handled path=/api/prices status=200 dur=33ms
+2026-12-10T14:23:13.700Z DEBUG catalog pool stats active=2 idle=1
+2026-12-10T14:23:14.102Z INFO search GET /health 200 58ms
+2026-12-10T14:23:15.712Z INFO orders cache hit key=user:75814
+2026-12-10T14:23:50.361Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:23:51.318Z DEBUG checkout pool stats active=2 idle=3
+2026-12-10T14:23:55.683Z DEBUG catalog pool stats active=5 idle=6
+2026-12-10T14:24:01.635Z INFO auth GET /health 200 18ms
+2026-12-10T14:24:12.721Z INFO checkout GET /health 200 76ms
+2026-12-10T14:24:22.299Z INFO checkout request handled path=/api/items status=200 dur=85ms
+2026-12-10T14:24:27.967Z INFO catalog request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:24:31.389Z INFO search request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:24:38.596Z INFO search cache hit key=user:60177
+2026-12-10T14:24:40.134Z INFO checkout GET /health 200 78ms
+2026-12-10T14:24:41.830Z INFO orders GET /health 200 10ms
+2026-12-10T14:24:48.357Z INFO auth scheduled job sync_prices finished in 30ms
+2026-12-10T14:24:49.737Z DEBUG payments pool stats active=8 idle=4
+2026-12-10T14:24:53.091Z INFO payments cache hit key=user:28392
+2026-12-10T14:25:00.054Z INFO checkout GET /health 200 14ms
+2026-12-10T14:25:00.140Z INFO search cache hit key=user:90722
+2026-12-10T14:25:04.295Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:25:07.547Z INFO search GET /health 200 20ms
+2026-12-10T14:25:24.282Z INFO auth GET /health 200 29ms
+2026-12-10T14:25:30.215Z INFO catalog GET /health 200 71ms
+2026-12-10T14:25:37.159Z INFO checkout GET /health 200 86ms
+2026-12-10T14:25:44.088Z INFO catalog request handled path=/api/search status=200 dur=79ms
+2026-12-10T14:25:56.547Z DEBUG auth pool stats active=3 idle=8
+2026-12-10T14:26:11.342Z INFO search GET /health 200 89ms
+2026-12-10T14:26:11.923Z INFO payments cache hit key=user:45135
+2026-12-10T14:26:12.388Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:26:15.986Z INFO checkout request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:26:18.641Z WARN catalog slow request path=/api/users/me dur=1005ms
+2026-12-10T14:26:18.659Z INFO search request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:26:24.900Z INFO orders cache hit key=user:52751
+2026-12-10T14:26:34.587Z INFO auth cache hit key=user:67488
+2026-12-10T14:26:35.692Z INFO auth GET /health 200 25ms
+2026-12-10T14:26:39.167Z INFO search scheduled job sync_prices finished in 59ms
+2026-12-10T14:26:43.462Z INFO catalog cache hit key=user:29197
+2026-12-10T14:26:44.745Z INFO auth request handled path=/api/prices status=200 dur=6ms
+2026-12-10T14:26:48.663Z INFO checkout request handled path=/api/orders status=200 dur=87ms
+2026-12-10T14:27:00.956Z INFO checkout cache hit key=user:68467
+2026-12-10T14:27:01.856Z DEBUG catalog pool stats active=1 idle=0
+2026-12-10T14:27:13.087Z INFO search cache hit key=user:97297
+2026-12-10T14:27:16.831Z INFO orders GET /health 200 79ms
+2026-12-10T14:27:35.821Z INFO orders scheduled job sync_prices finished in 46ms
+2026-12-10T14:27:37.558Z INFO checkout request handled path=/api/items status=200 dur=33ms
+2026-12-10T14:27:45.377Z WARN orders slow request path=/api/session dur=1330ms
+2026-12-10T14:27:48.021Z INFO search request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:27:57.552Z INFO checkout GET /health 200 7ms
+2026-12-10T14:28:05.832Z INFO checkout request handled path=/api/cart status=200 dur=88ms
+2026-12-10T14:28:11.002Z INFO catalog cache hit key=user:49049
+2026-12-10T14:28:24.051Z INFO orders scheduled job sync_prices finished in 21ms
+2026-12-10T14:28:26.150Z INFO auth request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:28:32.111Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:28:48.989Z WARN auth slow request path=/api/items dur=1487ms
+2026-12-10T14:29:09.227Z INFO search cache hit key=user:68012
+2026-12-10T14:29:30.944Z WARN orders slow request path=/api/items dur=1539ms
+2026-12-10T14:29:33.661Z INFO auth GET /health 200 52ms
+2026-12-10T14:30:00.843Z INFO auth cache hit key=user:90258
+2026-12-10T14:30:07.590Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:30:09.746Z INFO payments request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:30:11.389Z INFO checkout request handled path=/api/prices status=200 dur=36ms
+2026-12-10T14:30:11.582Z INFO checkout cache hit key=user:69167
+2026-12-10T14:30:20.229Z INFO catalog GET /health 200 17ms
+2026-12-10T14:30:20.754Z INFO search GET /health 200 87ms
+2026-12-10T14:30:20.777Z INFO auth cache hit key=user:57345
+2026-12-10T14:30:43.898Z WARN payments slow request path=/api/session dur=1261ms
+2026-12-10T14:30:46.843Z INFO search cache hit key=user:78475
+2026-12-10T14:30:48.230Z INFO search request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T14:30:50.794Z INFO payments request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:30:59.456Z INFO search cache hit key=user:51125
+2026-12-10T14:31:01.505Z INFO checkout request handled path=/api/items status=200 dur=41ms
+2026-12-10T14:31:08.442Z INFO payments request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:31:15.203Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:31:16.153Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T14:31:17.724Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:31:44.987Z INFO catalog cache hit key=user:54129
+2026-12-10T14:31:46.307Z INFO orders GET /health 200 56ms
+2026-12-10T14:31:52.651Z INFO checkout scheduled job sync_prices finished in 9ms
+2026-12-10T14:31:54.547Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:31:56.436Z DEBUG orders pool stats active=7 idle=1
+2026-12-10T14:31:58.528Z INFO payments cache hit key=user:43624
+2026-12-10T14:31:59.074Z INFO auth cache hit key=user:68320
+2026-12-10T14:32:08.626Z INFO catalog GET /health 200 69ms
+2026-12-10T14:32:10.778Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T14:32:11.213Z INFO search request handled path=/api/session status=200 dur=23ms
+2026-12-10T14:32:12.993Z INFO payments request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:32:15.510Z INFO auth request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:32:40.412Z DEBUG catalog pool stats active=2 idle=8
+2026-12-10T14:32:42.653Z INFO catalog cache hit key=user:77363
+2026-12-10T14:32:42.896Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T14:32:43.755Z INFO checkout GET /health 200 9ms
+2026-12-10T14:32:48.311Z INFO search request handled path=/api/orders status=200 dur=23ms
+2026-12-10T14:32:49.760Z INFO catalog cache hit key=user:56927
+2026-12-10T14:32:50.589Z INFO orders request handled path=/api/items status=200 dur=44ms
+2026-12-10T14:33:06.698Z INFO payments request handled path=/api/users/me status=200 dur=66ms
+2026-12-10T14:33:09.638Z INFO auth GET /health 200 33ms
+2026-12-10T14:33:10.975Z INFO checkout request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:33:12.088Z INFO checkout cache hit key=user:64056
+2026-12-10T14:33:27.087Z INFO catalog GET /health 200 15ms
+2026-12-10T14:33:28.631Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:33:34.689Z INFO catalog cache hit key=user:19503
+2026-12-10T14:33:44.370Z INFO checkout GET /health 200 75ms
+2026-12-10T14:33:53.572Z INFO orders cache hit key=user:78102
+2026-12-10T14:34:06.149Z INFO catalog cache hit key=user:91177
+2026-12-10T14:34:06.967Z INFO catalog GET /health 200 8ms
+2026-12-10T14:34:21.392Z DEBUG checkout pool stats active=7 idle=3
+2026-12-10T14:34:26.496Z INFO payments scheduled job sync_prices finished in 9ms
+2026-12-10T14:34:30.918Z INFO payments request handled path=/api/cart status=200 dur=7ms
+2026-12-10T14:34:32.511Z WARN orders slow request path=/api/users/me dur=1088ms
+2026-12-10T14:34:43.695Z DEBUG checkout pool stats active=2 idle=7
+2026-12-10T14:34:46.281Z DEBUG catalog pool stats active=0 idle=9
+2026-12-10T14:34:59.047Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:35:15.000Z INFO orders cache hit key=user:48137
+2026-12-10T14:35:18.319Z INFO auth request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:35:30.703Z INFO auth cache hit key=user:29823
+2026-12-10T14:35:31.995Z INFO catalog request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:35:32.784Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:35:34.090Z DEBUG orders pool stats active=7 idle=3
+2026-12-10T14:35:37.801Z INFO orders request handled path=/api/search status=200 dur=42ms
+2026-12-10T14:35:41.014Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:35:41.906Z INFO auth request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T14:35:42.119Z INFO auth request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:35:54.162Z INFO orders GET /health 200 35ms
+2026-12-10T14:36:01.240Z DEBUG orders pool stats active=4 idle=8
+2026-12-10T14:36:02.078Z INFO orders cache hit key=user:14344
+2026-12-10T14:36:10.596Z INFO search request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:36:10.807Z INFO catalog request handled path=/api/cart status=200 dur=21ms
+2026-12-10T14:36:15.519Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:36:18.669Z INFO orders scheduled job sync_prices finished in 17ms
+2026-12-10T14:36:26.605Z INFO orders cache hit key=user:95360
+2026-12-10T14:36:28.805Z INFO checkout cache hit key=user:95355
+2026-12-10T14:36:30.676Z INFO auth GET /health 200 39ms
+2026-12-10T14:36:35.678Z INFO orders GET /health 200 65ms
+2026-12-10T14:36:42.591Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:36:57.642Z INFO orders request handled path=/api/items status=200 dur=55ms
+2026-12-10T14:36:58.705Z WARN catalog slow request path=/api/users/me dur=1525ms
+2026-12-10T14:37:00.630Z DEBUG orders pool stats active=3 idle=6
+2026-12-10T14:37:01.668Z INFO auth cache hit key=user:61159
+2026-12-10T14:37:06.895Z WARN search slow request path=/api/session dur=1063ms
+2026-12-10T14:37:07.347Z INFO search GET /health 200 62ms
+2026-12-10T14:37:18.725Z INFO orders request handled path=/api/session status=200 dur=90ms
+2026-12-10T14:37:18.902Z INFO search request handled path=/api/search status=200 dur=21ms
+2026-12-10T14:37:44.422Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:37:45.093Z INFO search request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:37:49.650Z INFO search request handled path=/api/users/me status=200 dur=9ms
+2026-12-10T14:38:04.001Z DEBUG payments pool stats active=7 idle=0
+2026-12-10T14:38:08.996Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:38:09.620Z INFO auth request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:38:12.283Z DEBUG auth pool stats active=0 idle=4
+2026-12-10T14:38:12.499Z INFO search request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:38:12.851Z INFO payments cache hit key=user:78193
+2026-12-10T14:38:21.345Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:38:26.498Z WARN search slow request path=/api/search dur=1084ms
+2026-12-10T14:38:32.315Z INFO search GET /health 200 86ms
+2026-12-10T14:38:39.127Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T14:38:49.253Z DEBUG auth pool stats active=0 idle=1
+2026-12-10T14:39:02.367Z INFO payments request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:39:31.344Z INFO orders request handled path=/api/session status=200 dur=37ms
+2026-12-10T14:39:34.605Z INFO auth cache hit key=user:18875
+2026-12-10T14:39:36.299Z INFO payments GET /health 200 35ms
+2026-12-10T14:39:48.849Z INFO orders request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:40:01.220Z INFO catalog request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:40:16.706Z INFO payments GET /health 200 17ms
+2026-12-10T14:40:19.851Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T14:40:25.379Z INFO catalog scheduled job sync_prices finished in 41ms
+2026-12-10T14:40:26.898Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T14:40:32.229Z DEBUG checkout pool stats active=2 idle=8
+2026-12-10T14:40:32.727Z INFO payments GET /health 200 76ms
+2026-12-10T14:40:32.969Z INFO search GET /health 200 70ms
+2026-12-10T14:40:36.562Z INFO payments GET /health 200 63ms
+2026-12-10T14:40:43.205Z INFO search request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:40:53.297Z INFO auth cache hit key=user:82940
+2026-12-10T14:40:56.987Z INFO orders cache hit key=user:98843
+2026-12-10T14:40:57.168Z INFO orders cache hit key=user:85921
+2026-12-10T14:41:08.560Z INFO checkout GET /health 200 29ms
+2026-12-10T14:41:13.431Z INFO orders request handled path=/api/search status=200 dur=62ms
+2026-12-10T14:41:16.804Z INFO catalog request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:41:19.670Z INFO auth GET /health 200 23ms
+2026-12-10T14:41:24.241Z INFO payments request handled path=/api/prices status=200 dur=42ms
+2026-12-10T14:41:44.608Z INFO auth cache hit key=user:60419
+2026-12-10T14:41:46.051Z INFO payments request handled path=/api/session status=200 dur=10ms
+2026-12-10T14:41:47.551Z INFO catalog request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:41:50.451Z INFO catalog request handled path=/api/orders status=200 dur=22ms
+2026-12-10T14:41:51.196Z INFO checkout request handled path=/api/items status=200 dur=59ms
+2026-12-10T14:41:59.411Z INFO orders scheduled job sync_prices finished in 75ms
+2026-12-10T14:42:25.357Z INFO catalog request handled path=/api/cart status=200 dur=40ms
+2026-12-10T14:42:49.778Z INFO orders cache hit key=user:54279
+2026-12-10T14:42:50.629Z INFO payments GET /health 200 17ms
+2026-12-10T14:42:51.216Z INFO auth request handled path=/api/cart status=200 dur=30ms
+2026-12-10T14:42:58.349Z DEBUG search pool stats active=2 idle=1
+2026-12-10T14:42:58.446Z INFO auth GET /health 200 42ms
+2026-12-10T14:43:08.464Z INFO orders request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:43:08.874Z INFO orders cache hit key=user:36722
+2026-12-10T14:43:09.011Z INFO auth GET /health 200 84ms
+2026-12-10T14:43:10.522Z INFO orders request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:43:23.485Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:43:23.665Z INFO auth request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:43:24.725Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:43:35.233Z INFO auth request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T14:43:39.516Z INFO catalog request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:44:11.400Z INFO search cache hit key=user:87593
+2026-12-10T14:44:16.524Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:44:24.229Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:44:26.739Z DEBUG auth pool stats active=8 idle=8
+2026-12-10T14:44:27.931Z INFO catalog cache hit key=user:28434
+2026-12-10T14:44:28.196Z INFO payments cache hit key=user:12262
+2026-12-10T14:44:33.483Z INFO search GET /health 200 33ms
+2026-12-10T14:44:43.341Z INFO payments request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:44:54.678Z INFO catalog request handled path=/api/cart status=200 dur=81ms
+2026-12-10T14:45:01.308Z DEBUG checkout pool stats active=2 idle=7
+2026-12-10T14:45:03.639Z INFO checkout request handled path=/api/cart status=200 dur=49ms
+2026-12-10T14:45:04.803Z INFO search GET /health 200 59ms
+2026-12-10T14:45:09.696Z INFO search request handled path=/api/prices status=200 dur=19ms
+2026-12-10T14:45:15.259Z INFO orders cache hit key=user:51762
+2026-12-10T14:45:15.795Z INFO payments GET /health 200 12ms
+2026-12-10T14:45:22.869Z WARN orders slow request path=/api/items dur=1163ms
+2026-12-10T14:45:27.449Z INFO checkout GET /health 200 53ms
+2026-12-10T14:45:43.650Z INFO orders request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:45:52.660Z INFO auth request handled path=/api/users/me status=200 dur=66ms
+2026-12-10T14:45:53.811Z INFO auth request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:45:59.038Z INFO auth request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:46:12.641Z INFO search GET /health 200 58ms
+2026-12-10T14:46:18.082Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:46:33.823Z INFO search cache hit key=user:61712
+2026-12-10T14:46:43.807Z INFO orders GET /health 200 81ms
+2026-12-10T14:46:45.050Z INFO orders request handled path=/api/session status=200 dur=70ms
+2026-12-10T14:46:45.410Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:46:50.195Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:46:54.437Z INFO checkout cache hit key=user:24623
+2026-12-10T14:46:59.873Z INFO auth request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T14:47:00.158Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:47:00.853Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:47:11.399Z INFO auth cache hit key=user:1917
+2026-12-10T14:47:17.951Z WARN auth slow request path=/api/items dur=1268ms
+2026-12-10T14:47:20.025Z INFO catalog request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:47:36.269Z DEBUG orders pool stats active=5 idle=5
+2026-12-10T14:47:40.463Z INFO catalog GET /health 200 52ms
+2026-12-10T14:47:45.215Z INFO checkout scheduled job sync_prices finished in 24ms
+2026-12-10T14:47:45.770Z WARN orders slow request path=/api/items dur=1499ms
+2026-12-10T14:47:47.872Z INFO payments request handled path=/api/prices status=200 dur=24ms
+2026-12-10T14:47:53.262Z INFO orders GET /health 200 75ms
+2026-12-10T14:48:01.299Z INFO auth request handled path=/api/items status=200 dur=29ms
+2026-12-10T14:48:04.190Z INFO catalog request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:48:10.796Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:48:15.508Z DEBUG orders pool stats active=8 idle=1
+2026-12-10T14:48:17.111Z DEBUG search pool stats active=8 idle=2
+2026-12-10T14:48:24.089Z INFO checkout request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:48:26.022Z INFO catalog cache hit key=user:42727
+2026-12-10T14:48:27.427Z INFO checkout request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:48:31.519Z INFO payments GET /health 200 85ms
+2026-12-10T14:48:36.669Z INFO catalog GET /health 200 19ms
+2026-12-10T14:48:41.713Z INFO payments request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:48:54.915Z INFO catalog GET /health 200 83ms
+2026-12-10T14:49:19.006Z INFO auth GET /health 200 75ms
+2026-12-10T14:49:20.055Z WARN catalog slow request path=/api/items dur=938ms
+2026-12-10T14:49:31.311Z INFO payments request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:49:51.005Z INFO payments request handled path=/api/prices status=200 dur=53ms
+2026-12-10T14:50:03.889Z INFO auth GET /health 200 80ms
+2026-12-10T14:50:05.510Z INFO catalog request handled path=/api/cart status=200 dur=65ms
+2026-12-10T14:50:09.888Z DEBUG payments pool stats active=0 idle=8
+2026-12-10T14:50:10.941Z INFO search cache hit key=user:63529
+2026-12-10T14:50:13.278Z INFO search scheduled job sync_prices finished in 35ms
+2026-12-10T14:50:19.674Z INFO checkout request handled path=/api/session status=200 dur=73ms
+2026-12-10T14:50:26.545Z INFO payments request handled path=/api/cart status=200 dur=24ms
+2026-12-10T14:50:30.998Z INFO search GET /health 200 19ms
+2026-12-10T14:50:36.596Z INFO auth GET /health 200 90ms
+2026-12-10T14:50:39.844Z INFO search scheduled job sync_prices finished in 78ms
+2026-12-10T14:50:40.620Z INFO catalog cache hit key=user:10942
+2026-12-10T14:50:40.667Z INFO search request handled path=/api/session status=200 dur=21ms
+2026-12-10T14:50:43.049Z DEBUG search pool stats active=8 idle=1
+2026-12-10T14:50:45.250Z INFO search request handled path=/api/items status=200 dur=9ms
+2026-12-10T14:50:50.557Z INFO catalog request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:50:51.319Z INFO search cache hit key=user:24661
+2026-12-10T14:50:52.173Z INFO auth worker heartbeat ok queue_depth=1
+2026-12-10T14:50:54.874Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T14:51:00.631Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:51:02.370Z INFO search request handled path=/api/prices status=200 dur=74ms
+2026-12-10T14:51:26.873Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:51:27.907Z INFO catalog request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:51:38.131Z INFO auth cache hit key=user:26815
+2026-12-10T14:51:46.112Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:51:46.709Z INFO checkout request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:51:53.843Z DEBUG checkout pool stats active=1 idle=9
+2026-12-10T14:51:55.070Z INFO checkout request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:51:55.571Z INFO auth cache hit key=user:98945
+2026-12-10T14:52:02.512Z INFO checkout cache hit key=user:5195
+2026-12-10T14:52:04.321Z INFO auth request handled path=/api/session status=200 dur=13ms
+2026-12-10T14:52:04.878Z INFO checkout scheduled job sync_prices finished in 58ms
+2026-12-10T14:52:21.283Z WARN search slow request path=/api/cart dur=1241ms
+2026-12-10T14:52:21.817Z INFO search scheduled job sync_prices finished in 59ms
+2026-12-10T14:52:25.766Z INFO auth cache hit key=user:73495
+2026-12-10T14:52:28.002Z INFO auth GET /health 200 52ms
+2026-12-10T14:52:30.391Z INFO checkout request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:52:32.261Z INFO checkout request handled path=/api/session status=200 dur=66ms
+2026-12-10T14:52:34.828Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:52:38.022Z INFO auth GET /health 200 19ms
+2026-12-10T14:52:40.844Z INFO catalog request handled path=/api/cart status=200 dur=7ms
+2026-12-10T14:52:41.264Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:52:42.540Z INFO auth cache hit key=user:38420
+2026-12-10T14:52:48.966Z DEBUG orders pool stats active=3 idle=4
+2026-12-10T14:52:55.540Z INFO auth GET /health 200 80ms
+2026-12-10T14:53:08.805Z INFO search scheduled job sync_prices finished in 10ms
+2026-12-10T14:53:17.090Z INFO search scheduled job sync_prices finished in 22ms
+2026-12-10T14:53:20.013Z INFO payments request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:53:21.977Z INFO checkout scheduled job sync_prices finished in 40ms
+2026-12-10T14:53:28.047Z DEBUG auth pool stats active=5 idle=3
+2026-12-10T14:53:28.660Z DEBUG orders pool stats active=2 idle=6
+2026-12-10T14:53:30.438Z INFO orders GET /health 200 88ms
+2026-12-10T14:53:33.544Z INFO auth GET /health 200 39ms
+2026-12-10T14:53:48.229Z INFO orders GET /health 200 5ms
+2026-12-10T14:53:50.258Z INFO orders request handled path=/api/cart status=200 dur=76ms
+2026-12-10T14:53:57.997Z INFO checkout GET /health 200 46ms
+2026-12-10T14:53:59.532Z INFO catalog cache hit key=user:89303
+2026-12-10T14:54:01.205Z DEBUG checkout pool stats active=6 idle=6
+2026-12-10T14:54:43.017Z INFO catalog cache hit key=user:99311
+2026-12-10T14:54:43.203Z INFO search cache hit key=user:77174
+2026-12-10T14:54:46.797Z INFO payments GET /health 200 6ms
+2026-12-10T14:54:47.931Z INFO orders GET /health 200 54ms
+2026-12-10T14:54:50.616Z INFO catalog GET /health 200 20ms
+2026-12-10T14:54:55.575Z INFO orders scheduled job sync_prices finished in 88ms
+2026-12-10T14:54:55.868Z DEBUG payments pool stats active=1 idle=3
+2026-12-10T14:55:09.417Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:55:26.094Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T14:55:26.909Z INFO orders request handled path=/api/search status=200 dur=80ms
+2026-12-10T14:55:27.204Z INFO payments GET /health 200 83ms
+2026-12-10T14:55:28.383Z INFO payments cache hit key=user:43192
+2026-12-10T14:55:39.034Z INFO search GET /health 200 54ms
+2026-12-10T14:55:51.700Z INFO auth cache hit key=user:38840
+2026-12-10T14:55:56.559Z INFO search request handled path=/api/session status=200 dur=51ms
+2026-12-10T14:55:59.437Z INFO orders request handled path=/api/search status=200 dur=24ms
+2026-12-10T14:55:59.914Z DEBUG checkout pool stats active=0 idle=3
+2026-12-10T14:56:03.407Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:05.221Z INFO auth cache hit key=user:17407
+2026-12-10T14:56:06.073Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:06.403Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:07.288Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:07.666Z INFO search GET /health 200 63ms
+2026-12-10T14:56:08.960Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:09.364Z INFO search request handled path=/api/orders status=200 dur=27ms
+2026-12-10T14:56:15.223Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:15.521Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:16.600Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:17.554Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:19.207Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:20.582Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:21.814Z INFO payments scheduled job sync_prices finished in 90ms
+2026-12-10T14:56:21.827Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:25.729Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:27.126Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:27.542Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:27.564Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:28.387Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:32.110Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:33.010Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:33.864Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:38.556Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:42.416Z INFO catalog cache hit key=user:67704
+2026-12-10T14:56:43.528Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:51.811Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:54.096Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:54.543Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:56.310Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:56:57.247Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:56:59.068Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:00.333Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:04.162Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:04.851Z INFO search cache hit key=user:96255
+2026-12-10T14:57:06.193Z DEBUG auth pool stats active=1 idle=4
+2026-12-10T14:57:07.091Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:57:10.052Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:57:12.506Z INFO auth GET /health 200 51ms
+2026-12-10T14:57:15.562Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:57:17.723Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:24.552Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:57:28.183Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:57:28.945Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:57:30.293Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:32.542Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:33.351Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:34.975Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:57:42.056Z INFO payments request handled path=/api/prices status=200 dur=4ms
+2026-12-10T14:57:42.515Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:43.026Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:44.559Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:48.877Z INFO auth request handled path=/api/cart status=200 dur=18ms
+2026-12-10T14:57:54.486Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:54.912Z DEBUG payments pool stats active=9 idle=9
+2026-12-10T14:57:57.572Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:57:58.808Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:00.542Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:01.954Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:02.683Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:58:07.020Z INFO checkout request handled path=/api/session status=200 dur=72ms
+2026-12-10T14:58:08.523Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:10.962Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:12.914Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:13.014Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:13.202Z INFO catalog cache hit key=user:10337
+2026-12-10T14:58:14.994Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:15.203Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:16.058Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:16.410Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:16.675Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:17.045Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:17.144Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:17.417Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:22.128Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:58:22.779Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:25.104Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:26.557Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:27.280Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:27.659Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:28.653Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:30.019Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:58:31.694Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:37.107Z DEBUG auth pool stats active=5 idle=6
+2026-12-10T14:58:37.338Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:37.514Z INFO payments GET /health 200 33ms
+2026-12-10T14:58:37.763Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:58:38.155Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:38.452Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:58:40.487Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:40.639Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:58:40.910Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:41.163Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:41.289Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:41.373Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:46.311Z INFO orders request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:58:48.187Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:48.631Z INFO auth request handled path=/api/search status=200 dur=52ms
+2026-12-10T14:58:53.359Z INFO catalog request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:58:54.538Z INFO auth cache hit key=user:7130
+2026-12-10T14:58:56.242Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:56.399Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:56.883Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:58:57.438Z INFO payments request handled path=/api/users/me status=200 dur=87ms
+2026-12-10T14:58:58.458Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:59:00.947Z INFO checkout GET /health 200 4ms
+2026-12-10T14:59:02.266Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:02.805Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:06.654Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:07.595Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:59:10.944Z INFO auth request handled path=/api/orders status=200 dur=26ms
+2026-12-10T14:59:17.966Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:18.498Z INFO orders scheduled job sync_prices finished in 40ms
+2026-12-10T14:59:18.996Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:21.519Z INFO catalog GET /health 200 75ms
+2026-12-10T14:59:22.451Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:22.581Z INFO orders GET /health 200 17ms
+2026-12-10T14:59:23.312Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:23.824Z INFO checkout cache hit key=user:43945
+2026-12-10T14:59:27.152Z INFO search request handled path=/api/prices status=200 dur=48ms
+2026-12-10T14:59:27.369Z INFO payments cache hit key=user:71382
+2026-12-10T14:59:29.328Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:31.159Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:31.561Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:59:32.539Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:33.136Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:34.002Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T14:59:35.121Z INFO search GET /health 200 9ms
+2026-12-10T14:59:37.248Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:40.009Z DEBUG auth pool stats active=2 idle=8
+2026-12-10T14:59:41.796Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:42.939Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:44.943Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:45.974Z INFO auth request handled path=/api/cart status=200 dur=27ms
+2026-12-10T14:59:46.605Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:48.392Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:49.331Z INFO orders request handled path=/api/session status=200 dur=68ms
+2026-12-10T14:59:49.427Z INFO checkout request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:59:49.502Z INFO orders GET /health 200 13ms
+2026-12-10T14:59:50.201Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:50.999Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:56.035Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T14:59:56.683Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:01.042Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:01.114Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:02.866Z INFO search request handled path=/api/users/me status=200 dur=81ms
+2026-12-10T15:00:03.902Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:04.675Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:07.549Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:15.034Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:15.323Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:16.812Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:16.860Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:17.716Z INFO checkout GET /health 200 55ms
+2026-12-10T15:00:20.555Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:20.608Z INFO checkout request handled path=/api/search status=200 dur=80ms
+2026-12-10T15:00:20.626Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:21.385Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:23.403Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:29.084Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:33.467Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:34.757Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:35.041Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:38.934Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:39.952Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:40.338Z INFO payments request handled path=/api/cart status=200 dur=48ms
+2026-12-10T15:00:40.923Z DEBUG auth pool stats active=9 idle=7
+2026-12-10T15:00:41.472Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:43.681Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:45.271Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:45.629Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:00:45.835Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:48.122Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:52.472Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:52.926Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:54.546Z INFO search GET /health 200 75ms
+2026-12-10T15:00:55.078Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:56.822Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:00:58.120Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:01.107Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:06.441Z INFO catalog request handled path=/api/session status=200 dur=58ms
+2026-12-10T15:01:07.021Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:10.030Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:11.155Z DEBUG search pool stats active=0 idle=0
+2026-12-10T15:01:13.079Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:13.613Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:13.752Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:14.349Z INFO auth cache hit key=user:4512
+2026-12-10T15:01:16.068Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:18.842Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:22.551Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:23.158Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:27.160Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:27.595Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:27.893Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:28.174Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:28.589Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:30.430Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:30.558Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:30.988Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:31.079Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:33.471Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:34.180Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:34.511Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:35.378Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:37.279Z INFO catalog request handled path=/api/items status=200 dur=48ms
+2026-12-10T15:01:37.442Z INFO orders request handled path=/api/prices status=200 dur=29ms
+2026-12-10T15:01:38.255Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:38.495Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:45.077Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:46.530Z INFO search scheduled job sync_prices finished in 85ms
+2026-12-10T15:01:48.564Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:49.130Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:49.991Z INFO payments request handled path=/api/users/me status=200 dur=84ms
+2026-12-10T15:01:50.417Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:52.814Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:53.013Z INFO orders GET /health 200 47ms
+2026-12-10T15:01:53.355Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:01:55.925Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:01:58.143Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:02.483Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:03.111Z INFO orders cache hit key=user:80867
+2026-12-10T15:02:03.946Z INFO payments request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T15:02:04.348Z INFO checkout request handled path=/api/items status=200 dur=4ms
+2026-12-10T15:02:07.148Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:07.744Z INFO search GET /health 200 61ms
+2026-12-10T15:02:07.828Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:09.664Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:09.910Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:10.223Z INFO auth GET /health 200 13ms
+2026-12-10T15:02:13.838Z INFO search cache hit key=user:88864
+2026-12-10T15:02:16.638Z INFO checkout request handled path=/api/session status=200 dur=37ms
+2026-12-10T15:02:18.584Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:19.330Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:21.209Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T15:02:21.273Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:24.380Z INFO auth cache hit key=user:97045
+2026-12-10T15:02:25.032Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:25.126Z INFO payments request handled path=/api/search status=200 dur=87ms
+2026-12-10T15:02:25.424Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:28.519Z INFO search GET /health 200 45ms
+2026-12-10T15:02:29.034Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:30.150Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:33.982Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:34.302Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:36.740Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:37.433Z INFO orders request handled path=/api/items status=200 dur=61ms
+2026-12-10T15:02:39.471Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:44.997Z DEBUG catalog pool stats active=4 idle=9
+2026-12-10T15:02:45.353Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:45.678Z INFO payments cache hit key=user:27205
+2026-12-10T15:02:46.902Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:48.495Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:49.034Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:49.564Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:50.312Z INFO payments request handled path=/api/session status=200 dur=72ms
+2026-12-10T15:02:50.903Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:02:50.964Z INFO checkout request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T15:02:51.718Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:52.553Z INFO search request handled path=/api/session status=200 dur=67ms
+2026-12-10T15:02:56.994Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:02:59.241Z WARN checkout slow request path=/api/search dur=1279ms
+2026-12-10T15:03:01.707Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:04.802Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:08.076Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:08.794Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:11.660Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:12.771Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:13.626Z INFO search request handled path=/api/cart status=200 dur=30ms
+2026-12-10T15:03:13.759Z INFO orders request handled path=/api/prices status=200 dur=60ms
+2026-12-10T15:03:14.906Z INFO search request handled path=/api/orders status=200 dur=28ms
+2026-12-10T15:03:17.868Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:18.554Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:18.627Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:22.454Z INFO auth scheduled job sync_prices finished in 39ms
+2026-12-10T15:03:23.790Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:24.903Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:27.160Z INFO checkout request handled path=/api/cart status=200 dur=13ms
+2026-12-10T15:03:28.043Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:28.108Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:30.393Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:30.882Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:31.461Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:31.544Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:32.227Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:32.622Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:35.098Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:35.215Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:37.728Z DEBUG search pool stats active=5 idle=1
+2026-12-10T15:03:40.252Z DEBUG payments pool stats active=2 idle=9
+2026-12-10T15:03:40.578Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:41.683Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:42.969Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:43.179Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:45.891Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:46.636Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:46.852Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:47.266Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:53.483Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:54.230Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:54.635Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:03:55.370Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:03:55.704Z INFO auth request handled path=/api/prices status=200 dur=82ms
+2026-12-10T15:03:56.685Z INFO auth request handled path=/api/items status=200 dur=61ms
+2026-12-10T15:04:00.141Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:00.781Z DEBUG payments pool stats active=9 idle=4
+2026-12-10T15:04:00.784Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:01.122Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:02.196Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:03.905Z INFO catalog cache hit key=user:92698
+2026-12-10T15:04:04.974Z INFO catalog GET /health 200 27ms
+2026-12-10T15:04:07.152Z INFO checkout cache hit key=user:35594
+2026-12-10T15:04:07.344Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:08.890Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:04:10.681Z INFO auth scheduled job sync_prices finished in 19ms
+2026-12-10T15:04:12.461Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:13.098Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:15.941Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:19.998Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:21.567Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:23.009Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:23.935Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:25.122Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:04:26.108Z INFO search GET /health 200 72ms
+2026-12-10T15:04:29.247Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:04:31.108Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:37.913Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:38.147Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:38.241Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:38.963Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:39.494Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:41.964Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:04:43.237Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:45.000Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:04:50.459Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:04:50.612Z INFO checkout cache hit key=user:96611
+2026-12-10T15:04:52.487Z INFO orders cache hit key=user:29240
+2026-12-10T15:04:52.764Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:54.960Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:04:57.983Z INFO orders GET /health 200 47ms
+2026-12-10T15:05:01.122Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:01.929Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:04.361Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:04.562Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T15:05:06.914Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:08.508Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:10.021Z INFO checkout cache hit key=user:48211
+2026-12-10T15:05:10.465Z INFO catalog cache hit key=user:9768
+2026-12-10T15:05:11.216Z INFO catalog request handled path=/api/cart status=200 dur=29ms
+2026-12-10T15:05:11.983Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T15:05:14.082Z INFO payments request handled path=/api/session status=200 dur=13ms
+2026-12-10T15:05:18.775Z INFO catalog GET /health 200 24ms
+2026-12-10T15:05:19.635Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:23.178Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:23.890Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:24.571Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:25.026Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:26.371Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:30.325Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:35.846Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:38.171Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:38.479Z WARN auth slow request path=/api/prices dur=1585ms
+2026-12-10T15:05:38.878Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:40.084Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:40.263Z INFO search request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T15:05:43.719Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:44.472Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:44.585Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:45.358Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:46.117Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T15:05:47.028Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:48.329Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:48.444Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:53.830Z INFO search request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:05:55.973Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:56.596Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:05:58.197Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:05:59.810Z INFO catalog cache hit key=user:72287
+2026-12-10T15:06:00.778Z INFO checkout GET /health 200 66ms
+2026-12-10T15:06:01.572Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:06:03.297Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:05.680Z INFO checkout request handled path=/api/cart status=200 dur=21ms
+2026-12-10T15:06:06.201Z DEBUG catalog pool stats active=1 idle=7
+2026-12-10T15:06:06.338Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:07.367Z INFO catalog GET /health 200 18ms
+2026-12-10T15:06:11.888Z WARN orders slow request path=/api/search dur=1072ms
+2026-12-10T15:06:12.183Z INFO catalog request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T15:06:13.579Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:06:16.823Z INFO orders request handled path=/api/orders status=200 dur=88ms
+2026-12-10T15:06:26.579Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:06:27.872Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:28.585Z INFO checkout cache hit key=user:83382
+2026-12-10T15:06:29.372Z INFO auth cache hit key=user:64326
+2026-12-10T15:06:31.685Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:32.051Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:39.093Z INFO payments scheduled job sync_prices finished in 12ms
+2026-12-10T15:06:40.141Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:06:40.653Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:06:41.775Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:42.563Z INFO checkout request handled path=/api/cart status=200 dur=89ms
+2026-12-10T15:06:44.069Z INFO search GET /health 200 13ms
+2026-12-10T15:06:46.204Z INFO orders request handled path=/api/orders status=200 dur=79ms
+2026-12-10T15:06:48.316Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:49.217Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:49.331Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:49.642Z INFO auth request handled path=/api/session status=200 dur=26ms
+2026-12-10T15:06:51.451Z INFO search GET /health 200 89ms
+2026-12-10T15:06:51.776Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:06:51.965Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:52.363Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:53.516Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:06:59.455Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:00.875Z INFO payments GET /health 200 43ms
+2026-12-10T15:07:02.605Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:04.960Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:05.149Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:07.051Z INFO checkout request handled path=/api/orders status=200 dur=56ms
+2026-12-10T15:07:12.449Z INFO auth cache hit key=user:81221
+2026-12-10T15:07:15.648Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:15.825Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:17.062Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:18.956Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:20.653Z INFO orders cache hit key=user:33075
+2026-12-10T15:07:21.100Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:21.878Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:22.835Z INFO auth cache hit key=user:52053
+2026-12-10T15:07:23.149Z INFO catalog request handled path=/api/session status=200 dur=44ms
+2026-12-10T15:07:24.419Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:24.741Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:25.481Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:25.944Z INFO auth GET /health 200 10ms
+2026-12-10T15:07:27.146Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:29.221Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T15:07:36.010Z INFO orders GET /health 200 19ms
+2026-12-10T15:07:39.150Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:43.205Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:43.479Z INFO orders request handled path=/api/orders status=200 dur=67ms
+2026-12-10T15:07:43.616Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:07:45.665Z INFO search cache hit key=user:16869
+2026-12-10T15:07:48.271Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:52.166Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:53.415Z INFO auth GET /health 200 32ms
+2026-12-10T15:07:54.728Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T15:07:55.043Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T15:07:56.062Z INFO search GET /health 200 82ms
+2026-12-10T15:07:56.533Z INFO checkout GET /health 200 83ms
+2026-12-10T15:07:57.902Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:59.173Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:59.271Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:07:59.701Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:01.379Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:02.619Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:03.526Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:03.911Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:05.141Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:06.455Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:07.212Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:07.550Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T15:08:09.404Z INFO search cache hit key=user:10542
+2026-12-10T15:08:11.882Z INFO auth cache hit key=user:53450
+2026-12-10T15:08:15.510Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:18.650Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:19.475Z INFO checkout cache hit key=user:17572
+2026-12-10T15:08:21.731Z INFO checkout GET /health 200 56ms
+2026-12-10T15:08:23.447Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:30.297Z INFO checkout cache hit key=user:87053
+2026-12-10T15:08:30.627Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:30.714Z INFO search request handled path=/api/session status=200 dur=49ms
+2026-12-10T15:08:33.066Z INFO checkout cache hit key=user:93081
+2026-12-10T15:08:34.790Z INFO checkout request handled path=/api/session status=200 dur=89ms
+2026-12-10T15:08:35.096Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:35.255Z INFO orders request handled path=/api/cart status=200 dur=31ms
+2026-12-10T15:08:36.209Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:36.665Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:39.325Z INFO orders request handled path=/api/prices status=200 dur=61ms
+2026-12-10T15:08:44.440Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:46.606Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:48.055Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:48.734Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:49.787Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:51.784Z DEBUG auth pool stats active=9 idle=9
+2026-12-10T15:08:51.927Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:52.599Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:53.892Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:54.420Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:08:58.815Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:08:59.239Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:03.288Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:09.532Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:11.597Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T15:09:16.636Z INFO orders GET /health 200 65ms
+2026-12-10T15:09:19.360Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:22.431Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:09:23.856Z INFO orders request handled path=/api/cart status=200 dur=20ms
+2026-12-10T15:09:24.388Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:27.967Z INFO orders request handled path=/api/search status=200 dur=89ms
+2026-12-10T15:09:29.427Z INFO search request handled path=/api/cart status=200 dur=67ms
+2026-12-10T15:09:29.868Z INFO auth request handled path=/api/orders status=200 dur=17ms
+2026-12-10T15:09:33.545Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:34.560Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:36.337Z INFO checkout request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T15:09:37.545Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:09:38.786Z INFO payments worker heartbeat ok queue_depth=4
+2026-12-10T15:09:39.017Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:41.027Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:41.684Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:42.647Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:09:44.646Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:45.178Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T15:09:45.470Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:45.921Z DEBUG search pool stats active=9 idle=7
+2026-12-10T15:09:46.013Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:52.197Z INFO search request handled path=/api/cart status=200 dur=21ms
+2026-12-10T15:09:52.288Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:52.294Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:09:52.650Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:09:53.231Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:09:54.792Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:09:55.215Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:00.141Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:02.044Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:02.498Z DEBUG auth pool stats active=8 idle=2
+2026-12-10T15:10:02.895Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:05.245Z INFO auth request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T15:10:09.563Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:11.658Z WARN search slow request path=/api/items dur=1128ms
+2026-12-10T15:10:16.197Z INFO orders GET /health 200 35ms
+2026-12-10T15:10:18.526Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:18.818Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:19.089Z INFO search request handled path=/api/session status=200 dur=36ms
+2026-12-10T15:10:21.887Z INFO payments GET /health 200 23ms
+2026-12-10T15:10:23.601Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:23.637Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:24.051Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:24.957Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:25.941Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:26.099Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:28.704Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:32.837Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:35.432Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:36.969Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:39.146Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:39.874Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:41.879Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:42.176Z INFO orders request handled path=/api/search status=200 dur=77ms
+2026-12-10T15:10:42.459Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:42.637Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T15:10:43.476Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:46.163Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:46.549Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:10:47.844Z INFO auth request handled path=/api/orders status=200 dur=47ms
+2026-12-10T15:10:50.946Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:51.765Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:10:52.597Z INFO catalog cache hit key=user:99852
+2026-12-10T15:10:59.055Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:01.192Z INFO checkout GET /health 200 52ms
+2026-12-10T15:11:01.600Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:01.800Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:02.281Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:03.691Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:03.948Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:05.618Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:05.882Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:10.332Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:11.442Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:12.589Z INFO search cache hit key=user:77726
+2026-12-10T15:11:13.040Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:14.666Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:15.010Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:16.182Z INFO auth request handled path=/api/session status=200 dur=8ms
+2026-12-10T15:11:17.760Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:22.283Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:23.712Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:24.915Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:25.361Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:25.893Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:26.401Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:29.013Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:30.708Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:32.223Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:32.625Z INFO orders GET /health 200 40ms
+2026-12-10T15:11:32.719Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:38.464Z INFO catalog cache hit key=user:17189
+2026-12-10T15:11:38.532Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:41.032Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:41.308Z INFO auth request handled path=/api/prices status=200 dur=57ms
+2026-12-10T15:11:41.852Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:42.788Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:43.464Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:44.803Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:49.682Z INFO auth GET /health 200 47ms
+2026-12-10T15:11:51.095Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:51.586Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:54.325Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:11:57.531Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:11:59.374Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:01.405Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:01.660Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:01.719Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:02.636Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:04.033Z INFO checkout cache hit key=user:96616
+2026-12-10T15:12:08.652Z DEBUG orders pool stats active=4 idle=3
+2026-12-10T15:12:09.893Z INFO orders request handled path=/api/items status=200 dur=15ms
+2026-12-10T15:12:13.323Z INFO payments GET /health 200 83ms
+2026-12-10T15:12:15.867Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:17.608Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:17.750Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:18.485Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:19.460Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:19.649Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:20.487Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:21.177Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:22.293Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:23.005Z INFO orders cache hit key=user:25367
+2026-12-10T15:12:23.370Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:25.277Z INFO auth request handled path=/api/cart status=200 dur=14ms
+2026-12-10T15:12:25.442Z INFO catalog cache hit key=user:1075
+2026-12-10T15:12:27.106Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:27.308Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:31.562Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:34.234Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:34.290Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:34.830Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:36.277Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:38.460Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:38.511Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:39.047Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:40.987Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:42.381Z INFO auth request handled path=/api/search status=200 dur=9ms
+2026-12-10T15:12:42.894Z INFO auth GET /health 200 14ms
+2026-12-10T15:12:44.037Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:12:45.548Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:46.517Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:47.227Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:50.176Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:50.287Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:12:53.253Z WARN search slow request path=/api/session dur=975ms
+2026-12-10T15:12:54.996Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:03.316Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:04.938Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:06.039Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:07.585Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:13:09.654Z WARN auth slow request path=/api/cart dur=1413ms
+2026-12-10T15:13:09.990Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:10.819Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:11.588Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:12.259Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:14.606Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T15:13:16.350Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:16.357Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:13:17.073Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:17.284Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:20.932Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:13:21.781Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:22.793Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:23.452Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:13:28.324Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:29.145Z INFO orders GET /health 200 17ms
+2026-12-10T15:13:31.155Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:13:37.805Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:41.016Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:41.526Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:13:42.563Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:46.851Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T15:13:47.217Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:47.634Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:48.496Z INFO orders cache hit key=user:73504
+2026-12-10T15:13:48.885Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:50.416Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:51.494Z INFO orders request handled path=/api/users/me status=200 dur=61ms
+2026-12-10T15:13:52.321Z INFO catalog GET /health 200 75ms
+2026-12-10T15:13:54.898Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:55.014Z INFO catalog request handled path=/api/prices status=200 dur=84ms
+2026-12-10T15:13:57.103Z INFO catalog cache hit key=user:12154
+2026-12-10T15:13:57.266Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:13:59.837Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:00.738Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:00.774Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:14:01.482Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T15:14:02.112Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:09.100Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:11.163Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:12.323Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:14:14.213Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:16.115Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:18.156Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:19.018Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:19.929Z INFO orders GET /health 200 25ms
+2026-12-10T15:14:20.077Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:20.251Z INFO catalog GET /health 200 34ms
+2026-12-10T15:14:22.012Z DEBUG auth pool stats active=5 idle=2
+2026-12-10T15:14:22.046Z INFO search request handled path=/api/search status=200 dur=61ms
+2026-12-10T15:14:22.363Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:22.804Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:24.653Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:24.793Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:14:25.407Z INFO search request handled path=/api/cart status=200 dur=8ms
+2026-12-10T15:14:26.479Z INFO checkout request handled path=/api/session status=200 dur=58ms
+2026-12-10T15:14:28.707Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:14:28.839Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:14:30.081Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:30.485Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:32.151Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:33.678Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:37.812Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:37.850Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:14:42.486Z INFO catalog GET /health 200 29ms
+2026-12-10T15:14:43.642Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T15:14:44.169Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:47.574Z INFO payments request handled path=/api/items status=200 dur=80ms
+2026-12-10T15:14:48.277Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:51.227Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:14:59.539Z INFO search GET /health 200 15ms
+2026-12-10T15:15:00.864Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:04.733Z INFO orders GET /health 200 68ms
+2026-12-10T15:15:06.136Z INFO search request handled path=/api/items status=200 dur=37ms
+2026-12-10T15:15:07.973Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:10.477Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:10.948Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:16.000Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:17.006Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:18.943Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:20.559Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:21.576Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:26.666Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:38.154Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:39.483Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:41.085Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:44.594Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:45.963Z INFO auth scheduled job sync_prices finished in 59ms
+2026-12-10T15:15:46.588Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:46.841Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:50.625Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:52.339Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:53.035Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:53.489Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:54.296Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T15:15:57.273Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:15:58.018Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:15:59.370Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:03.603Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:05.211Z INFO orders GET /health 200 22ms
+2026-12-10T15:16:11.245Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:12.781Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:14.430Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:14.834Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:17.441Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:17.983Z INFO search GET /health 200 44ms
+2026-12-10T15:16:19.237Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:21.657Z INFO auth GET /health 200 38ms
+2026-12-10T15:16:21.996Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:23.463Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:24.064Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:27.093Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:29.003Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:30.804Z INFO payments cache hit key=user:19775
+2026-12-10T15:16:30.947Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:32.269Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:35.433Z INFO auth GET /health 200 23ms
+2026-12-10T15:16:36.510Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:38.450Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:41.463Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:16:43.143Z INFO checkout GET /health 200 60ms
+2026-12-10T15:16:44.213Z INFO auth request handled path=/api/users/me status=200 dur=9ms
+2026-12-10T15:16:45.001Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:45.782Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:46.476Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:49.411Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:49.451Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:50.146Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:16:54.724Z INFO search request handled path=/api/cart status=200 dur=30ms
+2026-12-10T15:16:55.456Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:58.508Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:58.596Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:59.636Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:16:59.745Z INFO orders cache hit key=user:82554
+2026-12-10T15:17:00.132Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:00.459Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:02.652Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:04.685Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:05.348Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:07.160Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:08.694Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:08.928Z INFO search request handled path=/api/orders status=200 dur=42ms
+2026-12-10T15:17:09.382Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:09.928Z INFO catalog request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T15:17:10.137Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:11.862Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:13.241Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:13.348Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:14.020Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:15.310Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:16.147Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:16.966Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:17.818Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:18.767Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:25.784Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:26.139Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:26.466Z INFO orders request handled path=/api/prices status=200 dur=68ms
+2026-12-10T15:17:26.664Z INFO catalog cache hit key=user:34215
+2026-12-10T15:17:30.066Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:32.963Z INFO auth request handled path=/api/orders status=200 dur=19ms
+2026-12-10T15:17:36.486Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:38.379Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:44.683Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:45.079Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:46.237Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:48.215Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:48.382Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:48.628Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:48.670Z INFO auth cache hit key=user:66696
+2026-12-10T15:17:48.748Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:17:51.785Z INFO checkout GET /health 200 42ms
+2026-12-10T15:17:51.806Z DEBUG orders pool stats active=8 idle=4
+2026-12-10T15:17:52.113Z INFO auth request handled path=/api/orders status=200 dur=49ms
+2026-12-10T15:17:54.671Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:17:57.470Z INFO checkout cache hit key=user:93335
+2026-12-10T15:17:58.289Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:00.339Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:00.988Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:01.875Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:02.949Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:04.113Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:05.533Z WARN auth slow request path=/api/session dur=935ms
+2026-12-10T15:18:08.737Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:10.173Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:11.246Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:12.414Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:12.624Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:14.563Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:15.522Z INFO checkout cache hit key=user:18600
+2026-12-10T15:18:17.042Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:18.918Z INFO catalog request handled path=/api/items status=200 dur=65ms
+2026-12-10T15:18:21.935Z WARN checkout slow request path=/api/search dur=1331ms
+2026-12-10T15:18:23.415Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:25.710Z INFO orders cache hit key=user:65791
+2026-12-10T15:18:27.459Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:28.428Z INFO auth GET /health 200 69ms
+2026-12-10T15:18:29.125Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:29.251Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:31.837Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:36.916Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:38.300Z INFO search GET /health 200 17ms
+2026-12-10T15:18:38.497Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:38.726Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:39.100Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:39.436Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T15:18:40.675Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:41.033Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:41.621Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:43.286Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:43.827Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:46.432Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:46.875Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:47.721Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T15:18:48.969Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:49.022Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:49.193Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:53.146Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:53.232Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:54.854Z DEBUG checkout pool stats active=8 idle=6
+2026-12-10T15:18:55.791Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:56.314Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:18:57.510Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:18:59.628Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:02.336Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:04.016Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:04.356Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:04.890Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:05.328Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:06.066Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:07.519Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:09.930Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:10.102Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:13.404Z INFO orders cache hit key=user:19854
+2026-12-10T15:19:13.690Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:14.254Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:15.425Z INFO checkout GET /health 200 80ms
+2026-12-10T15:19:15.863Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:16.190Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:17.217Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:18.212Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:18.519Z INFO catalog request handled path=/api/orders status=200 dur=27ms
+2026-12-10T15:19:18.933Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:22.649Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:28.562Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:29.112Z DEBUG auth pool stats active=4 idle=7
+2026-12-10T15:19:29.777Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:30.337Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:30.435Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:31.034Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:36.324Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:39.276Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:39.396Z INFO auth cache hit key=user:26131
+2026-12-10T15:19:42.529Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:43.181Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:44.001Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:44.078Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T15:19:44.613Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:45.030Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:46.422Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:19:47.017Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:51.255Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:51.914Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:52.697Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:55.657Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:19:56.677Z INFO checkout request handled path=/api/cart status=200 dur=35ms
+2026-12-10T15:20:00.136Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:00.148Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:01.081Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:01.600Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:06.487Z INFO auth request handled path=/api/items status=200 dur=42ms
+2026-12-10T15:20:07.492Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:09.569Z DEBUG orders pool stats active=6 idle=4
+2026-12-10T15:20:11.340Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:11.837Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:12.039Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:13.014Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:15.807Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:16.724Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:18.864Z INFO payments GET /health 200 28ms
+2026-12-10T15:20:21.860Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:22.049Z WARN checkout slow request path=/api/items dur=1529ms
+2026-12-10T15:20:22.426Z INFO search cache hit key=user:63013
+2026-12-10T15:20:25.068Z INFO auth GET /health 200 66ms
+2026-12-10T15:20:25.875Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:27.585Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:28.505Z INFO search request handled path=/api/items status=200 dur=29ms
+2026-12-10T15:20:29.782Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:31.002Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:31.464Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:31.680Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:32.485Z INFO orders request handled path=/api/prices status=200 dur=42ms
+2026-12-10T15:20:37.825Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:39.134Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:40.610Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:40.936Z INFO catalog scheduled job sync_prices finished in 49ms
+2026-12-10T15:20:42.927Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:43.807Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:44.766Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:45.950Z INFO payments cache hit key=user:63137
+2026-12-10T15:20:46.467Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:20:46.630Z INFO payments request handled path=/api/search status=200 dur=29ms
+2026-12-10T15:20:48.944Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T15:20:51.466Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:52.039Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:20:52.442Z INFO auth GET /health 200 87ms
+2026-12-10T15:20:54.743Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:00.765Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:01.186Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:02.870Z DEBUG orders pool stats active=6 idle=4
+2026-12-10T15:21:03.005Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:05.971Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:06.207Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:06.385Z INFO catalog request handled path=/api/orders status=200 dur=5ms
+2026-12-10T15:21:07.411Z INFO search scheduled job sync_prices finished in 41ms
+2026-12-10T15:21:07.654Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:08.228Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:11.423Z INFO payments request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T15:21:12.843Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:15.036Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:16.020Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:19.185Z INFO auth request handled path=/api/cart status=200 dur=10ms
+2026-12-10T15:21:21.479Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:22.217Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:29.132Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:29.215Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:30.212Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:30.583Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:33.204Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:33.334Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:33.832Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:39.723Z INFO checkout cache hit key=user:56307
+2026-12-10T15:21:43.236Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:45.966Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:46.739Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:48.940Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T15:21:50.600Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:51.273Z INFO search cache hit key=user:89714
+2026-12-10T15:21:53.638Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:21:58.305Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:21:58.344Z INFO orders GET /health 200 79ms
+2026-12-10T15:22:00.312Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:01.213Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:01.561Z INFO checkout request handled path=/api/session status=200 dur=63ms
+2026-12-10T15:22:04.694Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:08.000Z INFO checkout GET /health 200 18ms
+2026-12-10T15:22:09.329Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:09.376Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:12.082Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:14.150Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:14.753Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:14.917Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:15.544Z INFO catalog scheduled job sync_prices finished in 4ms
+2026-12-10T15:22:18.170Z WARN orders slow request path=/api/session dur=1001ms
+2026-12-10T15:22:18.671Z INFO search request handled path=/api/items status=200 dur=18ms
+2026-12-10T15:22:22.323Z INFO catalog cache hit key=user:20555
+2026-12-10T15:22:22.552Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:23.795Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:24.127Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:24.475Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:26.379Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:27.662Z INFO auth request handled path=/api/search status=200 dur=52ms
+2026-12-10T15:22:28.101Z INFO catalog scheduled job sync_prices finished in 51ms
+2026-12-10T15:22:28.125Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:30.648Z INFO checkout request handled path=/api/prices status=200 dur=13ms
+2026-12-10T15:22:30.835Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:31.073Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:31.302Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:33.683Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:37.523Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:37.713Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:22:38.609Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:42.050Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:42.173Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:43.936Z INFO checkout GET /health 200 86ms
+2026-12-10T15:22:44.589Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:49.228Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:49.773Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:22:53.399Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:54.910Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:22:58.790Z INFO search request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T15:23:00.483Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:01.174Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:03.265Z INFO orders GET /health 200 46ms
+2026-12-10T15:23:04.393Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:04.917Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:06.182Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:06.386Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:08.315Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:09.138Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:10.855Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:11.918Z INFO auth GET /health 200 34ms
+2026-12-10T15:23:13.020Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:13.196Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:14.280Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T15:23:15.281Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:17.791Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:18.180Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:20.638Z WARN checkout slow request path=/api/search dur=1270ms
+2026-12-10T15:23:23.953Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:24.117Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:24.603Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:25.176Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:25.801Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:26.669Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:27.753Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:30.395Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:32.649Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:34.434Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:35.363Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:38.214Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:38.680Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:39.372Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:39.704Z INFO payments cache hit key=user:79355
+2026-12-10T15:23:41.951Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:42.251Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:42.791Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T15:23:44.830Z INFO orders scheduled job sync_prices finished in 43ms
+2026-12-10T15:23:45.823Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:46.967Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:47.362Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:49.507Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:51.346Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:51.418Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:52.099Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:53.547Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:54.882Z INFO auth GET /health 200 67ms
+2026-12-10T15:23:57.598Z INFO checkout request handled path=/api/session status=200 dur=86ms
+2026-12-10T15:23:58.635Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:23:58.829Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:59.097Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:59.434Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:23:59.814Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:02.117Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:03.204Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:24:06.866Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:07.935Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:08.780Z INFO catalog cache hit key=user:22376
+2026-12-10T15:24:10.684Z INFO checkout GET /health 200 76ms
+2026-12-10T15:24:11.179Z WARN auth slow request path=/api/items dur=1332ms
+2026-12-10T15:24:11.193Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:19.559Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:23.647Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:24.584Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:31.092Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:32.133Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:33.713Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:33.757Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:34.089Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:35.339Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:40.905Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:43.252Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:44.660Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:46.758Z WARN checkout slow request path=/api/users/me dur=1191ms
+2026-12-10T15:24:47.636Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:47.916Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:48.876Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:49.575Z INFO search request handled path=/api/prices status=200 dur=19ms
+2026-12-10T15:24:51.120Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:51.900Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:52.001Z INFO auth cache hit key=user:36472
+2026-12-10T15:24:54.066Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:55.090Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:24:56.388Z INFO orders request handled path=/api/cart status=200 dur=64ms
+2026-12-10T15:24:56.896Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:24:58.103Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:00.911Z INFO search request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:25:02.580Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:03.795Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:04.123Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:04.479Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:07.633Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:11.052Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:11.873Z INFO orders request handled path=/api/search status=200 dur=18ms
+2026-12-10T15:25:13.645Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:13.753Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:23.868Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:25.451Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:28.735Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:31.085Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:31.212Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:31.653Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:32.424Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:33.886Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:36.203Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:37.199Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:38.960Z INFO search request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T15:25:43.743Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:44.670Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:45.785Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:49.940Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:50.285Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:50.331Z WARN orders slow request path=/api/search dur=1132ms
+2026-12-10T15:25:53.332Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:25:53.693Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:25:56.690Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:00.108Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:02.400Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:03.921Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:04.341Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:05.361Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:06.890Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:26:08.790Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:09.645Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:10.068Z INFO search GET /health 200 33ms
+2026-12-10T15:26:10.861Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:13.868Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:14.749Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:16.552Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:17.909Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T15:26:20.170Z INFO payments request handled path=/api/session status=200 dur=60ms
+2026-12-10T15:26:20.692Z INFO orders cache hit key=user:46723
+2026-12-10T15:26:24.353Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:26:24.743Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T15:26:25.663Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:25.717Z INFO checkout GET /health 200 59ms
+2026-12-10T15:26:28.466Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T15:26:28.755Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:26:30.012Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:30.099Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:26:30.713Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:31.176Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:34.749Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:40.413Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:26:43.252Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:43.720Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:47.372Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:50.843Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:51.438Z INFO checkout GET /health 200 23ms
+2026-12-10T15:26:51.636Z INFO auth request handled path=/api/items status=200 dur=73ms
+2026-12-10T15:26:53.381Z DEBUG search pool stats active=4 idle=5
+2026-12-10T15:26:53.517Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:26:57.520Z INFO orders request handled path=/api/orders status=200 dur=55ms
+2026-12-10T15:26:57.932Z INFO orders GET /health 200 71ms
+2026-12-10T15:26:58.813Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:59.236Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:26:59.282Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:02.801Z INFO catalog GET /health 200 55ms
+2026-12-10T15:27:03.454Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:03.566Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:07.034Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:07.853Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:10.499Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:10.527Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:13.201Z INFO catalog cache hit key=user:6478
+2026-12-10T15:27:18.241Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:19.368Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:20.675Z INFO auth cache hit key=user:71183
+2026-12-10T15:27:21.640Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:25.012Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:25.183Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:25.598Z INFO payments cache hit key=user:41210
+2026-12-10T15:27:26.176Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:27.557Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:29.044Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:34.050Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:35.054Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:35.081Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:35.552Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:35.613Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:37.137Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:39.392Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:41.610Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:41.658Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:41.962Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:42.489Z INFO payments request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:27:42.785Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:43.393Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:43.566Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:44.365Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:46.951Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:48.521Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:49.727Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:52.705Z INFO checkout request handled path=/api/search status=200 dur=81ms
+2026-12-10T15:27:52.815Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:53.042Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:27:54.761Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:27:59.056Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T15:28:04.447Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:05.765Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:05.814Z INFO checkout GET /health 200 63ms
+2026-12-10T15:28:08.335Z INFO orders GET /health 200 27ms
+2026-12-10T15:28:09.049Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:13.555Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:13.943Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:14.705Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:15.141Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:17.164Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:18.596Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:20.342Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:20.468Z INFO search request handled path=/api/cart status=200 dur=34ms
+2026-12-10T15:28:21.411Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:22.658Z INFO search cache hit key=user:22323
+2026-12-10T15:28:23.452Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:28.520Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:29.485Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:30.894Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:31.247Z INFO catalog request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:28:32.959Z INFO checkout request handled path=/api/session status=200 dur=79ms
+2026-12-10T15:28:33.708Z INFO catalog request handled path=/api/items status=200 dur=77ms
+2026-12-10T15:28:34.247Z WARN checkout slow request path=/api/orders dur=1125ms
+2026-12-10T15:28:34.669Z INFO catalog request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T15:28:36.343Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:36.605Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:41.639Z INFO catalog GET /health 200 67ms
+2026-12-10T15:28:43.181Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:43.434Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:44.119Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:47.308Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:47.898Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:28:50.059Z INFO payments cache hit key=user:34479
+2026-12-10T15:28:50.176Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:52.063Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:28:56.019Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:00.221Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:01.191Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:02.543Z INFO catalog request handled path=/api/cart status=200 dur=88ms
+2026-12-10T15:29:02.546Z INFO orders GET /health 200 74ms
+2026-12-10T15:29:03.095Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:03.464Z INFO checkout request handled path=/api/search status=200 dur=25ms
+2026-12-10T15:29:04.305Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:04.874Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:06.133Z INFO orders request handled path=/api/cart status=200 dur=59ms
+2026-12-10T15:29:07.662Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:15.642Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:15.674Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:16.656Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:17.425Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:17.848Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:18.895Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:19.336Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:22.082Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:22.460Z INFO checkout cache hit key=user:81413
+2026-12-10T15:29:22.720Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:24.880Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:26.489Z INFO catalog GET /health 200 65ms
+2026-12-10T15:29:27.824Z INFO orders request handled path=/api/users/me status=200 dur=60ms
+2026-12-10T15:29:29.746Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:30.796Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:31.745Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:32.750Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:33.511Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:36.630Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:37.259Z INFO payments cache hit key=user:96411
+2026-12-10T15:29:39.171Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:39.216Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T15:29:39.250Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:40.169Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:40.486Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:41.136Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:41.249Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:42.237Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:44.996Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:46.073Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:47.710Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:51.643Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:51.779Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:52.252Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:53.227Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:53.633Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:54.566Z INFO payments request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T15:29:57.809Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:58.165Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:29:58.398Z INFO checkout request handled path=/api/items status=200 dur=79ms
+2026-12-10T15:29:58.905Z INFO catalog request handled path=/api/session status=200 dur=71ms
+2026-12-10T15:29:59.040Z ERROR catalog query timeout recomputing product page after cache miss
+2026-12-10T15:29:59.809Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:30:02.820Z WARN catalog cache miss storm: hit ratio 0.04 over last 60s
+2026-12-10T15:30:12.067Z INFO auth scheduled job sync_prices finished in 27ms

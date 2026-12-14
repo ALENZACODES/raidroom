@@ -1,0 +1,2119 @@
+2026-12-10T14:00:21.095Z INFO gateway GET /health 200 18ms
+2026-12-10T14:00:26.111Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:00:28.965Z INFO billing GET /health 200 12ms
+2026-12-10T14:00:35.256Z INFO inventory GET /health 200 64ms
+2026-12-10T14:00:42.374Z INFO shipping cache hit key=user:21225
+2026-12-10T14:00:44.048Z INFO gateway scheduled job sync_prices finished in 11ms
+2026-12-10T14:00:48.011Z INFO gateway request handled path=/api/orders status=200 dur=60ms
+2026-12-10T14:00:58.506Z INFO shipping request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:00:58.768Z INFO gateway GET /health 200 56ms
+2026-12-10T14:01:02.902Z INFO shipping request handled path=/api/items status=200 dur=41ms
+2026-12-10T14:01:15.690Z DEBUG inventory pool stats active=8 idle=5
+2026-12-10T14:01:21.592Z INFO notify request handled path=/api/prices status=200 dur=74ms
+2026-12-10T14:01:27.844Z INFO billing request handled path=/api/cart status=200 dur=15ms
+2026-12-10T14:01:29.274Z INFO gateway request handled path=/api/orders status=200 dur=28ms
+2026-12-10T14:01:29.857Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:01:31.431Z INFO notify GET /health 200 42ms
+2026-12-10T14:01:31.435Z INFO notify request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:01:32.833Z INFO billing request handled path=/api/cart status=200 dur=90ms
+2026-12-10T14:01:37.939Z INFO shipping request handled path=/api/items status=200 dur=37ms
+2026-12-10T14:01:37.940Z INFO billing request handled path=/api/prices status=200 dur=59ms
+2026-12-10T14:01:39.703Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:01:42.816Z INFO profile request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:01:47.593Z INFO billing request handled path=/api/prices status=200 dur=32ms
+2026-12-10T14:02:02.810Z INFO billing GET /health 200 43ms
+2026-12-10T14:02:06.703Z INFO profile cache hit key=user:61459
+2026-12-10T14:02:14.910Z INFO gateway request handled path=/api/orders status=200 dur=8ms
+2026-12-10T14:02:21.131Z INFO gateway request handled path=/api/cart status=200 dur=12ms
+2026-12-10T14:02:23.191Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:02:27.675Z INFO profile request handled path=/api/prices status=200 dur=57ms
+2026-12-10T14:02:33.247Z INFO inventory cache hit key=user:33268
+2026-12-10T14:02:33.269Z DEBUG profile pool stats active=8 idle=8
+2026-12-10T14:02:33.727Z INFO inventory request handled path=/api/prices status=200 dur=18ms
+2026-12-10T14:02:55.817Z INFO notify request handled path=/api/prices status=200 dur=33ms
+2026-12-10T14:02:58.049Z INFO inventory cache hit key=user:88870
+2026-12-10T14:03:12.158Z WARN inventory slow request path=/api/search dur=962ms
+2026-12-10T14:03:14.828Z DEBUG inventory pool stats active=5 idle=5
+2026-12-10T14:03:17.338Z INFO inventory request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T14:03:18.273Z INFO shipping cache hit key=user:89776
+2026-12-10T14:03:25.544Z INFO shipping GET /health 200 41ms
+2026-12-10T14:03:25.690Z INFO inventory GET /health 200 41ms
+2026-12-10T14:03:27.689Z INFO billing request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:03:28.457Z INFO notify request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:03:29.961Z INFO gateway scheduled job sync_prices finished in 16ms
+2026-12-10T14:03:32.801Z INFO shipping request handled path=/api/session status=200 dur=90ms
+2026-12-10T14:03:36.804Z INFO inventory request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:03:49.597Z INFO shipping request handled path=/api/items status=200 dur=23ms
+2026-12-10T14:03:54.227Z INFO notify cache hit key=user:6057
+2026-12-10T14:03:58.917Z INFO inventory request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T14:04:04.520Z INFO shipping request handled path=/api/session status=200 dur=86ms
+2026-12-10T14:04:08.965Z INFO gateway request handled path=/api/session status=200 dur=53ms
+2026-12-10T14:04:09.329Z DEBUG billing pool stats active=6 idle=9
+2026-12-10T14:04:09.626Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:04:23.882Z INFO shipping request handled path=/api/orders status=200 dur=82ms
+2026-12-10T14:04:31.042Z INFO notify request handled path=/api/orders status=200 dur=50ms
+2026-12-10T14:04:38.064Z INFO gateway request handled path=/api/orders status=200 dur=53ms
+2026-12-10T14:04:45.330Z INFO notify GET /health 200 43ms
+2026-12-10T14:04:47.871Z WARN gateway slow request path=/api/orders dur=1424ms
+2026-12-10T14:04:56.481Z INFO gateway GET /health 200 58ms
+2026-12-10T14:04:57.702Z INFO gateway request handled path=/api/search status=200 dur=35ms
+2026-12-10T14:04:58.590Z INFO inventory cache hit key=user:85027
+2026-12-10T14:05:04.251Z INFO billing request handled path=/api/search status=200 dur=11ms
+2026-12-10T14:05:33.962Z INFO shipping request handled path=/api/orders status=200 dur=68ms
+2026-12-10T14:05:36.627Z INFO gateway request handled path=/api/users/me status=200 dur=60ms
+2026-12-10T14:05:47.876Z INFO inventory cache hit key=user:14853
+2026-12-10T14:05:50.123Z INFO billing cache hit key=user:48915
+2026-12-10T14:05:53.710Z INFO profile cache hit key=user:90347
+2026-12-10T14:05:56.312Z INFO gateway GET /health 200 82ms
+2026-12-10T14:05:58.875Z INFO gateway request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:06:08.024Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:06:08.973Z INFO profile GET /health 200 16ms
+2026-12-10T14:06:14.814Z INFO gateway GET /health 200 51ms
+2026-12-10T14:06:15.955Z INFO notify request handled path=/api/prices status=200 dur=87ms
+2026-12-10T14:06:18.055Z INFO billing scheduled job sync_prices finished in 19ms
+2026-12-10T14:06:28.633Z INFO inventory GET /health 200 15ms
+2026-12-10T14:06:29.831Z INFO billing cache hit key=user:85885
+2026-12-10T14:06:43.264Z INFO shipping cache hit key=user:53280
+2026-12-10T14:06:43.687Z INFO shipping cache hit key=user:77620
+2026-12-10T14:06:45.039Z INFO billing GET /health 200 70ms
+2026-12-10T14:06:46.333Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:06:47.240Z INFO gateway GET /health 200 39ms
+2026-12-10T14:06:48.424Z INFO billing request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:06:50.830Z INFO inventory cache hit key=user:58254
+2026-12-10T14:07:15.013Z INFO shipping request handled path=/api/cart status=200 dur=73ms
+2026-12-10T14:07:22.183Z INFO gateway GET /health 200 14ms
+2026-12-10T14:07:26.439Z INFO billing request handled path=/api/session status=200 dur=56ms
+2026-12-10T14:07:28.249Z INFO profile request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:07:45.728Z INFO billing GET /health 200 17ms
+2026-12-10T14:07:53.965Z INFO gateway GET /health 200 18ms
+2026-12-10T14:07:59.479Z INFO billing cache hit key=user:87443
+2026-12-10T14:07:59.650Z DEBUG notify pool stats active=7 idle=7
+2026-12-10T14:08:03.048Z INFO shipping request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:08:05.830Z INFO gateway GET /health 200 68ms
+2026-12-10T14:08:07.770Z WARN notify slow request path=/api/search dur=1228ms
+2026-12-10T14:08:10.814Z INFO shipping GET /health 200 16ms
+2026-12-10T14:08:13.107Z INFO inventory request handled path=/api/orders status=200 dur=33ms
+2026-12-10T14:08:15.628Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:08:20.893Z DEBUG profile pool stats active=4 idle=6
+2026-12-10T14:08:24.355Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:08:25.632Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:08:26.299Z INFO notify request handled path=/api/orders status=200 dur=25ms
+2026-12-10T14:08:26.904Z INFO billing GET /health 200 63ms
+2026-12-10T14:08:27.769Z WARN inventory slow request path=/api/prices dur=1580ms
+2026-12-10T14:08:30.145Z INFO profile GET /health 200 71ms
+2026-12-10T14:08:45.814Z INFO shipping cache hit key=user:65455
+2026-12-10T14:08:59.496Z INFO inventory cache hit key=user:83241
+2026-12-10T14:09:01.692Z INFO shipping request handled path=/api/prices status=200 dur=66ms
+2026-12-10T14:09:03.731Z INFO gateway request handled path=/api/search status=200 dur=80ms
+2026-12-10T14:09:03.901Z INFO billing request handled path=/api/prices status=200 dur=36ms
+2026-12-10T14:09:06.423Z INFO inventory GET /health 200 44ms
+2026-12-10T14:09:12.441Z INFO profile request handled path=/api/search status=200 dur=84ms
+2026-12-10T14:09:20.875Z INFO inventory cache hit key=user:98919
+2026-12-10T14:09:23.983Z WARN billing slow request path=/api/prices dur=1193ms
+2026-12-10T14:09:32.189Z INFO billing GET /health 200 24ms
+2026-12-10T14:09:33.822Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:09:35.176Z INFO inventory request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:09:37.136Z DEBUG shipping pool stats active=4 idle=8
+2026-12-10T14:09:38.678Z DEBUG inventory pool stats active=6 idle=6
+2026-12-10T14:09:41.370Z INFO shipping request handled path=/api/items status=200 dur=55ms
+2026-12-10T14:09:44.617Z INFO inventory request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:09:51.689Z INFO notify GET /health 200 57ms
+2026-12-10T14:09:53.676Z INFO notify GET /health 200 82ms
+2026-12-10T14:09:54.717Z INFO inventory cache hit key=user:62760
+2026-12-10T14:09:59.155Z INFO notify scheduled job sync_prices finished in 80ms
+2026-12-10T14:10:03.408Z INFO profile GET /health 200 34ms
+2026-12-10T14:10:14.877Z INFO billing request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:10:15.497Z DEBUG inventory pool stats active=6 idle=5
+2026-12-10T14:10:20.861Z INFO shipping request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:10:22.886Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:10:24.072Z DEBUG inventory pool stats active=2 idle=7
+2026-12-10T14:10:32.303Z INFO billing request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:10:35.303Z INFO gateway request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:10:43.590Z DEBUG profile pool stats active=6 idle=7
+2026-12-10T14:10:43.856Z INFO notify request handled path=/api/orders status=200 dur=62ms
+2026-12-10T14:10:45.792Z INFO notify cache hit key=user:92664
+2026-12-10T14:10:51.650Z INFO profile request handled path=/api/search status=200 dur=90ms
+2026-12-10T14:10:53.098Z INFO notify GET /health 200 81ms
+2026-12-10T14:10:59.057Z INFO inventory scheduled job sync_prices finished in 36ms
+2026-12-10T14:11:06.313Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:11:10.865Z INFO profile cache hit key=user:23730
+2026-12-10T14:11:23.934Z INFO profile GET /health 200 42ms
+2026-12-10T14:11:27.443Z INFO inventory request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T14:11:32.302Z DEBUG gateway pool stats active=8 idle=1
+2026-12-10T14:12:05.130Z INFO profile request handled path=/api/cart status=200 dur=68ms
+2026-12-10T14:12:05.441Z INFO profile GET /health 200 43ms
+2026-12-10T14:12:09.474Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:12:15.143Z DEBUG gateway pool stats active=4 idle=9
+2026-12-10T14:12:24.240Z INFO shipping GET /health 200 15ms
+2026-12-10T14:12:24.531Z INFO shipping GET /health 200 80ms
+2026-12-10T14:12:25.590Z WARN inventory slow request path=/api/cart dur=1139ms
+2026-12-10T14:12:31.852Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:12:33.815Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:12:38.498Z INFO notify request handled path=/api/search status=200 dur=87ms
+2026-12-10T14:12:38.714Z INFO billing cache hit key=user:99748
+2026-12-10T14:12:42.543Z INFO notify cache hit key=user:45612
+2026-12-10T14:12:43.804Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:13:09.964Z INFO billing GET /health 200 73ms
+2026-12-10T14:13:22.276Z INFO billing GET /health 200 42ms
+2026-12-10T14:13:30.207Z INFO gateway GET /health 200 45ms
+2026-12-10T14:13:36.530Z INFO inventory request handled path=/api/cart status=200 dur=49ms
+2026-12-10T14:13:45.381Z INFO notify cache hit key=user:66009
+2026-12-10T14:13:50.530Z INFO shipping cache hit key=user:19720
+2026-12-10T14:13:54.646Z WARN inventory slow request path=/api/cart dur=1036ms
+2026-12-10T14:14:00.168Z INFO billing GET /health 200 6ms
+2026-12-10T14:14:01.716Z INFO billing cache hit key=user:59402
+2026-12-10T14:14:07.913Z INFO inventory request handled path=/api/cart status=200 dur=38ms
+2026-12-10T14:14:23.345Z INFO inventory request handled path=/api/session status=200 dur=5ms
+2026-12-10T14:14:30.086Z INFO shipping request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:14:31.039Z DEBUG shipping pool stats active=4 idle=9
+2026-12-10T14:14:35.240Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:14:40.173Z INFO notify request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:14:44.048Z INFO profile GET /health 200 80ms
+2026-12-10T14:14:48.029Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T14:14:49.973Z INFO notify GET /health 200 71ms
+2026-12-10T14:14:56.942Z INFO shipping cache hit key=user:48933
+2026-12-10T14:15:03.879Z DEBUG inventory pool stats active=6 idle=5
+2026-12-10T14:15:08.414Z DEBUG profile pool stats active=5 idle=7
+2026-12-10T14:15:08.783Z INFO shipping GET /health 200 12ms
+2026-12-10T14:15:16.624Z INFO gateway cache hit key=user:55647
+2026-12-10T14:15:30.804Z INFO notify GET /health 200 11ms
+2026-12-10T14:15:31.818Z INFO inventory cache hit key=user:54891
+2026-12-10T14:15:35.712Z INFO inventory GET /health 200 78ms
+2026-12-10T14:15:38.406Z INFO inventory GET /health 200 84ms
+2026-12-10T14:15:49.627Z INFO billing request handled path=/api/cart status=200 dur=5ms
+2026-12-10T14:15:57.723Z DEBUG billing pool stats active=5 idle=6
+2026-12-10T14:15:59.880Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:16:03.418Z INFO shipping request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:16:09.287Z INFO gateway GET /health 200 89ms
+2026-12-10T14:16:11.258Z INFO billing cache hit key=user:59620
+2026-12-10T14:16:18.854Z INFO notify request handled path=/api/search status=200 dur=81ms
+2026-12-10T14:16:25.412Z INFO billing request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:16:27.592Z INFO notify request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:16:36.485Z WARN gateway slow request path=/api/prices dur=1422ms
+2026-12-10T14:16:41.347Z INFO notify request handled path=/api/cart status=200 dur=69ms
+2026-12-10T14:16:43.312Z INFO gateway request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T14:16:51.551Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:16:52.270Z INFO shipping request handled path=/api/orders status=200 dur=54ms
+2026-12-10T14:16:53.725Z DEBUG shipping pool stats active=4 idle=3
+2026-12-10T14:16:59.981Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:17:06.569Z INFO gateway request handled path=/api/prices status=200 dur=78ms
+2026-12-10T14:17:12.021Z INFO gateway GET /health 200 28ms
+2026-12-10T14:17:16.833Z WARN profile slow request path=/api/orders dur=1261ms
+2026-12-10T14:17:19.903Z INFO gateway cache hit key=user:85637
+2026-12-10T14:17:24.704Z INFO shipping cache hit key=user:33131
+2026-12-10T14:17:33.828Z INFO profile cache hit key=user:42052
+2026-12-10T14:17:36.545Z INFO gateway request handled path=/api/search status=200 dur=12ms
+2026-12-10T14:17:37.698Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:17:57.442Z DEBUG notify pool stats active=6 idle=8
+2026-12-10T14:18:05.803Z INFO billing request handled path=/api/orders status=200 dur=68ms
+2026-12-10T14:18:12.528Z INFO notify GET /health 200 51ms
+2026-12-10T14:18:15.295Z INFO gateway cache hit key=user:46303
+2026-12-10T14:18:15.917Z INFO notify GET /health 200 70ms
+2026-12-10T14:18:20.804Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:18:22.033Z INFO inventory request handled path=/api/items status=200 dur=48ms
+2026-12-10T14:18:30.091Z WARN notify slow request path=/api/users/me dur=1015ms
+2026-12-10T14:18:45.412Z INFO gateway scheduled job sync_prices finished in 23ms
+2026-12-10T14:18:57.129Z INFO profile request handled path=/api/items status=200 dur=33ms
+2026-12-10T14:18:59.811Z INFO notify GET /health 200 60ms
+2026-12-10T14:19:01.023Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:19:08.443Z INFO gateway request handled path=/api/prices status=200 dur=78ms
+2026-12-10T14:19:08.746Z INFO profile GET /health 200 46ms
+2026-12-10T14:19:10.026Z INFO billing request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:19:12.240Z INFO profile cache hit key=user:60834
+2026-12-10T14:19:13.366Z INFO inventory request handled path=/api/cart status=200 dur=7ms
+2026-12-10T14:19:14.434Z INFO profile request handled path=/api/prices status=200 dur=18ms
+2026-12-10T14:19:16.289Z INFO notify request handled path=/api/cart status=200 dur=48ms
+2026-12-10T14:19:16.618Z INFO billing request handled path=/api/cart status=200 dur=90ms
+2026-12-10T14:19:20.448Z INFO notify cache hit key=user:92678
+2026-12-10T14:19:22.520Z INFO gateway GET /health 200 89ms
+2026-12-10T14:19:28.510Z INFO inventory scheduled job sync_prices finished in 47ms
+2026-12-10T14:19:30.214Z INFO billing request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:19:30.380Z INFO shipping GET /health 200 5ms
+2026-12-10T14:19:33.019Z INFO billing request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:19:35.518Z INFO notify request handled path=/api/search status=200 dur=37ms
+2026-12-10T14:19:38.166Z INFO inventory cache hit key=user:5848
+2026-12-10T14:19:41.090Z INFO billing scheduled job sync_prices finished in 53ms
+2026-12-10T14:19:49.051Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:19:59.163Z DEBUG inventory pool stats active=4 idle=9
+2026-12-10T14:20:09.871Z INFO profile cache hit key=user:21635
+2026-12-10T14:20:15.732Z INFO shipping cache hit key=user:79457
+2026-12-10T14:20:15.965Z INFO shipping request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:20:18.838Z INFO shipping cache hit key=user:51505
+2026-12-10T14:20:21.151Z INFO gateway scheduled job sync_prices finished in 19ms
+2026-12-10T14:20:25.432Z INFO inventory request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:20:28.599Z INFO billing GET /health 200 13ms
+2026-12-10T14:20:45.449Z INFO billing GET /health 200 89ms
+2026-12-10T14:20:45.952Z INFO gateway request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:20:49.179Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:20:52.855Z INFO notify cache hit key=user:61117
+2026-12-10T14:20:56.806Z DEBUG inventory pool stats active=8 idle=4
+2026-12-10T14:20:58.674Z INFO shipping request handled path=/api/items status=200 dur=4ms
+2026-12-10T14:21:05.265Z INFO billing GET /health 200 31ms
+2026-12-10T14:21:10.370Z INFO profile cache hit key=user:24186
+2026-12-10T14:21:12.965Z INFO shipping GET /health 200 88ms
+2026-12-10T14:21:14.329Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:21:27.681Z INFO billing scheduled job sync_prices finished in 63ms
+2026-12-10T14:21:27.953Z INFO profile request handled path=/api/session status=200 dur=9ms
+2026-12-10T14:21:35.559Z INFO gateway cache hit key=user:58461
+2026-12-10T14:21:38.285Z INFO shipping request handled path=/api/orders status=200 dur=13ms
+2026-12-10T14:21:43.691Z INFO billing request handled path=/api/orders status=200 dur=70ms
+2026-12-10T14:21:46.258Z INFO shipping request handled path=/api/orders status=200 dur=35ms
+2026-12-10T14:21:48.864Z INFO inventory GET /health 200 11ms
+2026-12-10T14:21:48.956Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:21:57.700Z INFO notify request handled path=/api/items status=200 dur=86ms
+2026-12-10T14:22:10.325Z INFO billing GET /health 200 84ms
+2026-12-10T14:22:11.623Z DEBUG billing pool stats active=1 idle=7
+2026-12-10T14:22:14.573Z INFO billing request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:22:21.270Z INFO inventory GET /health 200 83ms
+2026-12-10T14:22:26.470Z INFO billing GET /health 200 34ms
+2026-12-10T14:22:26.946Z INFO notify cache hit key=user:96351
+2026-12-10T14:22:36.567Z INFO billing GET /health 200 73ms
+2026-12-10T14:22:48.416Z INFO shipping cache hit key=user:26320
+2026-12-10T14:22:49.174Z INFO billing cache hit key=user:72714
+2026-12-10T14:22:57.371Z INFO inventory request handled path=/api/session status=200 dur=26ms
+2026-12-10T14:23:10.255Z WARN billing slow request path=/api/items dur=1236ms
+2026-12-10T14:23:14.272Z INFO profile GET /health 200 81ms
+2026-12-10T14:23:27.267Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T14:23:34.336Z INFO billing request handled path=/api/prices status=200 dur=25ms
+2026-12-10T14:23:52.292Z INFO billing cache hit key=user:40584
+2026-12-10T14:23:58.374Z INFO profile request handled path=/api/session status=200 dur=38ms
+2026-12-10T14:24:00.906Z INFO billing request handled path=/api/cart status=200 dur=13ms
+2026-12-10T14:24:12.179Z INFO inventory cache hit key=user:36651
+2026-12-10T14:24:22.668Z INFO billing scheduled job sync_prices finished in 26ms
+2026-12-10T14:24:37.824Z INFO billing request handled path=/api/search status=200 dur=33ms
+2026-12-10T14:24:41.300Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:24:42.892Z INFO shipping GET /health 200 88ms
+2026-12-10T14:24:47.295Z WARN shipping slow request path=/api/orders dur=1296ms
+2026-12-10T14:24:51.999Z INFO gateway GET /health 200 28ms
+2026-12-10T14:24:53.636Z INFO profile cache hit key=user:34800
+2026-12-10T14:25:02.749Z DEBUG gateway pool stats active=1 idle=4
+2026-12-10T14:25:19.507Z INFO billing cache hit key=user:82699
+2026-12-10T14:25:22.091Z INFO inventory request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:25:23.876Z WARN billing slow request path=/api/users/me dur=1385ms
+2026-12-10T14:25:26.645Z INFO shipping scheduled job sync_prices finished in 43ms
+2026-12-10T14:25:38.929Z INFO shipping request handled path=/api/items status=200 dur=62ms
+2026-12-10T14:25:57.452Z INFO profile cache hit key=user:73845
+2026-12-10T14:26:01.074Z INFO shipping GET /health 200 11ms
+2026-12-10T14:26:04.605Z INFO gateway GET /health 200 69ms
+2026-12-10T14:26:07.696Z INFO profile request handled path=/api/prices status=200 dur=21ms
+2026-12-10T14:26:11.920Z INFO shipping scheduled job sync_prices finished in 73ms
+2026-12-10T14:26:17.359Z INFO notify GET /health 200 39ms
+2026-12-10T14:26:20.581Z INFO notify request handled path=/api/orders status=200 dur=82ms
+2026-12-10T14:26:24.083Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:26:27.788Z INFO billing cache hit key=user:58492
+2026-12-10T14:26:29.884Z INFO shipping request handled path=/api/items status=200 dur=27ms
+2026-12-10T14:26:30.292Z INFO gateway request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:26:38.015Z INFO profile request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:26:46.463Z INFO shipping scheduled job sync_prices finished in 52ms
+2026-12-10T14:26:50.988Z INFO notify request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:26:52.002Z WARN gateway slow request path=/api/users/me dur=1060ms
+2026-12-10T14:26:54.661Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:26:54.839Z INFO profile GET /health 200 24ms
+2026-12-10T14:26:55.944Z INFO shipping GET /health 200 11ms
+2026-12-10T14:27:08.427Z INFO inventory request handled path=/api/cart status=200 dur=52ms
+2026-12-10T14:27:14.230Z WARN shipping slow request path=/api/cart dur=911ms
+2026-12-10T14:27:19.845Z INFO profile GET /health 200 16ms
+2026-12-10T14:27:21.411Z INFO profile scheduled job sync_prices finished in 68ms
+2026-12-10T14:27:31.142Z INFO shipping request handled path=/api/prices status=200 dur=24ms
+2026-12-10T14:27:46.051Z INFO profile request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:27:56.429Z INFO gateway cache hit key=user:67930
+2026-12-10T14:28:01.608Z INFO profile cache hit key=user:88983
+2026-12-10T14:28:22.011Z INFO gateway request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:28:28.720Z INFO profile cache hit key=user:39103
+2026-12-10T14:28:35.678Z INFO shipping request handled path=/api/search status=200 dur=46ms
+2026-12-10T14:28:54.947Z INFO gateway request handled path=/api/users/me status=200 dur=35ms
+2026-12-10T14:28:57.767Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:29:02.119Z INFO billing GET /health 200 13ms
+2026-12-10T14:29:02.526Z INFO inventory cache hit key=user:12399
+2026-12-10T14:29:02.675Z INFO shipping GET /health 200 9ms
+2026-12-10T14:29:09.004Z INFO billing request handled path=/api/search status=200 dur=59ms
+2026-12-10T14:29:10.485Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:29:13.084Z DEBUG shipping pool stats active=9 idle=2
+2026-12-10T14:29:19.512Z INFO shipping GET /health 200 75ms
+2026-12-10T14:29:21.133Z INFO gateway request handled path=/api/cart status=200 dur=6ms
+2026-12-10T14:29:27.696Z INFO profile GET /health 200 62ms
+2026-12-10T14:29:31.927Z INFO billing request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:29:45.241Z INFO profile cache hit key=user:67877
+2026-12-10T14:29:52.527Z INFO inventory GET /health 200 89ms
+2026-12-10T14:29:54.287Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:29:57.572Z INFO billing cache hit key=user:95343
+2026-12-10T14:29:59.251Z INFO gateway GET /health 200 27ms
+2026-12-10T14:30:05.578Z WARN billing slow request path=/api/items dur=1357ms
+2026-12-10T14:30:07.025Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:30:11.726Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:30:14.992Z INFO inventory request handled path=/api/cart status=200 dur=35ms
+2026-12-10T14:30:20.787Z INFO shipping GET /health 200 85ms
+2026-12-10T14:30:24.423Z INFO billing request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:30:32.931Z INFO billing GET /health 200 62ms
+2026-12-10T14:30:33.742Z WARN gateway slow request path=/api/session dur=1137ms
+2026-12-10T14:30:38.268Z INFO profile GET /health 200 48ms
+2026-12-10T14:30:40.897Z INFO notify request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:30:44.985Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:30:45.480Z WARN shipping slow request path=/api/orders dur=1265ms
+2026-12-10T14:30:47.441Z INFO shipping GET /health 200 29ms
+2026-12-10T14:30:58.247Z INFO gateway cache hit key=user:95202
+2026-12-10T14:31:03.314Z INFO shipping request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:31:05.127Z INFO shipping cache hit key=user:72077
+2026-12-10T14:31:16.987Z INFO billing cache hit key=user:71625
+2026-12-10T14:31:17.401Z INFO profile cache hit key=user:88562
+2026-12-10T14:31:20.789Z INFO profile request handled path=/api/session status=200 dur=69ms
+2026-12-10T14:31:27.580Z INFO profile cache hit key=user:36459
+2026-12-10T14:31:37.990Z WARN billing slow request path=/api/cart dur=984ms
+2026-12-10T14:31:41.191Z DEBUG gateway pool stats active=6 idle=4
+2026-12-10T14:31:42.834Z INFO profile request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:31:46.715Z WARN shipping slow request path=/api/search dur=1254ms
+2026-12-10T14:31:54.575Z INFO profile request handled path=/api/users/me status=200 dur=26ms
+2026-12-10T14:31:58.660Z INFO gateway request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:32:01.242Z WARN profile slow request path=/api/orders dur=1585ms
+2026-12-10T14:32:08.006Z INFO shipping GET /health 200 17ms
+2026-12-10T14:32:11.757Z INFO shipping request handled path=/api/prices status=200 dur=76ms
+2026-12-10T14:32:21.910Z INFO notify request handled path=/api/items status=200 dur=29ms
+2026-12-10T14:32:24.951Z INFO inventory GET /health 200 47ms
+2026-12-10T14:32:25.363Z DEBUG inventory pool stats active=6 idle=2
+2026-12-10T14:32:35.335Z INFO shipping request handled path=/api/orders status=200 dur=12ms
+2026-12-10T14:32:37.160Z INFO billing GET /health 200 41ms
+2026-12-10T14:32:59.395Z INFO gateway scheduled job sync_prices finished in 29ms
+2026-12-10T14:33:05.544Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:33:14.241Z WARN profile slow request path=/api/cart dur=1081ms
+2026-12-10T14:33:21.257Z INFO gateway request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:33:26.322Z INFO notify GET /health 200 21ms
+2026-12-10T14:33:37.484Z INFO inventory GET /health 200 44ms
+2026-12-10T14:34:17.006Z INFO notify GET /health 200 78ms
+2026-12-10T14:34:18.813Z WARN billing slow request path=/api/cart dur=1109ms
+2026-12-10T14:34:20.953Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:34:32.090Z INFO notify request handled path=/api/prices status=200 dur=68ms
+2026-12-10T14:34:32.091Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:34:40.179Z INFO gateway request handled path=/api/search status=200 dur=79ms
+2026-12-10T14:34:41.913Z INFO profile request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T14:34:51.863Z INFO notify GET /health 200 68ms
+2026-12-10T14:34:57.497Z INFO billing request handled path=/api/session status=200 dur=46ms
+2026-12-10T14:35:07.290Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:35:20.264Z INFO notify request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:35:20.710Z INFO inventory cache hit key=user:90810
+2026-12-10T14:35:22.269Z INFO gateway request handled path=/api/orders status=200 dur=37ms
+2026-12-10T14:35:22.373Z INFO billing request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:35:22.503Z INFO profile GET /health 200 18ms
+2026-12-10T14:35:24.942Z INFO inventory GET /health 200 80ms
+2026-12-10T14:35:29.832Z DEBUG shipping pool stats active=2 idle=3
+2026-12-10T14:35:34.535Z DEBUG billing pool stats active=2 idle=9
+2026-12-10T14:35:54.010Z INFO inventory scheduled job sync_prices finished in 83ms
+2026-12-10T14:36:00.954Z INFO shipping request handled path=/api/prices status=200 dur=79ms
+2026-12-10T14:36:05.973Z INFO inventory cache hit key=user:77441
+2026-12-10T14:36:10.591Z INFO gateway cache hit key=user:51181
+2026-12-10T14:36:26.066Z WARN inventory slow request path=/api/search dur=1561ms
+2026-12-10T14:36:26.376Z INFO gateway request handled path=/api/session status=200 dur=6ms
+2026-12-10T14:36:26.565Z DEBUG billing pool stats active=6 idle=5
+2026-12-10T14:36:27.898Z INFO billing GET /health 200 89ms
+2026-12-10T14:36:31.926Z INFO notify request handled path=/api/prices status=200 dur=33ms
+2026-12-10T14:36:41.806Z INFO shipping request handled path=/api/prices status=200 dur=43ms
+2026-12-10T14:36:52.475Z INFO profile request handled path=/api/items status=200 dur=49ms
+2026-12-10T14:36:56.258Z INFO shipping request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T14:37:07.084Z INFO profile cache hit key=user:27648
+2026-12-10T14:37:07.962Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:37:08.147Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T14:37:13.418Z INFO profile request handled path=/api/items status=200 dur=88ms
+2026-12-10T14:37:15.793Z INFO profile GET /health 200 35ms
+2026-12-10T14:37:21.104Z INFO billing request handled path=/api/cart status=200 dur=27ms
+2026-12-10T14:37:23.209Z INFO billing request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:37:23.599Z INFO billing cache hit key=user:82072
+2026-12-10T14:37:32.007Z INFO inventory GET /health 200 24ms
+2026-12-10T14:37:33.454Z INFO billing request handled path=/api/orders status=200 dur=27ms
+2026-12-10T14:37:39.177Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:37:40.785Z INFO profile request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:38:02.995Z INFO profile GET /health 200 43ms
+2026-12-10T14:38:13.900Z INFO inventory request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:38:24.937Z INFO notify cache hit key=user:7844
+2026-12-10T14:38:47.205Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:38:53.188Z INFO billing request handled path=/api/prices status=200 dur=23ms
+2026-12-10T14:39:07.323Z WARN billing slow request path=/api/users/me dur=1127ms
+2026-12-10T14:39:12.377Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:39:12.741Z INFO profile GET /health 200 31ms
+2026-12-10T14:39:14.632Z INFO inventory GET /health 200 44ms
+2026-12-10T14:39:15.762Z INFO notify GET /health 200 72ms
+2026-12-10T14:39:23.991Z INFO gateway GET /health 200 49ms
+2026-12-10T14:39:37.195Z INFO gateway request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:39:39.460Z DEBUG gateway pool stats active=5 idle=7
+2026-12-10T14:39:40.173Z INFO notify GET /health 200 83ms
+2026-12-10T14:39:52.085Z INFO gateway cache hit key=user:89433
+2026-12-10T14:39:53.148Z INFO inventory scheduled job sync_prices finished in 74ms
+2026-12-10T14:39:55.309Z INFO billing request handled path=/api/prices status=200 dur=5ms
+2026-12-10T14:39:58.296Z INFO billing request handled path=/api/orders status=200 dur=82ms
+2026-12-10T14:40:00.314Z INFO gateway GET /health 200 30ms
+2026-12-10T14:40:17.276Z INFO shipping scheduled job sync_prices finished in 68ms
+2026-12-10T14:40:29.358Z WARN notify slow request path=/api/items dur=1481ms
+2026-12-10T14:40:30.349Z INFO profile request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:40:34.607Z INFO notify request handled path=/api/orders status=200 dur=57ms
+2026-12-10T14:40:36.819Z INFO inventory GET /health 200 48ms
+2026-12-10T14:40:51.157Z INFO profile request handled path=/api/items status=200 dur=6ms
+2026-12-10T14:40:59.022Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:41:03.518Z INFO shipping cache hit key=user:12715
+2026-12-10T14:41:09.137Z WARN billing slow request path=/api/cart dur=1584ms
+2026-12-10T14:41:15.182Z INFO profile scheduled job sync_prices finished in 4ms
+2026-12-10T14:41:29.180Z INFO shipping request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:41:29.529Z INFO billing request handled path=/api/orders status=200 dur=53ms
+2026-12-10T14:41:35.349Z INFO shipping request handled path=/api/session status=200 dur=87ms
+2026-12-10T14:41:47.087Z INFO inventory request handled path=/api/search status=200 dur=65ms
+2026-12-10T14:41:47.241Z INFO gateway request handled path=/api/items status=200 dur=86ms
+2026-12-10T14:41:47.344Z INFO notify request handled path=/api/orders status=200 dur=36ms
+2026-12-10T14:41:48.759Z INFO gateway GET /health 200 47ms
+2026-12-10T14:41:53.071Z WARN gateway slow request path=/api/users/me dur=1464ms
+2026-12-10T14:42:05.520Z INFO notify cache hit key=user:52306
+2026-12-10T14:42:16.302Z DEBUG profile pool stats active=7 idle=2
+2026-12-10T14:42:27.094Z INFO billing cache hit key=user:28102
+2026-12-10T14:42:28.268Z INFO profile request handled path=/api/prices status=200 dur=44ms
+2026-12-10T14:42:33.375Z INFO profile cache hit key=user:21774
+2026-12-10T14:42:53.546Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:42:56.417Z INFO billing GET /health 200 21ms
+2026-12-10T14:43:02.522Z INFO billing cache hit key=user:33348
+2026-12-10T14:43:07.218Z INFO notify request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:43:08.144Z INFO profile request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:43:28.477Z INFO profile scheduled job sync_prices finished in 66ms
+2026-12-10T14:43:44.865Z INFO gateway request handled path=/api/prices status=200 dur=72ms
+2026-12-10T14:43:55.615Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:43:58.542Z WARN shipping slow request path=/api/items dur=1029ms
+2026-12-10T14:44:05.160Z INFO notify request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:44:05.464Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:44:45.107Z INFO notify request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:44:48.982Z INFO inventory cache hit key=user:37870
+2026-12-10T14:44:55.008Z INFO gateway request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:44:55.323Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:44:58.701Z DEBUG notify pool stats active=0 idle=1
+2026-12-10T14:45:08.150Z INFO gateway request handled path=/api/items status=200 dur=51ms
+2026-12-10T14:45:10.473Z INFO shipping GET /health 200 54ms
+2026-12-10T14:45:11.081Z DEBUG shipping pool stats active=7 idle=6
+2026-12-10T14:45:13.142Z INFO billing GET /health 200 33ms
+2026-12-10T14:45:23.939Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:45:25.064Z INFO inventory request handled path=/api/search status=200 dur=29ms
+2026-12-10T14:45:28.344Z INFO profile cache hit key=user:94471
+2026-12-10T14:45:33.564Z WARN shipping slow request path=/api/items dur=1328ms
+2026-12-10T14:45:35.056Z INFO shipping cache hit key=user:35896
+2026-12-10T14:45:35.624Z INFO billing GET /health 200 22ms
+2026-12-10T14:45:46.742Z INFO billing request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:45:48.862Z INFO inventory request handled path=/api/users/me status=200 dur=87ms
+2026-12-10T14:45:56.382Z INFO profile GET /health 200 82ms
+2026-12-10T14:45:59.413Z INFO shipping GET /health 200 48ms
+2026-12-10T14:46:08.807Z INFO shipping request handled path=/api/orders status=200 dur=29ms
+2026-12-10T14:46:10.747Z DEBUG shipping pool stats active=5 idle=5
+2026-12-10T14:46:16.425Z INFO notify request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:46:22.623Z INFO profile request handled path=/api/session status=200 dur=23ms
+2026-12-10T14:46:29.369Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:46:29.880Z WARN gateway slow request path=/api/items dur=1554ms
+2026-12-10T14:46:37.790Z INFO notify GET /health 200 44ms
+2026-12-10T14:47:06.355Z INFO inventory cache hit key=user:77157
+2026-12-10T14:47:12.192Z INFO billing GET /health 200 85ms
+2026-12-10T14:47:26.187Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:47:33.076Z DEBUG gateway pool stats active=0 idle=0
+2026-12-10T14:47:34.357Z INFO inventory GET /health 200 89ms
+2026-12-10T14:47:38.689Z INFO shipping cache hit key=user:94726
+2026-12-10T14:47:42.281Z INFO billing GET /health 200 87ms
+2026-12-10T14:47:58.021Z INFO inventory GET /health 200 67ms
+2026-12-10T14:48:02.239Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:03.121Z INFO inventory cache hit key=user:98686
+2026-12-10T14:48:03.904Z INFO billing GET /health 200 20ms
+2026-12-10T14:48:05.851Z INFO inventory cache hit key=user:65267
+2026-12-10T14:48:06.814Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:48:07.673Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:09.070Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:12.370Z INFO shipping request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:48:12.808Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:12.837Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:13.257Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:15.642Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:16.529Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:21.948Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:22.117Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:22.868Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:24.485Z DEBUG notify pool stats active=8 idle=3
+2026-12-10T14:48:24.799Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:27.257Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:29.380Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:30.263Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:31.363Z INFO inventory request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:48:33.862Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:34.884Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:35.417Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:36.042Z INFO profile request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:48:37.547Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:37.859Z INFO inventory GET /health 200 8ms
+2026-12-10T14:48:38.453Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:38.463Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:40.789Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:40.846Z INFO billing cache hit key=user:9748
+2026-12-10T14:48:43.852Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:44.322Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:46.108Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:46.859Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:49.167Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:49.371Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:50.387Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:50.427Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:50.574Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:53.210Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:53.471Z DEBUG billing pool stats active=9 idle=2
+2026-12-10T14:48:55.507Z INFO shipping scheduled job sync_prices finished in 69ms
+2026-12-10T14:48:55.990Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:58.986Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:48:59.584Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:48:59.929Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:02.315Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:02.453Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:02.742Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:04.485Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:08.213Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:08.481Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:09.994Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:10.129Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:10.252Z DEBUG inventory pool stats active=9 idle=6
+2026-12-10T14:49:14.655Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:15.306Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:49:15.343Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:16.621Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:16.788Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:17.135Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:19.036Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:21.235Z INFO gateway request handled path=/api/cart status=200 dur=76ms
+2026-12-10T14:49:25.043Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:26.453Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:26.527Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:26.532Z INFO profile GET /health 200 18ms
+2026-12-10T14:49:27.737Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:29.245Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:29.275Z INFO shipping request handled path=/api/items status=200 dur=86ms
+2026-12-10T14:49:30.848Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:30.931Z INFO shipping GET /health 200 37ms
+2026-12-10T14:49:31.929Z INFO inventory request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:49:32.430Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:49:34.111Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:36.089Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:36.626Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:37.384Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:38.697Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:42.770Z INFO notify cache hit key=user:75329
+2026-12-10T14:49:48.230Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:49.818Z INFO inventory request handled path=/api/search status=200 dur=86ms
+2026-12-10T14:49:50.673Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:53.311Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:49:55.500Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:49:57.266Z DEBUG notify pool stats active=4 idle=0
+2026-12-10T14:49:57.723Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:01.268Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:02.559Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:02.955Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:50:03.718Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:04.405Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:06.279Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:06.910Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:08.026Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:09.784Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:11.700Z INFO inventory cache hit key=user:1416
+2026-12-10T14:50:11.777Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:11.940Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:12.600Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:15.264Z INFO billing cache hit key=user:67554
+2026-12-10T14:50:15.550Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:16.648Z INFO shipping GET /health 200 71ms
+2026-12-10T14:50:17.039Z INFO profile request handled path=/api/items status=200 dur=23ms
+2026-12-10T14:50:17.754Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:17.864Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:22.253Z INFO shipping cache hit key=user:1640
+2026-12-10T14:50:22.503Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:24.787Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:25.411Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:26.112Z INFO inventory scheduled job sync_prices finished in 89ms
+2026-12-10T14:50:27.329Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:27.866Z INFO gateway request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:50:27.995Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:28.705Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:28.870Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:29.586Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:31.497Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:31.617Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:32.906Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:33.567Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:34.614Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:35.277Z INFO profile request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:50:37.398Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:39.567Z INFO profile request handled path=/api/users/me status=200 dur=37ms
+2026-12-10T14:50:43.020Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:43.817Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:45.195Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:45.822Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:46.617Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:47.947Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:49.540Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:49.832Z INFO profile GET /health 200 71ms
+2026-12-10T14:50:53.930Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:50:54.529Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:50:55.992Z INFO billing GET /health 200 48ms
+2026-12-10T14:51:00.575Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:02.226Z INFO billing cache hit key=user:20722
+2026-12-10T14:51:09.935Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:12.944Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:13.502Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:15.356Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:17.644Z INFO inventory request handled path=/api/prices status=200 dur=72ms
+2026-12-10T14:51:19.508Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:20.606Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:21.728Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:24.083Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:25.579Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:26.015Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:26.855Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:28.023Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:29.693Z INFO profile request handled path=/api/cart status=200 dur=31ms
+2026-12-10T14:51:30.817Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:31.196Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:33.175Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:34.546Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:35.177Z INFO notify GET /health 200 48ms
+2026-12-10T14:51:36.207Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:36.286Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:37.162Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:40.563Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:40.697Z INFO profile GET /health 200 21ms
+2026-12-10T14:51:43.113Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:43.517Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:46.039Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:47.645Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:51.789Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:53.053Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:55.209Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:55.703Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:51:56.623Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:51:57.296Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:01.730Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:04.107Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:05.007Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:08.104Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:10.098Z INFO notify cache hit key=user:46549
+2026-12-10T14:52:11.969Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:12.087Z INFO inventory request handled path=/api/orders status=200 dur=36ms
+2026-12-10T14:52:15.816Z INFO inventory GET /health 200 11ms
+2026-12-10T14:52:21.319Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:22.307Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:22.975Z INFO profile request handled path=/api/orders status=200 dur=46ms
+2026-12-10T14:52:26.316Z INFO gateway request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:52:26.431Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:27.007Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:29.059Z INFO gateway GET /health 200 4ms
+2026-12-10T14:52:31.758Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:32.714Z INFO shipping GET /health 200 63ms
+2026-12-10T14:52:34.898Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:37.964Z DEBUG inventory pool stats active=3 idle=2
+2026-12-10T14:52:39.139Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:39.498Z INFO shipping cache hit key=user:39377
+2026-12-10T14:52:39.846Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:40.034Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:52:40.827Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:43.386Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:43.537Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:44.779Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:45.985Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:46.220Z INFO shipping cache hit key=user:51872
+2026-12-10T14:52:46.949Z INFO notify request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:52:47.814Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:48.016Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:48.074Z DEBUG gateway pool stats active=7 idle=2
+2026-12-10T14:52:48.751Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:51.863Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:52.671Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:53.806Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:52:57.165Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:52:57.323Z INFO shipping request handled path=/api/orders status=200 dur=8ms
+2026-12-10T14:52:57.955Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:04.426Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:05.526Z INFO shipping GET /health 200 11ms
+2026-12-10T14:53:06.737Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:53:07.475Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:53:07.508Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:08.071Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:09.801Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:53:10.254Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:14.540Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:17.063Z INFO notify request handled path=/api/items status=200 dur=77ms
+2026-12-10T14:53:18.026Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:19.142Z INFO inventory request handled path=/api/items status=200 dur=69ms
+2026-12-10T14:53:22.520Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:25.573Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:26.675Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:26.874Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:28.536Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:28.630Z INFO notify GET /health 200 21ms
+2026-12-10T14:53:28.682Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:30.049Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:34.874Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:36.867Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:38.192Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:38.226Z INFO notify GET /health 200 27ms
+2026-12-10T14:53:39.304Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:39.907Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:43.045Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:53:43.189Z INFO profile request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:53:45.245Z INFO notify request handled path=/api/cart status=200 dur=32ms
+2026-12-10T14:53:48.170Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:50.982Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:51.553Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:53:53.108Z INFO billing cache hit key=user:80839
+2026-12-10T14:53:53.189Z INFO gateway cache hit key=user:26562
+2026-12-10T14:53:53.382Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:53:57.004Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:53:58.371Z INFO billing request handled path=/api/items status=200 dur=29ms
+2026-12-10T14:54:03.604Z INFO shipping GET /health 200 61ms
+2026-12-10T14:54:05.463Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:08.882Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:10.510Z INFO shipping GET /health 200 64ms
+2026-12-10T14:54:10.574Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:13.310Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:13.560Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:14.327Z DEBUG inventory pool stats active=4 idle=8
+2026-12-10T14:54:15.562Z INFO profile GET /health 200 85ms
+2026-12-10T14:54:15.569Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:21.067Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:23.359Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:24.553Z DEBUG shipping pool stats active=6 idle=2
+2026-12-10T14:54:24.765Z INFO shipping request handled path=/api/prices status=200 dur=88ms
+2026-12-10T14:54:25.159Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:25.361Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:26.443Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:30.042Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:32.770Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:33.559Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:37.576Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:54:43.539Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:48.686Z INFO shipping request handled path=/api/search status=200 dur=36ms
+2026-12-10T14:54:50.066Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:50.416Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:54:51.497Z DEBUG shipping pool stats active=0 idle=2
+2026-12-10T14:54:52.071Z INFO notify request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:54:55.124Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:54:59.457Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:00.635Z DEBUG inventory pool stats active=3 idle=6
+2026-12-10T14:55:02.358Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:04.387Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:04.551Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:04.951Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:08.260Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:14.886Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:17.438Z DEBUG notify pool stats active=4 idle=6
+2026-12-10T14:55:18.455Z INFO gateway GET /health 200 47ms
+2026-12-10T14:55:19.413Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:55:21.100Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:23.044Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:23.334Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:24.665Z INFO profile request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:55:25.799Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:30.814Z INFO inventory request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:55:31.325Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:33.210Z INFO billing cache hit key=user:42959
+2026-12-10T14:55:35.115Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:36.934Z INFO gateway request handled path=/api/session status=200 dur=13ms
+2026-12-10T14:55:38.640Z INFO billing GET /health 200 13ms
+2026-12-10T14:55:38.841Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:39.543Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:40.817Z INFO gateway request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:55:41.247Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:42.346Z INFO shipping GET /health 200 12ms
+2026-12-10T14:55:49.980Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:53.276Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:53.393Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:55:58.814Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:01.210Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:01.412Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:01.983Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:03.008Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:03.125Z INFO billing GET /health 200 37ms
+2026-12-10T14:56:03.175Z INFO inventory GET /health 200 61ms
+2026-12-10T14:56:05.787Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:06.446Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:06.583Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:09.959Z INFO gateway request handled path=/api/cart status=200 dur=73ms
+2026-12-10T14:56:12.571Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:14.013Z INFO gateway cache hit key=user:60218
+2026-12-10T14:56:16.306Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:17.862Z INFO gateway request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:56:19.712Z WARN billing slow request path=/api/items dur=1094ms
+2026-12-10T14:56:22.065Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:23.183Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:26.166Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:26.730Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:27.901Z INFO notify cache hit key=user:36209
+2026-12-10T14:56:27.973Z INFO gateway cache hit key=user:93115
+2026-12-10T14:56:28.437Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:30.082Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:31.714Z INFO shipping request handled path=/api/session status=200 dur=68ms
+2026-12-10T14:56:31.800Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:32.256Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:35.230Z DEBUG profile pool stats active=0 idle=3
+2026-12-10T14:56:36.398Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:37.293Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:38.150Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:38.360Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:40.601Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:41.597Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:43.325Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:44.798Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:56:44.990Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:45.409Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:47.603Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:51.928Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:56:55.100Z INFO inventory scheduled job sync_prices finished in 36ms
+2026-12-10T14:56:56.385Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:57:01.207Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:02.500Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:04.014Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:04.301Z INFO gateway request handled path=/api/cart status=200 dur=71ms
+2026-12-10T14:57:07.117Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:08.875Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:12.396Z INFO shipping GET /health 200 63ms
+2026-12-10T14:57:12.542Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:12.830Z INFO billing request handled path=/api/session status=200 dur=21ms
+2026-12-10T14:57:13.396Z INFO profile request handled path=/api/users/me status=200 dur=59ms
+2026-12-10T14:57:15.406Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:16.255Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:17.713Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:19.871Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:20.129Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:21.752Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:23.671Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:25.512Z INFO gateway GET /health 200 50ms
+2026-12-10T14:57:25.793Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:32.554Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:33.479Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:35.317Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:35.691Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:40.265Z INFO billing GET /health 200 34ms
+2026-12-10T14:57:40.617Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:41.126Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:41.857Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:44.793Z INFO inventory GET /health 200 17ms
+2026-12-10T14:57:47.634Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:47.880Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:51.562Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:53.263Z INFO notify GET /health 200 27ms
+2026-12-10T14:57:53.522Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:57:55.683Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:55.993Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:56.789Z INFO gateway request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:57:58.509Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:58.599Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:57:59.200Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:01.491Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:01.517Z INFO profile request handled path=/api/orders status=200 dur=36ms
+2026-12-10T14:58:03.665Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:04.856Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:05.728Z INFO gateway cache hit key=user:51202
+2026-12-10T14:58:05.949Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:05.991Z INFO billing GET /health 200 39ms
+2026-12-10T14:58:08.298Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:09.526Z INFO gateway request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:58:11.954Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:13.357Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:16.054Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:16.301Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:16.529Z INFO gateway request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:58:18.441Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:18.515Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:19.848Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:22.147Z INFO profile scheduled job sync_prices finished in 70ms
+2026-12-10T14:58:24.784Z INFO profile GET /health 200 78ms
+2026-12-10T14:58:26.031Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:27.421Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:27.428Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:28.498Z INFO inventory GET /health 200 68ms
+2026-12-10T14:58:28.787Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:29.685Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:31.279Z INFO billing GET /health 200 56ms
+2026-12-10T14:58:36.490Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:38.949Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:39.125Z INFO notify scheduled job sync_prices finished in 49ms
+2026-12-10T14:58:40.980Z INFO billing GET /health 200 66ms
+2026-12-10T14:58:45.586Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:47.515Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:48.160Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:50.751Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:51.203Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:52.274Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:53.526Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:54.329Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:54.759Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:54.842Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:58:56.179Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:58:57.691Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:59:00.751Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:04.271Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:04.956Z INFO notify request handled path=/api/session status=200 dur=84ms
+2026-12-10T14:59:06.451Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:59:07.728Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:08.275Z WARN profile slow request path=/api/items dur=1560ms
+2026-12-10T14:59:08.620Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:59:10.401Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:10.573Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:10.830Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:12.062Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:59:16.206Z INFO shipping request handled path=/api/search status=200 dur=44ms
+2026-12-10T14:59:19.274Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T14:59:21.002Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:21.289Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:21.536Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:25.128Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:59:27.230Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:27.834Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:27.868Z DEBUG gateway pool stats active=3 idle=0
+2026-12-10T14:59:28.206Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:31.300Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:34.777Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:36.431Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:37.239Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:37.454Z INFO profile request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:59:38.351Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:39.257Z INFO shipping request handled path=/api/session status=200 dur=55ms
+2026-12-10T14:59:49.580Z INFO shipping cache hit key=user:79108
+2026-12-10T14:59:51.043Z INFO notify GET /health 200 24ms
+2026-12-10T14:59:51.255Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:54.410Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T14:59:56.669Z DEBUG shipping pool stats active=7 idle=4
+2026-12-10T14:59:56.883Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:00.781Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:04.328Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:06.229Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:06.417Z INFO profile request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:00:07.445Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:08.658Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:09.135Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:10.940Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:14.069Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:16.074Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:16.631Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:19.169Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:20.176Z INFO notify request handled path=/api/search status=200 dur=53ms
+2026-12-10T15:00:25.405Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:25.663Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:31.785Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:38.266Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:39.034Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:39.802Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:44.865Z INFO gateway request handled path=/api/items status=200 dur=52ms
+2026-12-10T15:00:45.160Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:45.246Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:45.313Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:46.025Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:46.110Z INFO inventory GET /health 200 11ms
+2026-12-10T15:00:47.484Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:48.124Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:48.646Z INFO gateway GET /health 200 66ms
+2026-12-10T15:00:49.262Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:49.299Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:49.304Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:51.181Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:54.885Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:00:56.608Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:57.940Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:58.237Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:00:59.147Z INFO inventory scheduled job sync_prices finished in 90ms
+2026-12-10T15:01:01.339Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:02.086Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:05.923Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:06.136Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:07.027Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:07.583Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:13.902Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:15.957Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:18.898Z INFO billing scheduled job sync_prices finished in 89ms
+2026-12-10T15:01:19.276Z INFO billing request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:01:20.517Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:22.168Z INFO profile request handled path=/api/search status=200 dur=7ms
+2026-12-10T15:01:26.695Z INFO billing request handled path=/api/session status=200 dur=66ms
+2026-12-10T15:01:29.580Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:29.787Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:31.133Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:31.450Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:32.321Z DEBUG profile pool stats active=5 idle=9
+2026-12-10T15:01:33.081Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:33.991Z INFO gateway request handled path=/api/items status=200 dur=53ms
+2026-12-10T15:01:34.023Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:34.100Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:36.412Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:38.119Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:38.694Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:39.333Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:42.413Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:42.486Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:43.290Z INFO profile cache hit key=user:9450
+2026-12-10T15:01:43.562Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:43.945Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:45.589Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:45.895Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:46.273Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:48.046Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:48.067Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:48.751Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:49.201Z DEBUG gateway pool stats active=9 idle=9
+2026-12-10T15:01:49.868Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:01:49.947Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:52.372Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:52.646Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T15:01:55.284Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:55.945Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:57.434Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:58.773Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:01:58.889Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:09.406Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:11.037Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:14.992Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:17.843Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:22.627Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:25.126Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:25.391Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:25.707Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:26.545Z INFO inventory scheduled job sync_prices finished in 8ms
+2026-12-10T15:02:29.893Z INFO inventory cache hit key=user:60571
+2026-12-10T15:02:30.960Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:32.472Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:35.251Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:35.535Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:35.656Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:35.945Z INFO profile request handled path=/api/cart status=200 dur=85ms
+2026-12-10T15:02:38.015Z INFO inventory request handled path=/api/cart status=200 dur=46ms
+2026-12-10T15:02:39.371Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:39.826Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:41.149Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:42.516Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:44.749Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:44.970Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:46.452Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:46.604Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:02:47.411Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:48.987Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:49.081Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:53.373Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:56.368Z DEBUG billing pool stats active=3 idle=1
+2026-12-10T15:02:56.673Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:02:58.750Z INFO shipping GET /health 200 40ms
+2026-12-10T15:02:59.085Z INFO shipping cache hit key=user:48727
+2026-12-10T15:03:03.152Z INFO billing request handled path=/api/prices status=200 dur=70ms
+2026-12-10T15:03:03.269Z INFO notify GET /health 200 37ms
+2026-12-10T15:03:03.728Z DEBUG profile pool stats active=7 idle=1
+2026-12-10T15:03:06.043Z INFO gateway GET /health 200 19ms
+2026-12-10T15:03:06.369Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:08.562Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:09.049Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:13.128Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:14.093Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:14.295Z INFO billing request handled path=/api/cart status=200 dur=76ms
+2026-12-10T15:03:15.892Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:16.778Z WARN inventory slow request path=/api/cart dur=1111ms
+2026-12-10T15:03:19.867Z INFO notify request handled path=/api/items status=200 dur=38ms
+2026-12-10T15:03:22.765Z INFO inventory scheduled job sync_prices finished in 45ms
+2026-12-10T15:03:23.293Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:03:24.175Z INFO gateway GET /health 200 11ms
+2026-12-10T15:03:27.718Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:29.954Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:31.977Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:33.824Z DEBUG profile pool stats active=8 idle=3
+2026-12-10T15:03:36.455Z INFO profile GET /health 200 89ms
+2026-12-10T15:03:37.114Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:03:37.433Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:03:41.175Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:41.375Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:41.757Z INFO notify cache hit key=user:89111
+2026-12-10T15:03:43.621Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:44.392Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:03:46.410Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:47.276Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:47.455Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:50.397Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:50.992Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:56.755Z DEBUG notify pool stats active=5 idle=2
+2026-12-10T15:03:57.097Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:03:57.537Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:03:58.132Z INFO shipping request handled path=/api/search status=200 dur=62ms
+2026-12-10T15:03:59.032Z INFO notify GET /health 200 29ms
+2026-12-10T15:04:02.279Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:06.006Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:10.281Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:12.981Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:04:13.612Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:15.099Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:15.468Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:16.141Z INFO inventory request handled path=/api/session status=200 dur=44ms
+2026-12-10T15:04:16.213Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:18.538Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:18.623Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:18.876Z INFO inventory GET /health 200 7ms
+2026-12-10T15:04:20.158Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:22.130Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:22.307Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:23.775Z INFO notify request handled path=/api/items status=200 dur=68ms
+2026-12-10T15:04:24.315Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:24.375Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:28.625Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:30.372Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:33.181Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:35.252Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:35.333Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:35.982Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:45.120Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:47.217Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:47.742Z INFO billing request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T15:04:48.363Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:04:48.738Z INFO profile request handled path=/api/session status=200 dur=44ms
+2026-12-10T15:04:50.657Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:51.371Z INFO notify request handled path=/api/prices status=200 dur=32ms
+2026-12-10T15:04:53.061Z INFO inventory GET /health 200 17ms
+2026-12-10T15:04:55.215Z INFO billing GET /health 200 62ms
+2026-12-10T15:04:57.718Z INFO notify cache hit key=user:19875
+2026-12-10T15:04:58.490Z INFO inventory request handled path=/api/orders status=200 dur=19ms
+2026-12-10T15:04:58.799Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:04:59.515Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:00.326Z INFO billing GET /health 200 45ms
+2026-12-10T15:05:00.751Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:02.608Z DEBUG gateway pool stats active=1 idle=5
+2026-12-10T15:05:02.765Z INFO profile GET /health 200 33ms
+2026-12-10T15:05:04.077Z INFO billing request handled path=/api/cart status=200 dur=61ms
+2026-12-10T15:05:10.325Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:10.631Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:05:11.523Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:12.786Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:14.700Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:15.101Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:16.571Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:16.618Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:18.661Z INFO inventory request handled path=/api/search status=200 dur=42ms
+2026-12-10T15:05:18.746Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:23.542Z INFO profile GET /health 200 74ms
+2026-12-10T15:05:25.755Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:25.911Z INFO inventory GET /health 200 34ms
+2026-12-10T15:05:26.152Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:26.698Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:27.214Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:32.079Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:32.189Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:32.383Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:32.827Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:34.008Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:35.337Z INFO shipping request handled path=/api/cart status=200 dur=56ms
+2026-12-10T15:05:36.663Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:39.101Z INFO billing request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T15:05:40.085Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:41.878Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:43.771Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:43.974Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:44.094Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:45.283Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:50.992Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:53.044Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:53.314Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:05:53.733Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:05:57.578Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:01.859Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:01.884Z INFO profile GET /health 200 41ms
+2026-12-10T15:06:04.789Z INFO shipping request handled path=/api/cart status=200 dur=88ms
+2026-12-10T15:06:06.095Z INFO billing scheduled job sync_prices finished in 7ms
+2026-12-10T15:06:06.196Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:09.345Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:10.953Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:11.102Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:11.707Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:11.725Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:11.917Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:14.004Z INFO inventory GET /health 200 35ms
+2026-12-10T15:06:14.005Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:15.270Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:16.793Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:17.385Z INFO notify request handled path=/api/prices status=200 dur=5ms
+2026-12-10T15:06:18.686Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:21.091Z INFO notify request handled path=/api/items status=200 dur=60ms
+2026-12-10T15:06:25.146Z INFO profile cache hit key=user:58966
+2026-12-10T15:06:25.601Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:28.544Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:30.258Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:32.570Z INFO notify GET /health 200 55ms
+2026-12-10T15:06:35.458Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:35.897Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:39.030Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:44.152Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:44.961Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:45.310Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:49.429Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T15:06:50.329Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:53.169Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:57.208Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:06:58.042Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:06:58.400Z INFO gateway scheduled job sync_prices finished in 32ms
+2026-12-10T15:06:58.550Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:00.193Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:01.173Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:02.756Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:03.369Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:04.010Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:07:07.077Z INFO notify request handled path=/api/orders status=200 dur=83ms
+2026-12-10T15:07:07.116Z INFO gateway cache hit key=user:76494
+2026-12-10T15:07:07.525Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:10.689Z INFO billing request handled path=/api/session status=200 dur=89ms
+2026-12-10T15:07:11.155Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:11.351Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:12.710Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:13.377Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:15.562Z INFO notify scheduled job sync_prices finished in 25ms
+2026-12-10T15:07:18.395Z INFO billing GET /health 200 38ms
+2026-12-10T15:07:18.626Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:21.625Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:21.664Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:23.304Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:26.269Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:28.617Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:29.837Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:34.538Z INFO profile request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T15:07:34.932Z DEBUG billing pool stats active=6 idle=3
+2026-12-10T15:07:35.025Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:41.264Z INFO billing request handled path=/api/search status=200 dur=81ms
+2026-12-10T15:07:41.398Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:41.869Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:46.374Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:46.794Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:46.871Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:49.141Z INFO notify GET /health 200 52ms
+2026-12-10T15:07:49.583Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:49.944Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:49.986Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:50.970Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:52.425Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:53.335Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:53.625Z INFO notify GET /health 200 78ms
+2026-12-10T15:07:53.886Z DEBUG notify pool stats active=3 idle=7
+2026-12-10T15:07:54.220Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:54.263Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:55.566Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:57.804Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:07:58.235Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:07:59.287Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:00.955Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:02.272Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:02.390Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:02.512Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:03.399Z DEBUG notify pool stats active=1 idle=1
+2026-12-10T15:08:04.499Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:05.803Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:07.146Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:12.719Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:17.937Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:18.888Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:19.414Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:19.906Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:20.524Z INFO notify request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T15:08:21.469Z INFO inventory scheduled job sync_prices finished in 86ms
+2026-12-10T15:08:22.227Z INFO gateway GET /health 200 38ms
+2026-12-10T15:08:23.197Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:30.272Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:30.572Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:32.220Z INFO gateway GET /health 200 60ms
+2026-12-10T15:08:32.243Z INFO billing GET /health 200 46ms
+2026-12-10T15:08:34.780Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:35.745Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:37.648Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:08:37.800Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:38.596Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T15:08:39.056Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:40.090Z INFO shipping GET /health 200 74ms
+2026-12-10T15:08:40.796Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:41.616Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:41.825Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:42.343Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:43.076Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:43.752Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:45.535Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:47.941Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:52.688Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:52.772Z DEBUG gateway pool stats active=3 idle=2
+2026-12-10T15:08:54.763Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:57.620Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:08:58.144Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:08:58.919Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:08:59.358Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:00.320Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:03.662Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:07.772Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:08.478Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:08.740Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:09.240Z INFO shipping request handled path=/api/cart status=200 dur=71ms
+2026-12-10T15:09:09.556Z INFO notify GET /health 200 4ms
+2026-12-10T15:09:10.224Z INFO billing GET /health 200 28ms
+2026-12-10T15:09:11.274Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T15:09:12.330Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:09:15.265Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:16.035Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:17.310Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:18.110Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:20.566Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:24.854Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:25.432Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:25.471Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:26.910Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:27.943Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:28.301Z INFO gateway GET /health 200 56ms
+2026-12-10T15:09:28.387Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:29.277Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:30.642Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:32.593Z INFO inventory request handled path=/api/cart status=200 dur=18ms
+2026-12-10T15:09:34.794Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:35.484Z INFO profile scheduled job sync_prices finished in 5ms
+2026-12-10T15:09:37.059Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:39.219Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:40.996Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:44.036Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:45.900Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:46.283Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:47.000Z INFO inventory cache hit key=user:75681
+2026-12-10T15:09:48.042Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:49.103Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:51.825Z INFO profile cache hit key=user:4345
+2026-12-10T15:09:55.550Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:09:55.784Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:57.051Z INFO inventory request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T15:09:57.543Z INFO shipping GET /health 200 83ms
+2026-12-10T15:09:57.888Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:09:58.292Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:00.970Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:03.238Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:10:03.272Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:04.446Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:12.567Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:10:13.372Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:13.748Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:10:16.184Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:16.257Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:17.339Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:20.449Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:10:22.148Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:26.965Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:32.353Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:33.052Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:33.110Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:33.930Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:34.874Z INFO inventory cache hit key=user:34968
+2026-12-10T15:10:36.698Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:10:40.578Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:10:43.210Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:44.029Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:48.854Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:49.108Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:53.711Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:55.808Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:10:55.817Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:10:59.006Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:00.579Z DEBUG inventory pool stats active=5 idle=2
+2026-12-10T15:11:01.153Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:01.873Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:05.075Z INFO billing GET /health 200 35ms
+2026-12-10T15:11:05.374Z INFO gateway request handled path=/api/cart status=200 dur=63ms
+2026-12-10T15:11:07.836Z INFO notify request handled path=/api/prices status=200 dur=30ms
+2026-12-10T15:11:08.487Z INFO profile GET /health 200 74ms
+2026-12-10T15:11:12.909Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:13.385Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:19.567Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:20.389Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:11:21.369Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:21.993Z INFO notify GET /health 200 47ms
+2026-12-10T15:11:23.828Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:11:28.835Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:33.028Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:34.155Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:11:36.329Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:36.418Z INFO inventory request handled path=/api/session status=200 dur=78ms
+2026-12-10T15:11:36.534Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:37.746Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:11:39.827Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:40.712Z INFO profile request handled path=/api/items status=200 dur=74ms
+2026-12-10T15:11:42.756Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:42.893Z INFO gateway scheduled job sync_prices finished in 36ms
+2026-12-10T15:11:42.902Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:43.570Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:43.646Z INFO notify GET /health 200 13ms
+2026-12-10T15:11:45.612Z INFO billing cache hit key=user:28670
+2026-12-10T15:11:47.777Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:56.287Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:57.131Z INFO notify scheduled job sync_prices finished in 30ms
+2026-12-10T15:11:57.532Z INFO profile GET /health 200 79ms
+2026-12-10T15:11:58.873Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:11:59.364Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:00.034Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:01.336Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:03.067Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:03.806Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:03.874Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:12:04.566Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:06.327Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:06.545Z DEBUG shipping pool stats active=4 idle=8
+2026-12-10T15:12:10.871Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:11.107Z INFO inventory scheduled job sync_prices finished in 62ms
+2026-12-10T15:12:14.288Z INFO notify GET /health 200 24ms
+2026-12-10T15:12:16.852Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:18.613Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:23.303Z INFO gateway cache hit key=user:36403
+2026-12-10T15:12:24.714Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:26.560Z INFO notify cache hit key=user:52254
+2026-12-10T15:12:29.000Z INFO gateway cache hit key=user:99977
+2026-12-10T15:12:30.400Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:32.308Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:33.823Z INFO profile GET /health 200 66ms
+2026-12-10T15:12:34.858Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:39.180Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:39.335Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:40.135Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:42.147Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:42.428Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:46.392Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:46.404Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:46.883Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:47.746Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:48.132Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:53.534Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:55.076Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:56.723Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:12:57.017Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:12:58.263Z INFO profile GET /health 200 9ms
+2026-12-10T15:13:00.219Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:02.784Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:03.527Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:04.060Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:04.875Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:06.477Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:08.727Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:11.438Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:12.544Z INFO billing GET /health 200 34ms
+2026-12-10T15:13:14.916Z INFO shipping cache hit key=user:79875
+2026-12-10T15:13:18.507Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:19.494Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:22.647Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:23.725Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:24.555Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:26.099Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:26.845Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:29.435Z INFO shipping cache hit key=user:45315
+2026-12-10T15:13:30.438Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:30.620Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:31.261Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:33.379Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:35.230Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:36.761Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:37.871Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:38.569Z INFO notify GET /health 200 53ms
+2026-12-10T15:13:44.265Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:44.784Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:13:50.713Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:51.187Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:52.589Z INFO billing request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T15:13:52.978Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:58.892Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:13:59.785Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:02.438Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:04.041Z INFO gateway request handled path=/api/orders status=200 dur=42ms
+2026-12-10T15:14:04.125Z WARN inventory slow request path=/api/search dur=1525ms
+2026-12-10T15:14:05.896Z INFO gateway request handled path=/api/prices status=200 dur=28ms
+2026-12-10T15:14:05.955Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:06.954Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T15:14:11.058Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:11.591Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:14:14.486Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:17.170Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:18.259Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:14:18.592Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:14:23.681Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:26.109Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:27.596Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:31.820Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:32.921Z INFO profile request handled path=/api/orders status=200 dur=18ms
+2026-12-10T15:14:33.540Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:14:33.866Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T15:14:33.929Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:14:34.097Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:14:34.554Z INFO profile scheduled job sync_prices finished in 39ms
+2026-12-10T15:14:34.907Z INFO profile request handled path=/api/session status=200 dur=14ms
+2026-12-10T15:14:35.460Z INFO gateway GET /health 200 20ms
+2026-12-10T15:14:35.841Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:40.780Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:41.677Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:41.764Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:43.765Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:47.981Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:48.892Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:50.007Z INFO gateway request handled path=/api/session status=200 dur=16ms
+2026-12-10T15:14:51.522Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:55.753Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:14:55.906Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:03.159Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:03.718Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:15:05.108Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:05.257Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:07.474Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:11.549Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:12.330Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:14.728Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T15:15:14.987Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:18.159Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:18.227Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:19.142Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:21.086Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:24.417Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:25.254Z INFO shipping request handled path=/api/cart status=200 dur=54ms
+2026-12-10T15:15:25.917Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:26.239Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:15:26.809Z INFO billing cache hit key=user:95674
+2026-12-10T15:15:28.355Z INFO notify cache hit key=user:64274
+2026-12-10T15:15:30.381Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:30.585Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:30.661Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:30.997Z INFO profile request handled path=/api/items status=200 dur=57ms
+2026-12-10T15:15:31.052Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:15:31.367Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:32.878Z INFO billing request handled path=/api/users/me status=200 dur=64ms
+2026-12-10T15:15:35.914Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:15:38.232Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:40.456Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:41.586Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:43.259Z INFO shipping request handled path=/api/session status=200 dur=37ms
+2026-12-10T15:15:44.733Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:15:46.481Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:46.845Z INFO shipping request handled path=/api/orders status=200 dur=8ms
+2026-12-10T15:15:49.047Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:15:50.141Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:51.078Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:51.853Z INFO notify cache hit key=user:48520
+2026-12-10T15:15:52.608Z INFO inventory request handled path=/api/users/me status=200 dur=34ms
+2026-12-10T15:15:53.880Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:15:57.041Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:01.621Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:01.808Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:02.186Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:02.534Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:02.584Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:03.455Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:03.683Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:04.496Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:08.212Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:09.338Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:09.479Z INFO billing request handled path=/api/cart status=200 dur=71ms
+2026-12-10T15:16:11.905Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:11.998Z INFO billing request handled path=/api/cart status=200 dur=78ms
+2026-12-10T15:16:12.501Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:14.589Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:15.181Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:17.018Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:18.751Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:19.483Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:20.430Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:21.256Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:25.733Z INFO gateway cache hit key=user:82021
+2026-12-10T15:16:28.351Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:29.107Z INFO profile request handled path=/api/orders status=200 dur=58ms
+2026-12-10T15:16:29.195Z INFO gateway request handled path=/api/session status=200 dur=23ms
+2026-12-10T15:16:29.209Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:30.211Z INFO profile GET /health 200 86ms
+2026-12-10T15:16:31.333Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:34.486Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:35.206Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:36.043Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:37.036Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:39.375Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:39.679Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:42.242Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:45.089Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:47.016Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:16:47.494Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:47.761Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:16:54.790Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:01.863Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:02.186Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:03.738Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:03.993Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:05.669Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:07.892Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:08.490Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:09.011Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:09.926Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:10.455Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:10.715Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:12.843Z INFO shipping GET /health 200 64ms
+2026-12-10T15:17:13.175Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:14.463Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:15.551Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:15.756Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:17.005Z DEBUG shipping pool stats active=0 idle=6
+2026-12-10T15:17:17.920Z INFO shipping request handled path=/api/cart status=200 dur=38ms
+2026-12-10T15:17:19.910Z INFO billing request handled path=/api/orders status=200 dur=83ms
+2026-12-10T15:17:22.415Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:24.036Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:25.691Z INFO billing request handled path=/api/cart status=200 dur=21ms
+2026-12-10T15:17:28.984Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:29.984Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:32.023Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:33.447Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:33.932Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T15:17:34.851Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:36.796Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:48.015Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:17:48.118Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:49.467Z WARN gateway slow request path=/api/cart dur=1452ms
+2026-12-10T15:17:50.727Z INFO inventory request handled path=/api/search status=200 dur=80ms
+2026-12-10T15:17:55.696Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:17:59.353Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:01.155Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:02.256Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:02.686Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:07.937Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:09.387Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:10.461Z INFO shipping GET /health 200 69ms
+2026-12-10T15:18:12.047Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:14.825Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:15.297Z INFO profile GET /health 200 67ms
+2026-12-10T15:18:15.543Z WARN profile slow request path=/api/orders dur=1512ms
+2026-12-10T15:18:16.049Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:16.918Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:19.640Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:22.411Z DEBUG notify pool stats active=6 idle=9
+2026-12-10T15:18:24.411Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:27.316Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:27.969Z INFO shipping GET /health 200 68ms
+2026-12-10T15:18:31.987Z INFO inventory request handled path=/api/orders status=200 dur=37ms
+2026-12-10T15:18:32.114Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:33.516Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:34.789Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:35.072Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:37.461Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:37.485Z INFO notify GET /health 200 69ms
+2026-12-10T15:18:38.701Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:43.632Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:46.469Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:49.306Z INFO shipping request handled path=/api/cart status=200 dur=54ms
+2026-12-10T15:18:50.759Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:51.363Z INFO profile request handled path=/api/prices status=200 dur=59ms
+2026-12-10T15:18:51.819Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:55.274Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:55.734Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:56.970Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:18:58.150Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:18:58.959Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:00.222Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:04.808Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:05.011Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:08.188Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:08.587Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:09.185Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:09.222Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:09.392Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:10.748Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:11.200Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:11.628Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:14.299Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:15.187Z INFO notify scheduled job sync_prices finished in 82ms
+2026-12-10T15:19:15.739Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:16.567Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:16.856Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:19.360Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:20.289Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:21.661Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:24.675Z INFO shipping scheduled job sync_prices finished in 49ms
+2026-12-10T15:19:24.788Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:26.609Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:31.662Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:31.937Z INFO gateway request handled path=/api/items status=200 dur=31ms
+2026-12-10T15:19:35.264Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:38.192Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:41.345Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:42.381Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:45.051Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:45.183Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:45.364Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:45.857Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:19:46.470Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:48.466Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:49.758Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:53.134Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:53.456Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:56.426Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:57.370Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:19:57.418Z INFO inventory request handled path=/api/items status=200 dur=43ms
+2026-12-10T15:19:59.428Z DEBUG notify pool stats active=6 idle=7
+2026-12-10T15:19:59.645Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:00.283Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:01.690Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:02.512Z INFO billing request handled path=/api/orders status=200 dur=69ms
+2026-12-10T15:20:11.329Z INFO billing request handled path=/api/orders status=200 dur=77ms
+2026-12-10T15:20:11.933Z INFO inventory scheduled job sync_prices finished in 87ms
+2026-12-10T15:20:12.067Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:12.852Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:13.089Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:13.452Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:13.536Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:13.632Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:15.733Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:24.017Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:25.602Z INFO billing cache hit key=user:24765
+2026-12-10T15:20:32.032Z INFO gateway request handled path=/api/users/me status=200 dur=17ms
+2026-12-10T15:20:32.471Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:35.313Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:36.702Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:43.034Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:43.176Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:43.623Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:45.192Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:46.070Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T15:20:46.640Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:49.351Z INFO gateway GET /health 200 60ms
+2026-12-10T15:20:50.041Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:52.397Z INFO notify GET /health 200 29ms
+2026-12-10T15:20:53.038Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:53.818Z INFO notify scheduled job sync_prices finished in 20ms
+2026-12-10T15:20:54.400Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:54.549Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:54.977Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:20:55.465Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:20:57.823Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:02.691Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:03.448Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:04.273Z DEBUG billing pool stats active=0 idle=9
+2026-12-10T15:21:05.557Z INFO inventory request handled path=/api/search status=200 dur=22ms
+2026-12-10T15:21:07.795Z INFO notify request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T15:21:09.223Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:10.883Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:11.305Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:12.415Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:14.849Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:17.946Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:18.959Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:19.909Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:21.261Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:22.281Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:23.938Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:28.111Z INFO inventory request handled path=/api/orders status=200 dur=45ms
+2026-12-10T15:21:29.109Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:30.583Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:30.893Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:30.980Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:31.514Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:31.675Z DEBUG billing pool stats active=0 idle=1
+2026-12-10T15:21:33.677Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:35.550Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:35.825Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:39.025Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:39.544Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:39.896Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T15:21:44.015Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:45.549Z INFO billing GET /health 200 55ms
+2026-12-10T15:21:46.297Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:46.651Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:51.055Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:51.502Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:53.014Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:53.057Z INFO inventory cache hit key=user:78171
+2026-12-10T15:21:53.121Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:54.306Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:55.511Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:57.457Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:21:59.443Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:21:59.619Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:01.785Z INFO shipping request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T15:22:02.672Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:03.460Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:04.127Z INFO billing GET /health 200 32ms
+2026-12-10T15:22:04.919Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:05.066Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:08.595Z INFO billing cache hit key=user:84026
+2026-12-10T15:22:10.627Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:13.744Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T15:22:13.866Z WARN profile slow request path=/api/cart dur=1031ms
+2026-12-10T15:22:14.165Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T15:22:16.170Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:16.961Z INFO inventory cache hit key=user:5492
+2026-12-10T15:22:19.104Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:20.744Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:26.582Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:27.954Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:28.236Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:31.379Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:31.678Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:32.073Z INFO billing request handled path=/api/search status=200 dur=60ms
+2026-12-10T15:22:32.900Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:32.982Z INFO profile cache hit key=user:30068
+2026-12-10T15:22:34.339Z DEBUG notify pool stats active=9 idle=9
+2026-12-10T15:22:35.324Z INFO inventory GET /health 200 61ms
+2026-12-10T15:22:42.433Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:43.516Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:44.088Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:45.534Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:48.178Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:49.314Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:50.929Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:52.455Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:54.138Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:54.239Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:55.170Z INFO inventory request handled path=/api/cart status=200 dur=6ms
+2026-12-10T15:22:55.312Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:22:57.677Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:22:57.891Z INFO profile GET /health 200 47ms
+2026-12-10T15:22:58.108Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:00.734Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:23:00.881Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:01.594Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:02.969Z INFO gateway cache hit key=user:81887
+2026-12-10T15:23:03.638Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:04.105Z INFO profile cache hit key=user:55306
+2026-12-10T15:23:07.289Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:11.072Z INFO billing cache hit key=user:9222
+2026-12-10T15:23:11.247Z INFO shipping GET /health 200 89ms
+2026-12-10T15:23:14.415Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:18.658Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:19.096Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:19.244Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:20.760Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:21.816Z DEBUG notify pool stats active=5 idle=1
+2026-12-10T15:23:23.725Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:23.879Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:23:24.996Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:26.995Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:29.537Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:30.400Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:30.628Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:31.596Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:32.797Z INFO notify cache hit key=user:84984
+2026-12-10T15:23:32.917Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:35.173Z DEBUG gateway pool stats active=6 idle=1
+2026-12-10T15:23:39.585Z INFO shipping request handled path=/api/cart status=200 dur=7ms
+2026-12-10T15:23:41.669Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:47.486Z INFO gateway cache hit key=user:19794
+2026-12-10T15:23:48.448Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:50.551Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T15:23:51.756Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:23:54.877Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:00.261Z INFO shipping request handled path=/api/cart status=200 dur=50ms
+2026-12-10T15:24:01.116Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:01.364Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:08.330Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:08.357Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:13.575Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:13.976Z INFO shipping request handled path=/api/orders status=200 dur=43ms
+2026-12-10T15:24:14.986Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:16.523Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:16.941Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:16.970Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:17.261Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:17.947Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:18.310Z INFO notify cache hit key=user:88175
+2026-12-10T15:24:18.996Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:24.711Z INFO profile request handled path=/api/cart status=200 dur=35ms
+2026-12-10T15:24:25.165Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:25.819Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:27.514Z INFO inventory request handled path=/api/cart status=200 dur=42ms
+2026-12-10T15:24:28.559Z INFO inventory request handled path=/api/orders status=200 dur=10ms
+2026-12-10T15:24:29.067Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:30.570Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:31.197Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:31.497Z DEBUG shipping pool stats active=0 idle=3
+2026-12-10T15:24:32.965Z DEBUG inventory pool stats active=0 idle=0
+2026-12-10T15:24:33.290Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:33.659Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:36.647Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:38.273Z INFO gateway cache hit key=user:19416
+2026-12-10T15:24:39.402Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:40.800Z INFO shipping request handled path=/api/prices status=200 dur=4ms
+2026-12-10T15:24:43.207Z INFO notify GET /health 200 75ms
+2026-12-10T15:24:44.613Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:45.173Z INFO notify request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T15:24:46.041Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:46.198Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:53.712Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:54.861Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:24:54.931Z WARN notify slow request path=/api/prices dur=1067ms
+2026-12-10T15:24:56.348Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:24:56.643Z INFO shipping request handled path=/api/session status=200 dur=10ms
+2026-12-10T15:24:59.339Z INFO gateway request handled path=/api/session status=200 dur=49ms
+2026-12-10T15:25:00.930Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:03.999Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:09.208Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:10.828Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:12.627Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:13.386Z DEBUG shipping pool stats active=6 idle=0
+2026-12-10T15:25:16.047Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:20.778Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:20.896Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:22.857Z INFO notify GET /health 200 14ms
+2026-12-10T15:25:23.192Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:25.534Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:27.906Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:29.626Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:32.253Z INFO profile GET /health 200 7ms
+2026-12-10T15:25:33.952Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:35.107Z INFO billing request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T15:25:36.105Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:37.782Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:38.923Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:39.326Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:41.380Z INFO inventory cache hit key=user:8944
+2026-12-10T15:25:43.858Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:44.087Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:45.176Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:46.803Z INFO gateway cache hit key=user:10866
+2026-12-10T15:25:49.107Z INFO inventory GET /health 200 26ms
+2026-12-10T15:25:50.890Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:52.464Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:53.211Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:53.509Z DEBUG gateway pool stats active=8 idle=2
+2026-12-10T15:25:55.401Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:55.888Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:25:57.809Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:25:58.321Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:01.129Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:02.659Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:03.065Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:03.618Z INFO notify GET /health 200 26ms
+2026-12-10T15:26:04.034Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:05.183Z INFO notify GET /health 200 29ms
+2026-12-10T15:26:10.537Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:12.910Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:13.153Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:13.748Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:14.382Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:14.706Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:15.302Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:16.054Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:16.630Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:17.393Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:25.432Z INFO profile GET /health 200 4ms
+2026-12-10T15:26:26.454Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:26.585Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:27.279Z INFO shipping GET /health 200 13ms
+2026-12-10T15:26:28.840Z INFO notify GET /health 200 36ms
+2026-12-10T15:26:29.124Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T15:26:41.110Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:41.353Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:43.374Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:43.721Z INFO profile request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T15:26:43.992Z INFO inventory GET /health 200 13ms
+2026-12-10T15:26:45.593Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:46.381Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:46.955Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:51.976Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:53.024Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:53.052Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:54.126Z INFO inventory request handled path=/api/session status=200 dur=7ms
+2026-12-10T15:26:54.625Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:55.592Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:26:55.801Z INFO billing cache hit key=user:31773
+2026-12-10T15:26:56.538Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:26:58.793Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:27:00.583Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T15:27:01.600Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:27:03.241Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:04.027Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:05.885Z INFO notify request handled path=/api/session status=200 dur=83ms
+2026-12-10T15:27:06.667Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:07.660Z INFO shipping request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T15:27:07.850Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:10.179Z INFO billing request handled path=/api/items status=200 dur=80ms
+2026-12-10T15:27:10.312Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:11.639Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:12.235Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:13.691Z DEBUG gateway pool stats active=2 idle=0
+2026-12-10T15:27:15.174Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:18.334Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:18.901Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:27:20.244Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:22.043Z INFO inventory request handled path=/api/cart status=200 dur=84ms
+2026-12-10T15:27:23.169Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:27:25.519Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:29.564Z INFO billing cache hit key=user:95278
+2026-12-10T15:27:29.639Z INFO shipping GET /health 200 45ms
+2026-12-10T15:27:30.612Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:31.673Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:31.715Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:33.237Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:34.837Z INFO inventory GET /health 200 17ms
+2026-12-10T15:27:34.936Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:35.087Z DEBUG billing pool stats active=9 idle=9
+2026-12-10T15:27:36.186Z INFO inventory GET /health 200 87ms
+2026-12-10T15:27:36.724Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:27:40.940Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:43.635Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:44.409Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:46.452Z INFO notify request handled path=/api/session status=200 dur=6ms
+2026-12-10T15:27:47.094Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:48.776Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:50.294Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:50.343Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:50.873Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:27:53.504Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:54.828Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:27:57.085Z INFO shipping GET /health 200 46ms
+2026-12-10T15:27:57.291Z INFO shipping GET /health 200 87ms
+2026-12-10T15:28:00.376Z INFO inventory cache hit key=user:20803
+2026-12-10T15:28:03.471Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:04.051Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:04.082Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:04.641Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:04.797Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:05.769Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:14.409Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:15.193Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:15.805Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:17.173Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:17.459Z INFO profile cache hit key=user:98106
+2026-12-10T15:28:18.111Z INFO inventory cache hit key=user:95439
+2026-12-10T15:28:22.894Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:23.476Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:24.212Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:25.657Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:28.175Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:31.250Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:31.806Z INFO notify GET /health 200 52ms
+2026-12-10T15:28:32.463Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:32.979Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:37.854Z INFO notify request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T15:28:39.171Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:40.369Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:41.470Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:41.857Z INFO shipping GET /health 200 79ms
+2026-12-10T15:28:42.579Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:42.725Z INFO profile cache hit key=user:62336
+2026-12-10T15:28:44.984Z INFO notify GET /health 200 52ms
+2026-12-10T15:28:45.729Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:51.518Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:28:52.424Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:28:54.048Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:28:55.000Z INFO gateway GET /health 200 12ms
+2026-12-10T15:28:56.567Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:01.037Z INFO profile request handled path=/api/session status=200 dur=35ms
+2026-12-10T15:29:02.249Z INFO shipping cache hit key=user:2123
+2026-12-10T15:29:03.923Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:05.562Z INFO gateway request handled path=/api/cart status=200 dur=67ms
+2026-12-10T15:29:05.703Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:06.871Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:08.555Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:08.651Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:11.768Z INFO shipping request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T15:29:14.212Z DEBUG profile pool stats active=1 idle=1
+2026-12-10T15:29:14.428Z INFO inventory GET /health 200 78ms
+2026-12-10T15:29:15.259Z INFO billing request handled path=/api/orders status=200 dur=84ms
+2026-12-10T15:29:17.129Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:19.456Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:19.818Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:19.972Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:20.200Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:21.259Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:30.636Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:31.274Z INFO notify GET /health 200 74ms
+2026-12-10T15:29:33.017Z INFO gateway cache hit key=user:71745
+2026-12-10T15:29:34.366Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:34.661Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:37.106Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T15:29:40.754Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:41.370Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:47.523Z INFO profile request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T15:29:49.104Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:50.241Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:50.429Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:50.474Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:29:50.600Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:29:52.210Z ERROR front-proxy gateway: secure channel could not be established
+2026-12-10T15:29:57.627Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:30:00.892Z ERROR gateway SSL handshake failed: certificate expired (CN=api.partner.example)
+2026-12-10T15:30:02.029Z DEBUG notify pool stats active=0 idle=4

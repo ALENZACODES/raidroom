@@ -1,0 +1,7 @@
+{
+ "id": "dev-06",
+ "title": "search: pods restarting",
+ "alert": "PagerDuty: search error budget burn above 10x",
+ "service": "search",
+ "opened_at": "2026-12-10T14:57:00Z"
+}

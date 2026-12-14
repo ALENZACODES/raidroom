@@ -1,0 +1,7 @@
+{
+ "id": "dev-04",
+ "title": "payments: TLS errors",
+ "alert": "PagerDuty: payments error budget burn above 10x",
+ "service": "payments",
+ "opened_at": "2026-12-10T14:57:00Z"
+}

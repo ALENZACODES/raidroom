@@ -1,0 +1,1793 @@
+2026-12-10T14:00:03.361Z INFO checkout request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:00:10.217Z INFO catalog request handled path=/api/cart status=200 dur=62ms
+2026-12-10T14:00:14.009Z WARN payments slow request path=/api/users/me dur=1011ms
+2026-12-10T14:00:16.072Z INFO search GET /health 200 41ms
+2026-12-10T14:00:19.749Z INFO auth cache hit key=user:8164
+2026-12-10T14:00:21.128Z INFO payments cache hit key=user:45191
+2026-12-10T14:00:37.286Z INFO payments request handled path=/api/session status=200 dur=42ms
+2026-12-10T14:00:41.075Z INFO auth request handled path=/api/cart status=200 dur=7ms
+2026-12-10T14:00:41.933Z WARN catalog slow request path=/api/cart dur=1248ms
+2026-12-10T14:00:53.631Z INFO checkout request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T14:00:58.062Z INFO payments request handled path=/api/orders status=200 dur=37ms
+2026-12-10T14:00:58.489Z INFO orders request handled path=/api/items status=200 dur=39ms
+2026-12-10T14:00:58.542Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:00:59.851Z INFO search scheduled job sync_prices finished in 47ms
+2026-12-10T14:01:01.908Z INFO orders request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:01:06.460Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:01:13.801Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T14:01:16.712Z INFO search cache hit key=user:1370
+2026-12-10T14:01:26.437Z INFO checkout GET /health 200 37ms
+2026-12-10T14:01:26.911Z INFO auth cache hit key=user:17484
+2026-12-10T14:01:33.342Z INFO payments GET /health 200 19ms
+2026-12-10T14:01:34.642Z INFO payments cache hit key=user:44800
+2026-12-10T14:01:36.138Z INFO search request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:01:36.401Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:01:38.656Z DEBUG payments pool stats active=9 idle=3
+2026-12-10T14:02:04.862Z INFO auth request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:02:10.496Z INFO catalog request handled path=/api/search status=200 dur=79ms
+2026-12-10T14:02:13.249Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:02:15.467Z INFO orders request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:02:19.784Z INFO catalog GET /health 200 41ms
+2026-12-10T14:02:20.512Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:02:34.145Z INFO search cache hit key=user:83305
+2026-12-10T14:02:37.468Z INFO search request handled path=/api/search status=200 dur=33ms
+2026-12-10T14:02:41.530Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:03:03.466Z INFO checkout cache hit key=user:96691
+2026-12-10T14:03:04.861Z INFO orders GET /health 200 20ms
+2026-12-10T14:03:04.928Z INFO auth cache hit key=user:22095
+2026-12-10T14:03:05.519Z INFO checkout cache hit key=user:41689
+2026-12-10T14:03:08.107Z INFO payments GET /health 200 66ms
+2026-12-10T14:03:10.635Z INFO search request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:03:12.216Z DEBUG auth pool stats active=6 idle=8
+2026-12-10T14:03:26.630Z INFO auth cache hit key=user:42580
+2026-12-10T14:03:33.040Z INFO search request handled path=/api/search status=200 dur=54ms
+2026-12-10T14:03:46.049Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T14:03:50.189Z INFO auth request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:03:52.110Z INFO search request handled path=/api/session status=200 dur=45ms
+2026-12-10T14:03:59.599Z INFO auth cache hit key=user:57429
+2026-12-10T14:04:00.820Z INFO catalog request handled path=/api/prices status=200 dur=87ms
+2026-12-10T14:04:11.572Z INFO checkout request handled path=/api/prices status=200 dur=47ms
+2026-12-10T14:04:14.864Z INFO catalog GET /health 200 73ms
+2026-12-10T14:04:27.868Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:04:37.086Z INFO payments request handled path=/api/session status=200 dur=9ms
+2026-12-10T14:04:48.570Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:04:54.824Z INFO auth request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:05:08.594Z INFO catalog request handled path=/api/cart status=200 dur=6ms
+2026-12-10T14:05:09.338Z INFO orders scheduled job sync_prices finished in 38ms
+2026-12-10T14:05:13.726Z INFO catalog GET /health 200 79ms
+2026-12-10T14:05:27.493Z DEBUG search pool stats active=1 idle=6
+2026-12-10T14:05:31.274Z INFO payments cache hit key=user:57677
+2026-12-10T14:05:35.303Z INFO orders GET /health 200 75ms
+2026-12-10T14:05:48.613Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:05:49.214Z INFO auth GET /health 200 28ms
+2026-12-10T14:05:50.613Z INFO orders cache hit key=user:12881
+2026-12-10T14:06:16.822Z INFO orders request handled path=/api/search status=200 dur=45ms
+2026-12-10T14:06:17.387Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:06:58.766Z INFO catalog cache hit key=user:44378
+2026-12-10T14:07:07.140Z INFO auth request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:07:13.402Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T14:07:17.169Z DEBUG checkout pool stats active=7 idle=8
+2026-12-10T14:07:28.726Z DEBUG auth pool stats active=1 idle=1
+2026-12-10T14:07:37.748Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:07:43.138Z INFO payments request handled path=/api/items status=200 dur=10ms
+2026-12-10T14:07:43.583Z INFO auth GET /health 200 21ms
+2026-12-10T14:07:45.592Z INFO orders cache hit key=user:1021
+2026-12-10T14:07:50.711Z INFO checkout cache hit key=user:34077
+2026-12-10T14:07:54.301Z INFO payments cache hit key=user:23813
+2026-12-10T14:07:55.687Z DEBUG catalog pool stats active=3 idle=8
+2026-12-10T14:07:58.654Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:08:04.212Z INFO search request handled path=/api/session status=200 dur=74ms
+2026-12-10T14:08:04.244Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:08:09.808Z INFO auth GET /health 200 77ms
+2026-12-10T14:08:18.792Z INFO checkout GET /health 200 59ms
+2026-12-10T14:08:21.169Z INFO checkout request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:08:27.257Z INFO catalog GET /health 200 12ms
+2026-12-10T14:08:31.009Z DEBUG checkout pool stats active=9 idle=6
+2026-12-10T14:08:35.514Z INFO search cache hit key=user:21480
+2026-12-10T14:08:38.436Z INFO orders cache hit key=user:7421
+2026-12-10T14:08:41.577Z INFO auth request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:08:48.569Z INFO payments request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:08:50.309Z INFO search cache hit key=user:78023
+2026-12-10T14:08:52.690Z INFO payments cache hit key=user:51706
+2026-12-10T14:08:54.315Z WARN checkout slow request path=/api/session dur=1226ms
+2026-12-10T14:08:54.850Z INFO search GET /health 200 14ms
+2026-12-10T14:08:59.035Z INFO search cache hit key=user:8376
+2026-12-10T14:08:59.857Z INFO auth request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:09:03.317Z INFO payments request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:09:07.555Z INFO auth request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:09:14.478Z INFO orders request handled path=/api/cart status=200 dur=35ms
+2026-12-10T14:09:27.624Z INFO payments request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:09:32.880Z INFO search cache hit key=user:14513
+2026-12-10T14:09:43.505Z INFO orders request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:09:54.585Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T14:09:55.555Z INFO auth request handled path=/api/orders status=200 dur=36ms
+2026-12-10T14:09:57.777Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:10:04.008Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:10:07.618Z INFO payments request handled path=/api/items status=200 dur=90ms
+2026-12-10T14:10:10.909Z DEBUG catalog pool stats active=2 idle=2
+2026-12-10T14:10:11.632Z INFO search GET /health 200 90ms
+2026-12-10T14:10:26.936Z INFO search request handled path=/api/session status=200 dur=9ms
+2026-12-10T14:10:30.070Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:10:32.483Z WARN catalog slow request path=/api/search dur=1066ms
+2026-12-10T14:11:11.588Z DEBUG checkout pool stats active=3 idle=0
+2026-12-10T14:11:11.925Z INFO checkout GET /health 200 71ms
+2026-12-10T14:11:17.343Z INFO catalog request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:11:21.533Z INFO auth scheduled job sync_prices finished in 72ms
+2026-12-10T14:11:26.349Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:11:32.107Z WARN payments slow request path=/api/search dur=1476ms
+2026-12-10T14:11:46.177Z INFO auth GET /health 200 53ms
+2026-12-10T14:11:47.796Z INFO catalog request handled path=/api/session status=200 dur=86ms
+2026-12-10T14:11:55.602Z INFO orders request handled path=/api/cart status=200 dur=32ms
+2026-12-10T14:11:56.441Z INFO checkout request handled path=/api/orders status=200 dur=18ms
+2026-12-10T14:11:59.483Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T14:12:00.914Z INFO search cache hit key=user:83851
+2026-12-10T14:12:01.949Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T14:12:07.321Z INFO orders request handled path=/api/search status=200 dur=13ms
+2026-12-10T14:12:22.850Z INFO auth GET /health 200 57ms
+2026-12-10T14:12:24.391Z INFO search GET /health 200 41ms
+2026-12-10T14:12:25.993Z INFO orders request handled path=/api/prices status=200 dur=40ms
+2026-12-10T14:12:27.141Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:12:28.826Z INFO checkout scheduled job sync_prices finished in 55ms
+2026-12-10T14:12:36.790Z WARN checkout slow request path=/api/orders dur=980ms
+2026-12-10T14:12:45.125Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:12:48.961Z INFO orders GET /health 200 67ms
+2026-12-10T14:12:49.072Z INFO payments scheduled job sync_prices finished in 77ms
+2026-12-10T14:12:50.374Z INFO checkout scheduled job sync_prices finished in 33ms
+2026-12-10T14:12:53.815Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T14:13:01.285Z INFO auth request handled path=/api/items status=200 dur=67ms
+2026-12-10T14:13:04.400Z INFO payments GET /health 200 73ms
+2026-12-10T14:13:05.764Z INFO catalog GET /health 200 8ms
+2026-12-10T14:13:13.539Z INFO checkout request handled path=/api/items status=200 dur=61ms
+2026-12-10T14:13:14.341Z INFO orders GET /health 200 9ms
+2026-12-10T14:13:24.641Z INFO catalog request handled path=/api/prices status=200 dur=55ms
+2026-12-10T14:14:01.819Z INFO checkout request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:14:04.767Z INFO orders request handled path=/api/prices status=200 dur=18ms
+2026-12-10T14:14:05.602Z INFO payments cache hit key=user:32401
+2026-12-10T14:14:12.784Z INFO payments GET /health 200 25ms
+2026-12-10T14:14:17.219Z INFO payments GET /health 200 22ms
+2026-12-10T14:14:19.120Z INFO orders request handled path=/api/orders status=200 dur=81ms
+2026-12-10T14:14:20.582Z INFO catalog worker heartbeat ok queue_depth=2
+2026-12-10T14:14:21.855Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T14:14:22.717Z INFO search request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:14:25.605Z INFO orders request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:14:38.307Z INFO auth cache hit key=user:26425
+2026-12-10T14:14:52.285Z INFO auth GET /health 200 59ms
+2026-12-10T14:14:54.920Z INFO search GET /health 200 5ms
+2026-12-10T14:14:55.919Z INFO auth request handled path=/api/prices status=200 dur=68ms
+2026-12-10T14:14:56.322Z INFO catalog GET /health 200 15ms
+2026-12-10T14:15:05.138Z INFO payments request handled path=/api/items status=200 dur=44ms
+2026-12-10T14:15:05.315Z INFO checkout request handled path=/api/cart status=200 dur=45ms
+2026-12-10T14:15:06.518Z INFO auth request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:15:18.496Z INFO search cache hit key=user:26571
+2026-12-10T14:15:32.930Z DEBUG auth pool stats active=3 idle=4
+2026-12-10T14:15:45.670Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:15:46.717Z INFO payments request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:15:54.007Z INFO orders GET /health 200 78ms
+2026-12-10T14:15:55.595Z INFO payments GET /health 200 73ms
+2026-12-10T14:15:59.410Z INFO orders cache hit key=user:19217
+2026-12-10T14:16:03.849Z INFO checkout cache hit key=user:35140
+2026-12-10T14:16:04.953Z INFO orders GET /health 200 48ms
+2026-12-10T14:16:05.670Z INFO catalog request handled path=/api/session status=200 dur=22ms
+2026-12-10T14:16:10.760Z INFO checkout cache hit key=user:19838
+2026-12-10T14:16:14.970Z INFO orders GET /health 200 26ms
+2026-12-10T14:16:33.214Z INFO auth GET /health 200 54ms
+2026-12-10T14:16:35.755Z INFO checkout cache hit key=user:81314
+2026-12-10T14:16:42.926Z INFO search request handled path=/api/orders status=200 dur=17ms
+2026-12-10T14:16:44.187Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:16:45.632Z WARN payments slow request path=/api/items dur=1373ms
+2026-12-10T14:16:47.268Z INFO orders request handled path=/api/session status=200 dur=87ms
+2026-12-10T14:16:51.643Z INFO catalog request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T14:17:08.494Z INFO auth request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T14:17:10.128Z INFO auth GET /health 200 90ms
+2026-12-10T14:17:12.009Z INFO search request handled path=/api/cart status=200 dur=67ms
+2026-12-10T14:17:14.719Z INFO catalog request handled path=/api/session status=200 dur=30ms
+2026-12-10T14:17:17.747Z INFO payments GET /health 200 22ms
+2026-12-10T14:17:20.455Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T14:17:25.650Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:17:33.093Z DEBUG payments pool stats active=9 idle=4
+2026-12-10T14:17:34.022Z INFO checkout request handled path=/api/items status=200 dur=36ms
+2026-12-10T14:17:34.169Z INFO checkout cache hit key=user:65311
+2026-12-10T14:17:39.445Z INFO payments cache hit key=user:98723
+2026-12-10T14:17:41.609Z INFO auth GET /health 200 27ms
+2026-12-10T14:17:43.996Z INFO checkout request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T14:17:46.395Z INFO catalog cache hit key=user:94883
+2026-12-10T14:17:48.040Z INFO catalog GET /health 200 43ms
+2026-12-10T14:17:51.601Z INFO orders cache hit key=user:89570
+2026-12-10T14:17:51.623Z DEBUG auth pool stats active=8 idle=6
+2026-12-10T14:17:52.713Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T14:17:54.396Z INFO catalog GET /health 200 78ms
+2026-12-10T14:18:02.934Z INFO auth request handled path=/api/orders status=200 dur=87ms
+2026-12-10T14:18:08.178Z INFO orders GET /health 200 13ms
+2026-12-10T14:18:24.762Z INFO catalog request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:18:26.963Z INFO search request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:18:28.543Z INFO payments request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:18:30.904Z INFO search request handled path=/api/items status=200 dur=44ms
+2026-12-10T14:18:47.470Z DEBUG auth pool stats active=2 idle=1
+2026-12-10T14:18:48.429Z INFO payments cache hit key=user:35219
+2026-12-10T14:18:57.576Z INFO orders cache hit key=user:42470
+2026-12-10T14:19:02.203Z INFO checkout request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T14:19:06.985Z INFO checkout cache hit key=user:84982
+2026-12-10T14:19:08.292Z INFO catalog cache hit key=user:27487
+2026-12-10T14:19:16.373Z INFO payments GET /health 200 7ms
+2026-12-10T14:19:20.542Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:19:22.884Z INFO auth GET /health 200 23ms
+2026-12-10T14:19:27.983Z INFO catalog scheduled job sync_prices finished in 42ms
+2026-12-10T14:19:35.130Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:19:42.945Z DEBUG checkout pool stats active=7 idle=3
+2026-12-10T14:19:54.526Z INFO orders request handled path=/api/cart status=200 dur=6ms
+2026-12-10T14:19:56.094Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:20:03.084Z INFO checkout request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:20:10.318Z INFO orders request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:20:11.194Z WARN payments slow request path=/api/orders dur=1281ms
+2026-12-10T14:20:20.131Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:20:31.353Z INFO catalog GET /health 200 61ms
+2026-12-10T14:20:31.920Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:20:32.721Z INFO catalog cache hit key=user:59868
+2026-12-10T14:20:40.237Z INFO catalog cache hit key=user:28261
+2026-12-10T14:20:41.534Z INFO payments GET /health 200 75ms
+2026-12-10T14:20:43.317Z INFO payments request handled path=/api/users/me status=200 dur=57ms
+2026-12-10T14:20:49.701Z INFO search request handled path=/api/prices status=200 dur=66ms
+2026-12-10T14:20:51.205Z INFO search request handled path=/api/orders status=200 dur=47ms
+2026-12-10T14:20:51.939Z INFO catalog GET /health 200 69ms
+2026-12-10T14:21:10.666Z INFO search request handled path=/api/search status=200 dur=62ms
+2026-12-10T14:21:18.758Z INFO auth request handled path=/api/orders status=200 dur=58ms
+2026-12-10T14:21:18.827Z INFO orders request handled path=/api/session status=200 dur=84ms
+2026-12-10T14:21:22.669Z INFO payments cache hit key=user:89567
+2026-12-10T14:21:26.377Z DEBUG payments pool stats active=2 idle=8
+2026-12-10T14:21:32.525Z INFO payments request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:21:32.934Z WARN payments slow request path=/api/orders dur=1428ms
+2026-12-10T14:21:43.154Z INFO search request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:21:46.118Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:21:47.628Z INFO catalog request handled path=/api/orders status=200 dur=85ms
+2026-12-10T14:21:57.284Z INFO payments cache hit key=user:1569
+2026-12-10T14:22:13.521Z WARN orders slow request path=/api/orders dur=1116ms
+2026-12-10T14:22:14.228Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:22:14.265Z INFO search GET /health 200 70ms
+2026-12-10T14:22:14.754Z INFO checkout GET /health 200 12ms
+2026-12-10T14:22:30.345Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:22:33.389Z DEBUG checkout pool stats active=7 idle=7
+2026-12-10T14:22:43.045Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:22:44.679Z INFO checkout cache hit key=user:37010
+2026-12-10T14:22:46.876Z WARN auth slow request path=/api/users/me dur=1011ms
+2026-12-10T14:22:56.425Z INFO payments scheduled job sync_prices finished in 9ms
+2026-12-10T14:22:57.495Z INFO auth request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:23:06.795Z INFO orders cache hit key=user:69710
+2026-12-10T14:23:09.024Z INFO checkout request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:23:14.114Z INFO payments request handled path=/api/cart status=200 dur=73ms
+2026-12-10T14:23:16.851Z DEBUG search pool stats active=3 idle=9
+2026-12-10T14:23:28.284Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:23:30.799Z INFO auth request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:23:34.318Z INFO orders request handled path=/api/search status=200 dur=89ms
+2026-12-10T14:23:35.535Z INFO search GET /health 200 20ms
+2026-12-10T14:23:41.980Z INFO checkout cache hit key=user:45975
+2026-12-10T14:23:46.975Z INFO auth scheduled job sync_prices finished in 36ms
+2026-12-10T14:24:43.013Z INFO payments GET /health 200 65ms
+2026-12-10T14:24:56.767Z INFO search request handled path=/api/prices status=200 dur=59ms
+2026-12-10T14:25:04.911Z INFO payments cache hit key=user:79611
+2026-12-10T14:25:06.226Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:25:06.271Z DEBUG payments pool stats active=5 idle=4
+2026-12-10T14:25:12.686Z INFO payments request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:25:15.173Z INFO auth request handled path=/api/items status=200 dur=10ms
+2026-12-10T14:25:38.617Z INFO payments cache hit key=user:60565
+2026-12-10T14:25:43.426Z INFO orders cache hit key=user:12347
+2026-12-10T14:25:47.239Z INFO search request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:25:54.999Z DEBUG checkout pool stats active=1 idle=8
+2026-12-10T14:26:01.740Z INFO checkout request handled path=/api/search status=200 dur=8ms
+2026-12-10T14:26:10.849Z INFO search request handled path=/api/prices status=200 dur=34ms
+2026-12-10T14:26:13.060Z INFO checkout scheduled job sync_prices finished in 53ms
+2026-12-10T14:26:16.081Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:26:36.505Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T14:26:38.805Z INFO catalog GET /health 200 71ms
+2026-12-10T14:26:49.765Z INFO catalog cache hit key=user:60197
+2026-12-10T14:26:51.548Z INFO auth cache hit key=user:2585
+2026-12-10T14:27:05.008Z INFO catalog cache hit key=user:69218
+2026-12-10T14:27:08.273Z INFO orders request handled path=/api/items status=200 dur=8ms
+2026-12-10T14:27:21.236Z INFO catalog request handled path=/api/cart status=200 dur=51ms
+2026-12-10T14:27:22.295Z INFO search request handled path=/api/cart status=200 dur=78ms
+2026-12-10T14:27:23.849Z INFO checkout request handled path=/api/items status=200 dur=34ms
+2026-12-10T14:27:27.658Z WARN catalog slow request path=/api/cart dur=1330ms
+2026-12-10T14:27:31.771Z INFO orders cache hit key=user:69964
+2026-12-10T14:27:31.786Z INFO checkout cache hit key=user:52448
+2026-12-10T14:27:50.181Z DEBUG catalog pool stats active=6 idle=9
+2026-12-10T14:27:51.017Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:27:52.546Z INFO search cache hit key=user:28620
+2026-12-10T14:27:55.555Z INFO payments cache hit key=user:57174
+2026-12-10T14:27:57.680Z INFO checkout cache hit key=user:16775
+2026-12-10T14:28:12.034Z INFO payments GET /health 200 87ms
+2026-12-10T14:28:19.615Z INFO auth request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:28:25.330Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:28:35.970Z INFO orders GET /health 200 7ms
+2026-12-10T14:28:39.726Z INFO orders GET /health 200 34ms
+2026-12-10T14:28:51.690Z INFO catalog request handled path=/api/prices status=200 dur=77ms
+2026-12-10T14:28:58.360Z INFO payments request handled path=/api/session status=200 dur=9ms
+2026-12-10T14:28:59.441Z DEBUG auth pool stats active=8 idle=7
+2026-12-10T14:29:06.733Z INFO auth GET /health 200 55ms
+2026-12-10T14:29:09.697Z INFO orders request handled path=/api/items status=200 dur=10ms
+2026-12-10T14:29:13.587Z INFO catalog GET /health 200 89ms
+2026-12-10T14:29:17.820Z INFO payments cache hit key=user:62912
+2026-12-10T14:29:23.253Z WARN checkout slow request path=/api/items dur=1014ms
+2026-12-10T14:29:26.279Z INFO catalog request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T14:29:31.918Z INFO catalog scheduled job sync_prices finished in 74ms
+2026-12-10T14:29:36.747Z INFO search GET /health 200 50ms
+2026-12-10T14:29:43.504Z INFO catalog request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:29:50.339Z INFO catalog scheduled job sync_prices finished in 25ms
+2026-12-10T14:29:52.976Z DEBUG catalog pool stats active=9 idle=6
+2026-12-10T14:29:57.837Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:29:58.521Z INFO checkout cache hit key=user:95794
+2026-12-10T14:30:02.256Z INFO catalog request handled path=/api/session status=200 dur=20ms
+2026-12-10T14:30:09.889Z INFO checkout request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:30:13.962Z INFO search request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:30:15.948Z INFO payments GET /health 200 74ms
+2026-12-10T14:30:16.365Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:30:18.472Z INFO orders cache hit key=user:79452
+2026-12-10T14:30:24.663Z INFO search request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:30:29.474Z INFO catalog request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:30:57.082Z INFO auth request handled path=/api/cart status=200 dur=44ms
+2026-12-10T14:30:57.457Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:31:01.228Z WARN orders slow request path=/api/search dur=1276ms
+2026-12-10T14:31:12.572Z INFO search scheduled job sync_prices finished in 22ms
+2026-12-10T14:31:28.446Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:31:31.755Z INFO orders request handled path=/api/users/me status=200 dur=11ms
+2026-12-10T14:31:33.978Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:31:37.223Z INFO catalog request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:31:38.732Z INFO checkout request handled path=/api/orders status=200 dur=87ms
+2026-12-10T14:31:48.217Z INFO search GET /health 200 78ms
+2026-12-10T14:31:55.119Z INFO catalog cache hit key=user:89424
+2026-12-10T14:31:58.192Z INFO auth GET /health 200 56ms
+2026-12-10T14:32:12.556Z INFO catalog cache hit key=user:63830
+2026-12-10T14:32:23.236Z INFO search GET /health 200 60ms
+2026-12-10T14:32:25.308Z INFO checkout request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:32:40.584Z DEBUG checkout pool stats active=6 idle=4
+2026-12-10T14:32:45.489Z INFO checkout GET /health 200 28ms
+2026-12-10T14:33:05.931Z INFO orders request handled path=/api/session status=200 dur=51ms
+2026-12-10T14:33:11.643Z INFO catalog GET /health 200 16ms
+2026-12-10T14:33:23.999Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:33:45.323Z INFO payments GET /health 200 45ms
+2026-12-10T14:33:47.815Z INFO checkout request handled path=/api/prices status=200 dur=78ms
+2026-12-10T14:33:53.590Z INFO orders request handled path=/api/prices status=200 dur=65ms
+2026-12-10T14:34:16.015Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:34:19.740Z INFO auth cache hit key=user:45553
+2026-12-10T14:34:19.779Z INFO orders request handled path=/api/session status=200 dur=79ms
+2026-12-10T14:34:25.536Z DEBUG search pool stats active=3 idle=6
+2026-12-10T14:34:28.763Z WARN payments slow request path=/api/search dur=912ms
+2026-12-10T14:34:34.167Z INFO orders GET /health 200 10ms
+2026-12-10T14:34:50.276Z INFO search request handled path=/api/cart status=200 dur=54ms
+2026-12-10T14:34:53.719Z DEBUG auth pool stats active=8 idle=4
+2026-12-10T14:34:56.253Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:35:06.683Z INFO catalog GET /health 200 18ms
+2026-12-10T14:35:22.160Z INFO catalog GET /health 200 46ms
+2026-12-10T14:35:22.440Z INFO payments GET /health 200 63ms
+2026-12-10T14:35:25.208Z INFO orders request handled path=/api/session status=200 dur=53ms
+2026-12-10T14:35:39.233Z WARN orders slow request path=/api/search dur=1400ms
+2026-12-10T14:35:44.299Z INFO orders request handled path=/api/search status=200 dur=59ms
+2026-12-10T14:35:44.597Z INFO checkout request handled path=/api/orders status=200 dur=58ms
+2026-12-10T14:35:49.128Z INFO catalog cache hit key=user:74568
+2026-12-10T14:36:00.547Z INFO catalog request handled path=/api/items status=200 dur=5ms
+2026-12-10T14:36:00.562Z INFO catalog request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:36:02.324Z INFO auth request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:36:03.860Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:36:16.369Z INFO search GET /health 200 24ms
+2026-12-10T14:36:17.985Z INFO orders cache hit key=user:43949
+2026-12-10T14:36:21.889Z INFO search request handled path=/api/orders status=200 dur=11ms
+2026-12-10T14:36:28.146Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:36:31.492Z INFO search request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:36:41.241Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:36:44.600Z INFO payments scheduled job sync_prices finished in 13ms
+2026-12-10T14:36:52.921Z INFO search request handled path=/api/session status=200 dur=81ms
+2026-12-10T14:36:56.000Z INFO catalog request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:37:04.156Z INFO auth request handled path=/api/session status=200 dur=78ms
+2026-12-10T14:37:04.352Z INFO payments scheduled job sync_prices finished in 41ms
+2026-12-10T14:37:10.431Z INFO catalog cache hit key=user:85978
+2026-12-10T14:37:12.035Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:37:18.999Z INFO payments request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T14:37:24.854Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:37:27.767Z DEBUG auth pool stats active=7 idle=6
+2026-12-10T14:37:40.230Z INFO checkout GET /health 200 36ms
+2026-12-10T14:37:41.593Z INFO auth GET /health 200 83ms
+2026-12-10T14:37:47.156Z INFO search GET /health 200 26ms
+2026-12-10T14:37:48.859Z INFO payments cache hit key=user:46124
+2026-12-10T14:37:50.270Z INFO orders request handled path=/api/search status=200 dur=51ms
+2026-12-10T14:37:54.509Z INFO orders request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:37:57.521Z INFO auth request handled path=/api/cart status=200 dur=88ms
+2026-12-10T14:38:04.435Z INFO auth request handled path=/api/cart status=200 dur=23ms
+2026-12-10T14:38:06.824Z INFO checkout cache hit key=user:72825
+2026-12-10T14:38:14.034Z INFO search request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T14:38:22.687Z INFO orders request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:38:28.821Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:38:33.220Z INFO auth request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:38:33.570Z INFO auth GET /health 200 41ms
+2026-12-10T14:38:35.716Z INFO search cache hit key=user:41256
+2026-12-10T14:38:38.229Z WARN payments slow request path=/api/search dur=1314ms
+2026-12-10T14:38:39.226Z INFO search request handled path=/api/cart status=200 dur=41ms
+2026-12-10T14:38:46.575Z DEBUG orders pool stats active=0 idle=5
+2026-12-10T14:38:48.642Z INFO orders cache hit key=user:81492
+2026-12-10T14:38:51.780Z INFO checkout scheduled job sync_prices finished in 41ms
+2026-12-10T14:38:55.002Z INFO orders cache hit key=user:92553
+2026-12-10T14:39:01.521Z INFO search request handled path=/api/search status=200 dur=37ms
+2026-12-10T14:39:02.431Z INFO orders request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:39:05.866Z INFO auth request handled path=/api/search status=200 dur=7ms
+2026-12-10T14:39:11.469Z INFO checkout request handled path=/api/search status=200 dur=9ms
+2026-12-10T14:39:22.421Z WARN checkout slow request path=/api/prices dur=972ms
+2026-12-10T14:39:23.306Z INFO search request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:39:30.196Z DEBUG checkout pool stats active=9 idle=3
+2026-12-10T14:39:37.695Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T14:39:39.773Z INFO catalog cache hit key=user:83958
+2026-12-10T14:39:41.024Z INFO orders GET /health 200 20ms
+2026-12-10T14:39:43.201Z INFO auth GET /health 200 16ms
+2026-12-10T14:39:46.393Z INFO catalog GET /health 200 58ms
+2026-12-10T14:39:49.196Z DEBUG catalog pool stats active=9 idle=7
+2026-12-10T14:39:51.863Z INFO auth scheduled job sync_prices finished in 11ms
+2026-12-10T14:39:52.569Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:39:58.883Z INFO auth request handled path=/api/prices status=200 dur=28ms
+2026-12-10T14:40:14.507Z INFO orders cache hit key=user:92127
+2026-12-10T14:40:14.601Z INFO checkout scheduled job sync_prices finished in 8ms
+2026-12-10T14:40:17.201Z INFO search request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:40:21.187Z INFO catalog request handled path=/api/users/me status=200 dur=33ms
+2026-12-10T14:40:32.445Z INFO catalog cache hit key=user:66370
+2026-12-10T14:40:53.908Z INFO auth request handled path=/api/users/me status=200 dur=8ms
+2026-12-10T14:41:09.897Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:41:10.588Z INFO orders worker heartbeat ok queue_depth=5
+2026-12-10T14:41:13.341Z WARN orders slow request path=/api/orders dur=1417ms
+2026-12-10T14:41:14.884Z INFO payments cache hit key=user:61644
+2026-12-10T14:41:30.535Z INFO payments cache hit key=user:42775
+2026-12-10T14:41:42.402Z INFO orders cache hit key=user:5400
+2026-12-10T14:41:45.004Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:41:45.349Z INFO catalog GET /health 200 6ms
+2026-12-10T14:41:53.957Z WARN payments slow request path=/api/prices dur=1498ms
+2026-12-10T14:41:57.254Z INFO search request handled path=/api/cart status=200 dur=55ms
+2026-12-10T14:42:01.636Z INFO orders request handled path=/api/cart status=200 dur=8ms
+2026-12-10T14:42:08.955Z INFO payments cache hit key=user:93007
+2026-12-10T14:42:10.009Z INFO checkout request handled path=/api/orders status=200 dur=88ms
+2026-12-10T14:42:14.696Z INFO checkout request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:42:22.768Z WARN payments slow request path=/api/orders dur=986ms
+2026-12-10T14:42:25.052Z INFO auth GET /health 200 61ms
+2026-12-10T14:42:25.489Z INFO payments request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:42:36.456Z INFO orders request handled path=/api/orders status=200 dur=80ms
+2026-12-10T14:43:01.064Z INFO payments request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:43:02.576Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:43:04.193Z INFO auth request handled path=/api/users/me status=200 dur=89ms
+2026-12-10T14:43:08.494Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:43:35.204Z INFO checkout scheduled job sync_prices finished in 65ms
+2026-12-10T14:43:45.168Z INFO payments GET /health 200 78ms
+2026-12-10T14:43:46.935Z INFO checkout request handled path=/api/items status=200 dur=63ms
+2026-12-10T14:43:53.667Z INFO orders scheduled job sync_prices finished in 45ms
+2026-12-10T14:43:56.504Z WARN checkout slow request path=/api/session dur=1352ms
+2026-12-10T14:44:17.416Z INFO payments GET /health 200 70ms
+2026-12-10T14:44:25.217Z INFO auth cache hit key=user:23808
+2026-12-10T14:44:29.121Z INFO search request handled path=/api/cart status=200 dur=29ms
+2026-12-10T14:44:35.395Z INFO auth GET /health 200 8ms
+2026-12-10T14:44:45.736Z INFO orders request handled path=/api/prices status=200 dur=76ms
+2026-12-10T14:44:48.135Z INFO auth GET /health 200 43ms
+2026-12-10T14:44:52.180Z INFO checkout cache hit key=user:15073
+2026-12-10T14:44:59.063Z WARN checkout slow request path=/api/prices dur=1578ms
+2026-12-10T14:45:00.881Z WARN orders slow request path=/api/users/me dur=1351ms
+2026-12-10T14:45:10.325Z INFO search GET /health 200 27ms
+2026-12-10T14:45:15.818Z INFO catalog request handled path=/api/session status=200 dur=5ms
+2026-12-10T14:45:18.603Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:45:21.462Z DEBUG payments pool stats active=2 idle=7
+2026-12-10T14:45:29.609Z INFO search request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:45:36.921Z DEBUG auth pool stats active=0 idle=9
+2026-12-10T14:45:41.307Z INFO payments request handled path=/api/items status=200 dur=6ms
+2026-12-10T14:45:42.501Z INFO orders scheduled job sync_prices finished in 46ms
+2026-12-10T14:45:45.260Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:45:48.141Z INFO catalog cache hit key=user:4162
+2026-12-10T14:45:49.933Z INFO payments request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:45:50.670Z INFO payments request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:45:57.617Z INFO orders GET /health 200 17ms
+2026-12-10T14:46:00.743Z INFO auth GET /health 200 45ms
+2026-12-10T14:46:08.361Z INFO payments request handled path=/api/items status=200 dur=56ms
+2026-12-10T14:46:31.148Z INFO search GET /health 200 12ms
+2026-12-10T14:46:39.383Z INFO checkout request handled path=/api/items status=200 dur=83ms
+2026-12-10T14:46:48.208Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:46:50.262Z DEBUG payments pool stats active=1 idle=4
+2026-12-10T14:46:54.511Z INFO catalog GET /health 200 16ms
+2026-12-10T14:46:57.136Z INFO catalog request handled path=/api/cart status=200 dur=49ms
+2026-12-10T14:46:59.943Z INFO payments GET /health 200 74ms
+2026-12-10T14:47:06.496Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:47:07.330Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:47:08.319Z INFO catalog request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:47:12.078Z INFO payments request handled path=/api/orders status=200 dur=14ms
+2026-12-10T14:47:22.162Z INFO auth request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:47:22.308Z INFO payments request handled path=/api/prices status=200 dur=80ms
+2026-12-10T14:47:25.230Z INFO payments request handled path=/api/cart status=200 dur=10ms
+2026-12-10T14:47:25.370Z INFO auth cache hit key=user:37281
+2026-12-10T14:47:28.905Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:47:31.501Z INFO auth GET /health 200 77ms
+2026-12-10T14:47:40.834Z INFO catalog request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:47:45.413Z INFO auth cache hit key=user:47701
+2026-12-10T14:47:53.307Z INFO checkout request handled path=/api/items status=200 dur=63ms
+2026-12-10T14:47:57.056Z INFO search request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:48:04.878Z DEBUG checkout pool stats active=6 idle=5
+2026-12-10T14:48:16.141Z INFO catalog cache hit key=user:77102
+2026-12-10T14:48:16.322Z INFO search GET /health 200 34ms
+2026-12-10T14:48:17.606Z DEBUG search pool stats active=9 idle=8
+2026-12-10T14:48:28.617Z INFO orders cache hit key=user:94054
+2026-12-10T14:48:29.866Z INFO catalog request handled path=/api/orders status=200 dur=70ms
+2026-12-10T14:48:32.955Z INFO catalog GET /health 200 89ms
+2026-12-10T14:48:45.199Z INFO search scheduled job sync_prices finished in 85ms
+2026-12-10T14:48:46.471Z DEBUG orders pool stats active=0 idle=5
+2026-12-10T14:48:48.771Z DEBUG checkout pool stats active=1 idle=8
+2026-12-10T14:48:50.223Z INFO auth GET /health 200 33ms
+2026-12-10T14:48:54.659Z INFO orders cache hit key=user:24277
+2026-12-10T14:49:00.241Z DEBUG search pool stats active=3 idle=0
+2026-12-10T14:49:03.591Z WARN search slow request path=/api/users/me dur=1267ms
+2026-12-10T14:49:14.804Z DEBUG checkout pool stats active=6 idle=5
+2026-12-10T14:49:19.364Z INFO auth cache hit key=user:37339
+2026-12-10T14:49:21.485Z INFO orders cache hit key=user:53475
+2026-12-10T14:49:26.385Z INFO payments request handled path=/api/orders status=200 dur=21ms
+2026-12-10T14:49:34.338Z INFO orders scheduled job sync_prices finished in 33ms
+2026-12-10T14:49:35.604Z DEBUG search pool stats active=1 idle=9
+2026-12-10T14:49:36.613Z INFO payments GET /health 200 41ms
+2026-12-10T14:49:43.390Z INFO catalog cache hit key=user:51365
+2026-12-10T14:49:51.404Z INFO auth GET /health 200 89ms
+2026-12-10T14:50:02.484Z DEBUG search pool stats active=8 idle=6
+2026-12-10T14:50:10.800Z INFO orders request handled path=/api/orders status=200 dur=5ms
+2026-12-10T14:50:22.611Z INFO checkout request handled path=/api/search status=200 dur=54ms
+2026-12-10T14:50:35.440Z INFO payments request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:50:42.209Z INFO checkout request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T14:50:46.511Z INFO orders GET /health 200 78ms
+2026-12-10T14:50:47.778Z INFO auth cache hit key=user:79782
+2026-12-10T14:50:57.356Z INFO auth request handled path=/api/session status=200 dur=15ms
+2026-12-10T14:51:12.876Z INFO payments request handled path=/api/items status=200 dur=43ms
+2026-12-10T14:51:15.542Z WARN payments slow request path=/api/users/me dur=1041ms
+2026-12-10T14:51:25.259Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:51:40.202Z INFO payments GET /health 200 26ms
+2026-12-10T14:51:40.308Z INFO catalog cache hit key=user:1804
+2026-12-10T14:51:49.074Z WARN checkout slow request path=/api/session dur=1360ms
+2026-12-10T14:51:57.453Z INFO search GET /health 200 52ms
+2026-12-10T14:52:04.571Z INFO search GET /health 200 49ms
+2026-12-10T14:52:09.843Z INFO payments GET /health 200 11ms
+2026-12-10T14:52:10.553Z DEBUG catalog pool stats active=6 idle=8
+2026-12-10T14:52:11.899Z INFO payments cache hit key=user:32786
+2026-12-10T14:52:24.856Z INFO catalog request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:52:28.631Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:52:32.624Z INFO orders request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:52:33.616Z INFO orders request handled path=/api/cart status=200 dur=31ms
+2026-12-10T14:52:38.005Z INFO search GET /health 200 88ms
+2026-12-10T14:52:42.965Z INFO catalog cache hit key=user:73681
+2026-12-10T14:52:57.394Z INFO auth cache hit key=user:28147
+2026-12-10T14:52:57.443Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T14:53:05.451Z INFO orders GET /health 200 4ms
+2026-12-10T14:53:06.777Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T14:53:21.494Z DEBUG payments pool stats active=3 idle=8
+2026-12-10T14:53:22.241Z WARN checkout slow request path=/api/cart dur=1293ms
+2026-12-10T14:53:28.444Z INFO catalog request handled path=/api/cart status=200 dur=27ms
+2026-12-10T14:53:45.622Z INFO search cache hit key=user:81790
+2026-12-10T14:54:03.005Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:54:06.963Z INFO catalog cache hit key=user:57333
+2026-12-10T14:54:10.763Z INFO orders cache hit key=user:47792
+2026-12-10T14:54:17.874Z INFO orders request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:54:18.238Z INFO auth request handled path=/api/session status=200 dur=37ms
+2026-12-10T14:54:19.277Z INFO checkout cache hit key=user:20704
+2026-12-10T14:54:25.013Z INFO checkout GET /health 200 44ms
+2026-12-10T14:54:25.380Z INFO auth GET /health 200 29ms
+2026-12-10T14:54:29.708Z INFO auth GET /health 200 61ms
+2026-12-10T14:54:32.612Z INFO checkout cache hit key=user:55863
+2026-12-10T14:54:37.392Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:54:44.409Z INFO search request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:54:47.834Z DEBUG checkout pool stats active=2 idle=4
+2026-12-10T14:55:24.667Z INFO auth request handled path=/api/search status=200 dur=80ms
+2026-12-10T14:55:34.306Z INFO orders request handled path=/api/session status=200 dur=65ms
+2026-12-10T14:55:49.612Z INFO payments request handled path=/api/session status=200 dur=52ms
+2026-12-10T14:55:50.192Z INFO search request handled path=/api/users/me status=200 dur=56ms
+2026-12-10T14:55:50.975Z INFO auth request handled path=/api/prices status=200 dur=57ms
+2026-12-10T14:55:52.485Z INFO auth cache hit key=user:31846
+2026-12-10T14:55:56.191Z INFO payments cache hit key=user:38780
+2026-12-10T14:56:07.145Z INFO payments request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:56:09.047Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:56:14.197Z INFO orders request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:56:18.164Z INFO auth cache hit key=user:21371
+2026-12-10T14:56:22.929Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:56:30.186Z INFO auth cache hit key=user:28999
+2026-12-10T14:56:46.975Z DEBUG payments pool stats active=0 idle=7
+2026-12-10T14:56:48.333Z INFO search cache hit key=user:65222
+2026-12-10T14:57:00.968Z INFO auth cache hit key=user:26934
+2026-12-10T14:57:11.312Z INFO catalog request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:57:15.923Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:57:16.360Z INFO catalog cache hit key=user:63427
+2026-12-10T14:57:19.034Z DEBUG search pool stats active=5 idle=1
+2026-12-10T14:57:21.570Z INFO orders request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:57:30.786Z INFO checkout request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:57:38.533Z INFO catalog scheduled job sync_prices finished in 88ms
+2026-12-10T14:57:39.683Z INFO orders GET /health 200 90ms
+2026-12-10T14:57:40.626Z DEBUG auth pool stats active=4 idle=7
+2026-12-10T14:57:40.926Z INFO auth request handled path=/api/session status=200 dur=81ms
+2026-12-10T14:57:41.767Z INFO auth GET /health 200 64ms
+2026-12-10T14:57:47.575Z INFO orders request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:57:55.713Z INFO checkout request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:58:08.166Z INFO auth GET /health 200 82ms
+2026-12-10T14:58:22.498Z INFO catalog scheduled job sync_prices finished in 85ms
+2026-12-10T14:58:36.189Z INFO search request handled path=/api/orders status=200 dur=16ms
+2026-12-10T14:58:37.883Z INFO search cache hit key=user:50582
+2026-12-10T14:58:44.818Z WARN orders slow request path=/api/prices dur=1000ms
+2026-12-10T14:58:45.968Z INFO catalog GET /health 200 51ms
+2026-12-10T14:58:46.515Z INFO search request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:58:50.758Z DEBUG search pool stats active=2 idle=1
+2026-12-10T14:59:08.894Z INFO search cache hit key=user:90756
+2026-12-10T14:59:17.958Z INFO payments request handled path=/api/orders status=200 dur=46ms
+2026-12-10T14:59:42.493Z INFO catalog GET /health 200 20ms
+2026-12-10T14:59:44.875Z INFO checkout request handled path=/api/cart status=200 dur=64ms
+2026-12-10T14:59:54.514Z INFO catalog request handled path=/api/prices status=200 dur=86ms
+2026-12-10T14:59:58.895Z INFO payments request handled path=/api/cart status=200 dur=14ms
+2026-12-10T15:00:00.363Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:00:02.717Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:211)
+2026-12-10T15:00:03.183Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:305)
+2026-12-10T15:00:06.685Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:396)
+2026-12-10T15:00:09.222Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:353)
+2026-12-10T15:00:09.993Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:118)
+2026-12-10T15:00:10.584Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:334)
+2026-12-10T15:00:10.747Z INFO checkout cache hit key=user:40754
+2026-12-10T15:00:11.536Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T15:00:11.658Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:165)
+2026-12-10T15:00:13.071Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:86)
+2026-12-10T15:00:14.836Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:00:19.665Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:316)
+2026-12-10T15:00:20.223Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:177)
+2026-12-10T15:00:20.410Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:55)
+2026-12-10T15:00:21.587Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:113)
+2026-12-10T15:00:21.640Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:313)
+2026-12-10T15:00:22.514Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:00:28.398Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:121)
+2026-12-10T15:00:28.488Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:00:29.720Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:00:30.221Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:115)
+2026-12-10T15:00:30.310Z DEBUG payments pool stats active=2 idle=9
+2026-12-10T15:00:30.410Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:00:30.655Z INFO search cache hit key=user:14766
+2026-12-10T15:00:31.609Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:00:32.095Z INFO checkout request handled path=/api/orders status=200 dur=33ms
+2026-12-10T15:00:35.966Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:76)
+2026-12-10T15:00:36.247Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:00:40.429Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:146)
+2026-12-10T15:00:43.923Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:364)
+2026-12-10T15:00:45.733Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:272)
+2026-12-10T15:00:46.992Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:261)
+2026-12-10T15:00:51.241Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:73)
+2026-12-10T15:00:57.312Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:353)
+2026-12-10T15:00:59.096Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:154)
+2026-12-10T15:00:59.372Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:00:59.715Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:89)
+2026-12-10T15:01:01.168Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:55)
+2026-12-10T15:01:01.462Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:40)
+2026-12-10T15:01:02.046Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:01:04.365Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:354)
+2026-12-10T15:01:06.960Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T15:01:09.090Z INFO catalog request handled path=/api/orders status=200 dur=62ms
+2026-12-10T15:01:11.366Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:01:11.822Z INFO catalog GET /health 200 43ms
+2026-12-10T15:01:12.609Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:317)
+2026-12-10T15:01:13.264Z INFO orders cache hit key=user:80381
+2026-12-10T15:01:14.314Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:231)
+2026-12-10T15:01:14.510Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:58)
+2026-12-10T15:01:14.663Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:262)
+2026-12-10T15:01:17.984Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:350)
+2026-12-10T15:01:19.423Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:127)
+2026-12-10T15:01:20.111Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:01:20.845Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:74)
+2026-12-10T15:01:21.235Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:188)
+2026-12-10T15:01:21.489Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:01:32.977Z INFO checkout scheduled job sync_prices finished in 38ms
+2026-12-10T15:01:33.089Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:195)
+2026-12-10T15:01:33.620Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:202)
+2026-12-10T15:01:33.822Z INFO auth cache hit key=user:75889
+2026-12-10T15:01:35.650Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:01:36.449Z INFO catalog request handled path=/api/search status=200 dur=9ms
+2026-12-10T15:01:36.661Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:111)
+2026-12-10T15:01:37.752Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:170)
+2026-12-10T15:01:38.406Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:146)
+2026-12-10T15:01:39.644Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:75)
+2026-12-10T15:01:40.169Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:325)
+2026-12-10T15:01:40.548Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:312)
+2026-12-10T15:01:41.009Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:151)
+2026-12-10T15:01:41.934Z INFO auth request handled path=/api/session status=200 dur=6ms
+2026-12-10T15:01:43.023Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:292)
+2026-12-10T15:01:43.953Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:262)
+2026-12-10T15:01:46.071Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:334)
+2026-12-10T15:01:50.513Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:195)
+2026-12-10T15:01:53.094Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:01:55.913Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:01:58.861Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:02:06.606Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:354)
+2026-12-10T15:02:06.907Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:285)
+2026-12-10T15:02:07.361Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:02:08.738Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:348)
+2026-12-10T15:02:10.054Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:124)
+2026-12-10T15:02:12.804Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:291)
+2026-12-10T15:02:13.968Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:02:15.029Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:283)
+2026-12-10T15:02:20.745Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:02:21.398Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:307)
+2026-12-10T15:02:25.313Z INFO search worker heartbeat ok queue_depth=9
+2026-12-10T15:02:27.380Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:329)
+2026-12-10T15:02:27.863Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:105)
+2026-12-10T15:02:28.198Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:369)
+2026-12-10T15:02:33.645Z INFO auth GET /health 200 26ms
+2026-12-10T15:02:34.963Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:317)
+2026-12-10T15:02:36.000Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:283)
+2026-12-10T15:02:36.202Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:363)
+2026-12-10T15:02:39.407Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:134)
+2026-12-10T15:02:39.638Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:153)
+2026-12-10T15:02:40.204Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:313)
+2026-12-10T15:02:40.829Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:02:40.927Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:02:42.564Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:396)
+2026-12-10T15:02:42.841Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:144)
+2026-12-10T15:02:44.324Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:336)
+2026-12-10T15:02:47.800Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:63)
+2026-12-10T15:02:49.705Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:161)
+2026-12-10T15:02:50.249Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T15:02:51.626Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:225)
+2026-12-10T15:02:52.986Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:02:53.191Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:334)
+2026-12-10T15:02:55.612Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:74)
+2026-12-10T15:02:57.377Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:02:58.805Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:173)
+2026-12-10T15:02:59.633Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:248)
+2026-12-10T15:03:00.885Z INFO orders cache hit key=user:98149
+2026-12-10T15:03:02.080Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:03:02.237Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:03:03.595Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:344)
+2026-12-10T15:03:03.779Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:277)
+2026-12-10T15:03:04.745Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:349)
+2026-12-10T15:03:05.169Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:03:08.051Z WARN catalog slow request path=/api/session dur=1352ms
+2026-12-10T15:03:08.438Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:03:11.234Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:164)
+2026-12-10T15:03:11.944Z INFO orders cache hit key=user:34294
+2026-12-10T15:03:13.349Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:03:13.575Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:114)
+2026-12-10T15:03:13.731Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:03:15.063Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:03:17.310Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:03:19.866Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:350)
+2026-12-10T15:03:20.884Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:03:24.119Z INFO checkout request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T15:03:24.782Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:03:25.311Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:107)
+2026-12-10T15:03:26.391Z INFO payments request handled path=/api/orders status=200 dur=88ms
+2026-12-10T15:03:29.221Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:151)
+2026-12-10T15:03:32.933Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:182)
+2026-12-10T15:03:34.514Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:308)
+2026-12-10T15:03:36.557Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:03:36.979Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:236)
+2026-12-10T15:03:37.261Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:337)
+2026-12-10T15:03:37.751Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:225)
+2026-12-10T15:03:39.571Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:03:44.749Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:248)
+2026-12-10T15:03:46.187Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:343)
+2026-12-10T15:03:51.234Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:03:51.598Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:117)
+2026-12-10T15:03:52.310Z INFO search GET /health 200 75ms
+2026-12-10T15:03:52.454Z INFO search request handled path=/api/orders status=200 dur=89ms
+2026-12-10T15:03:52.969Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:03:53.544Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:131)
+2026-12-10T15:03:58.954Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:03:59.447Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:274)
+2026-12-10T15:04:03.060Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:314)
+2026-12-10T15:04:04.403Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:04:07.835Z INFO catalog request handled path=/api/session status=200 dur=60ms
+2026-12-10T15:04:10.231Z INFO catalog request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:04:11.077Z INFO payments request handled path=/api/session status=200 dur=67ms
+2026-12-10T15:04:11.471Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:04:12.949Z INFO checkout GET /health 200 55ms
+2026-12-10T15:04:13.221Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:290)
+2026-12-10T15:04:13.658Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:49)
+2026-12-10T15:04:14.103Z INFO orders GET /health 200 88ms
+2026-12-10T15:04:14.287Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:247)
+2026-12-10T15:04:15.756Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:04:16.273Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:203)
+2026-12-10T15:04:16.780Z WARN payments slow request path=/api/search dur=1391ms
+2026-12-10T15:04:16.949Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:350)
+2026-12-10T15:04:19.151Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:95)
+2026-12-10T15:04:20.930Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:55)
+2026-12-10T15:04:23.804Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:258)
+2026-12-10T15:04:23.946Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:04:25.141Z INFO search request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T15:04:25.379Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:04:25.566Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:04:27.130Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:74)
+2026-12-10T15:04:28.064Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:335)
+2026-12-10T15:04:28.510Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:322)
+2026-12-10T15:04:31.079Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:303)
+2026-12-10T15:04:31.725Z INFO auth request handled path=/api/prices status=200 dur=85ms
+2026-12-10T15:04:32.866Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:04:33.013Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:04:33.353Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:388)
+2026-12-10T15:04:33.406Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:04:33.864Z INFO orders GET /health 200 35ms
+2026-12-10T15:04:33.875Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:299)
+2026-12-10T15:04:34.144Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:04:36.672Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T15:04:38.668Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:04:40.300Z DEBUG checkout pool stats active=8 idle=9
+2026-12-10T15:04:42.714Z INFO search request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:04:43.767Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:203)
+2026-12-10T15:04:45.736Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T15:04:46.765Z INFO orders cache hit key=user:68370
+2026-12-10T15:04:49.660Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:282)
+2026-12-10T15:04:49.743Z INFO search cache hit key=user:24930
+2026-12-10T15:04:51.477Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:04:51.828Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:04:52.768Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:77)
+2026-12-10T15:04:55.317Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:385)
+2026-12-10T15:04:57.940Z WARN orders slow request path=/api/prices dur=1478ms
+2026-12-10T15:04:59.812Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:312)
+2026-12-10T15:05:01.768Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:05:02.677Z INFO catalog cache hit key=user:30951
+2026-12-10T15:05:03.940Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:208)
+2026-12-10T15:05:04.337Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:05:04.648Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:360)
+2026-12-10T15:05:06.184Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:138)
+2026-12-10T15:05:07.792Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:184)
+2026-12-10T15:05:08.695Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:05:09.943Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:159)
+2026-12-10T15:05:13.333Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:05:16.130Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:182)
+2026-12-10T15:05:17.218Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:05:17.519Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:286)
+2026-12-10T15:05:19.082Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:365)
+2026-12-10T15:05:20.442Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:131)
+2026-12-10T15:05:20.653Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:05:21.089Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:250)
+2026-12-10T15:05:23.758Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:05:24.624Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:60)
+2026-12-10T15:05:26.687Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:314)
+2026-12-10T15:05:27.901Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T15:05:34.019Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:278)
+2026-12-10T15:05:34.904Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:05:36.066Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:129)
+2026-12-10T15:05:37.056Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:304)
+2026-12-10T15:05:37.678Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:212)
+2026-12-10T15:05:37.687Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:242)
+2026-12-10T15:05:38.452Z INFO auth request handled path=/api/prices status=200 dur=38ms
+2026-12-10T15:05:39.393Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:261)
+2026-12-10T15:05:40.076Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T15:05:40.631Z INFO search request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T15:05:41.222Z INFO catalog cache hit key=user:35906
+2026-12-10T15:05:41.567Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:122)
+2026-12-10T15:05:42.186Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:05:44.330Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:05:48.315Z INFO auth GET /health 200 27ms
+2026-12-10T15:05:49.198Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:05:50.360Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:68)
+2026-12-10T15:05:51.241Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:299)
+2026-12-10T15:05:52.827Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:62)
+2026-12-10T15:05:54.405Z INFO catalog request handled path=/api/session status=200 dur=69ms
+2026-12-10T15:05:54.815Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:244)
+2026-12-10T15:05:55.234Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:05:56.662Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:153)
+2026-12-10T15:05:56.890Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:05:56.921Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:274)
+2026-12-10T15:05:57.196Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:05:57.669Z INFO catalog cache hit key=user:10302
+2026-12-10T15:05:58.986Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:125)
+2026-12-10T15:06:01.129Z INFO auth request handled path=/api/prices status=200 dur=60ms
+2026-12-10T15:06:02.189Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:203)
+2026-12-10T15:06:04.775Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:212)
+2026-12-10T15:06:05.817Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:118)
+2026-12-10T15:06:06.100Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:338)
+2026-12-10T15:06:06.499Z INFO checkout request handled path=/api/prices status=200 dur=11ms
+2026-12-10T15:06:07.892Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:06:09.830Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:262)
+2026-12-10T15:06:10.189Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:231)
+2026-12-10T15:06:11.065Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:77)
+2026-12-10T15:06:11.773Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:06:13.025Z INFO payments scheduled job sync_prices finished in 68ms
+2026-12-10T15:06:13.904Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:06:15.348Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:06:16.485Z INFO auth request handled path=/api/search status=200 dur=35ms
+2026-12-10T15:06:18.010Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:167)
+2026-12-10T15:06:20.266Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:06:23.413Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:362)
+2026-12-10T15:06:25.038Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:188)
+2026-12-10T15:06:27.268Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:112)
+2026-12-10T15:06:27.818Z WARN checkout slow request path=/api/search dur=1586ms
+2026-12-10T15:06:29.427Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:145)
+2026-12-10T15:06:30.030Z INFO catalog GET /health 200 70ms
+2026-12-10T15:06:30.500Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:06:34.010Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:243)
+2026-12-10T15:06:34.707Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:277)
+2026-12-10T15:06:35.533Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:06:36.951Z INFO catalog cache hit key=user:31666
+2026-12-10T15:06:37.104Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:262)
+2026-12-10T15:06:40.446Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:06:41.213Z INFO payments GET /health 200 35ms
+2026-12-10T15:06:41.257Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:77)
+2026-12-10T15:06:43.031Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:129)
+2026-12-10T15:06:43.932Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:257)
+2026-12-10T15:06:47.060Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:153)
+2026-12-10T15:06:55.906Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:06:56.242Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:06:57.381Z INFO auth scheduled job sync_prices finished in 54ms
+2026-12-10T15:06:58.118Z INFO catalog GET /health 200 54ms
+2026-12-10T15:07:00.067Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T15:07:04.896Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:285)
+2026-12-10T15:07:05.681Z INFO search GET /health 200 44ms
+2026-12-10T15:07:05.899Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:315)
+2026-12-10T15:07:11.995Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:143)
+2026-12-10T15:07:13.258Z INFO orders request handled path=/api/items status=200 dur=52ms
+2026-12-10T15:07:13.612Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:211)
+2026-12-10T15:07:14.408Z INFO catalog request handled path=/api/prices status=200 dur=74ms
+2026-12-10T15:07:17.492Z INFO auth GET /health 200 56ms
+2026-12-10T15:07:22.190Z WARN orders slow request path=/api/items dur=1390ms
+2026-12-10T15:07:24.359Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:275)
+2026-12-10T15:07:26.270Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:377)
+2026-12-10T15:07:26.318Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:87)
+2026-12-10T15:07:26.792Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:372)
+2026-12-10T15:07:30.490Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:07:30.563Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:07:31.249Z INFO search request handled path=/api/session status=200 dur=72ms
+2026-12-10T15:07:33.133Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:07:33.330Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:07:33.755Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:07:35.603Z INFO checkout cache hit key=user:52142
+2026-12-10T15:07:36.177Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:78)
+2026-12-10T15:07:37.145Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:295)
+2026-12-10T15:07:38.354Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:399)
+2026-12-10T15:07:38.647Z INFO auth cache hit key=user:89257
+2026-12-10T15:07:38.769Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:94)
+2026-12-10T15:07:39.366Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:81)
+2026-12-10T15:07:42.171Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:391)
+2026-12-10T15:07:42.419Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:397)
+2026-12-10T15:07:42.855Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:128)
+2026-12-10T15:07:45.371Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:216)
+2026-12-10T15:07:45.609Z INFO orders request handled path=/api/prices status=200 dur=17ms
+2026-12-10T15:07:49.159Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:07:51.964Z INFO catalog cache hit key=user:72086
+2026-12-10T15:07:54.467Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:07:54.794Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:305)
+2026-12-10T15:07:55.661Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:107)
+2026-12-10T15:07:55.849Z INFO orders request handled path=/api/orders status=200 dur=24ms
+2026-12-10T15:07:58.130Z INFO catalog GET /health 200 4ms
+2026-12-10T15:07:59.269Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:193)
+2026-12-10T15:07:59.328Z INFO checkout GET /health 200 34ms
+2026-12-10T15:08:00.674Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:364)
+2026-12-10T15:08:04.807Z INFO orders GET /health 200 41ms
+2026-12-10T15:08:05.547Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:08:06.722Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:08:08.382Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:80)
+2026-12-10T15:08:09.256Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:172)
+2026-12-10T15:08:12.982Z INFO catalog GET /health 200 50ms
+2026-12-10T15:08:13.669Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:365)
+2026-12-10T15:08:13.861Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T15:08:15.180Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:400)
+2026-12-10T15:08:15.613Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:391)
+2026-12-10T15:08:16.349Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:08:17.779Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:376)
+2026-12-10T15:08:19.432Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:314)
+2026-12-10T15:08:21.568Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:378)
+2026-12-10T15:08:24.419Z INFO search cache hit key=user:94595
+2026-12-10T15:08:25.552Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:324)
+2026-12-10T15:08:27.118Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:08:29.416Z INFO checkout cache hit key=user:87001
+2026-12-10T15:08:29.737Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:08:30.492Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:390)
+2026-12-10T15:08:31.601Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:141)
+2026-12-10T15:08:32.169Z INFO checkout cache hit key=user:43106
+2026-12-10T15:08:33.643Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:132)
+2026-12-10T15:08:34.712Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:317)
+2026-12-10T15:08:39.115Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:08:39.648Z INFO checkout GET /health 200 83ms
+2026-12-10T15:08:40.038Z INFO auth request handled path=/api/session status=200 dur=48ms
+2026-12-10T15:08:40.418Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:326)
+2026-12-10T15:08:40.870Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:08:42.589Z INFO auth request handled path=/api/orders status=200 dur=78ms
+2026-12-10T15:08:46.344Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:52)
+2026-12-10T15:08:47.719Z INFO auth request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T15:08:51.403Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:169)
+2026-12-10T15:08:51.747Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:101)
+2026-12-10T15:08:52.484Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T15:08:54.433Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:229)
+2026-12-10T15:08:58.899Z WARN orders slow request path=/api/search dur=1379ms
+2026-12-10T15:09:00.716Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:09:05.995Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:357)
+2026-12-10T15:09:06.621Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:09:06.989Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:369)
+2026-12-10T15:09:10.630Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:09:11.450Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:09:11.481Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:374)
+2026-12-10T15:09:14.146Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:372)
+2026-12-10T15:09:15.658Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:09:17.916Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:320)
+2026-12-10T15:09:18.305Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:09:21.418Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:314)
+2026-12-10T15:09:21.717Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:92)
+2026-12-10T15:09:22.822Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:09:23.759Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:224)
+2026-12-10T15:09:24.661Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:09:26.244Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:160)
+2026-12-10T15:09:27.054Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:94)
+2026-12-10T15:09:28.050Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:126)
+2026-12-10T15:09:28.672Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:364)
+2026-12-10T15:09:31.153Z INFO search GET /health 200 76ms
+2026-12-10T15:09:31.262Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:110)
+2026-12-10T15:09:31.544Z INFO orders GET /health 200 4ms
+2026-12-10T15:09:31.675Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:88)
+2026-12-10T15:09:32.526Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:369)
+2026-12-10T15:09:33.430Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:207)
+2026-12-10T15:09:34.614Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:142)
+2026-12-10T15:09:36.699Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:09:39.451Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:09:40.318Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:315)
+2026-12-10T15:09:47.479Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:245)
+2026-12-10T15:09:50.372Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:213)
+2026-12-10T15:09:52.131Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:196)
+2026-12-10T15:09:52.420Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:09:53.402Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:323)
+2026-12-10T15:09:54.642Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:322)
+2026-12-10T15:09:54.912Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:09:55.065Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:09:55.459Z DEBUG search pool stats active=7 idle=0
+2026-12-10T15:09:57.235Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:243)
+2026-12-10T15:09:58.237Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:10:00.943Z INFO catalog request handled path=/api/prices status=200 dur=61ms
+2026-12-10T15:10:02.560Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:10:02.701Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:124)
+2026-12-10T15:10:05.522Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:42)
+2026-12-10T15:10:05.883Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:261)
+2026-12-10T15:10:06.651Z INFO search GET /health 200 18ms
+2026-12-10T15:10:07.982Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:285)
+2026-12-10T15:10:10.996Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:153)
+2026-12-10T15:10:11.891Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:294)
+2026-12-10T15:10:12.121Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:10:19.022Z INFO auth request handled path=/api/session status=200 dur=78ms
+2026-12-10T15:10:20.513Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:10:21.059Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:319)
+2026-12-10T15:10:22.924Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:176)
+2026-12-10T15:10:24.146Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:61)
+2026-12-10T15:10:25.299Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:10:26.294Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T15:10:27.167Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:371)
+2026-12-10T15:10:29.066Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:90)
+2026-12-10T15:10:34.103Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:228)
+2026-12-10T15:10:37.230Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:10:38.500Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:361)
+2026-12-10T15:10:45.007Z WARN auth slow request path=/api/users/me dur=990ms
+2026-12-10T15:10:47.887Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:393)
+2026-12-10T15:10:50.151Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:196)
+2026-12-10T15:10:52.214Z INFO orders GET /health 200 22ms
+2026-12-10T15:10:55.567Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:95)
+2026-12-10T15:10:56.688Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:251)
+2026-12-10T15:10:57.456Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:53)
+2026-12-10T15:10:58.623Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:233)
+2026-12-10T15:11:00.203Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:237)
+2026-12-10T15:11:01.036Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T15:11:03.946Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:11:04.787Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:11:09.039Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:11:09.709Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:192)
+2026-12-10T15:11:10.661Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:11:10.793Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:381)
+2026-12-10T15:11:12.622Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:67)
+2026-12-10T15:11:13.978Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:203)
+2026-12-10T15:11:15.357Z INFO auth cache hit key=user:32964
+2026-12-10T15:11:19.387Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:11:19.677Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:124)
+2026-12-10T15:11:20.796Z INFO orders GET /health 200 74ms
+2026-12-10T15:11:27.248Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:244)
+2026-12-10T15:11:27.266Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:47)
+2026-12-10T15:11:29.088Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:73)
+2026-12-10T15:11:32.845Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:242)
+2026-12-10T15:11:33.496Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:212)
+2026-12-10T15:11:34.601Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:11:36.406Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:262)
+2026-12-10T15:11:37.412Z INFO search request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:11:37.501Z INFO payments request handled path=/api/cart status=200 dur=39ms
+2026-12-10T15:11:40.063Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:11:40.075Z INFO auth GET /health 200 33ms
+2026-12-10T15:11:40.873Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:11:41.525Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:330)
+2026-12-10T15:11:42.154Z INFO checkout request handled path=/api/items status=200 dur=5ms
+2026-12-10T15:11:43.057Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:367)
+2026-12-10T15:11:43.178Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:11:43.595Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:312)
+2026-12-10T15:11:44.139Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:11:44.237Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T15:11:45.879Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:292)
+2026-12-10T15:11:47.264Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:250)
+2026-12-10T15:11:47.792Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:69)
+2026-12-10T15:11:48.218Z INFO search scheduled job sync_prices finished in 56ms
+2026-12-10T15:11:50.671Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:305)
+2026-12-10T15:11:51.774Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:388)
+2026-12-10T15:11:51.799Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:279)
+2026-12-10T15:11:53.044Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:182)
+2026-12-10T15:11:53.164Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:11:53.218Z INFO checkout GET /health 200 7ms
+2026-12-10T15:11:53.660Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:11:55.428Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:11:59.904Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:12:01.357Z INFO payments GET /health 200 28ms
+2026-12-10T15:12:03.808Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:169)
+2026-12-10T15:12:04.180Z INFO catalog request handled path=/api/prices status=200 dur=68ms
+2026-12-10T15:12:05.225Z INFO checkout request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T15:12:07.656Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:247)
+2026-12-10T15:12:08.816Z INFO search request handled path=/api/cart status=200 dur=34ms
+2026-12-10T15:12:10.908Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:339)
+2026-12-10T15:12:13.934Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:273)
+2026-12-10T15:12:14.465Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:12:15.934Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:12:25.805Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:282)
+2026-12-10T15:12:25.908Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:12:27.062Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:12:31.359Z INFO payments scheduled job sync_prices finished in 27ms
+2026-12-10T15:12:34.981Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:111)
+2026-12-10T15:12:35.821Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:12:36.432Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:12:37.279Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:12:38.953Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:342)
+2026-12-10T15:12:39.621Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:12:39.963Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:229)
+2026-12-10T15:12:40.203Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:12:42.056Z INFO checkout cache hit key=user:82521
+2026-12-10T15:12:44.300Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:354)
+2026-12-10T15:12:44.574Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:12:45.936Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:336)
+2026-12-10T15:12:49.326Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:66)
+2026-12-10T15:12:50.228Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:241)
+2026-12-10T15:12:52.432Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T15:12:53.284Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:12:54.714Z INFO search request handled path=/api/cart status=200 dur=88ms
+2026-12-10T15:12:54.973Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:124)
+2026-12-10T15:12:56.442Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:360)
+2026-12-10T15:13:03.363Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:202)
+2026-12-10T15:13:03.372Z WARN payments slow request path=/api/search dur=1348ms
+2026-12-10T15:13:03.530Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:13:03.843Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:70)
+2026-12-10T15:13:05.456Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:13:07.572Z WARN payments slow request path=/api/session dur=1296ms
+2026-12-10T15:13:10.049Z DEBUG payments pool stats active=0 idle=2
+2026-12-10T15:13:10.138Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:251)
+2026-12-10T15:13:10.396Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:13:10.522Z INFO orders request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T15:13:13.458Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:230)
+2026-12-10T15:13:15.342Z INFO search cache hit key=user:19369
+2026-12-10T15:13:15.555Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:13:16.287Z WARN payments slow request path=/api/session dur=1538ms
+2026-12-10T15:13:17.994Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:13:21.881Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:13:22.337Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:13:28.438Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:247)
+2026-12-10T15:13:28.538Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:346)
+2026-12-10T15:13:29.555Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:13:30.152Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:13:31.162Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:293)
+2026-12-10T15:13:32.329Z INFO search request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T15:13:33.729Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:326)
+2026-12-10T15:13:34.220Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:50)
+2026-12-10T15:13:35.631Z INFO catalog request handled path=/api/items status=200 dur=24ms
+2026-12-10T15:13:39.997Z INFO auth request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:13:42.060Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:155)
+2026-12-10T15:13:42.487Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:236)
+2026-12-10T15:13:43.606Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:135)
+2026-12-10T15:13:43.922Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:13:44.166Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:222)
+2026-12-10T15:13:44.435Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:13:45.192Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:13:45.537Z INFO payments request handled path=/api/cart status=200 dur=18ms
+2026-12-10T15:13:45.693Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:271)
+2026-12-10T15:13:45.937Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:74)
+2026-12-10T15:13:46.225Z INFO orders GET /health 200 79ms
+2026-12-10T15:13:47.621Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:13:52.237Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:323)
+2026-12-10T15:13:59.539Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:202)
+2026-12-10T15:14:04.308Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:14:06.953Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:54)
+2026-12-10T15:14:07.011Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:212)
+2026-12-10T15:14:09.675Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:202)
+2026-12-10T15:14:11.258Z INFO catalog request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T15:14:11.669Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:14:12.954Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:209)
+2026-12-10T15:14:13.378Z INFO catalog request handled path=/api/search status=200 dur=31ms
+2026-12-10T15:14:14.601Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:263)
+2026-12-10T15:14:16.132Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:103)
+2026-12-10T15:14:17.498Z INFO auth request handled path=/api/session status=200 dur=20ms
+2026-12-10T15:14:17.739Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:14:18.543Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:330)
+2026-12-10T15:14:20.826Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:259)
+2026-12-10T15:14:22.562Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:14:23.833Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:187)
+2026-12-10T15:14:24.421Z INFO payments request handled path=/api/orders status=200 dur=46ms
+2026-12-10T15:14:28.479Z WARN search slow request path=/api/items dur=1344ms
+2026-12-10T15:14:30.355Z INFO checkout request handled path=/api/prices status=200 dur=62ms
+2026-12-10T15:14:32.450Z INFO auth cache hit key=user:61323
+2026-12-10T15:14:32.577Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:53)
+2026-12-10T15:14:32.852Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:149)
+2026-12-10T15:14:36.109Z INFO orders GET /health 200 34ms
+2026-12-10T15:14:36.758Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:14:37.875Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:308)
+2026-12-10T15:14:38.416Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:135)
+2026-12-10T15:14:38.769Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:109)
+2026-12-10T15:14:39.049Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:14:39.228Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T15:14:39.271Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:14:40.813Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:262)
+2026-12-10T15:14:43.046Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:14:43.204Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:153)
+2026-12-10T15:14:44.365Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:139)
+2026-12-10T15:14:45.217Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:14:47.652Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:14:48.798Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:85)
+2026-12-10T15:14:48.865Z INFO checkout request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:14:49.857Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:14:52.405Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:388)
+2026-12-10T15:14:54.427Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:14:54.859Z INFO auth request handled path=/api/cart status=200 dur=72ms
+2026-12-10T15:15:01.219Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T15:15:02.142Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:160)
+2026-12-10T15:15:02.520Z INFO auth request handled path=/api/cart status=200 dur=35ms
+2026-12-10T15:15:06.571Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:212)
+2026-12-10T15:15:12.366Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:122)
+2026-12-10T15:15:12.531Z INFO search GET /health 200 6ms
+2026-12-10T15:15:14.866Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:168)
+2026-12-10T15:15:17.580Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:119)
+2026-12-10T15:15:18.835Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:15:19.584Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:252)
+2026-12-10T15:15:22.882Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:330)
+2026-12-10T15:15:25.388Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:56)
+2026-12-10T15:15:29.281Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T15:15:31.541Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:389)
+2026-12-10T15:15:33.354Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:215)
+2026-12-10T15:15:34.923Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:344)
+2026-12-10T15:15:35.912Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:329)
+2026-12-10T15:15:36.152Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:15:40.191Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:164)
+2026-12-10T15:15:40.698Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:15:41.085Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:335)
+2026-12-10T15:15:43.343Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:15:43.382Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:103)
+2026-12-10T15:15:43.645Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:326)
+2026-12-10T15:15:45.074Z INFO catalog GET /health 200 43ms
+2026-12-10T15:15:46.582Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:15:47.609Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:82)
+2026-12-10T15:15:47.990Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:148)
+2026-12-10T15:15:48.903Z INFO search GET /health 200 79ms
+2026-12-10T15:15:51.733Z INFO catalog GET /health 200 30ms
+2026-12-10T15:15:53.271Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:118)
+2026-12-10T15:15:53.952Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:15:55.519Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:159)
+2026-12-10T15:15:56.534Z INFO search GET /health 200 39ms
+2026-12-10T15:15:59.409Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:264)
+2026-12-10T15:15:59.540Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:337)
+2026-12-10T15:15:59.820Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:205)
+2026-12-10T15:16:00.244Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:172)
+2026-12-10T15:16:06.449Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:16:06.745Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:379)
+2026-12-10T15:16:10.681Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:108)
+2026-12-10T15:16:11.180Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:16:11.802Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:269)
+2026-12-10T15:16:11.880Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:334)
+2026-12-10T15:16:12.341Z WARN orders slow request path=/api/users/me dur=1542ms
+2026-12-10T15:16:12.727Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:354)
+2026-12-10T15:16:13.006Z INFO checkout cache hit key=user:45736
+2026-12-10T15:16:13.038Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:16:19.067Z INFO checkout request handled path=/api/search status=200 dur=76ms
+2026-12-10T15:16:24.506Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:16:26.826Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:60)
+2026-12-10T15:16:31.347Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:216)
+2026-12-10T15:16:31.823Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:16:31.870Z INFO auth GET /health 200 62ms
+2026-12-10T15:16:33.371Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:16:33.562Z INFO auth request handled path=/api/items status=200 dur=58ms
+2026-12-10T15:16:37.736Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:70)
+2026-12-10T15:16:38.621Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:16:39.052Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:98)
+2026-12-10T15:16:40.888Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:155)
+2026-12-10T15:16:41.797Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T15:16:42.858Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:98)
+2026-12-10T15:16:44.033Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:150)
+2026-12-10T15:16:44.487Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:333)
+2026-12-10T15:16:45.494Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:345)
+2026-12-10T15:16:45.685Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:58)
+2026-12-10T15:16:45.720Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:187)
+2026-12-10T15:16:45.896Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:16:49.510Z INFO payments scheduled job sync_prices finished in 59ms
+2026-12-10T15:16:51.443Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:199)
+2026-12-10T15:16:53.291Z DEBUG auth pool stats active=7 idle=5
+2026-12-10T15:16:54.474Z DEBUG catalog pool stats active=8 idle=6
+2026-12-10T15:16:56.234Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:16:56.812Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:16:59.061Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:388)
+2026-12-10T15:16:59.169Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:122)
+2026-12-10T15:17:00.491Z DEBUG auth pool stats active=1 idle=2
+2026-12-10T15:17:07.013Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:60)
+2026-12-10T15:17:07.465Z DEBUG search pool stats active=0 idle=8
+2026-12-10T15:17:07.830Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:17:08.984Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:158)
+2026-12-10T15:17:10.088Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:68)
+2026-12-10T15:17:11.318Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:315)
+2026-12-10T15:17:12.170Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:17:12.432Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:296)
+2026-12-10T15:17:12.695Z DEBUG auth pool stats active=2 idle=9
+2026-12-10T15:17:12.925Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:344)
+2026-12-10T15:17:13.390Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:233)
+2026-12-10T15:17:14.515Z INFO auth request handled path=/api/prices status=200 dur=70ms
+2026-12-10T15:17:14.738Z INFO catalog GET /health 200 7ms
+2026-12-10T15:17:16.244Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:236)
+2026-12-10T15:17:16.384Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:138)
+2026-12-10T15:17:16.424Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:17:16.723Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:17:19.157Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:235)
+2026-12-10T15:17:20.314Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:355)
+2026-12-10T15:17:21.698Z INFO auth request handled path=/api/users/me status=200 dur=73ms
+2026-12-10T15:17:22.028Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:234)
+2026-12-10T15:17:25.526Z INFO auth cache hit key=user:84588
+2026-12-10T15:17:29.267Z INFO auth request handled path=/api/search status=200 dur=18ms
+2026-12-10T15:17:29.518Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:96)
+2026-12-10T15:17:32.630Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:376)
+2026-12-10T15:17:33.957Z INFO orders cache hit key=user:13909
+2026-12-10T15:17:38.893Z INFO payments cache hit key=user:66300
+2026-12-10T15:17:39.203Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:182)
+2026-12-10T15:17:41.432Z INFO auth request handled path=/api/orders status=200 dur=29ms
+2026-12-10T15:17:42.035Z DEBUG search pool stats active=3 idle=1
+2026-12-10T15:17:43.088Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:263)
+2026-12-10T15:17:45.688Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:268)
+2026-12-10T15:17:46.413Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:248)
+2026-12-10T15:17:47.289Z INFO payments request handled path=/api/orders status=200 dur=75ms
+2026-12-10T15:17:47.356Z INFO checkout GET /health 200 10ms
+2026-12-10T15:17:47.934Z INFO catalog scheduled job sync_prices finished in 31ms
+2026-12-10T15:17:54.007Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:18:01.045Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:97)
+2026-12-10T15:18:01.942Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:18:02.135Z INFO orders request handled path=/api/cart status=200 dur=49ms
+2026-12-10T15:18:02.980Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:18:03.226Z INFO orders cache hit key=user:29285
+2026-12-10T15:18:06.815Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:266)
+2026-12-10T15:18:08.380Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:87)
+2026-12-10T15:18:08.453Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:70)
+2026-12-10T15:18:11.313Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:18:14.857Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:18:16.324Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:18:17.169Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:18:17.374Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:155)
+2026-12-10T15:18:18.047Z INFO auth GET /health 200 22ms
+2026-12-10T15:18:19.443Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:18:19.538Z INFO auth GET /health 200 86ms
+2026-12-10T15:18:22.493Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:18:23.037Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:269)
+2026-12-10T15:18:24.786Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:18:25.219Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:161)
+2026-12-10T15:18:26.652Z INFO catalog request handled path=/api/prices status=200 dur=7ms
+2026-12-10T15:18:27.215Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:244)
+2026-12-10T15:18:28.385Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:212)
+2026-12-10T15:18:30.100Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:117)
+2026-12-10T15:18:30.388Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:244)
+2026-12-10T15:18:30.538Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:127)
+2026-12-10T15:18:32.116Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:18:32.425Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:267)
+2026-12-10T15:18:34.788Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:18:35.049Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:118)
+2026-12-10T15:18:38.669Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:18:39.318Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:174)
+2026-12-10T15:18:44.053Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:108)
+2026-12-10T15:18:44.363Z INFO payments GET /health 200 49ms
+2026-12-10T15:18:51.584Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:18:52.167Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:283)
+2026-12-10T15:18:52.663Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:114)
+2026-12-10T15:18:53.977Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:18:54.954Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:337)
+2026-12-10T15:18:56.011Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:247)
+2026-12-10T15:18:56.209Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:200)
+2026-12-10T15:18:57.243Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:326)
+2026-12-10T15:18:58.532Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:351)
+2026-12-10T15:18:59.470Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:97)
+2026-12-10T15:18:59.798Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:395)
+2026-12-10T15:19:01.877Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:147)
+2026-12-10T15:19:03.620Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:375)
+2026-12-10T15:19:04.007Z INFO catalog request handled path=/api/items status=200 dur=65ms
+2026-12-10T15:19:04.966Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:221)
+2026-12-10T15:19:06.590Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:207)
+2026-12-10T15:19:07.416Z INFO checkout request handled path=/api/items status=200 dur=28ms
+2026-12-10T15:19:07.691Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:19:11.084Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:351)
+2026-12-10T15:19:12.548Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:150)
+2026-12-10T15:19:14.984Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:363)
+2026-12-10T15:19:15.242Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:367)
+2026-12-10T15:19:20.486Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:61)
+2026-12-10T15:19:21.534Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:267)
+2026-12-10T15:19:30.742Z INFO checkout GET /health 200 33ms
+2026-12-10T15:19:36.568Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:102)
+2026-12-10T15:19:37.950Z INFO payments request handled path=/api/session status=200 dur=43ms
+2026-12-10T15:19:39.301Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:275)
+2026-12-10T15:19:39.518Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:69)
+2026-12-10T15:19:40.054Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:287)
+2026-12-10T15:19:40.817Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:258)
+2026-12-10T15:19:42.897Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:177)
+2026-12-10T15:19:43.105Z INFO payments request handled path=/api/orders status=200 dur=19ms
+2026-12-10T15:19:43.364Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:282)
+2026-12-10T15:19:45.188Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:315)
+2026-12-10T15:19:45.386Z INFO payments GET /health 200 58ms
+2026-12-10T15:19:46.222Z INFO orders cache hit key=user:1616
+2026-12-10T15:19:47.431Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:19:49.293Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:19:50.375Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:19:51.027Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:139)
+2026-12-10T15:19:53.391Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:42)
+2026-12-10T15:19:56.309Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:19:59.431Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:19:59.529Z INFO catalog request handled path=/api/cart status=200 dur=14ms
+2026-12-10T15:20:01.831Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:20:02.880Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:20:06.105Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:20:06.507Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T15:20:06.910Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:250)
+2026-12-10T15:20:08.409Z DEBUG search pool stats active=1 idle=4
+2026-12-10T15:20:09.261Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:362)
+2026-12-10T15:20:11.137Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:119)
+2026-12-10T15:20:11.784Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:266)
+2026-12-10T15:20:13.536Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:134)
+2026-12-10T15:20:14.579Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:49)
+2026-12-10T15:20:14.822Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:303)
+2026-12-10T15:20:19.831Z INFO payments GET /health 200 86ms
+2026-12-10T15:20:20.062Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:204)
+2026-12-10T15:20:22.145Z INFO checkout GET /health 200 28ms
+2026-12-10T15:20:23.220Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:20:23.533Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:20:23.925Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:188)
+2026-12-10T15:20:24.970Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:51)
+2026-12-10T15:20:26.341Z INFO search request handled path=/api/items status=200 dur=39ms
+2026-12-10T15:20:30.547Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:155)
+2026-12-10T15:20:32.928Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:20:34.041Z INFO orders cache hit key=user:26170
+2026-12-10T15:20:40.269Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:233)
+2026-12-10T15:20:40.943Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:238)
+2026-12-10T15:20:42.203Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:157)
+2026-12-10T15:20:44.643Z INFO search request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T15:20:45.870Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:272)
+2026-12-10T15:20:48.057Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T15:20:49.151Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:20:50.650Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:271)
+2026-12-10T15:20:51.794Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:20:53.800Z INFO payments request handled path=/api/search status=200 dur=90ms
+2026-12-10T15:20:55.325Z INFO orders request handled path=/api/prices status=200 dur=44ms
+2026-12-10T15:20:58.625Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:21:00.878Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:88)
+2026-12-10T15:21:01.928Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:309)
+2026-12-10T15:21:02.849Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:80)
+2026-12-10T15:21:03.601Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:105)
+2026-12-10T15:21:05.951Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:200)
+2026-12-10T15:21:11.314Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:21:12.070Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:43)
+2026-12-10T15:21:14.464Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:21:15.068Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:21:16.256Z INFO orders request handled path=/api/prices status=200 dur=42ms
+2026-12-10T15:21:19.223Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:387)
+2026-12-10T15:21:19.573Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:190)
+2026-12-10T15:21:22.294Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T15:21:22.807Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:268)
+2026-12-10T15:21:23.304Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:373)
+2026-12-10T15:21:28.913Z INFO checkout request handled path=/api/prices status=200 dur=33ms
+2026-12-10T15:21:30.635Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:397)
+2026-12-10T15:21:31.668Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:21:31.723Z INFO search GET /health 200 25ms
+2026-12-10T15:21:32.374Z INFO search GET /health 200 35ms
+2026-12-10T15:21:33.361Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:21:34.197Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:21:37.342Z INFO orders request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T15:21:38.626Z INFO catalog request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:21:39.577Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:164)
+2026-12-10T15:21:39.745Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:21:39.998Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:21:40.374Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:385)
+2026-12-10T15:21:42.163Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:118)
+2026-12-10T15:21:42.952Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:96)
+2026-12-10T15:21:43.106Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:124)
+2026-12-10T15:21:46.992Z INFO auth cache hit key=user:47258
+2026-12-10T15:21:47.260Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:130)
+2026-12-10T15:21:51.082Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:55)
+2026-12-10T15:21:51.087Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:152)
+2026-12-10T15:21:54.837Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:359)
+2026-12-10T15:21:55.362Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T15:21:56.327Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:21:56.935Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T15:21:58.397Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:22:00.245Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:68)
+2026-12-10T15:22:00.829Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:22:01.099Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T15:22:02.416Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:254)
+2026-12-10T15:22:02.454Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:22:02.792Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:22:03.735Z INFO payments request handled path=/api/search status=200 dur=29ms
+2026-12-10T15:22:05.206Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:322)
+2026-12-10T15:22:05.220Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:318)
+2026-12-10T15:22:07.392Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:348)
+2026-12-10T15:22:08.720Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:155)
+2026-12-10T15:22:08.725Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:196)
+2026-12-10T15:22:10.900Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:388)
+2026-12-10T15:22:13.687Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:378)
+2026-12-10T15:22:16.828Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:22:16.923Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:209)
+2026-12-10T15:22:20.247Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:304)
+2026-12-10T15:22:22.398Z INFO checkout request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:22:23.017Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:245)
+2026-12-10T15:22:24.706Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:350)
+2026-12-10T15:22:29.433Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:150)
+2026-12-10T15:22:30.024Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:22:30.784Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:330)
+2026-12-10T15:22:32.956Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:183)
+2026-12-10T15:22:33.255Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:59)
+2026-12-10T15:22:34.948Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:49)
+2026-12-10T15:22:41.669Z INFO orders GET /health 200 61ms
+2026-12-10T15:22:41.944Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:22:42.824Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:22:42.864Z INFO search cache hit key=user:94144
+2026-12-10T15:22:45.606Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:55)
+2026-12-10T15:22:46.396Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:22:47.566Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:22:48.274Z WARN orders slow request path=/api/prices dur=1373ms
+2026-12-10T15:22:48.390Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:222)
+2026-12-10T15:22:51.569Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:22:52.957Z INFO orders request handled path=/api/orders status=200 dur=41ms
+2026-12-10T15:22:53.560Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:192)
+2026-12-10T15:22:54.356Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:195)
+2026-12-10T15:22:54.579Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:22:54.676Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:165)
+2026-12-10T15:22:55.122Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:22:55.351Z INFO auth scheduled job sync_prices finished in 6ms
+2026-12-10T15:22:57.971Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:160)
+2026-12-10T15:22:58.873Z INFO catalog request handled path=/api/prices status=200 dur=75ms
+2026-12-10T15:23:01.699Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:85)
+2026-12-10T15:23:02.150Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:335)
+2026-12-10T15:23:02.424Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:332)
+2026-12-10T15:23:02.668Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:399)
+2026-12-10T15:23:02.832Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:23:02.975Z INFO catalog cache hit key=user:13100
+2026-12-10T15:23:03.637Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:192)
+2026-12-10T15:23:05.576Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T15:23:07.816Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:344)
+2026-12-10T15:23:09.351Z INFO search request handled path=/api/users/me status=200 dur=37ms
+2026-12-10T15:23:10.993Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:205)
+2026-12-10T15:23:14.677Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:286)
+2026-12-10T15:23:16.982Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:309)
+2026-12-10T15:23:18.093Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:315)
+2026-12-10T15:23:22.811Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:310)
+2026-12-10T15:23:23.481Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:103)
+2026-12-10T15:23:23.960Z INFO orders request handled path=/api/cart status=200 dur=53ms
+2026-12-10T15:23:24.109Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:380)
+2026-12-10T15:23:24.561Z INFO catalog scheduled job sync_prices finished in 20ms
+2026-12-10T15:23:25.355Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:243)
+2026-12-10T15:23:26.789Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T15:23:29.390Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:71)
+2026-12-10T15:23:30.577Z INFO search request handled path=/api/session status=200 dur=51ms
+2026-12-10T15:23:31.608Z INFO checkout request handled path=/api/items status=200 dur=8ms
+2026-12-10T15:23:32.483Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:378)
+2026-12-10T15:23:33.249Z INFO auth request handled path=/api/items status=200 dur=89ms
+2026-12-10T15:23:35.097Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:309)
+2026-12-10T15:23:36.839Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:330)
+2026-12-10T15:23:37.371Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:343)
+2026-12-10T15:23:39.148Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:23:42.248Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:316)
+2026-12-10T15:23:44.215Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:23:47.443Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:23:48.081Z INFO search request handled path=/api/session status=200 dur=46ms
+2026-12-10T15:23:52.180Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:23:52.316Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:128)
+2026-12-10T15:23:55.415Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:23:55.636Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:159)
+2026-12-10T15:23:57.735Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T15:24:00.246Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:324)
+2026-12-10T15:24:00.362Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:24:02.222Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:296)
+2026-12-10T15:24:04.154Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:211)
+2026-12-10T15:24:04.202Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:74)
+2026-12-10T15:24:06.219Z INFO orders GET /health 200 55ms
+2026-12-10T15:24:06.403Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:127)
+2026-12-10T15:24:08.557Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:53)
+2026-12-10T15:24:11.152Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:174)
+2026-12-10T15:24:12.824Z INFO catalog request handled path=/api/orders status=200 dur=8ms
+2026-12-10T15:24:13.145Z INFO search request handled path=/api/prices status=200 dur=79ms
+2026-12-10T15:24:13.852Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:359)
+2026-12-10T15:24:14.009Z INFO auth cache hit key=user:65463
+2026-12-10T15:24:15.162Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:24:15.999Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:24:16.368Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:341)
+2026-12-10T15:24:21.197Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:282)
+2026-12-10T15:24:29.352Z DEBUG search pool stats active=6 idle=2
+2026-12-10T15:24:31.717Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:24:35.585Z INFO search cache hit key=user:7722
+2026-12-10T15:24:37.488Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:84)
+2026-12-10T15:24:39.366Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:216)
+2026-12-10T15:24:39.677Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:43)
+2026-12-10T15:24:40.247Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:24:42.777Z INFO checkout cache hit key=user:88711
+2026-12-10T15:24:42.979Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:298)
+2026-12-10T15:24:43.249Z INFO checkout GET /health 200 42ms
+2026-12-10T15:24:43.313Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:24:43.597Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:232)
+2026-12-10T15:24:44.004Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:24:44.058Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:113)
+2026-12-10T15:24:45.149Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:24:45.956Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:193)
+2026-12-10T15:24:46.210Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:140)
+2026-12-10T15:24:46.286Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:245)
+2026-12-10T15:24:47.404Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:24:48.327Z INFO search GET /health 200 68ms
+2026-12-10T15:24:48.662Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:279)
+2026-12-10T15:24:49.600Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:255)
+2026-12-10T15:24:50.445Z INFO catalog GET /health 200 15ms
+2026-12-10T15:24:51.018Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:24:52.365Z INFO orders request handled path=/api/prices status=200 dur=28ms
+2026-12-10T15:24:58.125Z INFO catalog request handled path=/api/orders status=200 dur=7ms
+2026-12-10T15:24:59.223Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:24:59.229Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:25:00.962Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:278)
+2026-12-10T15:25:01.957Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:25:05.130Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:25:05.955Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:194)
+2026-12-10T15:25:08.472Z INFO checkout GET /health 200 22ms
+2026-12-10T15:25:08.905Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:143)
+2026-12-10T15:25:09.984Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:25:10.805Z DEBUG search pool stats active=2 idle=8
+2026-12-10T15:25:13.037Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:203)
+2026-12-10T15:25:13.249Z INFO catalog cache hit key=user:46563
+2026-12-10T15:25:21.633Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:350)
+2026-12-10T15:25:31.039Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:25:33.239Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:25:33.574Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:247)
+2026-12-10T15:25:34.048Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:280)
+2026-12-10T15:25:34.934Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:179)
+2026-12-10T15:25:37.983Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:25:38.950Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:272)
+2026-12-10T15:25:40.321Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:25:42.928Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:300)
+2026-12-10T15:25:46.835Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:25:47.718Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:25:48.418Z INFO search request handled path=/api/users/me status=200 dur=84ms
+2026-12-10T15:25:49.405Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:25:53.321Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:275)
+2026-12-10T15:25:54.453Z INFO orders request handled path=/api/items status=200 dur=35ms
+2026-12-10T15:25:54.642Z INFO orders request handled path=/api/items status=200 dur=87ms
+2026-12-10T15:25:55.717Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:302)
+2026-12-10T15:25:56.910Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:157)
+2026-12-10T15:25:57.021Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:268)
+2026-12-10T15:25:58.579Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:126)
+2026-12-10T15:26:01.291Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:157)
+2026-12-10T15:26:01.308Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:207)
+2026-12-10T15:26:03.474Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:26:05.055Z INFO auth GET /health 200 7ms
+2026-12-10T15:26:08.307Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:85)
+2026-12-10T15:26:10.792Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:298)
+2026-12-10T15:26:11.285Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:153)
+2026-12-10T15:26:13.240Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:256)
+2026-12-10T15:26:14.146Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:74)
+2026-12-10T15:26:15.898Z INFO checkout cache hit key=user:87575
+2026-12-10T15:26:16.329Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:132)
+2026-12-10T15:26:21.223Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:263)
+2026-12-10T15:26:25.213Z INFO catalog scheduled job sync_prices finished in 8ms
+2026-12-10T15:26:25.964Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:26:26.743Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:60)
+2026-12-10T15:26:28.387Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:381)
+2026-12-10T15:26:28.880Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:26:30.098Z INFO payments request handled path=/api/cart status=200 dur=5ms
+2026-12-10T15:26:30.699Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:111)
+2026-12-10T15:26:31.242Z INFO auth request handled path=/api/session status=200 dur=16ms
+2026-12-10T15:26:33.495Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:26:34.349Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:328)
+2026-12-10T15:26:35.422Z INFO payments request handled path=/api/items status=200 dur=9ms
+2026-12-10T15:26:37.496Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:328)
+2026-12-10T15:26:38.775Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:64)
+2026-12-10T15:26:39.226Z INFO search GET /health 200 42ms
+2026-12-10T15:26:45.294Z INFO checkout request handled path=/api/prices status=200 dur=74ms
+2026-12-10T15:26:47.650Z INFO catalog request handled path=/api/items status=200 dur=79ms
+2026-12-10T15:26:49.335Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:26:50.261Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:338)
+2026-12-10T15:26:52.508Z INFO catalog request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T15:26:54.947Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:27:01.033Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:194)
+2026-12-10T15:27:03.037Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:105)
+2026-12-10T15:27:03.802Z INFO orders request handled path=/api/items status=200 dur=41ms
+2026-12-10T15:27:03.979Z INFO payments request handled path=/api/users/me status=200 dur=89ms
+2026-12-10T15:27:04.457Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:296)
+2026-12-10T15:27:05.175Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:149)
+2026-12-10T15:27:05.331Z INFO catalog request handled path=/api/search status=200 dur=55ms
+2026-12-10T15:27:09.144Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:398)
+2026-12-10T15:27:12.132Z INFO checkout request handled path=/api/items status=200 dur=82ms
+2026-12-10T15:27:13.725Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:185)
+2026-12-10T15:27:14.036Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:250)
+2026-12-10T15:27:15.280Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:265)
+2026-12-10T15:27:16.256Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:87)
+2026-12-10T15:27:16.549Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:27:16.708Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:27:19.843Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:137)
+2026-12-10T15:27:21.993Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:88)
+2026-12-10T15:27:22.864Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T15:27:23.184Z INFO payments GET /health 200 32ms
+2026-12-10T15:27:24.301Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:27:24.306Z INFO checkout cache hit key=user:73795
+2026-12-10T15:27:28.073Z INFO catalog GET /health 200 40ms
+2026-12-10T15:27:28.384Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:188)
+2026-12-10T15:27:28.496Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:27:28.616Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:126)
+2026-12-10T15:27:28.642Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:388)
+2026-12-10T15:27:29.508Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:111)
+2026-12-10T15:27:29.611Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:304)
+2026-12-10T15:27:29.866Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T15:27:30.984Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:60)
+2026-12-10T15:27:31.520Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:27:32.432Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:311)
+2026-12-10T15:27:34.176Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:27:34.350Z INFO payments request handled path=/api/cart status=200 dur=76ms
+2026-12-10T15:27:34.388Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:161)
+2026-12-10T15:27:37.877Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T15:27:41.410Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:27:42.464Z INFO payments cache hit key=user:29903
+2026-12-10T15:27:43.801Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:272)
+2026-12-10T15:27:47.350Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:83)
+2026-12-10T15:27:49.078Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:305)
+2026-12-10T15:27:49.452Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:308)
+2026-12-10T15:27:49.681Z ERROR edge-gw upstream checkout returned 500 path=/api/items
+2026-12-10T15:27:50.669Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:27:52.995Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:27:53.756Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:321)
+2026-12-10T15:27:54.053Z INFO checkout GET /health 200 89ms
+2026-12-10T15:27:54.921Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:228)
+2026-12-10T15:27:56.567Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:290)
+2026-12-10T15:27:59.107Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:118)
+2026-12-10T15:28:03.598Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:188)
+2026-12-10T15:28:04.096Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:28:04.211Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:348)
+2026-12-10T15:28:04.450Z INFO search GET /health 200 64ms
+2026-12-10T15:28:04.527Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:28:06.324Z INFO catalog request handled path=/api/session status=200 dur=40ms
+2026-12-10T15:28:06.789Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:202)
+2026-12-10T15:28:10.837Z INFO orders GET /health 200 68ms
+2026-12-10T15:28:10.877Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:28:12.322Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:173)
+2026-12-10T15:28:12.550Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:105)
+2026-12-10T15:28:17.502Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:28:19.318Z INFO checkout request handled path=/api/users/me status=200 dur=24ms
+2026-12-10T15:28:20.064Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:148)
+2026-12-10T15:28:20.588Z ERROR edge-gw upstream checkout returned 500 path=/api/session
+2026-12-10T15:28:20.739Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:87)
+2026-12-10T15:28:20.779Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:242)
+2026-12-10T15:28:21.446Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:251)
+2026-12-10T15:28:22.507Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:367)
+2026-12-10T15:28:27.898Z INFO payments request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T15:28:32.578Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:154)
+2026-12-10T15:28:33.032Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T15:28:34.915Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:382)
+2026-12-10T15:28:37.858Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:28:38.815Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:371)
+2026-12-10T15:28:45.351Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:258)
+2026-12-10T15:28:47.297Z ERROR edge-gw upstream checkout returned 500 path=/api/search
+2026-12-10T15:28:48.387Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:125)
+2026-12-10T15:28:50.209Z INFO catalog request handled path=/api/search status=200 dur=53ms
+2026-12-10T15:28:53.181Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:110)
+2026-12-10T15:28:54.082Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:243)
+2026-12-10T15:28:54.552Z INFO orders GET /health 200 87ms
+2026-12-10T15:28:54.920Z INFO search request handled path=/api/session status=200 dur=45ms
+2026-12-10T15:28:58.345Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:28:59.468Z WARN auth slow request path=/api/prices dur=1258ms
+2026-12-10T15:29:04.909Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:141)
+2026-12-10T15:29:06.509Z INFO payments cache hit key=user:59298
+2026-12-10T15:29:08.629Z INFO orders GET /health 200 50ms
+2026-12-10T15:29:12.151Z INFO checkout request handled path=/api/prices status=200 dur=70ms
+2026-12-10T15:29:13.379Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:100)
+2026-12-10T15:29:14.096Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:298)
+2026-12-10T15:29:14.366Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:73)
+2026-12-10T15:29:15.211Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:317)
+2026-12-10T15:29:15.594Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:88)
+2026-12-10T15:29:18.476Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:90)
+2026-12-10T15:29:20.092Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:43)
+2026-12-10T15:29:20.101Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:29:20.178Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:331)
+2026-12-10T15:29:29.364Z INFO catalog request handled path=/api/orders status=200 dur=6ms
+2026-12-10T15:29:30.044Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:236)
+2026-12-10T15:29:30.983Z ERROR edge-gw upstream checkout returned 500 path=/api/prices
+2026-12-10T15:29:37.675Z ERROR edge-gw upstream checkout returned 500 path=/api/users/me
+2026-12-10T15:29:40.438Z ERROR edge-gw upstream checkout returned 500 path=/api/cart
+2026-12-10T15:29:40.916Z DEBUG search pool stats active=4 idle=9
+2026-12-10T15:29:41.936Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:106)
+2026-12-10T15:29:42.270Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:318)
+2026-12-10T15:29:43.286Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:383)
+2026-12-10T15:29:44.379Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:154)
+2026-12-10T15:29:46.225Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:188)
+2026-12-10T15:29:50.913Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:101)
+2026-12-10T15:29:51.191Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:268)
+2026-12-10T15:29:52.364Z ERROR edge-gw upstream checkout returned 500 path=/api/orders
+2026-12-10T15:29:54.427Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:377)
+2026-12-10T15:29:54.459Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:389)
+2026-12-10T15:29:54.578Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:313)
+2026-12-10T15:29:58.034Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:124)
+2026-12-10T15:29:59.741Z WARN catalog slow request path=/api/session dur=1011ms
+2026-12-10T15:30:01.137Z ERROR checkout NullPointerException at OrderMapper.toDto(OrderMapper.java:332)
+2026-12-10T15:30:18.607Z INFO orders cache hit key=user:14565

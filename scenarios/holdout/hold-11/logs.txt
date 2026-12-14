@@ -1,0 +1,1704 @@
+2026-12-10T14:00:17.553Z INFO profile cache hit key=user:67475
+2026-12-10T14:00:17.675Z INFO shipping request handled path=/api/items status=200 dur=29ms
+2026-12-10T14:00:34.687Z INFO shipping cache hit key=user:84855
+2026-12-10T14:00:38.597Z INFO billing GET /health 200 48ms
+2026-12-10T14:00:40.570Z DEBUG notify pool stats active=8 idle=5
+2026-12-10T14:00:44.189Z INFO shipping cache hit key=user:29460
+2026-12-10T14:01:03.357Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:01:10.406Z INFO billing request handled path=/api/cart status=200 dur=55ms
+2026-12-10T14:01:34.492Z INFO inventory GET /health 200 53ms
+2026-12-10T14:01:35.106Z INFO shipping GET /health 200 10ms
+2026-12-10T14:01:57.318Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:01:58.337Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:02:01.587Z INFO inventory GET /health 200 65ms
+2026-12-10T14:02:06.942Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:02:10.335Z INFO notify request handled path=/api/cart status=200 dur=22ms
+2026-12-10T14:02:12.048Z DEBUG shipping pool stats active=6 idle=8
+2026-12-10T14:02:12.159Z INFO gateway request handled path=/api/prices status=200 dur=27ms
+2026-12-10T14:02:21.610Z INFO profile cache hit key=user:29997
+2026-12-10T14:02:21.913Z INFO inventory scheduled job sync_prices finished in 6ms
+2026-12-10T14:02:22.042Z INFO gateway request handled path=/api/session status=200 dur=51ms
+2026-12-10T14:02:30.874Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:02:37.606Z INFO profile request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T14:02:46.234Z INFO inventory request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:02:59.658Z INFO billing cache hit key=user:49043
+2026-12-10T14:03:15.540Z INFO inventory GET /health 200 19ms
+2026-12-10T14:03:19.862Z INFO notify request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:03:21.989Z INFO gateway cache hit key=user:95635
+2026-12-10T14:03:37.426Z INFO inventory GET /health 200 41ms
+2026-12-10T14:03:37.885Z INFO billing cache hit key=user:95492
+2026-12-10T14:03:39.183Z INFO notify cache hit key=user:21545
+2026-12-10T14:03:44.019Z INFO gateway request handled path=/api/prices status=200 dur=54ms
+2026-12-10T14:03:51.492Z INFO gateway request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:03:54.634Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:04:00.077Z INFO notify scheduled job sync_prices finished in 49ms
+2026-12-10T14:04:01.056Z INFO shipping request handled path=/api/prices status=200 dur=52ms
+2026-12-10T14:04:04.792Z INFO inventory GET /health 200 18ms
+2026-12-10T14:04:20.543Z DEBUG profile pool stats active=2 idle=9
+2026-12-10T14:04:21.748Z INFO profile request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T14:04:21.952Z INFO gateway GET /health 200 64ms
+2026-12-10T14:04:26.855Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:04:28.898Z INFO profile GET /health 200 56ms
+2026-12-10T14:04:29.455Z DEBUG profile pool stats active=0 idle=2
+2026-12-10T14:04:38.351Z INFO shipping request handled path=/api/items status=200 dur=52ms
+2026-12-10T14:04:42.437Z INFO shipping GET /health 200 23ms
+2026-12-10T14:04:44.181Z DEBUG billing pool stats active=0 idle=0
+2026-12-10T14:04:48.544Z INFO profile request handled path=/api/items status=200 dur=80ms
+2026-12-10T14:04:53.728Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:05:01.363Z DEBUG billing pool stats active=0 idle=2
+2026-12-10T14:05:03.317Z INFO shipping cache hit key=user:46259
+2026-12-10T14:05:14.022Z INFO shipping request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:05:32.906Z INFO gateway request handled path=/api/items status=200 dur=69ms
+2026-12-10T14:05:38.522Z INFO billing cache hit key=user:99013
+2026-12-10T14:05:39.991Z INFO inventory cache hit key=user:99338
+2026-12-10T14:05:48.645Z INFO gateway GET /health 200 26ms
+2026-12-10T14:05:52.396Z INFO billing cache hit key=user:82246
+2026-12-10T14:05:58.841Z INFO gateway cache hit key=user:1782
+2026-12-10T14:06:01.007Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:06:12.053Z INFO gateway cache hit key=user:12993
+2026-12-10T14:06:23.419Z INFO shipping request handled path=/api/prices status=200 dur=7ms
+2026-12-10T14:06:32.901Z INFO inventory request handled path=/api/search status=200 dur=32ms
+2026-12-10T14:06:36.071Z INFO billing request handled path=/api/prices status=200 dur=72ms
+2026-12-10T14:06:43.792Z INFO profile request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:06:55.497Z INFO gateway GET /health 200 40ms
+2026-12-10T14:07:03.557Z INFO shipping request handled path=/api/orders status=200 dur=39ms
+2026-12-10T14:07:07.626Z INFO billing cache hit key=user:50438
+2026-12-10T14:07:07.787Z DEBUG gateway pool stats active=6 idle=5
+2026-12-10T14:07:10.410Z INFO profile request handled path=/api/items status=200 dur=30ms
+2026-12-10T14:07:16.206Z INFO profile request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:07:22.017Z INFO shipping request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:07:27.337Z INFO profile request handled path=/api/orders status=200 dur=46ms
+2026-12-10T14:07:28.492Z INFO gateway request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:07:32.240Z INFO notify request handled path=/api/search status=200 dur=54ms
+2026-12-10T14:07:35.441Z INFO shipping scheduled job sync_prices finished in 31ms
+2026-12-10T14:07:37.267Z INFO gateway request handled path=/api/session status=200 dur=40ms
+2026-12-10T14:07:39.603Z INFO inventory GET /health 200 43ms
+2026-12-10T14:07:40.832Z INFO shipping request handled path=/api/cart status=200 dur=9ms
+2026-12-10T14:07:46.769Z INFO shipping request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:07:50.519Z INFO notify request handled path=/api/session status=200 dur=90ms
+2026-12-10T14:07:55.075Z INFO shipping GET /health 200 62ms
+2026-12-10T14:07:56.381Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:07:57.179Z INFO inventory request handled path=/api/prices status=200 dur=54ms
+2026-12-10T14:08:00.726Z INFO billing cache hit key=user:97173
+2026-12-10T14:08:06.775Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:08:07.469Z WARN notify slow request path=/api/users/me dur=1506ms
+2026-12-10T14:08:08.127Z INFO gateway request handled path=/api/session status=200 dur=75ms
+2026-12-10T14:08:11.519Z INFO profile GET /health 200 44ms
+2026-12-10T14:08:24.221Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:08:27.602Z INFO notify request handled path=/api/items status=200 dur=87ms
+2026-12-10T14:08:31.245Z INFO notify request handled path=/api/users/me status=200 dur=70ms
+2026-12-10T14:08:41.502Z INFO gateway request handled path=/api/cart status=200 dur=90ms
+2026-12-10T14:08:42.641Z INFO shipping cache hit key=user:26259
+2026-12-10T14:08:49.167Z INFO profile request handled path=/api/items status=200 dur=88ms
+2026-12-10T14:08:49.950Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:08:53.336Z INFO notify request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:08:58.122Z INFO billing request handled path=/api/items status=200 dur=15ms
+2026-12-10T14:08:59.968Z INFO shipping request handled path=/api/session status=200 dur=71ms
+2026-12-10T14:09:05.759Z INFO billing GET /health 200 18ms
+2026-12-10T14:09:16.879Z INFO notify cache hit key=user:45002
+2026-12-10T14:09:18.920Z INFO profile request handled path=/api/cart status=200 dur=36ms
+2026-12-10T14:09:19.480Z INFO gateway request handled path=/api/cart status=200 dur=38ms
+2026-12-10T14:09:24.021Z INFO shipping request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:09:30.163Z INFO inventory request handled path=/api/search status=200 dur=16ms
+2026-12-10T14:09:37.145Z DEBUG notify pool stats active=5 idle=3
+2026-12-10T14:09:47.487Z INFO billing cache hit key=user:1097
+2026-12-10T14:09:52.249Z INFO gateway cache hit key=user:10374
+2026-12-10T14:09:58.471Z INFO profile GET /health 200 82ms
+2026-12-10T14:09:59.186Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:10:00.065Z INFO inventory request handled path=/api/items status=200 dur=14ms
+2026-12-10T14:10:17.696Z DEBUG notify pool stats active=3 idle=1
+2026-12-10T14:10:26.899Z INFO inventory GET /health 200 45ms
+2026-12-10T14:10:33.276Z INFO billing request handled path=/api/items status=200 dur=72ms
+2026-12-10T14:10:39.709Z INFO notify request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:10:50.617Z INFO gateway request handled path=/api/prices status=200 dur=75ms
+2026-12-10T14:10:52.976Z INFO gateway cache hit key=user:10531
+2026-12-10T14:11:08.797Z INFO inventory request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:11:10.792Z INFO gateway GET /health 200 12ms
+2026-12-10T14:11:22.725Z DEBUG notify pool stats active=0 idle=8
+2026-12-10T14:11:26.175Z INFO shipping cache hit key=user:51636
+2026-12-10T14:11:28.159Z INFO gateway cache hit key=user:26297
+2026-12-10T14:11:28.374Z INFO gateway GET /health 200 53ms
+2026-12-10T14:11:30.628Z WARN profile slow request path=/api/session dur=1081ms
+2026-12-10T14:11:32.127Z INFO shipping cache hit key=user:34311
+2026-12-10T14:11:51.421Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:11:59.007Z INFO shipping request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:12:01.913Z INFO profile request handled path=/api/items status=200 dur=7ms
+2026-12-10T14:12:07.361Z INFO billing cache hit key=user:80837
+2026-12-10T14:12:21.561Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:12:37.268Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:12:43.110Z INFO billing request handled path=/api/session status=200 dur=48ms
+2026-12-10T14:12:50.453Z INFO billing GET /health 200 18ms
+2026-12-10T14:12:53.140Z INFO shipping request handled path=/api/session status=200 dur=10ms
+2026-12-10T14:13:17.133Z WARN billing slow request path=/api/session dur=1020ms
+2026-12-10T14:13:18.997Z INFO notify request handled path=/api/items status=200 dur=34ms
+2026-12-10T14:13:22.646Z INFO profile GET /health 200 40ms
+2026-12-10T14:13:28.424Z INFO shipping request handled path=/api/cart status=200 dur=78ms
+2026-12-10T14:13:31.174Z INFO profile request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:13:52.303Z INFO notify request handled path=/api/prices status=200 dur=47ms
+2026-12-10T14:13:54.553Z INFO notify request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:13:56.013Z INFO shipping request handled path=/api/users/me status=200 dur=73ms
+2026-12-10T14:13:56.315Z INFO gateway request handled path=/api/prices status=200 dur=53ms
+2026-12-10T14:14:02.208Z INFO profile GET /health 200 69ms
+2026-12-10T14:14:22.238Z DEBUG gateway pool stats active=2 idle=0
+2026-12-10T14:14:44.372Z INFO gateway cache hit key=user:91111
+2026-12-10T14:14:53.291Z INFO profile request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:15:17.995Z INFO notify GET /health 200 23ms
+2026-12-10T14:15:22.047Z INFO billing GET /health 200 54ms
+2026-12-10T14:15:23.946Z INFO gateway scheduled job sync_prices finished in 29ms
+2026-12-10T14:15:25.401Z INFO profile scheduled job sync_prices finished in 22ms
+2026-12-10T14:15:25.409Z INFO shipping GET /health 200 15ms
+2026-12-10T14:15:28.913Z INFO notify request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:15:48.585Z INFO inventory GET /health 200 7ms
+2026-12-10T14:15:59.513Z DEBUG profile pool stats active=8 idle=7
+2026-12-10T14:16:05.637Z INFO inventory cache hit key=user:96767
+2026-12-10T14:16:14.106Z INFO shipping request handled path=/api/users/me status=200 dur=59ms
+2026-12-10T14:16:23.814Z INFO notify GET /health 200 39ms
+2026-12-10T14:16:28.086Z INFO inventory request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T14:16:38.269Z INFO shipping request handled path=/api/users/me status=200 dur=33ms
+2026-12-10T14:16:38.892Z INFO billing request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:16:41.634Z INFO profile GET /health 200 5ms
+2026-12-10T14:16:48.355Z DEBUG shipping pool stats active=6 idle=5
+2026-12-10T14:16:55.466Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:17:07.205Z INFO notify request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:17:11.230Z INFO gateway GET /health 200 30ms
+2026-12-10T14:17:13.144Z WARN shipping slow request path=/api/users/me dur=1581ms
+2026-12-10T14:17:15.506Z INFO inventory request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:17:18.100Z INFO inventory request handled path=/api/orders status=200 dur=30ms
+2026-12-10T14:17:27.019Z DEBUG shipping pool stats active=3 idle=0
+2026-12-10T14:17:42.820Z INFO notify request handled path=/api/cart status=200 dur=21ms
+2026-12-10T14:17:48.696Z INFO shipping request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:18:00.678Z INFO billing request handled path=/api/session status=200 dur=10ms
+2026-12-10T14:18:17.722Z INFO profile request handled path=/api/search status=200 dur=79ms
+2026-12-10T14:18:21.662Z INFO billing scheduled job sync_prices finished in 11ms
+2026-12-10T14:18:29.381Z INFO gateway request handled path=/api/prices status=200 dur=65ms
+2026-12-10T14:18:34.533Z INFO inventory scheduled job sync_prices finished in 84ms
+2026-12-10T14:18:46.441Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:18:48.300Z INFO notify request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:18:54.648Z INFO billing cache hit key=user:19722
+2026-12-10T14:18:56.286Z INFO billing cache hit key=user:99241
+2026-12-10T14:19:01.328Z INFO notify request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:19:03.602Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:19:25.569Z INFO notify cache hit key=user:65541
+2026-12-10T14:19:30.226Z INFO profile request handled path=/api/session status=200 dur=11ms
+2026-12-10T14:19:35.062Z INFO gateway GET /health 200 70ms
+2026-12-10T14:19:35.559Z INFO profile cache hit key=user:31229
+2026-12-10T14:19:39.468Z WARN gateway slow request path=/api/cart dur=1055ms
+2026-12-10T14:19:53.910Z INFO notify request handled path=/api/session status=200 dur=67ms
+2026-12-10T14:19:54.859Z INFO inventory GET /health 200 61ms
+2026-12-10T14:19:58.830Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:20:10.036Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:20:35.258Z INFO inventory cache hit key=user:65156
+2026-12-10T14:20:38.866Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:20:40.132Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:20:48.610Z INFO billing request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T14:20:53.033Z INFO notify cache hit key=user:67746
+2026-12-10T14:21:01.455Z DEBUG notify pool stats active=6 idle=6
+2026-12-10T14:21:05.805Z INFO billing cache hit key=user:80780
+2026-12-10T14:21:07.804Z DEBUG profile pool stats active=5 idle=5
+2026-12-10T14:21:10.046Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:21:12.215Z INFO profile GET /health 200 20ms
+2026-12-10T14:21:12.798Z INFO profile request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T14:21:19.728Z INFO gateway cache hit key=user:31976
+2026-12-10T14:21:20.209Z INFO profile request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:21:29.084Z INFO inventory request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T14:21:30.112Z INFO shipping request handled path=/api/session status=200 dur=48ms
+2026-12-10T14:21:35.675Z INFO notify cache hit key=user:72387
+2026-12-10T14:21:36.857Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:21:41.253Z INFO gateway request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:21:42.264Z INFO inventory scheduled job sync_prices finished in 80ms
+2026-12-10T14:21:43.673Z INFO profile GET /health 200 23ms
+2026-12-10T14:21:45.633Z INFO profile cache hit key=user:41192
+2026-12-10T14:21:49.518Z WARN profile slow request path=/api/search dur=952ms
+2026-12-10T14:21:52.601Z INFO profile GET /health 200 69ms
+2026-12-10T14:22:08.517Z INFO shipping request handled path=/api/orders status=200 dur=9ms
+2026-12-10T14:22:12.648Z INFO profile GET /health 200 30ms
+2026-12-10T14:22:19.334Z INFO shipping cache hit key=user:19057
+2026-12-10T14:22:22.672Z INFO shipping GET /health 200 64ms
+2026-12-10T14:22:22.763Z INFO shipping GET /health 200 48ms
+2026-12-10T14:22:24.830Z INFO billing cache hit key=user:30135
+2026-12-10T14:22:28.344Z INFO shipping GET /health 200 47ms
+2026-12-10T14:22:36.333Z INFO inventory request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:22:50.579Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:22:56.679Z INFO gateway cache hit key=user:71094
+2026-12-10T14:22:57.843Z INFO notify cache hit key=user:1612
+2026-12-10T14:22:59.771Z INFO billing cache hit key=user:85003
+2026-12-10T14:23:14.692Z INFO notify request handled path=/api/session status=200 dur=55ms
+2026-12-10T14:23:33.657Z INFO notify GET /health 200 34ms
+2026-12-10T14:23:35.459Z INFO shipping request handled path=/api/cart status=200 dur=81ms
+2026-12-10T14:23:38.998Z INFO profile cache hit key=user:97582
+2026-12-10T14:23:50.316Z INFO billing scheduled job sync_prices finished in 27ms
+2026-12-10T14:24:15.684Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:24:18.017Z INFO notify GET /health 200 53ms
+2026-12-10T14:24:32.714Z INFO notify cache hit key=user:37650
+2026-12-10T14:24:46.723Z INFO shipping GET /health 200 85ms
+2026-12-10T14:24:56.463Z INFO shipping cache hit key=user:73140
+2026-12-10T14:24:58.144Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:25:02.223Z INFO shipping request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:25:06.750Z INFO inventory cache hit key=user:74121
+2026-12-10T14:25:25.035Z INFO gateway request handled path=/api/session status=200 dur=35ms
+2026-12-10T14:25:28.116Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:25:35.268Z DEBUG profile pool stats active=7 idle=7
+2026-12-10T14:25:36.714Z INFO shipping request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T14:25:58.767Z INFO gateway GET /health 200 44ms
+2026-12-10T14:26:06.675Z INFO profile GET /health 200 76ms
+2026-12-10T14:26:11.450Z INFO gateway request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:26:15.200Z INFO gateway scheduled job sync_prices finished in 4ms
+2026-12-10T14:26:16.492Z INFO billing request handled path=/api/search status=200 dur=73ms
+2026-12-10T14:26:16.602Z INFO shipping GET /health 200 5ms
+2026-12-10T14:26:18.138Z INFO gateway scheduled job sync_prices finished in 64ms
+2026-12-10T14:26:20.533Z INFO inventory request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:26:22.649Z DEBUG inventory pool stats active=1 idle=2
+2026-12-10T14:26:27.629Z INFO notify cache hit key=user:78613
+2026-12-10T14:26:33.049Z INFO gateway GET /health 200 38ms
+2026-12-10T14:26:34.949Z INFO billing request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:26:39.792Z INFO billing request handled path=/api/orders status=200 dur=68ms
+2026-12-10T14:26:53.588Z INFO profile cache hit key=user:83973
+2026-12-10T14:26:58.737Z WARN profile slow request path=/api/prices dur=1485ms
+2026-12-10T14:27:00.935Z INFO billing GET /health 200 70ms
+2026-12-10T14:27:09.172Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:27:12.120Z INFO profile request handled path=/api/cart status=200 dur=44ms
+2026-12-10T14:27:13.551Z INFO profile request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:27:20.860Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:27:21.279Z INFO inventory GET /health 200 39ms
+2026-12-10T14:27:27.645Z INFO billing GET /health 200 22ms
+2026-12-10T14:27:28.848Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:27:31.287Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:27:40.499Z INFO inventory request handled path=/api/cart status=200 dur=6ms
+2026-12-10T14:27:41.308Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:27:41.734Z INFO shipping request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:27:53.904Z WARN gateway slow request path=/api/orders dur=1446ms
+2026-12-10T14:27:54.217Z INFO notify GET /health 200 10ms
+2026-12-10T14:27:55.124Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:27:55.381Z INFO inventory cache hit key=user:92164
+2026-12-10T14:28:00.928Z INFO billing request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:28:08.819Z INFO profile request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:28:11.213Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:28:11.905Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:28:30.519Z INFO inventory cache hit key=user:96927
+2026-12-10T14:28:56.636Z INFO shipping GET /health 200 22ms
+2026-12-10T14:29:00.527Z INFO gateway request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:29:10.880Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:29:15.557Z INFO gateway request handled path=/api/session status=200 dur=41ms
+2026-12-10T14:29:20.118Z INFO inventory request handled path=/api/cart status=200 dur=48ms
+2026-12-10T14:29:29.471Z INFO notify GET /health 200 71ms
+2026-12-10T14:29:30.087Z INFO billing request handled path=/api/items status=200 dur=10ms
+2026-12-10T14:29:35.980Z INFO shipping request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:29:37.313Z INFO shipping GET /health 200 26ms
+2026-12-10T14:29:47.791Z INFO shipping request handled path=/api/prices status=200 dur=51ms
+2026-12-10T14:29:50.056Z INFO billing request handled path=/api/prices status=200 dur=80ms
+2026-12-10T14:29:55.437Z INFO profile cache hit key=user:66428
+2026-12-10T14:30:00.040Z INFO billing request handled path=/api/prices status=200 dur=23ms
+2026-12-10T14:30:10.960Z INFO notify request handled path=/api/items status=200 dur=67ms
+2026-12-10T14:30:12.579Z INFO inventory GET /health 200 84ms
+2026-12-10T14:30:18.474Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:30:22.202Z INFO shipping request handled path=/api/search status=200 dur=65ms
+2026-12-10T14:30:30.075Z INFO inventory cache hit key=user:87418
+2026-12-10T14:30:32.972Z INFO profile cache hit key=user:97014
+2026-12-10T14:30:42.492Z INFO notify GET /health 200 11ms
+2026-12-10T14:30:42.947Z INFO inventory GET /health 200 63ms
+2026-12-10T14:30:43.634Z INFO billing request handled path=/api/items status=200 dur=69ms
+2026-12-10T14:30:49.507Z INFO shipping request handled path=/api/orders status=200 dur=64ms
+2026-12-10T14:31:01.058Z INFO gateway GET /health 200 17ms
+2026-12-10T14:31:03.055Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:31:07.500Z INFO shipping request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:31:15.326Z INFO notify request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:31:22.689Z INFO profile GET /health 200 34ms
+2026-12-10T14:31:23.365Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:31:29.713Z INFO shipping cache hit key=user:17705
+2026-12-10T14:31:35.424Z INFO gateway GET /health 200 11ms
+2026-12-10T14:31:37.391Z WARN notify slow request path=/api/search dur=1199ms
+2026-12-10T14:32:09.638Z INFO profile GET /health 200 44ms
+2026-12-10T14:32:12.488Z INFO billing cache hit key=user:74603
+2026-12-10T14:32:19.519Z INFO billing request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:32:19.987Z INFO inventory request handled path=/api/search status=200 dur=57ms
+2026-12-10T14:32:24.348Z INFO billing GET /health 200 90ms
+2026-12-10T14:32:25.501Z INFO gateway scheduled job sync_prices finished in 42ms
+2026-12-10T14:32:28.388Z INFO profile request handled path=/api/prices status=200 dur=90ms
+2026-12-10T14:32:31.404Z INFO inventory request handled path=/api/search status=200 dur=59ms
+2026-12-10T14:32:36.460Z INFO inventory cache hit key=user:53943
+2026-12-10T14:32:58.431Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:32:59.285Z DEBUG shipping pool stats active=2 idle=1
+2026-12-10T14:33:02.836Z INFO gateway GET /health 200 85ms
+2026-12-10T14:33:14.058Z WARN inventory slow request path=/api/search dur=1500ms
+2026-12-10T14:33:26.438Z DEBUG inventory pool stats active=2 idle=2
+2026-12-10T14:33:28.114Z INFO profile request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:33:34.245Z INFO gateway request handled path=/api/orders status=200 dur=38ms
+2026-12-10T14:33:35.747Z INFO shipping request handled path=/api/session status=200 dur=69ms
+2026-12-10T14:33:46.840Z INFO profile GET /health 200 48ms
+2026-12-10T14:33:52.008Z INFO gateway cache hit key=user:40997
+2026-12-10T14:33:58.712Z INFO inventory request handled path=/api/orders status=200 dur=36ms
+2026-12-10T14:34:29.842Z WARN shipping slow request path=/api/prices dur=1179ms
+2026-12-10T14:34:37.172Z INFO profile request handled path=/api/users/me status=200 dur=76ms
+2026-12-10T14:34:41.103Z INFO notify request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:34:43.549Z INFO shipping GET /health 200 79ms
+2026-12-10T14:34:52.602Z INFO billing cache hit key=user:83289
+2026-12-10T14:34:59.363Z INFO billing GET /health 200 29ms
+2026-12-10T14:35:01.305Z INFO inventory request handled path=/api/search status=200 dur=84ms
+2026-12-10T14:35:23.225Z INFO notify scheduled job sync_prices finished in 8ms
+2026-12-10T14:35:24.095Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:35:24.112Z INFO billing GET /health 200 61ms
+2026-12-10T14:35:36.118Z INFO profile request handled path=/api/cart status=200 dur=48ms
+2026-12-10T14:35:47.018Z INFO notify request handled path=/api/users/me status=200 dur=11ms
+2026-12-10T14:35:51.177Z INFO inventory cache hit key=user:32363
+2026-12-10T14:35:52.036Z INFO gateway cache hit key=user:88965
+2026-12-10T14:35:55.867Z INFO inventory request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:35:59.763Z DEBUG inventory pool stats active=9 idle=8
+2026-12-10T14:36:08.207Z INFO profile request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:36:13.368Z DEBUG inventory pool stats active=9 idle=8
+2026-12-10T14:36:23.607Z INFO inventory request handled path=/api/orders status=200 dur=39ms
+2026-12-10T14:36:25.391Z INFO shipping request handled path=/api/cart status=200 dur=35ms
+2026-12-10T14:36:30.168Z INFO inventory GET /health 200 37ms
+2026-12-10T14:36:32.065Z INFO shipping cache hit key=user:4604
+2026-12-10T14:36:32.251Z INFO inventory request handled path=/api/search status=200 dur=41ms
+2026-12-10T14:36:39.940Z INFO profile cache hit key=user:73593
+2026-12-10T14:36:44.509Z INFO billing request handled path=/api/prices status=200 dur=21ms
+2026-12-10T14:36:44.727Z DEBUG gateway pool stats active=8 idle=2
+2026-12-10T14:36:46.084Z INFO billing request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:36:55.866Z INFO billing request handled path=/api/orders status=200 dur=75ms
+2026-12-10T14:37:03.064Z INFO notify scheduled job sync_prices finished in 67ms
+2026-12-10T14:37:03.876Z INFO inventory scheduled job sync_prices finished in 71ms
+2026-12-10T14:37:04.083Z DEBUG notify pool stats active=7 idle=7
+2026-12-10T14:37:10.276Z INFO shipping request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:37:17.527Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:37:28.964Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:37:32.502Z INFO billing request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:37:34.081Z INFO notify GET /health 200 72ms
+2026-12-10T14:37:35.973Z INFO inventory request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:37:38.713Z INFO inventory scheduled job sync_prices finished in 5ms
+2026-12-10T14:37:44.494Z INFO gateway GET /health 200 47ms
+2026-12-10T14:37:47.987Z DEBUG profile pool stats active=7 idle=2
+2026-12-10T14:37:52.160Z INFO billing GET /health 200 35ms
+2026-12-10T14:38:04.595Z INFO profile request handled path=/api/cart status=200 dur=83ms
+2026-12-10T14:38:06.642Z INFO billing request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:38:23.919Z DEBUG shipping pool stats active=9 idle=2
+2026-12-10T14:38:30.397Z WARN inventory slow request path=/api/prices dur=1536ms
+2026-12-10T14:38:32.837Z INFO notify request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:38:43.453Z INFO shipping request handled path=/api/items status=200 dur=16ms
+2026-12-10T14:38:56.668Z INFO shipping GET /health 200 79ms
+2026-12-10T14:39:07.267Z INFO inventory request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:39:09.964Z INFO notify request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:39:14.286Z INFO profile request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:39:25.073Z INFO billing request handled path=/api/session status=200 dur=65ms
+2026-12-10T14:39:30.871Z WARN gateway slow request path=/api/session dur=1334ms
+2026-12-10T14:39:41.093Z INFO inventory request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:39:55.618Z INFO shipping request handled path=/api/prices status=200 dur=88ms
+2026-12-10T14:39:56.578Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:40:06.604Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T14:40:19.431Z INFO billing request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:40:26.632Z DEBUG gateway pool stats active=3 idle=1
+2026-12-10T14:40:26.946Z INFO shipping cache hit key=user:41747
+2026-12-10T14:40:44.841Z INFO billing request handled path=/api/search status=200 dur=76ms
+2026-12-10T14:40:50.968Z INFO notify request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:40:54.478Z INFO shipping request handled path=/api/search status=200 dur=63ms
+2026-12-10T14:41:06.328Z INFO billing request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:41:06.419Z INFO profile GET /health 200 22ms
+2026-12-10T14:41:09.245Z INFO inventory cache hit key=user:83591
+2026-12-10T14:41:11.756Z INFO shipping request handled path=/api/items status=200 dur=79ms
+2026-12-10T14:41:11.800Z DEBUG notify pool stats active=9 idle=5
+2026-12-10T14:41:13.295Z INFO inventory cache hit key=user:48901
+2026-12-10T14:41:23.876Z INFO gateway cache hit key=user:94648
+2026-12-10T14:41:32.650Z INFO shipping request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:41:41.315Z INFO inventory scheduled job sync_prices finished in 34ms
+2026-12-10T14:41:44.980Z INFO gateway request handled path=/api/session status=200 dur=29ms
+2026-12-10T14:41:47.547Z INFO shipping GET /health 200 86ms
+2026-12-10T14:41:48.220Z INFO shipping cache hit key=user:2911
+2026-12-10T14:41:55.264Z INFO gateway request handled path=/api/orders status=200 dur=9ms
+2026-12-10T14:41:57.045Z WARN notify slow request path=/api/items dur=1161ms
+2026-12-10T14:42:04.040Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:42:09.227Z INFO notify request handled path=/api/prices status=200 dur=5ms
+2026-12-10T14:42:24.030Z INFO billing request handled path=/api/cart status=200 dur=32ms
+2026-12-10T14:42:25.321Z INFO shipping cache hit key=user:81067
+2026-12-10T14:42:35.344Z INFO notify request handled path=/api/items status=200 dur=24ms
+2026-12-10T14:42:36.314Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:42:53.777Z WARN notify slow request path=/api/prices dur=912ms
+2026-12-10T14:42:56.522Z INFO shipping request handled path=/api/search status=200 dur=11ms
+2026-12-10T14:42:57.355Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:42:57.587Z DEBUG gateway pool stats active=3 idle=1
+2026-12-10T14:42:57.603Z INFO gateway GET /health 200 34ms
+2026-12-10T14:43:06.811Z INFO profile cache hit key=user:27342
+2026-12-10T14:43:12.900Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:43:17.695Z INFO inventory GET /health 200 19ms
+2026-12-10T14:43:22.174Z INFO gateway scheduled job sync_prices finished in 12ms
+2026-12-10T14:43:25.833Z INFO shipping request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:43:39.592Z INFO billing request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:43:46.119Z INFO profile request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:43:49.859Z INFO billing GET /health 200 46ms
+2026-12-10T14:43:50.419Z INFO gateway request handled path=/api/session status=200 dur=59ms
+2026-12-10T14:43:54.508Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:43:57.536Z INFO notify request handled path=/api/items status=200 dur=72ms
+2026-12-10T14:44:01.043Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:44:18.300Z INFO notify GET /health 200 31ms
+2026-12-10T14:44:25.299Z INFO billing GET /health 200 21ms
+2026-12-10T14:44:26.645Z INFO shipping request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:44:35.180Z INFO notify cache hit key=user:95071
+2026-12-10T14:44:37.848Z INFO gateway cache hit key=user:72077
+2026-12-10T14:44:39.532Z DEBUG billing pool stats active=5 idle=5
+2026-12-10T14:44:41.356Z INFO inventory GET /health 200 68ms
+2026-12-10T14:44:46.064Z INFO notify GET /health 200 47ms
+2026-12-10T14:44:53.758Z INFO gateway request handled path=/api/cart status=200 dur=17ms
+2026-12-10T14:44:56.727Z INFO profile GET /health 200 64ms
+2026-12-10T14:45:02.652Z INFO notify request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:45:08.462Z WARN profile slow request path=/api/items dur=1291ms
+2026-12-10T14:45:27.964Z INFO shipping scheduled job sync_prices finished in 56ms
+2026-12-10T14:45:43.464Z INFO gateway request handled path=/api/prices status=200 dur=10ms
+2026-12-10T14:45:52.303Z DEBUG notify pool stats active=7 idle=9
+2026-12-10T14:45:55.367Z INFO shipping request handled path=/api/session status=200 dur=84ms
+2026-12-10T14:45:58.049Z INFO shipping request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:46:05.007Z WARN profile slow request path=/api/users/me dur=1046ms
+2026-12-10T14:46:07.234Z WARN inventory slow request path=/api/search dur=1193ms
+2026-12-10T14:46:07.619Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:46:13.012Z DEBUG billing pool stats active=2 idle=1
+2026-12-10T14:46:15.595Z INFO gateway cache hit key=user:83378
+2026-12-10T14:46:24.028Z INFO gateway request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:46:26.008Z INFO billing request handled path=/api/session status=200 dur=55ms
+2026-12-10T14:46:31.559Z DEBUG profile pool stats active=2 idle=3
+2026-12-10T14:46:39.665Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:46:40.263Z INFO profile request handled path=/api/users/me status=200 dur=86ms
+2026-12-10T14:46:40.988Z INFO profile cache hit key=user:5159
+2026-12-10T14:46:42.823Z INFO shipping request handled path=/api/prices status=200 dur=86ms
+2026-12-10T14:46:50.252Z INFO shipping GET /health 200 68ms
+2026-12-10T14:46:51.632Z INFO notify GET /health 200 9ms
+2026-12-10T14:46:52.789Z WARN inventory slow request path=/api/session dur=1194ms
+2026-12-10T14:46:54.798Z INFO shipping request handled path=/api/session status=200 dur=86ms
+2026-12-10T14:47:13.040Z INFO notify request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:47:18.829Z INFO profile GET /health 200 83ms
+2026-12-10T14:47:20.958Z WARN inventory slow request path=/api/orders dur=1146ms
+2026-12-10T14:47:27.347Z INFO shipping request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:47:28.224Z WARN inventory slow request path=/api/users/me dur=1538ms
+2026-12-10T14:47:30.267Z INFO billing cache hit key=user:8734
+2026-12-10T14:47:31.003Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:47:36.583Z INFO notify request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:47:43.460Z INFO notify request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:47:49.459Z INFO shipping scheduled job sync_prices finished in 74ms
+2026-12-10T14:47:52.032Z DEBUG gateway pool stats active=4 idle=1
+2026-12-10T14:48:00.567Z WARN gateway slow request path=/api/session dur=942ms
+2026-12-10T14:48:04.174Z DEBUG billing pool stats active=6 idle=9
+2026-12-10T14:48:04.995Z INFO shipping request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T14:48:05.904Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:48:12.194Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:48:15.621Z INFO billing request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:48:16.661Z INFO gateway GET /health 200 45ms
+2026-12-10T14:48:29.115Z INFO gateway request handled path=/api/items status=200 dur=40ms
+2026-12-10T14:48:44.862Z INFO profile cache hit key=user:23250
+2026-12-10T14:48:52.662Z DEBUG inventory pool stats active=0 idle=6
+2026-12-10T14:48:54.276Z INFO billing cache hit key=user:81747
+2026-12-10T14:48:59.471Z INFO billing GET /health 200 67ms
+2026-12-10T14:48:59.607Z WARN inventory slow request path=/api/prices dur=1322ms
+2026-12-10T14:49:00.738Z INFO billing request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:49:05.951Z INFO notify scheduled job sync_prices finished in 6ms
+2026-12-10T14:49:06.962Z INFO notify request handled path=/api/session status=200 dur=43ms
+2026-12-10T14:49:17.302Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T14:49:25.029Z INFO shipping request handled path=/api/orders status=200 dur=9ms
+2026-12-10T14:49:25.199Z INFO billing GET /health 200 70ms
+2026-12-10T14:49:26.084Z INFO gateway cache hit key=user:22639
+2026-12-10T14:49:29.360Z INFO notify request handled path=/api/users/me status=200 dur=24ms
+2026-12-10T14:49:29.897Z INFO billing cache hit key=user:62496
+2026-12-10T14:49:33.685Z INFO notify scheduled job sync_prices finished in 26ms
+2026-12-10T14:49:35.496Z INFO shipping request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:49:41.515Z INFO shipping cache hit key=user:68573
+2026-12-10T14:49:44.936Z INFO gateway request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:49:48.102Z INFO profile cache hit key=user:85844
+2026-12-10T14:49:53.937Z INFO gateway GET /health 200 71ms
+2026-12-10T14:49:55.696Z INFO shipping GET /health 200 85ms
+2026-12-10T14:50:03.215Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T14:50:05.834Z INFO profile request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:50:12.239Z INFO gateway cache hit key=user:50610
+2026-12-10T14:50:19.556Z INFO notify GET /health 200 58ms
+2026-12-10T14:50:24.434Z INFO billing GET /health 200 61ms
+2026-12-10T14:50:38.370Z INFO shipping request handled path=/api/cart status=200 dur=37ms
+2026-12-10T14:50:38.882Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:50:54.083Z INFO profile request handled path=/api/cart status=200 dur=36ms
+2026-12-10T14:50:56.571Z INFO billing GET /health 200 34ms
+2026-12-10T14:51:16.208Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:51:54.751Z INFO gateway request handled path=/api/cart status=200 dur=12ms
+2026-12-10T14:51:54.873Z INFO notify request handled path=/api/users/me status=200 dur=52ms
+2026-12-10T14:52:01.666Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T14:52:03.787Z INFO notify GET /health 200 37ms
+2026-12-10T14:52:10.705Z INFO gateway scheduled job sync_prices finished in 21ms
+2026-12-10T14:52:13.691Z INFO notify cache hit key=user:92983
+2026-12-10T14:52:23.074Z INFO notify request handled path=/api/search status=200 dur=56ms
+2026-12-10T14:52:27.194Z INFO shipping request handled path=/api/orders status=200 dur=70ms
+2026-12-10T14:52:41.031Z INFO gateway request handled path=/api/cart status=200 dur=63ms
+2026-12-10T14:53:01.250Z INFO shipping GET /health 200 48ms
+2026-12-10T14:53:11.021Z INFO shipping request handled path=/api/users/me status=200 dur=89ms
+2026-12-10T14:53:34.911Z INFO shipping request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:53:46.423Z INFO notify cache hit key=user:64453
+2026-12-10T14:53:46.962Z INFO inventory cache hit key=user:58388
+2026-12-10T14:54:07.348Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:54:13.733Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:54:15.167Z INFO gateway cache hit key=user:31652
+2026-12-10T14:54:15.680Z DEBUG notify pool stats active=8 idle=0
+2026-12-10T14:54:20.832Z INFO notify request handled path=/api/items status=200 dur=64ms
+2026-12-10T14:54:21.348Z INFO shipping cache hit key=user:10804
+2026-12-10T14:54:24.595Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:54:30.854Z INFO billing request handled path=/api/search status=200 dur=24ms
+2026-12-10T14:54:36.214Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:54:38.567Z INFO inventory request handled path=/api/session status=200 dur=63ms
+2026-12-10T14:54:40.188Z INFO inventory request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:54:46.505Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:55:10.293Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:55:12.261Z INFO profile cache hit key=user:76376
+2026-12-10T14:55:24.610Z INFO inventory GET /health 200 86ms
+2026-12-10T14:55:39.483Z INFO notify request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T14:55:45.131Z INFO inventory cache hit key=user:73210
+2026-12-10T14:55:47.397Z INFO shipping request handled path=/api/orders status=200 dur=26ms
+2026-12-10T14:55:51.368Z INFO shipping request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:55:54.937Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:56:01.440Z INFO notify request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:56:08.236Z INFO inventory request handled path=/api/orders status=200 dur=63ms
+2026-12-10T14:56:18.252Z INFO notify request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T14:56:21.690Z INFO gateway GET /health 200 40ms
+2026-12-10T14:56:26.349Z INFO notify cache hit key=user:78016
+2026-12-10T14:56:27.223Z INFO notify scheduled job sync_prices finished in 39ms
+2026-12-10T14:56:35.316Z WARN billing slow request path=/api/orders dur=1021ms
+2026-12-10T14:56:40.843Z INFO notify GET /health 200 32ms
+2026-12-10T14:56:49.043Z INFO profile GET /health 200 25ms
+2026-12-10T14:56:56.214Z INFO notify cache hit key=user:48233
+2026-12-10T14:57:07.465Z INFO gateway GET /health 200 55ms
+2026-12-10T14:57:15.675Z INFO notify cache hit key=user:52586
+2026-12-10T14:57:20.554Z INFO billing cache hit key=user:89130
+2026-12-10T14:57:21.324Z INFO shipping cache hit key=user:86277
+2026-12-10T14:57:23.882Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:57:28.522Z INFO gateway GET /health 200 87ms
+2026-12-10T14:57:41.095Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:57:47.998Z INFO profile request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T14:57:51.573Z INFO profile request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T14:57:53.478Z INFO inventory request handled path=/api/items status=200 dur=72ms
+2026-12-10T14:58:00.802Z INFO billing request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:58:01.048Z WARN billing slow request path=/api/cart dur=1419ms
+2026-12-10T14:58:04.859Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:58:06.441Z INFO inventory cache hit key=user:3573
+2026-12-10T14:58:08.325Z INFO billing GET /health 200 10ms
+2026-12-10T14:58:19.260Z INFO gateway cache hit key=user:78058
+2026-12-10T14:58:24.377Z DEBUG profile pool stats active=4 idle=4
+2026-12-10T14:58:25.844Z WARN shipping slow request path=/api/cart dur=924ms
+2026-12-10T14:58:27.690Z INFO inventory cache hit key=user:29724
+2026-12-10T14:58:43.830Z WARN shipping slow request path=/api/items dur=1156ms
+2026-12-10T14:58:43.879Z INFO notify GET /health 200 20ms
+2026-12-10T14:58:54.293Z INFO gateway cache hit key=user:89295
+2026-12-10T14:59:02.323Z INFO inventory request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:59:03.543Z INFO gateway cache hit key=user:31543
+2026-12-10T14:59:13.713Z DEBUG gateway pool stats active=2 idle=0
+2026-12-10T14:59:15.012Z DEBUG gateway pool stats active=4 idle=1
+2026-12-10T14:59:16.869Z INFO shipping GET /health 200 8ms
+2026-12-10T14:59:26.346Z INFO billing GET /health 200 10ms
+2026-12-10T14:59:37.982Z INFO notify GET /health 200 51ms
+2026-12-10T14:59:40.282Z INFO gateway request handled path=/api/session status=200 dur=17ms
+2026-12-10T14:59:54.029Z INFO notify cache hit key=user:61453
+2026-12-10T14:59:57.925Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:59:58.339Z INFO inventory request handled path=/api/items status=200 dur=87ms
+2026-12-10T15:00:07.406Z INFO gateway GET /health 200 55ms
+2026-12-10T15:00:08.101Z INFO gateway scheduled job sync_prices finished in 34ms
+2026-12-10T15:00:16.067Z INFO inventory GET /health 200 31ms
+2026-12-10T15:00:20.129Z INFO inventory request handled path=/api/users/me status=200 dur=66ms
+2026-12-10T15:00:36.216Z INFO notify request handled path=/api/search status=200 dur=65ms
+2026-12-10T15:00:37.966Z INFO inventory request handled path=/api/items status=200 dur=51ms
+2026-12-10T15:00:38.668Z INFO gateway GET /health 200 19ms
+2026-12-10T15:00:41.921Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T15:01:00.089Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:00.267Z INFO inventory cache hit key=user:41944
+2026-12-10T15:01:00.693Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:00.757Z INFO billing request handled path=/api/session status=200 dur=77ms
+2026-12-10T15:01:01.072Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:01.344Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:02.467Z INFO billing GET /health 200 81ms
+2026-12-10T15:01:03.004Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:01:03.089Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:04.919Z INFO profile GET /health 200 17ms
+2026-12-10T15:01:07.495Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:01:08.805Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:01:09.900Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:01:10.141Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:11.961Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:01:12.095Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:15.855Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:01:17.273Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:01:23.056Z INFO notify request handled path=/api/items status=200 dur=19ms
+2026-12-10T15:01:26.108Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:28.647Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:01:30.206Z INFO gateway request handled path=/api/prices status=200 dur=18ms
+2026-12-10T15:01:32.541Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:33.388Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:33.859Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:01:35.400Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:35.970Z INFO notify request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T15:01:36.385Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:38.878Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:01:39.517Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:42.197Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:01:42.355Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:45.085Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:46.332Z INFO profile request handled path=/api/items status=200 dur=6ms
+2026-12-10T15:01:46.874Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:48.194Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:48.790Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:01:52.205Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:52.363Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:52.958Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T15:01:53.211Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:01:53.553Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:54.255Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:57.257Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:01:58.570Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:01.523Z INFO inventory GET /health 200 37ms
+2026-12-10T15:02:06.169Z INFO profile cache hit key=user:39558
+2026-12-10T15:02:06.789Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:07.548Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:15.998Z INFO billing GET /health 200 76ms
+2026-12-10T15:02:16.637Z DEBUG billing pool stats active=3 idle=8
+2026-12-10T15:02:19.921Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:21.090Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T15:02:22.495Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:23.032Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:02:25.446Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:26.134Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:27.715Z INFO profile request handled path=/api/search status=200 dur=65ms
+2026-12-10T15:02:28.439Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:02:28.988Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:32.210Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:02:34.566Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:02:37.733Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:37.834Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:41.198Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:45.035Z INFO shipping request handled path=/api/orders status=200 dur=47ms
+2026-12-10T15:02:50.624Z INFO profile GET /health 200 67ms
+2026-12-10T15:02:54.288Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:02:54.313Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:55.745Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:55.893Z WARN shipping slow request path=/api/orders dur=1364ms
+2026-12-10T15:02:57.292Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:02:57.507Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:02:57.810Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:00.779Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:01.219Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:04.898Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:06.341Z INFO notify request handled path=/api/cart status=200 dur=16ms
+2026-12-10T15:03:07.047Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:03:08.686Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:03:08.751Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:09.551Z INFO shipping request handled path=/api/orders status=200 dur=49ms
+2026-12-10T15:03:11.226Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T15:03:18.732Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:19.499Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:03:19.814Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:03:21.072Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:03:21.883Z INFO notify request handled path=/api/search status=200 dur=54ms
+2026-12-10T15:03:22.197Z INFO inventory GET /health 200 67ms
+2026-12-10T15:03:22.915Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:23.093Z INFO profile GET /health 200 23ms
+2026-12-10T15:03:23.825Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T15:03:27.449Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:03:29.278Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:29.696Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:31.720Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:31.985Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:32.233Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:35.855Z INFO shipping GET /health 200 55ms
+2026-12-10T15:03:36.852Z INFO shipping GET /health 200 24ms
+2026-12-10T15:03:38.476Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:39.200Z WARN notify slow request path=/api/users/me dur=1253ms
+2026-12-10T15:03:39.933Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:40.636Z INFO billing GET /health 200 73ms
+2026-12-10T15:03:42.016Z INFO shipping request handled path=/api/session status=200 dur=67ms
+2026-12-10T15:03:50.841Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:03:52.233Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:03:52.236Z INFO notify GET /health 200 58ms
+2026-12-10T15:03:55.034Z INFO profile request handled path=/api/orders status=200 dur=32ms
+2026-12-10T15:03:56.578Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:03:57.179Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:03:59.765Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:01.934Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:05.942Z DEBUG shipping pool stats active=0 idle=6
+2026-12-10T15:04:07.201Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:14.079Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:17.154Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:04:17.479Z INFO inventory request handled path=/api/cart status=200 dur=31ms
+2026-12-10T15:04:18.176Z DEBUG shipping pool stats active=6 idle=3
+2026-12-10T15:04:21.952Z INFO inventory GET /health 200 75ms
+2026-12-10T15:04:22.056Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:32.761Z INFO profile GET /health 200 28ms
+2026-12-10T15:04:33.529Z INFO gateway GET /health 200 57ms
+2026-12-10T15:04:34.773Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:38.400Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:41.074Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:04:42.434Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:44.538Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:44.909Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T15:04:45.334Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:04:49.493Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:51.463Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:04:51.469Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:04:51.648Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:04:52.678Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:04:53.581Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:53.590Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:04:54.616Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:54.915Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:04:59.141Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:01.865Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:05:02.252Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:04.334Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:04.344Z INFO inventory request handled path=/api/items status=200 dur=68ms
+2026-12-10T15:05:06.176Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:07.501Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:09.391Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:09.866Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:09.896Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:17.511Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:18.973Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:05:21.029Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:05:21.455Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:05:21.806Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:05:24.589Z INFO gateway GET /health 200 10ms
+2026-12-10T15:05:25.935Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:05:26.312Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:29.562Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:33.442Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:36.070Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:37.993Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:44.024Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:05:45.420Z INFO notify cache hit key=user:19711
+2026-12-10T15:05:45.890Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:05:46.051Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:47.303Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:05:55.131Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:01.598Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:06:02.041Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:06:02.262Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:05.485Z INFO notify cache hit key=user:66001
+2026-12-10T15:06:06.528Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:11.342Z INFO gateway GET /health 200 87ms
+2026-12-10T15:06:15.286Z DEBUG billing pool stats active=2 idle=3
+2026-12-10T15:06:16.318Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:06:16.435Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:18.345Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:18.671Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T15:06:18.984Z DEBUG inventory pool stats active=1 idle=8
+2026-12-10T15:06:19.474Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:19.743Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:21.059Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:06:21.871Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:22.214Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:06:22.622Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:06:23.558Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:24.842Z INFO shipping request handled path=/api/prices status=200 dur=23ms
+2026-12-10T15:06:26.934Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:27.687Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:27.703Z WARN profile slow request path=/api/items dur=1247ms
+2026-12-10T15:06:27.977Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:06:28.301Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:29.987Z INFO shipping cache hit key=user:55883
+2026-12-10T15:06:30.884Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:32.810Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:33.839Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:34.822Z WARN inventory slow request path=/api/prices dur=1356ms
+2026-12-10T15:06:39.257Z INFO inventory cache hit key=user:35062
+2026-12-10T15:06:40.180Z DEBUG profile pool stats active=3 idle=6
+2026-12-10T15:06:40.623Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:06:41.374Z INFO gateway GET /health 200 49ms
+2026-12-10T15:06:41.597Z INFO shipping cache hit key=user:86907
+2026-12-10T15:06:42.726Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:44.780Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:44.983Z INFO inventory GET /health 200 53ms
+2026-12-10T15:06:45.794Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:46.542Z INFO inventory request handled path=/api/session status=200 dur=6ms
+2026-12-10T15:06:48.959Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:49.210Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:49.900Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:06:51.971Z INFO gateway cache hit key=user:5081
+2026-12-10T15:06:53.476Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:06:55.333Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:06:56.886Z INFO profile request handled path=/api/cart status=200 dur=32ms
+2026-12-10T15:06:57.189Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:06:57.438Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T15:07:00.477Z INFO inventory request handled path=/api/items status=200 dur=32ms
+2026-12-10T15:07:01.348Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:02.569Z INFO inventory request handled path=/api/users/me status=200 dur=31ms
+2026-12-10T15:07:02.673Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:03.231Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:07:07.280Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:07.461Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:08.153Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:08.717Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:07:09.478Z INFO notify request handled path=/api/session status=200 dur=51ms
+2026-12-10T15:07:11.014Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:11.129Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:07:14.417Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:15.548Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:07:16.623Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:17.275Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:17.463Z INFO inventory cache hit key=user:19293
+2026-12-10T15:07:20.628Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:20.866Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:07:24.577Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:25.045Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:25.134Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:26.479Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:27.123Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:27.212Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:31.329Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:07:31.710Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:32.768Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:32.905Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:36.398Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:40.734Z DEBUG inventory pool stats active=3 idle=6
+2026-12-10T15:07:43.031Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:07:45.654Z INFO gateway GET /health 200 31ms
+2026-12-10T15:07:47.224Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:48.293Z INFO profile GET /health 200 25ms
+2026-12-10T15:07:48.507Z INFO gateway request handled path=/api/cart status=200 dur=61ms
+2026-12-10T15:07:48.868Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:50.247Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:07:50.924Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:07:51.710Z DEBUG profile pool stats active=3 idle=1
+2026-12-10T15:07:52.733Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:07:53.491Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:01.511Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:08:03.214Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:08:06.750Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:07.073Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:09.292Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:11.389Z INFO notify cache hit key=user:97992
+2026-12-10T15:08:12.622Z INFO profile request handled path=/api/session status=200 dur=86ms
+2026-12-10T15:08:13.089Z INFO inventory request handled path=/api/session status=200 dur=86ms
+2026-12-10T15:08:14.851Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:15.675Z DEBUG billing pool stats active=0 idle=2
+2026-12-10T15:08:20.048Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:22.343Z INFO gateway request handled path=/api/prices status=200 dur=52ms
+2026-12-10T15:08:22.623Z INFO gateway cache hit key=user:60469
+2026-12-10T15:08:25.710Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:31.198Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:33.742Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:34.371Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:34.513Z INFO shipping cache hit key=user:71250
+2026-12-10T15:08:35.370Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:36.235Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:08:38.569Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:39.028Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:39.371Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:08:41.068Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:45.768Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:49.068Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:08:49.869Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:50.808Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:51.623Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:08:52.305Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:54.207Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:54.617Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:08:55.794Z DEBUG shipping pool stats active=1 idle=0
+2026-12-10T15:08:58.685Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T15:09:02.406Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:03.147Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:03.863Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:06.368Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:09:06.416Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:07.926Z INFO gateway scheduled job sync_prices finished in 77ms
+2026-12-10T15:09:08.162Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:09.592Z DEBUG billing pool stats active=3 idle=3
+2026-12-10T15:09:15.504Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:16.255Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:17.190Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:17.524Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:18.394Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:09:21.835Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:22.278Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:23.023Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:09:27.162Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:27.742Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:27.963Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:09:29.220Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:09:29.640Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:32.431Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:09:33.205Z INFO billing request handled path=/api/session status=200 dur=22ms
+2026-12-10T15:09:33.839Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:34.560Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:37.654Z DEBUG inventory pool stats active=2 idle=1
+2026-12-10T15:09:40.497Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:09:42.799Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:43.179Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:43.872Z INFO shipping GET /health 200 71ms
+2026-12-10T15:09:45.730Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:45.746Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:09:45.987Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:48.510Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:48.970Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:50.225Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:52.165Z INFO shipping scheduled job sync_prices finished in 12ms
+2026-12-10T15:09:53.859Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:09:54.285Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:09:59.821Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:00.308Z INFO gateway cache hit key=user:96495
+2026-12-10T15:10:03.090Z INFO inventory GET /health 200 84ms
+2026-12-10T15:10:03.555Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:04.439Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:04.499Z INFO gateway request handled path=/api/session status=200 dur=71ms
+2026-12-10T15:10:06.074Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:06.253Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:10:07.187Z DEBUG shipping pool stats active=9 idle=5
+2026-12-10T15:10:07.780Z INFO inventory request handled path=/api/prices status=200 dur=38ms
+2026-12-10T15:10:10.992Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T15:10:11.377Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:11.494Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:10:13.637Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:16.963Z WARN inventory slow request path=/api/session dur=1063ms
+2026-12-10T15:10:17.669Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:18.231Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:10:20.719Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:22.605Z INFO inventory request handled path=/api/search status=200 dur=29ms
+2026-12-10T15:10:22.631Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:27.023Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:29.708Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:10:31.777Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:10:35.380Z INFO inventory request handled path=/api/orders status=200 dur=34ms
+2026-12-10T15:10:38.373Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:38.814Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:41.213Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:41.657Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:41.708Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:10:43.199Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:45.116Z INFO billing cache hit key=user:16022
+2026-12-10T15:10:45.650Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:45.685Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:47.012Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T15:10:48.172Z INFO profile cache hit key=user:76684
+2026-12-10T15:10:51.479Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:10:53.862Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:10:54.004Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:56.997Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:10:59.310Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:01.537Z INFO notify GET /health 200 9ms
+2026-12-10T15:11:03.753Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:11:05.417Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:06.614Z INFO profile GET /health 200 65ms
+2026-12-10T15:11:07.245Z WARN billing slow request path=/api/search dur=1392ms
+2026-12-10T15:11:07.856Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:08.107Z INFO inventory GET /health 200 44ms
+2026-12-10T15:11:09.628Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:11.184Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:12.468Z INFO billing request handled path=/api/users/me status=200 dur=26ms
+2026-12-10T15:11:13.861Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:14.024Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:14.573Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:11:18.728Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:18.780Z INFO billing request handled path=/api/prices status=200 dur=83ms
+2026-12-10T15:11:19.737Z WARN profile slow request path=/api/prices dur=1496ms
+2026-12-10T15:11:19.744Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:20.020Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:11:20.089Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:26.852Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:30.490Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:30.776Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:11:37.405Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:38.271Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:38.510Z INFO profile cache hit key=user:69297
+2026-12-10T15:11:40.923Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:11:41.488Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:42.844Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:43.622Z INFO profile GET /health 200 79ms
+2026-12-10T15:11:45.958Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T15:11:51.390Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:54.118Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:57.279Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:11:58.094Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:12:01.432Z INFO profile request handled path=/api/items status=200 dur=8ms
+2026-12-10T15:12:07.074Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:09.078Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:09.117Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:12:09.459Z INFO gateway request handled path=/api/prices status=200 dur=58ms
+2026-12-10T15:12:11.359Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:11.593Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:15.164Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:16.282Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:12:18.085Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T15:12:19.341Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T15:12:21.707Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:22.127Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:12:22.392Z INFO shipping request handled path=/api/cart status=200 dur=89ms
+2026-12-10T15:12:22.528Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:22.874Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:12:22.933Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:24.687Z INFO shipping cache hit key=user:61801
+2026-12-10T15:12:25.871Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:12:26.543Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:27.057Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:12:27.783Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:12:28.187Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:28.456Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:12:28.767Z INFO notify GET /health 200 17ms
+2026-12-10T15:12:29.042Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:30.152Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:30.219Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:31.069Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:32.880Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:36.287Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:36.699Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:39.599Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:41.178Z INFO inventory request handled path=/api/orders status=200 dur=49ms
+2026-12-10T15:12:41.916Z INFO profile request handled path=/api/prices status=200 dur=8ms
+2026-12-10T15:12:42.596Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:44.613Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:12:45.736Z INFO inventory request handled path=/api/session status=200 dur=40ms
+2026-12-10T15:12:47.006Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:47.024Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:12:48.792Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:48.934Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:49.026Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:12:50.513Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:12:53.256Z INFO notify cache hit key=user:15363
+2026-12-10T15:12:55.575Z INFO notify request handled path=/api/cart status=200 dur=63ms
+2026-12-10T15:12:55.600Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T15:12:56.539Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:12:58.994Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:01.829Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:13:07.065Z INFO shipping request handled path=/api/prices status=200 dur=9ms
+2026-12-10T15:13:07.616Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:13:08.041Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:12.809Z WARN inventory slow request path=/api/users/me dur=1180ms
+2026-12-10T15:13:12.878Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:13:14.406Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:16.263Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:16.829Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:13:17.301Z INFO inventory request handled path=/api/session status=200 dur=84ms
+2026-12-10T15:13:19.621Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:20.480Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:24.791Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:26.389Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:28.357Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:31.204Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:32.512Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:32.934Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:37.324Z INFO billing request handled path=/api/items status=200 dur=53ms
+2026-12-10T15:13:42.327Z INFO billing scheduled job sync_prices finished in 81ms
+2026-12-10T15:13:42.529Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:13:43.005Z INFO inventory GET /health 200 38ms
+2026-12-10T15:13:44.575Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:46.287Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:13:47.091Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:47.685Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:50.162Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:13:50.630Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:53.776Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:13:53.822Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:13:57.513Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:13:57.739Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:13:58.257Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:13:59.096Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:01.019Z INFO inventory scheduled job sync_prices finished in 46ms
+2026-12-10T15:14:03.511Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:03.631Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:04.029Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:06.858Z INFO profile request handled path=/api/cart status=200 dur=76ms
+2026-12-10T15:14:07.214Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:14:07.315Z INFO notify cache hit key=user:5257
+2026-12-10T15:14:08.737Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:14:09.155Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:10.339Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:10.730Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:14:11.675Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:14.411Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:14:15.348Z INFO billing GET /health 200 74ms
+2026-12-10T15:14:22.109Z INFO billing request handled path=/api/session status=200 dur=72ms
+2026-12-10T15:14:22.762Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:23.506Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:24.986Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:14:25.389Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:27.058Z INFO inventory request handled path=/api/search status=200 dur=7ms
+2026-12-10T15:14:27.610Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:28.627Z DEBUG shipping pool stats active=7 idle=9
+2026-12-10T15:14:29.806Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:30.608Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:31.217Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:31.926Z WARN profile slow request path=/api/session dur=1450ms
+2026-12-10T15:14:34.039Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:39.152Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:14:42.168Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:43.048Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:14:46.236Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:47.486Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:14:50.277Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:50.972Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:53.397Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:54.104Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:14:54.532Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:55.102Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:58.353Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:14:58.770Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:01.381Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T15:15:01.986Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:06.715Z INFO profile GET /health 200 13ms
+2026-12-10T15:15:06.874Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:15:06.922Z WARN profile slow request path=/api/cart dur=1001ms
+2026-12-10T15:15:07.205Z INFO gateway cache hit key=user:28397
+2026-12-10T15:15:08.720Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:08.814Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:15:10.462Z INFO notify request handled path=/api/search status=200 dur=63ms
+2026-12-10T15:15:10.995Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:12.189Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:15:12.358Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:15:14.301Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:16.598Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:17.738Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:18.890Z INFO notify GET /health 200 39ms
+2026-12-10T15:15:19.498Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:15:26.084Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:27.942Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:28.190Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T15:15:29.261Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:32.199Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:15:32.979Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:15:38.925Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:15:39.805Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:15:39.853Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:15:42.482Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:15:43.496Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:44.902Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:45.868Z INFO profile GET /health 200 88ms
+2026-12-10T15:15:47.039Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:47.215Z INFO notify cache hit key=user:2484
+2026-12-10T15:15:48.818Z INFO shipping GET /health 200 70ms
+2026-12-10T15:15:48.991Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:49.777Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:15:49.939Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:49.959Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:15:51.381Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:51.411Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:51.566Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:15:53.101Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:54.634Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:15:58.338Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:01.453Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:16:03.595Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:05.441Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:07.790Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:08.252Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:08.689Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:14.940Z INFO gateway request handled path=/api/prices status=200 dur=23ms
+2026-12-10T15:16:15.446Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:16:16.279Z INFO profile request handled path=/api/search status=200 dur=74ms
+2026-12-10T15:16:16.790Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:17.154Z INFO profile cache hit key=user:40594
+2026-12-10T15:16:18.207Z INFO billing request handled path=/api/search status=200 dur=47ms
+2026-12-10T15:16:18.555Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:19.242Z DEBUG inventory pool stats active=6 idle=2
+2026-12-10T15:16:19.825Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:20.364Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:24.848Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:16:26.034Z INFO notify GET /health 200 81ms
+2026-12-10T15:16:26.295Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:16:26.722Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:16:27.656Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:16:29.027Z DEBUG profile pool stats active=0 idle=2
+2026-12-10T15:16:29.405Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T15:16:31.752Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:33.819Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:34.672Z INFO profile request handled path=/api/cart status=200 dur=19ms
+2026-12-10T15:16:35.350Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:16:37.083Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:38.305Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:39.676Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:40.415Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:41.899Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:16:44.416Z INFO profile request handled path=/api/prices status=200 dur=62ms
+2026-12-10T15:16:45.189Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:16:46.852Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:16:47.215Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:16:50.474Z INFO billing request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T15:16:50.745Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:16:51.947Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:16:52.741Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:53.266Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:53.993Z DEBUG inventory pool stats active=4 idle=4
+2026-12-10T15:16:54.121Z INFO profile request handled path=/api/orders status=200 dur=9ms
+2026-12-10T15:16:57.016Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:57.576Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:16:58.703Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:01.755Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:03.418Z INFO billing request handled path=/api/items status=200 dur=74ms
+2026-12-10T15:17:03.746Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:09.390Z DEBUG profile pool stats active=4 idle=9
+2026-12-10T15:17:10.522Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:17:20.527Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:21.097Z INFO shipping request handled path=/api/orders status=200 dur=21ms
+2026-12-10T15:17:22.456Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:25.118Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:17:30.774Z INFO gateway request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:17:31.138Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:34.848Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:35.375Z INFO billing cache hit key=user:98667
+2026-12-10T15:17:35.868Z INFO gateway request handled path=/api/orders status=200 dur=12ms
+2026-12-10T15:17:41.554Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:44.957Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:45.139Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:47.191Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:17:52.746Z INFO shipping GET /health 200 32ms
+2026-12-10T15:17:54.278Z INFO profile request handled path=/api/orders status=200 dur=67ms
+2026-12-10T15:17:54.687Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:17:57.080Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:17:57.298Z INFO billing GET /health 200 70ms
+2026-12-10T15:17:58.736Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:02.447Z INFO shipping request handled path=/api/search status=200 dur=82ms
+2026-12-10T15:18:05.964Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:18:07.559Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:08.726Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:09.263Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:18:13.016Z INFO billing request handled path=/api/session status=200 dur=46ms
+2026-12-10T15:18:17.956Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:18:22.589Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:18:23.112Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:29.960Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:30.070Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:18:33.162Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:18:35.778Z INFO notify request handled path=/api/cart status=200 dur=7ms
+2026-12-10T15:18:35.854Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:37.399Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:39.828Z DEBUG notify pool stats active=6 idle=1
+2026-12-10T15:18:40.767Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:40.871Z INFO gateway cache hit key=user:28066
+2026-12-10T15:18:41.643Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:41.949Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:42.046Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:43.047Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:43.194Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:44.062Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:45.532Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:45.736Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:18:47.757Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:18:50.340Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:18:50.447Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:18:53.790Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:18:56.108Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:56.715Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:18:56.839Z INFO billing request handled path=/api/prices status=200 dur=33ms
+2026-12-10T15:18:58.856Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:18:58.982Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:01.495Z INFO billing request handled path=/api/items status=200 dur=67ms
+2026-12-10T15:19:04.691Z INFO gateway request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T15:19:06.676Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:07.606Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T15:19:09.333Z INFO shipping cache hit key=user:76096
+2026-12-10T15:19:09.703Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:11.886Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:12.518Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:12.532Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:14.090Z INFO inventory cache hit key=user:5132
+2026-12-10T15:19:15.970Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:19:16.268Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:16.851Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:17.039Z INFO shipping scheduled job sync_prices finished in 35ms
+2026-12-10T15:19:17.866Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:18.385Z INFO shipping GET /health 200 67ms
+2026-12-10T15:19:18.509Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:19.341Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:19.445Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:19:20.753Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:21.020Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:21.369Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:19:21.400Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:21.455Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:24.945Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:19:25.524Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:27.601Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:19:32.253Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:34.709Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:37.349Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:38.788Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:39.473Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:39.548Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:19:41.079Z INFO profile GET /health 200 29ms
+2026-12-10T15:19:43.964Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:19:44.963Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:19:47.463Z INFO notify request handled path=/api/search status=200 dur=23ms
+2026-12-10T15:19:50.491Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:19:52.254Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:52.614Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:19:59.147Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:20:00.334Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:02.423Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:04.903Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:05.597Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:20:09.081Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:09.420Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:20:09.437Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:11.663Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:13.442Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:13.504Z INFO shipping scheduled job sync_prices finished in 17ms
+2026-12-10T15:20:16.353Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:16.896Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:17.380Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:17.544Z INFO inventory request handled path=/api/prices status=200 dur=48ms
+2026-12-10T15:20:17.880Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:20.648Z INFO notify request handled path=/api/users/me status=200 dur=11ms
+2026-12-10T15:20:25.551Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T15:20:27.115Z INFO billing request handled path=/api/users/me status=200 dur=9ms
+2026-12-10T15:20:28.779Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:28.789Z INFO notify request handled path=/api/cart status=200 dur=25ms
+2026-12-10T15:20:31.037Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:33.024Z DEBUG shipping pool stats active=4 idle=0
+2026-12-10T15:20:34.630Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:36.857Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:20:39.267Z INFO shipping scheduled job sync_prices finished in 43ms
+2026-12-10T15:20:42.072Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:20:42.354Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:46.194Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:47.395Z INFO profile request handled path=/api/cart status=200 dur=87ms
+2026-12-10T15:20:50.693Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:55.576Z INFO shipping GET /health 200 54ms
+2026-12-10T15:20:56.331Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:20:57.793Z INFO profile request handled path=/api/items status=200 dur=41ms
+2026-12-10T15:20:59.782Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:00.323Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:21:00.388Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:02.174Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:05.410Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:21:05.639Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:05.938Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:07.801Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:21:07.883Z INFO notify GET /health 200 34ms
+2026-12-10T15:21:08.358Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:10.124Z INFO notify scheduled job sync_prices finished in 89ms
+2026-12-10T15:21:10.575Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:11.800Z WARN gateway slow request path=/api/prices dur=1092ms
+2026-12-10T15:21:12.941Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:13.045Z WARN inventory slow request path=/api/session dur=1418ms
+2026-12-10T15:21:13.253Z WARN gateway slow request path=/api/search dur=956ms
+2026-12-10T15:21:15.919Z DEBUG notify pool stats active=6 idle=9
+2026-12-10T15:21:16.999Z INFO inventory GET /health 200 4ms
+2026-12-10T15:21:17.474Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:18.970Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:22.979Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:23.146Z INFO gateway request handled path=/api/prices status=200 dur=75ms
+2026-12-10T15:21:27.610Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:21:32.465Z INFO shipping cache hit key=user:27397
+2026-12-10T15:21:32.702Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:37.102Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:37.837Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:21:39.964Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:42.153Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:42.398Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:46.061Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:46.945Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:47.811Z INFO notify request handled path=/api/items status=200 dur=17ms
+2026-12-10T15:21:49.146Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:49.788Z INFO shipping request handled path=/api/items status=200 dur=68ms
+2026-12-10T15:21:54.136Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:56.140Z INFO notify cache hit key=user:64311
+2026-12-10T15:21:58.791Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:21:59.441Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:22:01.200Z INFO inventory request handled path=/api/session status=200 dur=40ms
+2026-12-10T15:22:03.185Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:03.411Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:04.625Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:05.517Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:22:10.167Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:22:11.871Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:22:12.267Z DEBUG billing pool stats active=2 idle=9
+2026-12-10T15:22:13.578Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:14.008Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:16.362Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:18.836Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:23.627Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:24.236Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:28.173Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:30.632Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:31.569Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:22:31.988Z INFO billing request handled path=/api/session status=200 dur=69ms
+2026-12-10T15:22:34.594Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:22:34.907Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:22:39.020Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:39.368Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:39.519Z INFO shipping request handled path=/api/prices status=200 dur=27ms
+2026-12-10T15:22:43.555Z INFO gateway request handled path=/api/cart status=200 dur=31ms
+2026-12-10T15:22:44.013Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:22:45.391Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:45.603Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:48.274Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T15:22:49.247Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:49.326Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:51.211Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:22:51.481Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:53.228Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:53.448Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:54.641Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:22:56.502Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:22:57.598Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:22:57.655Z INFO shipping GET /health 200 67ms
+2026-12-10T15:22:58.424Z INFO shipping cache hit key=user:69420
+2026-12-10T15:23:00.042Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:02.221Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:23:02.329Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:23:04.916Z INFO gateway GET /health 200 48ms
+2026-12-10T15:23:05.323Z INFO shipping GET /health 200 15ms
+2026-12-10T15:23:07.358Z INFO gateway cache hit key=user:6813
+2026-12-10T15:23:08.705Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:08.750Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:23:09.946Z DEBUG billing pool stats active=0 idle=5
+2026-12-10T15:23:13.489Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:23:14.057Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:14.921Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:19.420Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:22.110Z INFO profile request handled path=/api/orders status=200 dur=49ms
+2026-12-10T15:23:23.890Z INFO gateway GET /health 200 80ms
+2026-12-10T15:23:25.555Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:23:25.652Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:26.340Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:28.087Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:30.559Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:31.865Z INFO gateway GET /health 200 62ms
+2026-12-10T15:23:34.488Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:23:35.141Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:35.675Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:36.801Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:23:37.039Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:23:39.285Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:23:40.679Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:44.427Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:48.239Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:23:48.389Z INFO shipping cache hit key=user:11922
+2026-12-10T15:23:51.622Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:51.907Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:53.675Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:23:54.480Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:54.648Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:55.268Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:55.309Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:56.416Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:23:58.972Z INFO notify request handled path=/api/orders status=200 dur=61ms
+2026-12-10T15:23:58.984Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:24:02.632Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:24:03.719Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:24:06.260Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:06.267Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:24:06.570Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:10.060Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:10.761Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:12.078Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:14.196Z DEBUG gateway pool stats active=2 idle=1
+2026-12-10T15:24:14.248Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:24:14.332Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:16.613Z INFO profile cache hit key=user:32768
+2026-12-10T15:24:17.939Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:22.497Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:22.983Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:23.853Z INFO shipping request handled path=/api/prices status=200 dur=5ms
+2026-12-10T15:24:25.550Z INFO notify request handled path=/api/search status=200 dur=68ms
+2026-12-10T15:24:27.457Z INFO gateway request handled path=/api/prices status=200 dur=86ms
+2026-12-10T15:24:28.750Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:29.113Z INFO profile GET /health 200 26ms
+2026-12-10T15:24:29.189Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:32.694Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:33.559Z WARN billing slow request path=/api/session dur=937ms
+2026-12-10T15:24:35.219Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:36.468Z INFO billing GET /health 200 11ms
+2026-12-10T15:24:37.103Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:37.610Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:24:37.919Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:38.673Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:41.110Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:42.144Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:42.368Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:45.784Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:48.148Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T15:24:52.637Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:24:57.818Z INFO inventory request handled path=/api/prices status=200 dur=14ms
+2026-12-10T15:24:58.014Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T15:25:04.841Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:05.922Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:08.169Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:09.136Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:09.706Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:25:10.704Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:13.631Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:25:14.668Z INFO inventory GET /health 200 24ms
+2026-12-10T15:25:14.785Z INFO notify GET /health 200 61ms
+2026-12-10T15:25:16.336Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:21.799Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:22.053Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:22.848Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:25:23.340Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:25:24.152Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:24.744Z INFO profile request handled path=/api/cart status=200 dur=75ms
+2026-12-10T15:25:26.745Z DEBUG inventory pool stats active=5 idle=6
+2026-12-10T15:25:32.629Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:33.245Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:25:35.730Z INFO inventory request handled path=/api/items status=200 dur=24ms
+2026-12-10T15:25:36.069Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:41.406Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:43.306Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:43.371Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:43.825Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:45.162Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:52.311Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:25:56.374Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:26:01.033Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:01.821Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:26:02.385Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:03.758Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:04.637Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:06.367Z WARN notify slow request path=/api/session dur=1311ms
+2026-12-10T15:26:08.809Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:26:12.256Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:12.643Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:14.108Z INFO gateway request handled path=/api/session status=200 dur=81ms
+2026-12-10T15:26:14.493Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:16.664Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:16.860Z INFO notify GET /health 200 25ms
+2026-12-10T15:26:17.385Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:26:18.442Z DEBUG billing pool stats active=8 idle=3
+2026-12-10T15:26:18.918Z DEBUG shipping pool stats active=2 idle=1
+2026-12-10T15:26:19.168Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:19.321Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:19.440Z DEBUG profile pool stats active=2 idle=8
+2026-12-10T15:26:20.700Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:26:23.514Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:26:23.650Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:24.261Z INFO shipping request handled path=/api/session status=200 dur=61ms
+2026-12-10T15:26:25.392Z INFO notify cache hit key=user:50000
+2026-12-10T15:26:26.645Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:26.769Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:28.604Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:31.366Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:31.848Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:33.241Z INFO shipping cache hit key=user:39978
+2026-12-10T15:26:34.336Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:34.739Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:35.679Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:35.718Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:26:36.037Z INFO billing GET /health 200 76ms
+2026-12-10T15:26:37.151Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:26:39.469Z INFO profile request handled path=/api/session status=200 dur=67ms
+2026-12-10T15:26:39.726Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:40.628Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:26:41.318Z INFO shipping GET /health 200 10ms
+2026-12-10T15:26:44.752Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:26:45.424Z INFO inventory GET /health 200 76ms
+2026-12-10T15:26:45.619Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:47.091Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:26:48.163Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:26:50.204Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:26:50.956Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:51.701Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:26:52.544Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:52.804Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:26:54.269Z INFO notify scheduled job sync_prices finished in 88ms
+2026-12-10T15:26:55.483Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:56.208Z INFO billing request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T15:26:58.648Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:26:58.709Z INFO gateway request handled path=/api/cart status=200 dur=57ms
+2026-12-10T15:26:59.739Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:00.501Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:00.693Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:27:01.028Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:01.768Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:27:02.646Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:27:05.488Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:27:07.044Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:07.582Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:09.380Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:09.680Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:09.935Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:27:10.352Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:11.172Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:12.276Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:14.738Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:21.619Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:21.710Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:22.898Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:25.032Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:28.111Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:27:29.355Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:29.517Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:27:29.779Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:30.995Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:27:31.622Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:33.422Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:38.475Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:38.859Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:39.099Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:43.963Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:46.298Z INFO notify request handled path=/api/cart status=200 dur=61ms
+2026-12-10T15:27:47.231Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:49.179Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:49.609Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:27:53.299Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:56.124Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:27:57.489Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:01.812Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:28:03.630Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:03.974Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:28:04.216Z INFO profile request handled path=/api/users/me status=200 dur=44ms
+2026-12-10T15:28:08.965Z INFO profile scheduled job sync_prices finished in 53ms
+2026-12-10T15:28:09.317Z INFO inventory request handled path=/api/orders status=200 dur=40ms
+2026-12-10T15:28:09.584Z INFO inventory cache hit key=user:88291
+2026-12-10T15:28:10.655Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:11.618Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:13.450Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:28:15.209Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:28:16.016Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:17.076Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:28:19.010Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:28:20.026Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:20.217Z INFO billing request handled path=/api/orders status=200 dur=60ms
+2026-12-10T15:28:22.898Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:28:23.116Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:26.493Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:28:26.862Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:27.539Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:32.004Z DEBUG billing pool stats active=0 idle=8
+2026-12-10T15:28:36.546Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:37.325Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:38.011Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:38.659Z INFO billing GET /health 200 11ms
+2026-12-10T15:28:40.429Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:28:51.662Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:28:52.749Z INFO notify cache hit key=user:64953
+2026-12-10T15:28:54.511Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:55.228Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:28:57.790Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:28:59.018Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:29:00.661Z INFO billing request handled path=/api/cart status=200 dur=26ms
+2026-12-10T15:29:01.368Z DEBUG gateway pool stats active=7 idle=0
+2026-12-10T15:29:02.560Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:04.277Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T15:29:05.853Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:06.080Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:08.701Z INFO shipping cache hit key=user:93973
+2026-12-10T15:29:12.758Z INFO inventory request handled path=/api/items status=200 dur=11ms
+2026-12-10T15:29:13.013Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:14.975Z INFO notify request handled path=/api/search status=200 dur=19ms
+2026-12-10T15:29:20.597Z INFO billing GET /health 200 11ms
+2026-12-10T15:29:20.629Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:21.208Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:29:21.859Z WARN billing GC overhead high: 5% time in GC
+2026-12-10T15:29:22.019Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:22.474Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:25.275Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:29:26.587Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:29:29.917Z DEBUG profile pool stats active=6 idle=1
+2026-12-10T15:29:30.054Z INFO gateway request handled path=/api/prices status=200 dur=8ms
+2026-12-10T15:29:32.883Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:29:33.375Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:33.486Z INFO inventory cache hit key=user:99273
+2026-12-10T15:29:36.488Z INFO shipping cache hit key=user:30422
+2026-12-10T15:29:37.758Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:38.610Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:39.754Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:45.619Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:46.320Z INFO shipping request handled path=/api/items status=200 dur=48ms
+2026-12-10T15:29:48.098Z INFO notify request handled path=/api/items status=200 dur=40ms
+2026-12-10T15:29:48.909Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:49.999Z INFO gateway request handled path=/api/session status=200 dur=18ms
+2026-12-10T15:29:50.130Z INFO notify GET /health 200 64ms
+2026-12-10T15:29:50.414Z INFO inventory request handled path=/api/cart status=200 dur=19ms
+2026-12-10T15:29:51.036Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:51.375Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:52.633Z INFO inventory cache hit key=user:63861
+2026-12-10T15:29:53.665Z WARN billing GC overhead high: 4% time in GC
+2026-12-10T15:29:53.960Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:29:54.814Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:55.631Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:55.654Z INFO shipping GET /health 200 8ms
+2026-12-10T15:29:55.697Z WARN billing GC overhead high: 3% time in GC
+2026-12-10T15:29:58.048Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:29:58.807Z WARN billing GC overhead high: 2% time in GC
+2026-12-10T15:30:00.083Z ERROR billing container billing OOMKilled (exit code 137), restarting
+2026-12-10T15:30:05.540Z INFO billing GET /health 200 11ms

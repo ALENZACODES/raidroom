@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaidRoom: incident response squad</title>
+<meta name="description" content="Six agents find the root cause of a production incident from logs, metrics and change history, and every claim is checked against real evidence.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span class="l1">RAID</span><span class="l2">ROOM</span></div>
+  <div class="tag">An incident response squad. Six agents, one root cause, every claim checked.</div>
+  <div class="hdr-right"><span id="modeChip" class="chip">OFFLINE ENGINE</span><a class="chip link" href="https://github.com/ALENZACODES/raidroom" target="_blank" rel="noopener">SOURCE</a></div>
+</header>
+<main>
+  <section class="stage-wrap">
+    <canvas id="stage" width="1280" height="720"></canvas>
+    <div id="banner" class="banner hidden"></div>
+    <div class="stage-foot">
+      <div class="roster" id="roster"></div>
+    </div>
+  </section>
+  <aside class="side">
+    <div class="panel controls">
+      <div class="ptitle">QUEST SETUP</div>
+      <label>Incident<select id="scenario"></select></label>
+      <div class="row">
+        <label class="grow">Engine
+          <div class="seg" id="modeSeg"><button data-mode="offline" class="on">Offline</button><button data-mode="live" id="liveBtn">Live models</button></div>
+        </label>
+        <label class="grow">Chaos <b id="chaosVal">0%</b><input id="chaos" type="range" min="0" max="50" value="0" step="10"></label>
+      </div>
+      <div class="row">
+        <button id="raid" class="raid">START RAID</button>
+        <button id="speed" class="ghost" title="Playback speed">1x</button>
+        <button id="pasteBtn" class="ghost">Your logs</button>
+      </div>
+      <div id="paste" class="paste hidden">
+        <textarea id="pLogs" placeholder="Paste log lines here (ISO time, level, service, message)"></textarea>
+        <textarea id="pMetrics" placeholder="Optional metrics.csv: ts,service,metric,value"></textarea>
+        <textarea id="pChanges" placeholder='Optional changes JSON: [{"id":"CHG-1","ts":"2026-12-10T14:40:00Z","kind":"deploy","service":"api","summary":"...","diff":"..."}]'></textarea>
+        <button id="raidPaste" class="raid small">RAID MY LOGS</button>
+      </div>
+      <div id="err" class="err hidden"></div>
+    </div>
+    <div class="panel loot" id="loot">
+      <div class="ptitle">LOOT</div>
+      <div class="empty" id="lootEmpty">Start a raid. The squad will read the logs, metrics and change history, then report the root cause with evidence.</div>
+      <div id="lootBody" class="hidden">
+        <div class="rc"><div class="ring" id="ring"><span id="conf">0</span></div><div><div class="rcl">ROOT CAUSE</div><div class="rcv" id="rcName"></div><div class="rcc" id="rcChange"></div></div></div>
+        <div class="status" id="status"></div>
+        <div class="acts" id="acts"></div>
+      </div>
+    </div>
+    <div class="panel tabs">
+      <div class="tabbar"><button data-tab="feed" class="on">Feed</button><button data-tab="evidence">Evidence</button><button data-tab="post">Postmortem</button><button data-tab="trace">Trace</button><button data-tab="proof">Proof</button></div>
+      <div class="tab" id="tab-feed"><ol id="feed"></ol></div>
+      <div class="tab hidden" id="tab-evidence"><ul id="evid"></ul></div>
+      <div class="tab hidden" id="tab-post"><div id="post">No postmortem yet.</div></div>
+      <div class="tab hidden" id="tab-trace"><div id="traceStats"></div><button id="dl" class="ghost">Download trace JSON</button></div>
+      <div class="tab hidden" id="tab-proof"><div id="proof">Loading eval results...</div></div>
+    </div>
+  </aside>
+</main>
+<footer>Built by John K, Toronto. MIT licence. Art is drawn in code for this project. Fonts: Press Start 2P, Inter and JetBrains Mono (SIL Open Font License).</footer>
+<script src="/sprites.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CHG-373",
+  "ts": "2026-12-10T14:18:00Z",
+  "kind": "deploy",
+  "service": "payments",
+  "summary": "payments routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-380",
+  "ts": "2026-12-10T14:29:00Z",
+  "kind": "config",
+  "service": "catalog",
+  "summary": "raise catalog worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-389",
+  "ts": "2026-12-10T15:01:00Z",
+  "kind": "deploy",
+  "service": "search",
+  "summary": "search routine release",
+  "diff": "minor fixes"
+ }
+]

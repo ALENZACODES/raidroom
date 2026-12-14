@@ -1,0 +1,1964 @@
+2026-12-10T14:00:00.344Z INFO auth GET /health 200 77ms
+2026-12-10T14:00:02.549Z INFO catalog GET /health 200 42ms
+2026-12-10T14:00:06.579Z INFO catalog request handled path=/api/prices status=200 dur=71ms
+2026-12-10T14:00:42.473Z INFO payments cache hit key=user:22659
+2026-12-10T14:00:46.433Z INFO catalog cache hit key=user:52348
+2026-12-10T14:00:49.279Z INFO payments scheduled job sync_prices finished in 56ms
+2026-12-10T14:00:55.124Z INFO checkout cache hit key=user:28785
+2026-12-10T14:00:55.657Z INFO orders GET /health 200 54ms
+2026-12-10T14:01:01.670Z INFO catalog GET /health 200 65ms
+2026-12-10T14:01:04.313Z INFO payments request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:01:13.140Z INFO auth request handled path=/api/cart status=200 dur=10ms
+2026-12-10T14:01:16.215Z INFO checkout request handled path=/api/search status=200 dur=43ms
+2026-12-10T14:01:19.122Z DEBUG search pool stats active=6 idle=5
+2026-12-10T14:01:30.620Z INFO search GET /health 200 12ms
+2026-12-10T14:01:34.832Z INFO auth request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:01:46.015Z INFO search request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T14:01:51.895Z DEBUG orders pool stats active=2 idle=1
+2026-12-10T14:01:54.813Z INFO orders request handled path=/api/prices status=200 dur=8ms
+2026-12-10T14:01:59.769Z INFO search GET /health 200 34ms
+2026-12-10T14:02:03.807Z INFO auth cache hit key=user:68359
+2026-12-10T14:02:17.355Z INFO search GET /health 200 21ms
+2026-12-10T14:02:20.480Z INFO auth GET /health 200 42ms
+2026-12-10T14:02:20.617Z WARN orders slow request path=/api/search dur=1062ms
+2026-12-10T14:02:28.848Z INFO orders GET /health 200 28ms
+2026-12-10T14:02:30.550Z INFO auth cache hit key=user:45033
+2026-12-10T14:02:34.923Z INFO search request handled path=/api/cart status=200 dur=10ms
+2026-12-10T14:02:37.919Z INFO search request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:02:46.420Z INFO auth scheduled job sync_prices finished in 62ms
+2026-12-10T14:02:56.613Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:02:58.652Z DEBUG catalog pool stats active=6 idle=3
+2026-12-10T14:03:02.185Z INFO auth GET /health 200 43ms
+2026-12-10T14:03:10.625Z INFO search cache hit key=user:82271
+2026-12-10T14:03:13.705Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:03:36.201Z INFO orders request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:03:40.233Z INFO orders GET /health 200 52ms
+2026-12-10T14:03:42.678Z INFO catalog request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:03:56.721Z INFO orders request handled path=/api/search status=200 dur=63ms
+2026-12-10T14:04:02.217Z INFO payments cache hit key=user:1494
+2026-12-10T14:04:16.970Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T14:04:17.612Z INFO auth request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:04:20.631Z INFO catalog cache hit key=user:83547
+2026-12-10T14:04:23.698Z DEBUG orders pool stats active=7 idle=5
+2026-12-10T14:04:33.565Z INFO auth request handled path=/api/items status=200 dur=41ms
+2026-12-10T14:04:48.707Z INFO catalog cache hit key=user:83853
+2026-12-10T14:04:57.607Z INFO auth request handled path=/api/cart status=200 dur=11ms
+2026-12-10T14:05:01.039Z INFO auth GET /health 200 31ms
+2026-12-10T14:05:12.242Z INFO payments request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:05:15.834Z INFO catalog request handled path=/api/items status=200 dur=60ms
+2026-12-10T14:05:20.125Z INFO auth request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:05:21.831Z INFO auth request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:05:22.110Z INFO checkout cache hit key=user:52435
+2026-12-10T14:05:29.427Z DEBUG search pool stats active=1 idle=1
+2026-12-10T14:05:35.015Z INFO catalog request handled path=/api/session status=200 dur=15ms
+2026-12-10T14:05:47.114Z INFO payments GET /health 200 32ms
+2026-12-10T14:05:57.425Z INFO catalog request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:05:57.919Z DEBUG catalog pool stats active=3 idle=1
+2026-12-10T14:06:05.615Z INFO catalog scheduled job sync_prices finished in 34ms
+2026-12-10T14:06:25.507Z DEBUG payments pool stats active=9 idle=8
+2026-12-10T14:06:26.230Z INFO checkout cache hit key=user:91059
+2026-12-10T14:06:31.243Z INFO checkout request handled path=/api/cart status=200 dur=49ms
+2026-12-10T14:06:31.818Z INFO auth cache hit key=user:52307
+2026-12-10T14:06:39.894Z INFO orders request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:06:41.385Z INFO orders scheduled job sync_prices finished in 4ms
+2026-12-10T14:06:45.471Z INFO auth GET /health 200 78ms
+2026-12-10T14:06:48.348Z INFO search request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:06:50.608Z INFO search GET /health 200 10ms
+2026-12-10T14:07:10.790Z INFO search request handled path=/api/items status=200 dur=9ms
+2026-12-10T14:07:17.249Z DEBUG payments pool stats active=3 idle=5
+2026-12-10T14:07:17.420Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T14:07:21.185Z INFO catalog GET /health 200 48ms
+2026-12-10T14:07:21.314Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:07:24.585Z INFO orders cache hit key=user:50299
+2026-12-10T14:07:43.033Z INFO catalog scheduled job sync_prices finished in 66ms
+2026-12-10T14:07:50.276Z INFO orders cache hit key=user:83557
+2026-12-10T14:08:00.316Z INFO checkout request handled path=/api/cart status=200 dur=50ms
+2026-12-10T14:08:00.433Z DEBUG search pool stats active=1 idle=9
+2026-12-10T14:08:03.746Z INFO checkout request handled path=/api/prices status=200 dur=56ms
+2026-12-10T14:08:14.099Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T14:08:25.277Z INFO orders request handled path=/api/cart status=200 dur=87ms
+2026-12-10T14:08:26.592Z INFO catalog request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:08:28.808Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T14:08:36.103Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:08:36.143Z DEBUG checkout pool stats active=5 idle=6
+2026-12-10T14:08:40.614Z INFO payments GET /health 200 8ms
+2026-12-10T14:08:53.969Z INFO auth GET /health 200 39ms
+2026-12-10T14:08:54.297Z INFO auth request handled path=/api/items status=200 dur=16ms
+2026-12-10T14:09:07.930Z INFO payments request handled path=/api/session status=200 dur=73ms
+2026-12-10T14:09:09.395Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:09:11.331Z INFO orders GET /health 200 15ms
+2026-12-10T14:09:13.997Z INFO auth GET /health 200 11ms
+2026-12-10T14:09:17.719Z INFO catalog request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:09:19.447Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:09:19.990Z INFO checkout request handled path=/api/orders status=200 dur=78ms
+2026-12-10T14:09:24.160Z DEBUG auth pool stats active=0 idle=3
+2026-12-10T14:09:24.274Z INFO payments cache hit key=user:38531
+2026-12-10T14:09:34.752Z INFO payments worker heartbeat ok queue_depth=4
+2026-12-10T14:09:35.905Z INFO checkout request handled path=/api/cart status=200 dur=22ms
+2026-12-10T14:09:36.012Z INFO search scheduled job sync_prices finished in 34ms
+2026-12-10T14:09:39.541Z INFO payments scheduled job sync_prices finished in 57ms
+2026-12-10T14:09:54.193Z INFO payments GET /health 200 6ms
+2026-12-10T14:09:58.600Z INFO auth request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:10:05.522Z INFO checkout cache hit key=user:63613
+2026-12-10T14:10:06.449Z INFO orders GET /health 200 74ms
+2026-12-10T14:10:17.615Z INFO orders GET /health 200 63ms
+2026-12-10T14:10:17.977Z INFO auth GET /health 200 78ms
+2026-12-10T14:10:22.046Z INFO auth GET /health 200 33ms
+2026-12-10T14:10:29.677Z INFO auth request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:10:36.539Z INFO auth cache hit key=user:43320
+2026-12-10T14:10:54.858Z INFO checkout cache hit key=user:81914
+2026-12-10T14:11:02.072Z INFO search request handled path=/api/items status=200 dur=69ms
+2026-12-10T14:11:04.084Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:11:05.154Z INFO payments request handled path=/api/cart status=200 dur=23ms
+2026-12-10T14:11:07.031Z INFO catalog cache hit key=user:7060
+2026-12-10T14:11:07.099Z INFO payments request handled path=/api/users/me status=200 dur=22ms
+2026-12-10T14:11:09.252Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:11:09.745Z DEBUG search pool stats active=9 idle=1
+2026-12-10T14:11:12.908Z INFO auth GET /health 200 42ms
+2026-12-10T14:11:16.821Z INFO checkout request handled path=/api/session status=200 dur=62ms
+2026-12-10T14:11:37.451Z DEBUG auth pool stats active=9 idle=0
+2026-12-10T14:11:45.141Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:11:45.285Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:11:47.548Z INFO orders request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:12:01.441Z INFO auth cache hit key=user:82260
+2026-12-10T14:12:07.693Z INFO payments scheduled job sync_prices finished in 54ms
+2026-12-10T14:12:12.337Z INFO auth request handled path=/api/session status=200 dur=26ms
+2026-12-10T14:12:13.069Z INFO checkout GET /health 200 60ms
+2026-12-10T14:12:22.646Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:12:23.257Z DEBUG orders pool stats active=1 idle=1
+2026-12-10T14:12:23.282Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:12:24.956Z INFO catalog request handled path=/api/cart status=200 dur=50ms
+2026-12-10T14:12:50.368Z INFO search request handled path=/api/orders status=200 dur=40ms
+2026-12-10T14:12:51.804Z INFO search request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:12:56.746Z INFO payments cache hit key=user:1218
+2026-12-10T14:12:58.919Z INFO catalog scheduled job sync_prices finished in 80ms
+2026-12-10T14:13:14.797Z INFO auth GET /health 200 36ms
+2026-12-10T14:13:15.557Z INFO payments GET /health 200 75ms
+2026-12-10T14:13:17.736Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:13:19.843Z INFO search cache hit key=user:15231
+2026-12-10T14:13:21.502Z INFO search request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:13:25.505Z INFO search request handled path=/api/prices status=200 dur=76ms
+2026-12-10T14:13:29.263Z INFO catalog scheduled job sync_prices finished in 24ms
+2026-12-10T14:13:29.555Z DEBUG orders pool stats active=8 idle=9
+2026-12-10T14:13:29.709Z INFO orders request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:13:32.808Z INFO payments GET /health 200 60ms
+2026-12-10T14:13:44.565Z DEBUG orders pool stats active=3 idle=2
+2026-12-10T14:13:44.787Z INFO payments request handled path=/api/orders status=200 dur=27ms
+2026-12-10T14:13:48.759Z INFO catalog GET /health 200 89ms
+2026-12-10T14:14:00.238Z INFO orders request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:14:08.613Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:14:11.442Z INFO search request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:14:19.245Z INFO catalog cache hit key=user:30307
+2026-12-10T14:14:26.855Z INFO orders request handled path=/api/search status=200 dur=42ms
+2026-12-10T14:14:33.687Z WARN auth slow request path=/api/users/me dur=1553ms
+2026-12-10T14:14:35.318Z INFO catalog GET /health 200 80ms
+2026-12-10T14:14:35.957Z INFO catalog request handled path=/api/orders status=200 dur=5ms
+2026-12-10T14:14:45.634Z WARN auth slow request path=/api/orders dur=973ms
+2026-12-10T14:14:48.549Z INFO payments GET /health 200 27ms
+2026-12-10T14:14:57.020Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:15:13.292Z DEBUG auth pool stats active=4 idle=5
+2026-12-10T14:15:17.596Z INFO auth GET /health 200 24ms
+2026-12-10T14:15:22.112Z INFO catalog request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:15:29.782Z INFO auth GET /health 200 15ms
+2026-12-10T14:15:40.420Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:15:42.144Z INFO payments GET /health 200 4ms
+2026-12-10T14:15:43.995Z INFO checkout cache hit key=user:71751
+2026-12-10T14:15:49.253Z INFO catalog scheduled job sync_prices finished in 41ms
+2026-12-10T14:15:57.678Z INFO catalog request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:15:58.811Z WARN catalog slow request path=/api/session dur=1035ms
+2026-12-10T14:16:07.867Z INFO orders cache hit key=user:70673
+2026-12-10T14:16:09.233Z INFO catalog GET /health 200 77ms
+2026-12-10T14:16:10.050Z INFO payments cache hit key=user:66262
+2026-12-10T14:16:12.396Z INFO checkout GET /health 200 26ms
+2026-12-10T14:16:42.396Z WARN checkout slow request path=/api/cart dur=1089ms
+2026-12-10T14:16:45.495Z INFO catalog request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:17:01.815Z INFO search cache hit key=user:98844
+2026-12-10T14:17:05.934Z INFO auth request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:17:09.421Z INFO orders request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:17:09.787Z INFO auth cache hit key=user:85756
+2026-12-10T14:17:26.685Z INFO auth GET /health 200 52ms
+2026-12-10T14:17:42.694Z INFO catalog scheduled job sync_prices finished in 35ms
+2026-12-10T14:17:49.267Z INFO catalog GET /health 200 47ms
+2026-12-10T14:17:52.825Z INFO search GET /health 200 4ms
+2026-12-10T14:17:55.024Z INFO payments scheduled job sync_prices finished in 69ms
+2026-12-10T14:17:56.078Z INFO auth request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:17:56.518Z INFO catalog cache hit key=user:28778
+2026-12-10T14:18:04.970Z INFO auth GET /health 200 52ms
+2026-12-10T14:18:08.043Z WARN payments slow request path=/api/session dur=944ms
+2026-12-10T14:18:09.081Z INFO search request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T14:18:09.855Z INFO search cache hit key=user:61792
+2026-12-10T14:18:15.462Z INFO checkout request handled path=/api/users/me status=200 dur=64ms
+2026-12-10T14:18:22.603Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:18:25.857Z INFO checkout request handled path=/api/search status=200 dur=46ms
+2026-12-10T14:18:26.505Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:18:28.110Z INFO payments GET /health 200 53ms
+2026-12-10T14:18:38.350Z INFO auth scheduled job sync_prices finished in 48ms
+2026-12-10T14:18:43.002Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T14:18:46.163Z WARN catalog slow request path=/api/items dur=958ms
+2026-12-10T14:18:48.457Z INFO search cache hit key=user:72442
+2026-12-10T14:18:48.585Z WARN payments slow request path=/api/session dur=1386ms
+2026-12-10T14:18:55.124Z INFO orders cache hit key=user:83935
+2026-12-10T14:18:57.280Z INFO payments cache hit key=user:41047
+2026-12-10T14:18:58.443Z INFO search cache hit key=user:86581
+2026-12-10T14:18:59.906Z INFO search GET /health 200 29ms
+2026-12-10T14:19:10.195Z INFO orders GET /health 200 83ms
+2026-12-10T14:19:10.723Z WARN checkout slow request path=/api/prices dur=1231ms
+2026-12-10T14:19:14.414Z INFO auth GET /health 200 64ms
+2026-12-10T14:19:19.079Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:19:27.081Z WARN payments slow request path=/api/users/me dur=1284ms
+2026-12-10T14:19:33.350Z INFO catalog cache hit key=user:56182
+2026-12-10T14:19:38.397Z INFO payments request handled path=/api/cart status=200 dur=83ms
+2026-12-10T14:19:47.407Z DEBUG orders pool stats active=8 idle=9
+2026-12-10T14:19:54.822Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:19:55.286Z INFO auth GET /health 200 89ms
+2026-12-10T14:20:08.311Z INFO search GET /health 200 83ms
+2026-12-10T14:20:09.303Z INFO payments request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T14:20:11.558Z DEBUG checkout pool stats active=4 idle=4
+2026-12-10T14:20:16.790Z INFO payments request handled path=/api/cart status=200 dur=65ms
+2026-12-10T14:20:25.235Z INFO catalog request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:20:26.013Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:20:39.377Z INFO payments scheduled job sync_prices finished in 13ms
+2026-12-10T14:20:42.242Z INFO auth request handled path=/api/items status=200 dur=35ms
+2026-12-10T14:20:49.487Z DEBUG orders pool stats active=8 idle=5
+2026-12-10T14:20:49.884Z INFO auth GET /health 200 66ms
+2026-12-10T14:20:56.057Z DEBUG auth pool stats active=3 idle=4
+2026-12-10T14:21:06.163Z INFO orders GET /health 200 64ms
+2026-12-10T14:21:10.187Z INFO orders GET /health 200 89ms
+2026-12-10T14:21:10.463Z INFO payments request handled path=/api/items status=200 dur=24ms
+2026-12-10T14:21:20.757Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:21:21.848Z INFO search cache hit key=user:15067
+2026-12-10T14:21:32.619Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:21:38.364Z INFO orders request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:21:50.735Z INFO catalog scheduled job sync_prices finished in 59ms
+2026-12-10T14:21:50.950Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:21:54.835Z INFO orders request handled path=/api/orders status=200 dur=75ms
+2026-12-10T14:21:57.829Z INFO catalog request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:22:04.986Z DEBUG catalog pool stats active=5 idle=3
+2026-12-10T14:22:05.992Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T14:22:09.732Z INFO catalog GET /health 200 35ms
+2026-12-10T14:22:15.164Z INFO payments request handled path=/api/cart status=200 dur=55ms
+2026-12-10T14:22:17.189Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:22:20.855Z INFO auth cache hit key=user:3820
+2026-12-10T14:22:38.272Z INFO auth GET /health 200 13ms
+2026-12-10T14:22:46.877Z INFO auth request handled path=/api/orders status=200 dur=84ms
+2026-12-10T14:22:58.721Z INFO search request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:22:59.880Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:23:00.004Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:23:03.587Z INFO search request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:23:13.399Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:23:13.491Z INFO checkout GET /health 200 46ms
+2026-12-10T14:23:18.077Z INFO catalog request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T14:23:33.968Z INFO orders scheduled job sync_prices finished in 57ms
+2026-12-10T14:23:38.018Z INFO payments worker heartbeat ok queue_depth=4
+2026-12-10T14:23:41.192Z DEBUG search pool stats active=3 idle=7
+2026-12-10T14:23:41.477Z DEBUG checkout pool stats active=6 idle=9
+2026-12-10T14:23:44.858Z INFO catalog request handled path=/api/session status=200 dur=65ms
+2026-12-10T14:23:46.006Z INFO search request handled path=/api/prices status=200 dur=79ms
+2026-12-10T14:23:54.206Z INFO auth GET /health 200 32ms
+2026-12-10T14:23:55.239Z INFO search cache hit key=user:34852
+2026-12-10T14:24:05.641Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:24:05.809Z INFO orders GET /health 200 49ms
+2026-12-10T14:24:45.509Z INFO payments request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:24:46.435Z INFO payments GET /health 200 87ms
+2026-12-10T14:24:54.318Z INFO search GET /health 200 12ms
+2026-12-10T14:25:01.675Z INFO checkout GET /health 200 11ms
+2026-12-10T14:25:11.505Z INFO catalog request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:25:23.951Z INFO orders request handled path=/api/orders status=200 dur=71ms
+2026-12-10T14:25:32.129Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:25:36.475Z INFO catalog GET /health 200 62ms
+2026-12-10T14:25:38.473Z INFO checkout request handled path=/api/items status=200 dur=89ms
+2026-12-10T14:25:45.634Z INFO checkout request handled path=/api/orders status=200 dur=38ms
+2026-12-10T14:25:47.225Z WARN orders slow request path=/api/users/me dur=1440ms
+2026-12-10T14:25:53.502Z INFO payments request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:25:56.283Z INFO orders request handled path=/api/items status=200 dur=61ms
+2026-12-10T14:25:58.275Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T14:26:02.140Z INFO checkout GET /health 200 32ms
+2026-12-10T14:26:03.732Z INFO checkout scheduled job sync_prices finished in 71ms
+2026-12-10T14:26:15.967Z INFO auth GET /health 200 81ms
+2026-12-10T14:26:16.669Z INFO auth cache hit key=user:29144
+2026-12-10T14:26:19.340Z INFO orders cache hit key=user:80409
+2026-12-10T14:26:21.979Z INFO checkout cache hit key=user:55001
+2026-12-10T14:26:22.425Z WARN checkout slow request path=/api/prices dur=1189ms
+2026-12-10T14:26:27.920Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:26:29.340Z INFO payments cache hit key=user:17980
+2026-12-10T14:26:30.157Z INFO search request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:26:45.177Z INFO checkout scheduled job sync_prices finished in 9ms
+2026-12-10T14:26:47.768Z INFO catalog GET /health 200 34ms
+2026-12-10T14:26:47.847Z INFO search request handled path=/api/items status=200 dur=31ms
+2026-12-10T14:26:50.052Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:26:56.980Z INFO catalog cache hit key=user:23610
+2026-12-10T14:27:07.966Z INFO orders GET /health 200 87ms
+2026-12-10T14:27:47.243Z INFO search request handled path=/api/orders status=200 dur=74ms
+2026-12-10T14:27:47.927Z INFO search request handled path=/api/session status=200 dur=22ms
+2026-12-10T14:27:54.293Z INFO payments GET /health 200 85ms
+2026-12-10T14:27:55.856Z INFO payments request handled path=/api/search status=200 dur=24ms
+2026-12-10T14:28:13.303Z INFO orders cache hit key=user:47449
+2026-12-10T14:28:21.778Z INFO search request handled path=/api/items status=200 dur=41ms
+2026-12-10T14:28:26.874Z INFO search cache hit key=user:72188
+2026-12-10T14:28:27.600Z INFO payments request handled path=/api/search status=200 dur=43ms
+2026-12-10T14:28:27.722Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T14:28:31.393Z INFO search GET /health 200 50ms
+2026-12-10T14:28:48.564Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:28:55.762Z INFO search GET /health 200 36ms
+2026-12-10T14:29:01.184Z INFO payments request handled path=/api/cart status=200 dur=10ms
+2026-12-10T14:29:07.855Z INFO catalog request handled path=/api/cart status=200 dur=50ms
+2026-12-10T14:29:07.898Z INFO catalog scheduled job sync_prices finished in 54ms
+2026-12-10T14:29:13.431Z INFO auth request handled path=/api/prices status=200 dur=57ms
+2026-12-10T14:29:24.910Z INFO orders GET /health 200 31ms
+2026-12-10T14:29:25.437Z INFO catalog scheduled job sync_prices finished in 80ms
+2026-12-10T14:29:26.847Z INFO auth scheduled job sync_prices finished in 12ms
+2026-12-10T14:29:28.174Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:29:31.702Z INFO payments GET /health 200 54ms
+2026-12-10T14:29:32.538Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:29:40.492Z INFO payments request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T14:29:43.118Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:29:53.549Z INFO orders cache hit key=user:19292
+2026-12-10T14:29:54.538Z INFO search request handled path=/api/search status=200 dur=51ms
+2026-12-10T14:30:02.089Z INFO payments request handled path=/api/cart status=200 dur=73ms
+2026-12-10T14:30:05.115Z INFO payments cache hit key=user:63359
+2026-12-10T14:30:07.849Z INFO payments request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:30:13.433Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:30:22.393Z INFO auth GET /health 200 83ms
+2026-12-10T14:30:35.612Z INFO orders GET /health 200 47ms
+2026-12-10T14:30:40.899Z INFO search request handled path=/api/users/me status=200 dur=8ms
+2026-12-10T14:30:41.307Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:30:50.304Z INFO catalog request handled path=/api/items status=200 dur=87ms
+2026-12-10T14:31:05.227Z DEBUG search pool stats active=1 idle=3
+2026-12-10T14:31:06.037Z WARN auth slow request path=/api/orders dur=959ms
+2026-12-10T14:31:27.043Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:31:29.852Z INFO auth GET /health 200 37ms
+2026-12-10T14:31:32.619Z INFO orders cache hit key=user:17550
+2026-12-10T14:31:34.560Z INFO auth GET /health 200 55ms
+2026-12-10T14:31:51.629Z INFO auth GET /health 200 39ms
+2026-12-10T14:31:53.674Z DEBUG auth pool stats active=8 idle=6
+2026-12-10T14:32:00.839Z INFO catalog scheduled job sync_prices finished in 74ms
+2026-12-10T14:32:01.661Z INFO catalog request handled path=/api/session status=200 dur=20ms
+2026-12-10T14:32:03.821Z INFO payments cache hit key=user:31906
+2026-12-10T14:32:09.169Z INFO catalog GET /health 200 17ms
+2026-12-10T14:32:09.323Z INFO checkout cache hit key=user:39987
+2026-12-10T14:32:21.677Z INFO catalog request handled path=/api/orders status=200 dur=64ms
+2026-12-10T14:32:23.555Z INFO catalog request handled path=/api/orders status=200 dur=37ms
+2026-12-10T14:32:33.271Z INFO auth request handled path=/api/users/me status=200 dur=66ms
+2026-12-10T14:32:46.708Z INFO catalog request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:32:47.238Z INFO auth request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T14:32:54.684Z INFO checkout request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:32:56.815Z INFO payments cache hit key=user:82675
+2026-12-10T14:32:59.838Z INFO search GET /health 200 4ms
+2026-12-10T14:33:05.009Z INFO catalog request handled path=/api/session status=200 dur=84ms
+2026-12-10T14:33:08.461Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T14:33:08.561Z INFO orders request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:33:09.614Z INFO checkout request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:33:33.538Z INFO search cache hit key=user:52428
+2026-12-10T14:33:36.049Z INFO catalog GET /health 200 81ms
+2026-12-10T14:33:37.732Z INFO payments cache hit key=user:82950
+2026-12-10T14:33:39.682Z INFO payments request handled path=/api/users/me status=200 dur=59ms
+2026-12-10T14:33:40.558Z INFO checkout cache hit key=user:85571
+2026-12-10T14:33:41.570Z INFO catalog GET /health 200 76ms
+2026-12-10T14:33:43.737Z INFO orders cache hit key=user:73380
+2026-12-10T14:33:58.438Z INFO orders request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T14:34:03.303Z INFO search request handled path=/api/cart status=200 dur=65ms
+2026-12-10T14:34:25.429Z INFO catalog request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:34:29.507Z INFO auth request handled path=/api/orders status=200 dur=46ms
+2026-12-10T14:34:30.651Z INFO payments worker heartbeat ok queue_depth=4
+2026-12-10T14:34:35.525Z INFO orders GET /health 200 35ms
+2026-12-10T14:34:41.189Z INFO search GET /health 200 27ms
+2026-12-10T14:34:43.495Z INFO search GET /health 200 34ms
+2026-12-10T14:34:44.322Z INFO auth GET /health 200 44ms
+2026-12-10T14:34:45.369Z INFO catalog request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:34:52.523Z INFO catalog GET /health 200 78ms
+2026-12-10T14:34:54.869Z INFO search cache hit key=user:88440
+2026-12-10T14:35:00.265Z DEBUG catalog pool stats active=0 idle=7
+2026-12-10T14:35:03.379Z INFO payments GET /health 200 85ms
+2026-12-10T14:35:07.818Z DEBUG catalog pool stats active=0 idle=8
+2026-12-10T14:35:15.468Z INFO payments request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:35:18.647Z INFO catalog GET /health 200 45ms
+2026-12-10T14:35:19.606Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:35:21.249Z INFO orders request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:35:21.599Z INFO checkout GET /health 200 51ms
+2026-12-10T14:35:27.842Z INFO search cache hit key=user:39027
+2026-12-10T14:35:36.526Z INFO auth request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:35:39.910Z INFO catalog request handled path=/api/search status=200 dur=42ms
+2026-12-10T14:35:53.794Z WARN catalog slow request path=/api/search dur=1026ms
+2026-12-10T14:36:06.137Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:36:10.982Z INFO auth request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:36:17.811Z INFO catalog request handled path=/api/cart status=200 dur=85ms
+2026-12-10T14:36:22.924Z INFO orders scheduled job sync_prices finished in 20ms
+2026-12-10T14:36:25.295Z INFO auth GET /health 200 25ms
+2026-12-10T14:36:25.399Z INFO payments cache hit key=user:83502
+2026-12-10T14:36:45.172Z INFO orders request handled path=/api/search status=200 dur=12ms
+2026-12-10T14:36:52.052Z INFO payments request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:37:09.703Z INFO checkout cache hit key=user:27813
+2026-12-10T14:37:16.099Z INFO checkout request handled path=/api/orders status=200 dur=69ms
+2026-12-10T14:37:19.621Z INFO auth GET /health 200 66ms
+2026-12-10T14:37:33.311Z INFO payments GET /health 200 81ms
+2026-12-10T14:37:35.784Z DEBUG catalog pool stats active=5 idle=0
+2026-12-10T14:37:42.678Z INFO payments cache hit key=user:76331
+2026-12-10T14:37:55.274Z INFO auth request handled path=/api/orders status=200 dur=34ms
+2026-12-10T14:37:57.158Z INFO auth worker heartbeat ok queue_depth=1
+2026-12-10T14:38:01.622Z INFO search cache hit key=user:2417
+2026-12-10T14:38:07.847Z INFO catalog request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:38:09.200Z INFO payments request handled path=/api/users/me status=200 dur=9ms
+2026-12-10T14:38:22.647Z INFO search GET /health 200 15ms
+2026-12-10T14:38:27.261Z INFO search request handled path=/api/prices status=200 dur=21ms
+2026-12-10T14:39:03.283Z INFO orders GET /health 200 62ms
+2026-12-10T14:39:05.899Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:39:12.112Z INFO catalog cache hit key=user:40038
+2026-12-10T14:39:14.700Z INFO checkout request handled path=/api/orders status=200 dur=13ms
+2026-12-10T14:39:14.874Z INFO search request handled path=/api/items status=200 dur=89ms
+2026-12-10T14:39:16.502Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:39:24.360Z INFO catalog request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:39:33.147Z INFO search request handled path=/api/session status=200 dur=86ms
+2026-12-10T14:39:34.176Z INFO checkout request handled path=/api/users/me status=200 dur=61ms
+2026-12-10T14:39:34.575Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:39:43.756Z INFO orders GET /health 200 24ms
+2026-12-10T14:39:48.828Z INFO auth request handled path=/api/orders status=200 dur=49ms
+2026-12-10T14:39:59.825Z INFO auth cache hit key=user:58218
+2026-12-10T14:40:06.603Z INFO auth cache hit key=user:33322
+2026-12-10T14:40:09.376Z INFO orders cache hit key=user:68831
+2026-12-10T14:40:09.515Z INFO catalog scheduled job sync_prices finished in 21ms
+2026-12-10T14:40:13.095Z INFO catalog GET /health 200 82ms
+2026-12-10T14:40:14.453Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:40:24.592Z INFO auth cache hit key=user:34023
+2026-12-10T14:40:37.226Z DEBUG auth pool stats active=8 idle=7
+2026-12-10T14:40:44.375Z INFO search cache hit key=user:99784
+2026-12-10T14:40:48.400Z INFO orders GET /health 200 60ms
+2026-12-10T14:40:49.594Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:40:59.381Z INFO catalog request handled path=/api/cart status=200 dur=57ms
+2026-12-10T14:40:59.639Z INFO catalog request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:41:04.169Z INFO checkout cache hit key=user:74406
+2026-12-10T14:41:09.447Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:41:22.688Z INFO orders worker heartbeat ok queue_depth=5
+2026-12-10T14:41:24.822Z INFO search cache hit key=user:22442
+2026-12-10T14:41:26.809Z DEBUG search pool stats active=7 idle=9
+2026-12-10T14:41:31.319Z INFO payments request handled path=/api/items status=200 dur=56ms
+2026-12-10T14:41:58.642Z DEBUG catalog pool stats active=2 idle=3
+2026-12-10T14:42:15.698Z INFO catalog GET /health 200 28ms
+2026-12-10T14:42:41.817Z WARN payments slow request path=/api/items dur=965ms
+2026-12-10T14:42:43.458Z INFO auth GET /health 200 37ms
+2026-12-10T14:42:45.359Z INFO catalog request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:42:45.816Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:42:47.000Z INFO search request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:42:52.451Z INFO search GET /health 200 66ms
+2026-12-10T14:42:53.487Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:42:55.968Z INFO payments GET /health 200 73ms
+2026-12-10T14:42:56.322Z INFO payments GET /health 200 82ms
+2026-12-10T14:43:02.325Z INFO checkout scheduled job sync_prices finished in 46ms
+2026-12-10T14:43:02.577Z WARN orders slow request path=/api/search dur=1486ms
+2026-12-10T14:43:07.647Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:43:09.530Z INFO auth request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:43:20.099Z INFO checkout cache hit key=user:35491
+2026-12-10T14:43:28.740Z DEBUG auth pool stats active=2 idle=5
+2026-12-10T14:43:29.741Z DEBUG search pool stats active=5 idle=0
+2026-12-10T14:43:36.968Z DEBUG checkout pool stats active=6 idle=9
+2026-12-10T14:43:42.944Z INFO catalog request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:43:45.688Z INFO auth scheduled job sync_prices finished in 44ms
+2026-12-10T14:43:53.685Z INFO auth GET /health 200 19ms
+2026-12-10T14:43:54.178Z INFO catalog GET /health 200 15ms
+2026-12-10T14:43:56.028Z INFO search request handled path=/api/search status=200 dur=10ms
+2026-12-10T14:44:00.068Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:44:02.371Z INFO orders GET /health 200 6ms
+2026-12-10T14:44:12.119Z WARN search slow request path=/api/session dur=1025ms
+2026-12-10T14:44:12.230Z INFO checkout request handled path=/api/session status=200 dur=18ms
+2026-12-10T14:44:18.816Z INFO auth request handled path=/api/cart status=200 dur=85ms
+2026-12-10T14:44:20.589Z INFO auth GET /health 200 41ms
+2026-12-10T14:44:24.481Z INFO catalog request handled path=/api/session status=200 dur=21ms
+2026-12-10T14:44:36.924Z INFO search GET /health 200 46ms
+2026-12-10T14:44:41.120Z INFO catalog GET /health 200 72ms
+2026-12-10T14:44:51.608Z INFO catalog scheduled job sync_prices finished in 88ms
+2026-12-10T14:45:05.798Z INFO catalog cache hit key=user:46157
+2026-12-10T14:45:06.297Z INFO auth cache hit key=user:6248
+2026-12-10T14:45:07.446Z INFO payments cache hit key=user:2030
+2026-12-10T14:45:11.923Z INFO auth GET /health 200 86ms
+2026-12-10T14:45:27.326Z INFO orders request handled path=/api/orders status=200 dur=83ms
+2026-12-10T14:45:27.589Z INFO payments GET /health 200 44ms
+2026-12-10T14:45:31.435Z INFO auth request handled path=/api/cart status=200 dur=86ms
+2026-12-10T14:45:31.869Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:45:36.177Z INFO auth worker heartbeat ok queue_depth=1
+2026-12-10T14:45:38.812Z INFO checkout GET /health 200 82ms
+2026-12-10T14:45:47.432Z INFO orders request handled path=/api/orders status=200 dur=77ms
+2026-12-10T14:45:48.906Z INFO orders GET /health 200 10ms
+2026-12-10T14:45:55.292Z INFO payments cache hit key=user:26850
+2026-12-10T14:45:59.606Z INFO orders request handled path=/api/items status=200 dur=40ms
+2026-12-10T14:46:01.020Z INFO payments cache hit key=user:68986
+2026-12-10T14:46:06.095Z INFO auth request handled path=/api/items status=200 dur=14ms
+2026-12-10T14:46:06.563Z INFO catalog request handled path=/api/orders status=200 dur=82ms
+2026-12-10T14:46:10.331Z INFO checkout GET /health 200 36ms
+2026-12-10T14:46:10.858Z DEBUG orders pool stats active=6 idle=5
+2026-12-10T14:46:11.613Z DEBUG catalog pool stats active=6 idle=0
+2026-12-10T14:46:12.680Z INFO search request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:46:19.833Z INFO payments GET /health 200 44ms
+2026-12-10T14:46:24.216Z INFO payments GET /health 200 17ms
+2026-12-10T14:46:28.571Z INFO payments scheduled job sync_prices finished in 50ms
+2026-12-10T14:46:29.818Z INFO payments worker heartbeat ok queue_depth=4
+2026-12-10T14:46:33.184Z INFO search request handled path=/api/cart status=200 dur=53ms
+2026-12-10T14:46:35.762Z INFO search cache hit key=user:96888
+2026-12-10T14:46:39.547Z INFO payments cache hit key=user:62794
+2026-12-10T14:46:42.751Z INFO checkout cache hit key=user:40282
+2026-12-10T14:46:45.573Z INFO search GET /health 200 8ms
+2026-12-10T14:46:49.538Z INFO checkout GET /health 200 77ms
+2026-12-10T14:46:53.356Z INFO orders request handled path=/api/items status=200 dur=61ms
+2026-12-10T14:47:02.753Z INFO auth request handled path=/api/search status=200 dur=26ms
+2026-12-10T14:47:03.065Z INFO checkout GET /health 200 89ms
+2026-12-10T14:47:06.332Z INFO catalog request handled path=/api/orders status=200 dur=84ms
+2026-12-10T14:47:15.195Z INFO search scheduled job sync_prices finished in 43ms
+2026-12-10T14:47:21.359Z INFO checkout GET /health 200 39ms
+2026-12-10T14:47:21.661Z INFO catalog GET /health 200 10ms
+2026-12-10T14:47:30.116Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:47:34.641Z INFO payments cache hit key=user:1999
+2026-12-10T14:47:53.641Z INFO checkout request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:48:06.290Z INFO catalog request handled path=/api/prices status=200 dur=47ms
+2026-12-10T14:48:07.373Z INFO checkout cache hit key=user:48040
+2026-12-10T14:48:10.799Z INFO auth GET /health 200 88ms
+2026-12-10T14:48:18.351Z DEBUG orders pool stats active=0 idle=1
+2026-12-10T14:48:18.703Z DEBUG payments pool stats active=7 idle=0
+2026-12-10T14:48:19.864Z INFO orders request handled path=/api/items status=200 dur=33ms
+2026-12-10T14:48:22.004Z INFO auth request handled path=/api/orders status=200 dur=16ms
+2026-12-10T14:48:33.593Z INFO catalog GET /health 200 74ms
+2026-12-10T14:48:44.861Z WARN orders slow request path=/api/session dur=1371ms
+2026-12-10T14:48:58.029Z INFO orders scheduled job sync_prices finished in 76ms
+2026-12-10T14:48:58.320Z INFO catalog cache hit key=user:58408
+2026-12-10T14:49:06.872Z INFO catalog request handled path=/api/cart status=200 dur=13ms
+2026-12-10T14:49:09.212Z WARN search slow request path=/api/users/me dur=964ms
+2026-12-10T14:49:13.150Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:49:22.477Z DEBUG checkout pool stats active=6 idle=8
+2026-12-10T14:49:26.541Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T14:49:38.298Z INFO search scheduled job sync_prices finished in 64ms
+2026-12-10T14:50:04.662Z DEBUG auth pool stats active=0 idle=9
+2026-12-10T14:50:06.096Z INFO search GET /health 200 62ms
+2026-12-10T14:50:13.852Z INFO catalog request handled path=/api/items status=200 dur=64ms
+2026-12-10T14:50:18.859Z INFO auth request handled path=/api/search status=200 dur=17ms
+2026-12-10T14:50:19.840Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:50:32.730Z INFO checkout scheduled job sync_prices finished in 16ms
+2026-12-10T14:50:37.599Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:50:41.267Z INFO auth request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:50:48.213Z INFO search request handled path=/api/orders status=200 dur=37ms
+2026-12-10T14:50:52.485Z WARN auth slow request path=/api/users/me dur=1153ms
+2026-12-10T14:50:53.627Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:51:13.390Z INFO payments request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:51:30.913Z WARN auth slow request path=/api/search dur=1222ms
+2026-12-10T14:51:31.629Z INFO catalog scheduled job sync_prices finished in 70ms
+2026-12-10T14:51:34.762Z INFO search cache hit key=user:82716
+2026-12-10T14:51:36.915Z INFO catalog request handled path=/api/prices status=200 dur=90ms
+2026-12-10T14:51:45.835Z INFO orders request handled path=/api/cart status=200 dur=40ms
+2026-12-10T14:51:52.035Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:52:02.021Z INFO catalog request handled path=/api/session status=200 dur=34ms
+2026-12-10T14:52:09.477Z INFO checkout GET /health 200 33ms
+2026-12-10T14:52:14.838Z INFO orders request handled path=/api/orders status=200 dur=17ms
+2026-12-10T14:52:15.979Z INFO checkout GET /health 200 13ms
+2026-12-10T14:52:18.453Z INFO search cache hit key=user:50631
+2026-12-10T14:52:32.110Z INFO payments GET /health 200 14ms
+2026-12-10T14:52:37.143Z INFO auth GET /health 200 77ms
+2026-12-10T14:52:40.375Z INFO payments request handled path=/api/prices status=200 dur=23ms
+2026-12-10T14:52:42.472Z INFO search cache hit key=user:60419
+2026-12-10T14:52:51.690Z INFO checkout request handled path=/api/session status=200 dur=20ms
+2026-12-10T14:52:57.315Z INFO auth GET /health 200 32ms
+2026-12-10T14:53:01.056Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:53:04.410Z INFO auth cache hit key=user:54424
+2026-12-10T14:53:04.470Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:05.927Z INFO catalog cache hit key=user:68979
+2026-12-10T14:53:06.528Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:08.104Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:53:10.183Z INFO catalog cache hit key=user:72899
+2026-12-10T14:53:10.705Z INFO orders request handled path=/api/items status=200 dur=6ms
+2026-12-10T14:53:11.000Z INFO checkout cache hit key=user:97282
+2026-12-10T14:53:14.125Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:16.600Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:17.215Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:18.109Z INFO search request handled path=/api/cart status=200 dur=26ms
+2026-12-10T14:53:19.280Z INFO catalog request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:53:20.458Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:21.151Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:22.291Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:22.312Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:53:26.259Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:29.748Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:31.638Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:32.317Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:35.080Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:36.285Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:53:36.515Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:38.136Z INFO checkout cache hit key=user:70631
+2026-12-10T14:53:38.407Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:39.609Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:53:40.732Z INFO payments request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:53:42.079Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:42.992Z INFO payments GET /health 200 16ms
+2026-12-10T14:53:46.974Z INFO catalog request handled path=/api/items status=200 dur=84ms
+2026-12-10T14:53:49.462Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:53:50.323Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:50.777Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:54.641Z INFO checkout request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:53:54.646Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:54.688Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:56.789Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:53:58.269Z INFO search GET /health 200 54ms
+2026-12-10T14:54:01.675Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:03.059Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:08.306Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:09.779Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:12.659Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:54:14.638Z INFO checkout request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:54:16.995Z DEBUG checkout pool stats active=3 idle=8
+2026-12-10T14:54:19.347Z INFO catalog request handled path=/api/orders status=200 dur=12ms
+2026-12-10T14:54:19.996Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:54:21.199Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:54:21.543Z DEBUG catalog pool stats active=8 idle=4
+2026-12-10T14:54:21.845Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:26.013Z INFO auth cache hit key=user:44630
+2026-12-10T14:54:26.191Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:27.147Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:54:28.040Z INFO catalog request handled path=/api/prices status=200 dur=46ms
+2026-12-10T14:54:30.294Z INFO catalog cache hit key=user:10290
+2026-12-10T14:54:31.099Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:32.345Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:32.571Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:54:35.199Z INFO search GET /health 200 56ms
+2026-12-10T14:54:37.601Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:38.000Z INFO checkout request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T14:54:38.487Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:41.875Z INFO orders GET /health 200 55ms
+2026-12-10T14:54:42.098Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:54:42.394Z INFO search cache hit key=user:94719
+2026-12-10T14:54:42.734Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:45.293Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:46.301Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:46.855Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:46.860Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:52.029Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:54:54.936Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:54:55.761Z INFO orders request handled path=/api/prices status=200 dur=8ms
+2026-12-10T14:54:58.155Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:00.557Z INFO catalog request handled path=/api/search status=200 dur=61ms
+2026-12-10T14:55:01.029Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:01.423Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:03.091Z INFO payments GET /health 200 23ms
+2026-12-10T14:55:03.880Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:04.316Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:04.698Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:05.383Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:08.912Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:10.142Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:10.754Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:11.245Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:11.795Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:15.504Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:16.267Z INFO catalog request handled path=/api/items status=200 dur=77ms
+2026-12-10T14:55:17.917Z INFO orders request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:55:18.937Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:18.963Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:20.783Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:20.815Z INFO payments request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:55:21.546Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:22.434Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:24.666Z INFO catalog scheduled job sync_prices finished in 47ms
+2026-12-10T14:55:28.907Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:31.074Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:31.120Z INFO payments cache hit key=user:48793
+2026-12-10T14:55:31.285Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:34.721Z INFO catalog request handled path=/api/items status=200 dur=43ms
+2026-12-10T14:55:36.695Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:36.939Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:37.414Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:39.291Z INFO auth cache hit key=user:70903
+2026-12-10T14:55:39.979Z INFO payments request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:55:42.909Z DEBUG orders pool stats active=1 idle=5
+2026-12-10T14:55:44.240Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:44.314Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:55:44.910Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:46.694Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:48.141Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:48.234Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:49.310Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:50.008Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:55.843Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:58.602Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:58.776Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:59.578Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:55:59.939Z INFO catalog request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:56:00.286Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:00.341Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:01.901Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:03.412Z INFO search request handled path=/api/items status=200 dur=51ms
+2026-12-10T14:56:05.640Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:06.227Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:08.014Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:08.227Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:10.599Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:11.168Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:13.471Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:13.737Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:14.110Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:15.184Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:15.312Z INFO orders cache hit key=user:51395
+2026-12-10T14:56:24.969Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:28.279Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:28.818Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:29.339Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:29.712Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:30.183Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:30.829Z INFO search cache hit key=user:81911
+2026-12-10T14:56:31.775Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:34.632Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:34.909Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:36.953Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:37.095Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:38.496Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:45.515Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:48.330Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:48.897Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:49.837Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:50.247Z DEBUG auth pool stats active=6 idle=7
+2026-12-10T14:56:51.855Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:52.497Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:56:53.877Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:56:56.642Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:56:57.097Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:02.351Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:03.236Z INFO search request handled path=/api/session status=200 dur=42ms
+2026-12-10T14:57:08.404Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:09.079Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:09.126Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:09.315Z INFO search cache hit key=user:93674
+2026-12-10T14:57:10.205Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:11.840Z INFO orders cache hit key=user:6291
+2026-12-10T14:57:12.905Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:13.037Z INFO search request handled path=/api/session status=200 dur=62ms
+2026-12-10T14:57:16.830Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:19.498Z DEBUG payments pool stats active=3 idle=8
+2026-12-10T14:57:21.098Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:21.414Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:27.565Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:32.614Z WARN orders slow request path=/api/prices dur=1405ms
+2026-12-10T14:57:33.657Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:34.453Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:35.772Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:37.525Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:41.575Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:42.171Z INFO search GET /health 200 37ms
+2026-12-10T14:57:47.002Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:48.603Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:49.899Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:52.420Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:53.583Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:57:56.494Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:57:57.612Z INFO catalog request handled path=/api/orders status=200 dur=77ms
+2026-12-10T14:57:59.685Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:01.261Z INFO payments scheduled job sync_prices finished in 59ms
+2026-12-10T14:58:02.904Z WARN payments slow request path=/api/session dur=1478ms
+2026-12-10T14:58:02.950Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:04.947Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:05.296Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:05.768Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:06.662Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:07.573Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:09.579Z INFO search request handled path=/api/orders status=200 dur=22ms
+2026-12-10T14:58:12.378Z INFO checkout cache hit key=user:12895
+2026-12-10T14:58:16.787Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:16.918Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:17.922Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:58:19.895Z INFO checkout GET /health 200 18ms
+2026-12-10T14:58:25.072Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:30.323Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:31.106Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:31.504Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:34.050Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:34.718Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:36.530Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:36.660Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:38.064Z INFO payments request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:58:40.981Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:41.073Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:43.514Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:46.966Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:47.428Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:47.537Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:48.662Z DEBUG orders pool stats active=4 idle=7
+2026-12-10T14:58:48.852Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:49.311Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:50.524Z INFO checkout cache hit key=user:48587
+2026-12-10T14:58:50.829Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:51.656Z INFO orders GET /health 200 65ms
+2026-12-10T14:58:53.325Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:54.746Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:55.914Z INFO catalog request handled path=/api/orders status=200 dur=86ms
+2026-12-10T14:58:56.353Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:56.564Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:58:56.679Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:58:57.505Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:00.569Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:01.186Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:01.470Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:59:02.446Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:03.627Z INFO payments request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:59:03.638Z INFO search request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:59:04.830Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:06.736Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:08.016Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:11.434Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:11.930Z INFO checkout scheduled job sync_prices finished in 82ms
+2026-12-10T14:59:12.243Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:19.568Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:24.741Z INFO payments GET /health 200 11ms
+2026-12-10T14:59:24.758Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:27.274Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:28.396Z INFO payments cache hit key=user:75150
+2026-12-10T14:59:31.008Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:31.988Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:35.060Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:35.449Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:35.680Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:39.017Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:39.469Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:40.707Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:41.271Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:41.873Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:43.680Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:44.088Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:44.922Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:46.605Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T14:59:48.942Z INFO payments cache hit key=user:1899
+2026-12-10T14:59:53.425Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:54.480Z INFO search GET /health 200 56ms
+2026-12-10T14:59:56.633Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:59:56.873Z INFO checkout scheduled job sync_prices finished in 74ms
+2026-12-10T14:59:57.138Z WARN checkout slow request path=/api/search dur=957ms
+2026-12-10T14:59:58.996Z ERROR orders Temporary failure in name resolution
+2026-12-10T14:59:59.955Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:01.013Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:01.508Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:03.317Z INFO orders request handled path=/api/orders status=200 dur=12ms
+2026-12-10T15:00:03.687Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:04.062Z INFO catalog request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:00:05.914Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:08.721Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:09.251Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:09.284Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:09.854Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:20.576Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:20.690Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:20.866Z WARN checkout slow request path=/api/orders dur=1075ms
+2026-12-10T15:00:21.315Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:23.261Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:23.733Z INFO payments GET /health 200 5ms
+2026-12-10T15:00:25.451Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:27.343Z DEBUG checkout pool stats active=2 idle=9
+2026-12-10T15:00:28.845Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:29.586Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:30.963Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:31.177Z INFO auth request handled path=/api/search status=200 dur=43ms
+2026-12-10T15:00:36.948Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:37.625Z INFO catalog request handled path=/api/search status=200 dur=73ms
+2026-12-10T15:00:40.471Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T15:00:41.447Z INFO payments request handled path=/api/session status=200 dur=61ms
+2026-12-10T15:00:44.093Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:45.659Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:47.881Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:00:49.639Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:49.974Z INFO payments request handled path=/api/items status=200 dur=56ms
+2026-12-10T15:00:53.943Z INFO auth GET /health 200 46ms
+2026-12-10T15:00:54.447Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:00:55.796Z INFO search request handled path=/api/orders status=200 dur=21ms
+2026-12-10T15:00:59.896Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:01:00.396Z DEBUG orders pool stats active=2 idle=2
+2026-12-10T15:01:01.248Z INFO search request handled path=/api/search status=200 dur=27ms
+2026-12-10T15:01:05.279Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:08.364Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:16.273Z INFO catalog request handled path=/api/session status=200 dur=37ms
+2026-12-10T15:01:16.914Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:17.108Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:18.618Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:20.060Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:20.302Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:21.483Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:24.367Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:24.804Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:25.220Z DEBUG payments pool stats active=4 idle=1
+2026-12-10T15:01:27.421Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:29.218Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T15:01:29.245Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:29.554Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:34.097Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:35.083Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:36.813Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:37.834Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:38.458Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:38.573Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:40.463Z INFO checkout GET /health 200 9ms
+2026-12-10T15:01:43.588Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:46.753Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:01:47.400Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:47.677Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:48.847Z INFO payments GET /health 200 20ms
+2026-12-10T15:01:49.101Z INFO auth GET /health 200 5ms
+2026-12-10T15:01:49.702Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:52.092Z INFO orders cache hit key=user:19920
+2026-12-10T15:01:52.566Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:53.746Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:01:57.110Z INFO orders cache hit key=user:56854
+2026-12-10T15:02:05.134Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:06.355Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:08.260Z WARN search slow request path=/api/orders dur=1109ms
+2026-12-10T15:02:10.333Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:11.097Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:11.628Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:12.595Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:15.075Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:22.427Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:22.578Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:24.429Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:25.668Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:31.857Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:32.734Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:35.766Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:36.454Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:37.106Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:38.500Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:39.371Z DEBUG catalog pool stats active=3 idle=4
+2026-12-10T15:02:41.216Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:42.030Z WARN catalog slow request path=/api/orders dur=1187ms
+2026-12-10T15:02:42.807Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:43.590Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:44.579Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:45.632Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:46.261Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:46.944Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:47.208Z WARN catalog slow request path=/api/users/me dur=1300ms
+2026-12-10T15:02:47.319Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:49.508Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:51.392Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:02:51.995Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:02:53.000Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:54.323Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:55.933Z INFO search request handled path=/api/prices status=200 dur=16ms
+2026-12-10T15:02:56.183Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:56.635Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:02:58.880Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:00.995Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:09.632Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:11.086Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:13.352Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:15.231Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:15.582Z INFO catalog request handled path=/api/orders status=200 dur=45ms
+2026-12-10T15:03:16.207Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:16.555Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:16.716Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:17.750Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:18.238Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:20.319Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T15:03:20.615Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:23.289Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:27.472Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:28.823Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:30.127Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:31.903Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:32.347Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:32.725Z INFO payments GET /health 200 73ms
+2026-12-10T15:03:36.731Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:38.334Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:38.473Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:41.624Z INFO payments cache hit key=user:13503
+2026-12-10T15:03:43.272Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:44.072Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:44.934Z INFO auth GET /health 200 25ms
+2026-12-10T15:03:45.172Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:47.150Z INFO orders cache hit key=user:7830
+2026-12-10T15:03:47.895Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:48.247Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:49.367Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:51.761Z INFO payments GET /health 200 67ms
+2026-12-10T15:03:54.290Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:55.502Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:03:55.848Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:03:57.135Z INFO orders cache hit key=user:44092
+2026-12-10T15:04:00.074Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:00.605Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:00.783Z INFO payments request handled path=/api/orders status=200 dur=73ms
+2026-12-10T15:04:04.526Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:04.997Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:06.977Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:07.412Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:07.578Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:08.635Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:09.564Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:09.582Z INFO catalog GET /health 200 88ms
+2026-12-10T15:04:10.174Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:11.005Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:11.394Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:12.797Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:13.093Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:15.310Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:16.172Z DEBUG catalog pool stats active=5 idle=8
+2026-12-10T15:04:17.509Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:18.360Z INFO auth GET /health 200 80ms
+2026-12-10T15:04:21.483Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:21.499Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:22.336Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:26.770Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:27.406Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:28.412Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:31.462Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:31.747Z INFO checkout cache hit key=user:36805
+2026-12-10T15:04:32.063Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:34.434Z INFO search request handled path=/api/search status=200 dur=69ms
+2026-12-10T15:04:37.654Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:39.892Z INFO orders request handled path=/api/session status=200 dur=46ms
+2026-12-10T15:04:40.757Z INFO search scheduled job sync_prices finished in 33ms
+2026-12-10T15:04:41.021Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:04:45.205Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:47.869Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:04:49.757Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:54.484Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:56.519Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:58.008Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:04:58.627Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:02.138Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:02.214Z INFO catalog GET /health 200 25ms
+2026-12-10T15:05:02.448Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:02.694Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:03.120Z DEBUG checkout pool stats active=4 idle=0
+2026-12-10T15:05:03.931Z INFO search request handled path=/api/cart status=200 dur=68ms
+2026-12-10T15:05:04.173Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:04.226Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:05.412Z INFO payments request handled path=/api/items status=200 dur=74ms
+2026-12-10T15:05:07.495Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:12.131Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:13.128Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T15:05:14.632Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:15.702Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:15.916Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:17.934Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:18.068Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:20.963Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:21.973Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:26.411Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:26.788Z INFO payments cache hit key=user:45342
+2026-12-10T15:05:28.463Z INFO search cache hit key=user:4800
+2026-12-10T15:05:37.155Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:38.006Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:39.358Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:40.892Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:42.014Z WARN orders slow request path=/api/prices dur=1444ms
+2026-12-10T15:05:42.325Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:42.416Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:42.960Z INFO orders request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T15:05:44.282Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:45.966Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:05:47.797Z INFO auth cache hit key=user:92664
+2026-12-10T15:05:54.731Z INFO catalog request handled path=/api/cart status=200 dur=90ms
+2026-12-10T15:05:57.060Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:05:59.545Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:00.203Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:03.460Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:07.216Z INFO payments scheduled job sync_prices finished in 68ms
+2026-12-10T15:06:07.667Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:08.292Z INFO checkout cache hit key=user:89951
+2026-12-10T15:06:08.398Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T15:06:08.594Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:09.778Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:11.348Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:11.702Z DEBUG search pool stats active=0 idle=7
+2026-12-10T15:06:12.724Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:12.825Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:15.047Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:16.298Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:16.798Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:20.764Z INFO payments cache hit key=user:50705
+2026-12-10T15:06:21.810Z INFO catalog request handled path=/api/items status=200 dur=83ms
+2026-12-10T15:06:21.892Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:25.952Z INFO auth request handled path=/api/items status=200 dur=80ms
+2026-12-10T15:06:29.412Z INFO checkout cache hit key=user:17495
+2026-12-10T15:06:30.319Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:33.833Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:35.381Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:37.510Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:37.827Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:38.265Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:38.579Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:41.108Z INFO checkout cache hit key=user:87989
+2026-12-10T15:06:45.123Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:46.446Z INFO orders cache hit key=user:27206
+2026-12-10T15:06:48.642Z DEBUG catalog pool stats active=6 idle=8
+2026-12-10T15:06:49.627Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:50.332Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:55.891Z INFO search GET /health 200 60ms
+2026-12-10T15:06:56.792Z INFO auth cache hit key=user:53811
+2026-12-10T15:06:57.589Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:06:57.916Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:58.349Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:06:59.584Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:00.122Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:00.644Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:07:05.016Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:05.593Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:06.442Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:07:06.623Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T15:07:07.723Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:08.231Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:08.606Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:16.475Z INFO payments request handled path=/api/items status=200 dur=11ms
+2026-12-10T15:07:24.670Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:26.637Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:27.964Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:07:29.204Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:30.206Z INFO orders request handled path=/api/search status=200 dur=58ms
+2026-12-10T15:07:30.498Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:31.241Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:31.379Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:34.852Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:35.793Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:40.625Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:41.937Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:07:46.682Z INFO payments request handled path=/api/users/me status=200 dur=84ms
+2026-12-10T15:07:49.242Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:49.806Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:50.482Z INFO auth GET /health 200 51ms
+2026-12-10T15:07:50.619Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:07:55.602Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:55.949Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:57.162Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:57.712Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:07:58.947Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:07.128Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:08.397Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:09.878Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:11.866Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:13.050Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:13.932Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:14.708Z INFO checkout request handled path=/api/cart status=200 dur=81ms
+2026-12-10T15:08:16.529Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T15:08:17.033Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:17.450Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:20.943Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:21.322Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T15:08:21.612Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:23.848Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:24.354Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:24.710Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:24.748Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:24.898Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:29.112Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:31.894Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:33.368Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:34.387Z INFO search cache hit key=user:20462
+2026-12-10T15:08:35.761Z INFO payments GET /health 200 72ms
+2026-12-10T15:08:36.788Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:36.820Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:38.639Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:39.017Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:39.099Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:39.339Z INFO checkout request handled path=/api/orders status=200 dur=10ms
+2026-12-10T15:08:43.101Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:43.188Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:44.971Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:46.043Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:46.556Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:49.861Z INFO payments request handled path=/api/users/me status=200 dur=69ms
+2026-12-10T15:08:52.035Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:53.850Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:08:54.284Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:55.680Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:08:56.774Z INFO checkout scheduled job sync_prices finished in 34ms
+2026-12-10T15:09:00.963Z INFO auth request handled path=/api/items status=200 dur=64ms
+2026-12-10T15:09:01.453Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:02.650Z INFO auth scheduled job sync_prices finished in 46ms
+2026-12-10T15:09:04.980Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:05.954Z INFO catalog GET /health 200 35ms
+2026-12-10T15:09:08.272Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:08.343Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:10.382Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:11.502Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:12.765Z INFO orders GET /health 200 81ms
+2026-12-10T15:09:13.166Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:15.379Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:17.518Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:17.903Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:17.979Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:18.147Z INFO catalog request handled path=/api/session status=200 dur=4ms
+2026-12-10T15:09:18.405Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:20.360Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:21.721Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:22.756Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:24.012Z INFO search request handled path=/api/search status=200 dur=74ms
+2026-12-10T15:09:31.864Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:32.215Z DEBUG catalog pool stats active=0 idle=3
+2026-12-10T15:09:40.502Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:43.687Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:45.517Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:46.803Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:47.095Z INFO orders cache hit key=user:30387
+2026-12-10T15:09:47.539Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:49.597Z INFO orders request handled path=/api/cart status=200 dur=56ms
+2026-12-10T15:09:49.972Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:09:51.065Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:52.776Z INFO search request handled path=/api/prices status=200 dur=35ms
+2026-12-10T15:09:54.272Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:57.671Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:59.702Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:09:59.709Z INFO payments cache hit key=user:34673
+2026-12-10T15:10:04.022Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:07.275Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:08.863Z INFO search request handled path=/api/items status=200 dur=78ms
+2026-12-10T15:10:09.281Z INFO checkout GET /health 200 38ms
+2026-12-10T15:10:10.026Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:15.482Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:18.532Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:10:21.726Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T15:10:22.068Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:10:25.445Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:26.582Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:29.118Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:33.271Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:34.855Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:37.064Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:37.227Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:40.029Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:40.646Z INFO payments GET /health 200 9ms
+2026-12-10T15:10:40.794Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:10:41.420Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T15:10:42.153Z INFO auth request handled path=/api/items status=200 dur=56ms
+2026-12-10T15:10:42.245Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:10:42.894Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:44.315Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:47.323Z INFO checkout request handled path=/api/session status=200 dur=12ms
+2026-12-10T15:10:48.768Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:49.706Z INFO catalog request handled path=/api/search status=200 dur=4ms
+2026-12-10T15:10:51.403Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:53.795Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:10:53.937Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:57.904Z INFO catalog cache hit key=user:71536
+2026-12-10T15:10:58.561Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:10:59.646Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:00.946Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:01.159Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T15:11:01.536Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:04.505Z INFO orders GET /health 200 45ms
+2026-12-10T15:11:04.840Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:05.650Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:07.040Z INFO orders cache hit key=user:39143
+2026-12-10T15:11:08.059Z DEBUG payments pool stats active=8 idle=5
+2026-12-10T15:11:08.254Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:09.296Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:09.374Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:11.084Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:13.121Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:13.315Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:13.498Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:13.826Z INFO catalog cache hit key=user:78691
+2026-12-10T15:11:15.710Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:16.177Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:16.520Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:17.975Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:19.297Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:19.764Z INFO search GET /health 200 35ms
+2026-12-10T15:11:20.749Z DEBUG catalog pool stats active=0 idle=4
+2026-12-10T15:11:21.385Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:22.400Z INFO payments scheduled job sync_prices finished in 50ms
+2026-12-10T15:11:22.809Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:24.466Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:24.513Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:24.698Z INFO checkout request handled path=/api/items status=200 dur=43ms
+2026-12-10T15:11:25.750Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:30.814Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:31.433Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:32.721Z INFO auth request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T15:11:33.689Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:34.273Z INFO checkout request handled path=/api/orders status=200 dur=6ms
+2026-12-10T15:11:39.349Z DEBUG catalog pool stats active=5 idle=7
+2026-12-10T15:11:39.413Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:42.066Z INFO auth GET /health 200 45ms
+2026-12-10T15:11:42.353Z INFO catalog request handled path=/api/prices status=200 dur=86ms
+2026-12-10T15:11:45.640Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:45.802Z INFO auth request handled path=/api/orders status=200 dur=54ms
+2026-12-10T15:11:45.856Z INFO catalog cache hit key=user:80587
+2026-12-10T15:11:47.587Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:51.260Z WARN auth slow request path=/api/search dur=1175ms
+2026-12-10T15:11:52.001Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:53.081Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:54.013Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:54.018Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:54.376Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:11:55.784Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:56.607Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:11:57.722Z INFO orders GET /health 200 28ms
+2026-12-10T15:11:58.481Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:00.915Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:04.516Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:05.164Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:05.827Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:06.240Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:07.567Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:08.701Z DEBUG checkout pool stats active=0 idle=8
+2026-12-10T15:12:09.268Z DEBUG checkout pool stats active=3 idle=9
+2026-12-10T15:12:09.297Z INFO orders GET /health 200 40ms
+2026-12-10T15:12:12.244Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:16.221Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:16.736Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:20.577Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:22.611Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:23.644Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:25.308Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:27.788Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:30.178Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:33.590Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:33.837Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:34.418Z INFO search cache hit key=user:44196
+2026-12-10T15:12:35.383Z INFO payments GET /health 200 11ms
+2026-12-10T15:12:37.430Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:37.483Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:39.827Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:39.911Z DEBUG payments pool stats active=8 idle=1
+2026-12-10T15:12:40.749Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:41.190Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:43.091Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:43.294Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:45.567Z INFO catalog request handled path=/api/orders status=200 dur=86ms
+2026-12-10T15:12:45.634Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:47.525Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:12:50.302Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:52.047Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:52.407Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:12:54.431Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:56.650Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:12:58.888Z INFO auth GET /health 200 71ms
+2026-12-10T15:13:01.796Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:02.743Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:07.056Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:07.194Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:08.266Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:11.499Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:15.655Z INFO search request handled path=/api/prices status=200 dur=6ms
+2026-12-10T15:13:19.239Z INFO catalog cache hit key=user:61386
+2026-12-10T15:13:19.417Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:19.777Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:22.526Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:25.767Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:27.545Z INFO orders cache hit key=user:75938
+2026-12-10T15:13:29.972Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:30.471Z WARN checkout slow request path=/api/session dur=1046ms
+2026-12-10T15:13:31.138Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:35.077Z INFO checkout request handled path=/api/orders status=200 dur=24ms
+2026-12-10T15:13:38.714Z INFO checkout request handled path=/api/prices status=200 dur=53ms
+2026-12-10T15:13:40.083Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:41.321Z INFO search request handled path=/api/search status=200 dur=57ms
+2026-12-10T15:13:41.510Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:43.043Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:45.918Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:50.226Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:53.376Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:13:53.768Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:13:53.846Z INFO catalog GET /health 200 31ms
+2026-12-10T15:13:56.116Z WARN orders slow request path=/api/search dur=1042ms
+2026-12-10T15:14:01.102Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:01.117Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:01.392Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:02.498Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:05.229Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:05.883Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:06.532Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:08.437Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:08.903Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:09.461Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:09.767Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:10.904Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:10.912Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:12.948Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:13.318Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:14.995Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:15.018Z DEBUG orders pool stats active=9 idle=6
+2026-12-10T15:14:15.164Z INFO auth request handled path=/api/session status=200 dur=77ms
+2026-12-10T15:14:19.077Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:22.499Z INFO orders request handled path=/api/cart status=200 dur=41ms
+2026-12-10T15:14:22.652Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:27.837Z INFO catalog cache hit key=user:26664
+2026-12-10T15:14:29.521Z INFO checkout cache hit key=user:3850
+2026-12-10T15:14:32.031Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:36.033Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:14:37.369Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:37.443Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:39.061Z INFO checkout request handled path=/api/users/me status=200 dur=24ms
+2026-12-10T15:14:40.535Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:43.896Z INFO auth request handled path=/api/items status=200 dur=90ms
+2026-12-10T15:14:43.944Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:44.875Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:45.537Z INFO search request handled path=/api/session status=200 dur=19ms
+2026-12-10T15:14:45.998Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:50.885Z INFO checkout request handled path=/api/prices status=200 dur=32ms
+2026-12-10T15:14:54.901Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:56.664Z INFO checkout GET /health 200 46ms
+2026-12-10T15:14:57.728Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:14:58.538Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T15:15:03.334Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:15:04.399Z INFO checkout cache hit key=user:85834
+2026-12-10T15:15:05.342Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:15:05.465Z INFO search GET /health 200 25ms
+2026-12-10T15:15:05.620Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:08.174Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T15:15:08.245Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:08.843Z INFO auth GET /health 200 16ms
+2026-12-10T15:15:08.922Z INFO catalog GET /health 200 27ms
+2026-12-10T15:15:10.215Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T15:15:11.390Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:12.046Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:15:13.647Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:15.521Z DEBUG search pool stats active=8 idle=5
+2026-12-10T15:15:16.008Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:16.859Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:15:20.142Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:15:21.425Z WARN catalog slow request path=/api/cart dur=1338ms
+2026-12-10T15:15:21.771Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:22.661Z INFO payments request handled path=/api/items status=200 dur=67ms
+2026-12-10T15:15:23.173Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:24.915Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:15:25.236Z WARN checkout slow request path=/api/search dur=945ms
+2026-12-10T15:15:26.969Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:27.300Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:32.489Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:37.292Z INFO checkout request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:15:38.973Z INFO payments request handled path=/api/session status=200 dur=59ms
+2026-12-10T15:15:39.090Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:41.807Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:42.331Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T15:15:42.710Z INFO orders request handled path=/api/search status=200 dur=46ms
+2026-12-10T15:15:47.487Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:50.434Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:51.771Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:54.411Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:55.648Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:15:55.795Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:55.990Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:15:58.476Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:01.034Z INFO auth request handled path=/api/search status=200 dur=84ms
+2026-12-10T15:16:03.528Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:08.057Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:08.770Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:13.581Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:14.092Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T15:16:14.269Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:15.851Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:16.244Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:17.326Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:18.308Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:18.627Z INFO search request handled path=/api/cart status=200 dur=7ms
+2026-12-10T15:16:18.947Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:19.845Z INFO checkout request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:16:24.207Z INFO catalog GET /health 200 63ms
+2026-12-10T15:16:25.494Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:28.640Z INFO payments GET /health 200 76ms
+2026-12-10T15:16:28.685Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:29.513Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:29.792Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T15:16:30.684Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:31.124Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:32.386Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:33.381Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:36.163Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:37.078Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:37.420Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:38.005Z INFO payments request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T15:16:40.463Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:41.598Z INFO checkout request handled path=/api/cart status=200 dur=32ms
+2026-12-10T15:16:41.608Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:41.732Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:42.211Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:16:44.668Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:52.531Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:53.469Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:53.830Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:56.625Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:58.426Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:59.005Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:16:59.148Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:02.082Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:03.583Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:03.672Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:04.347Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:04.889Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:07.212Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:07.649Z INFO search scheduled job sync_prices finished in 39ms
+2026-12-10T15:17:08.319Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:08.964Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:09.358Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:11.336Z INFO payments request handled path=/api/orders status=200 dur=15ms
+2026-12-10T15:17:12.388Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:13.543Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:13.957Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T15:17:14.915Z INFO checkout scheduled job sync_prices finished in 63ms
+2026-12-10T15:17:15.016Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:19.385Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:19.833Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:17:21.420Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:22.302Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:25.024Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:25.344Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:17:28.728Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:28.961Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:17:29.037Z DEBUG auth pool stats active=2 idle=7
+2026-12-10T15:17:30.013Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:30.993Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:31.672Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:31.842Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:32.018Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:33.634Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:34.352Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T15:17:35.668Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:40.609Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:17:42.866Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:44.548Z INFO payments cache hit key=user:69141
+2026-12-10T15:17:45.159Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:45.845Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:47.830Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:49.144Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:17:49.164Z INFO auth request handled path=/api/prices status=200 dur=23ms
+2026-12-10T15:17:49.647Z INFO payments GET /health 200 77ms
+2026-12-10T15:17:49.784Z INFO checkout cache hit key=user:72857
+2026-12-10T15:17:50.740Z INFO payments GET /health 200 40ms
+2026-12-10T15:17:51.221Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:53.357Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:53.849Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:53.973Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:17:55.881Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:17:59.159Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:01.132Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:18:02.717Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T15:18:07.211Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:07.699Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:08.322Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:10.285Z INFO orders cache hit key=user:69548
+2026-12-10T15:18:11.182Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:14.455Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:17.105Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:20.211Z INFO search request handled path=/api/orders status=200 dur=33ms
+2026-12-10T15:18:20.661Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:20.904Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:21.402Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:21.813Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:23.093Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:25.128Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:27.489Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:30.397Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:30.557Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:32.660Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:36.305Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:40.945Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:42.846Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:45.885Z INFO payments cache hit key=user:23643
+2026-12-10T15:18:47.101Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:49.456Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:50.050Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:52.672Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:18:55.393Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T15:18:55.647Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:18:57.757Z INFO checkout GET /health 200 50ms
+2026-12-10T15:18:59.780Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:03.337Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:04.841Z INFO checkout cache hit key=user:56462
+2026-12-10T15:19:06.009Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:06.564Z INFO payments request handled path=/api/search status=200 dur=36ms
+2026-12-10T15:19:10.659Z INFO orders cache hit key=user:86982
+2026-12-10T15:19:14.664Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:16.831Z INFO auth request handled path=/api/session status=200 dur=87ms
+2026-12-10T15:19:17.470Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:18.149Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:22.548Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:26.440Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:29.691Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:29.891Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:30.633Z INFO catalog request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T15:19:31.860Z INFO auth request handled path=/api/users/me status=200 dur=49ms
+2026-12-10T15:19:35.195Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:35.903Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:38.629Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:38.970Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:40.260Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:40.996Z WARN orders slow request path=/api/users/me dur=967ms
+2026-12-10T15:19:41.466Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:42.606Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:45.781Z INFO checkout GET /health 200 43ms
+2026-12-10T15:19:45.925Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:47.542Z INFO catalog request handled path=/api/session status=200 dur=6ms
+2026-12-10T15:19:47.666Z INFO search request handled path=/api/session status=200 dur=37ms
+2026-12-10T15:19:48.013Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:49.923Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:50.823Z INFO auth scheduled job sync_prices finished in 30ms
+2026-12-10T15:19:52.048Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:53.161Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:56.423Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:56.497Z INFO orders request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T15:19:57.128Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:19:57.144Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:19:58.977Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:02.500Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T15:20:02.721Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:02.771Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:04.195Z INFO payments request handled path=/api/search status=200 dur=31ms
+2026-12-10T15:20:04.446Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:05.514Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:07.971Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:08.196Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:10.725Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:11.143Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:11.175Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:13.068Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:14.633Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:17.876Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:17.982Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:19.991Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:20.678Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:20.912Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:20.999Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:21.234Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:22.165Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:25.073Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:29.450Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:30.024Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:30.829Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T15:20:31.369Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:31.588Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:31.680Z INFO auth request handled path=/api/orders status=200 dur=5ms
+2026-12-10T15:20:33.423Z WARN orders slow request path=/api/users/me dur=946ms
+2026-12-10T15:20:33.538Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:38.430Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:39.441Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:39.552Z INFO search GET /health 200 52ms
+2026-12-10T15:20:41.020Z INFO auth request handled path=/api/cart status=200 dur=22ms
+2026-12-10T15:20:43.127Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:44.427Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:46.799Z INFO payments GET /health 200 54ms
+2026-12-10T15:20:47.707Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:48.405Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:49.058Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:49.978Z INFO checkout GET /health 200 72ms
+2026-12-10T15:20:55.955Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:20:59.590Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:20:59.806Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:00.252Z DEBUG checkout pool stats active=2 idle=5
+2026-12-10T15:21:00.486Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:00.701Z INFO payments GET /health 200 75ms
+2026-12-10T15:21:07.935Z INFO orders request handled path=/api/cart status=200 dur=25ms
+2026-12-10T15:21:10.369Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:10.386Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:12.246Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:13.562Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:14.653Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:14.749Z INFO payments cache hit key=user:22472
+2026-12-10T15:21:16.404Z INFO orders GET /health 200 66ms
+2026-12-10T15:21:18.902Z INFO auth request handled path=/api/users/me status=200 dur=37ms
+2026-12-10T15:21:21.317Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:21.908Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:23.320Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:23.504Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:25.158Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:25.282Z INFO catalog GET /health 200 65ms
+2026-12-10T15:21:25.304Z INFO payments request handled path=/api/cart status=200 dur=37ms
+2026-12-10T15:21:26.216Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:27.598Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:28.065Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:37.104Z INFO payments request handled path=/api/items status=200 dur=70ms
+2026-12-10T15:21:38.559Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:39.104Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:41.278Z INFO orders request handled path=/api/items status=200 dur=13ms
+2026-12-10T15:21:42.236Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:42.241Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:43.124Z INFO checkout cache hit key=user:31050
+2026-12-10T15:21:45.080Z INFO search cache hit key=user:14450
+2026-12-10T15:21:45.641Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:48.935Z INFO catalog request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T15:21:50.756Z INFO search cache hit key=user:40142
+2026-12-10T15:21:51.182Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:51.336Z INFO catalog request handled path=/api/search status=200 dur=73ms
+2026-12-10T15:21:51.353Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:51.698Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T15:21:51.866Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:51.908Z INFO orders GET /health 200 90ms
+2026-12-10T15:21:55.722Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:21:58.077Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:58.812Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:21:59.098Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:03.870Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:05.533Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:07.484Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:07.899Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:08.415Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:08.965Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:10.736Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:12.054Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:15.413Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:17.232Z DEBUG payments pool stats active=7 idle=1
+2026-12-10T15:22:17.338Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:19.235Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:20.581Z INFO payments scheduled job sync_prices finished in 65ms
+2026-12-10T15:22:20.965Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:23.711Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:24.585Z INFO payments scheduled job sync_prices finished in 82ms
+2026-12-10T15:22:27.819Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:28.462Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:32.276Z WARN search slow request path=/api/cart dur=1292ms
+2026-12-10T15:22:33.612Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:34.962Z INFO orders request handled path=/api/session status=200 dur=69ms
+2026-12-10T15:22:35.398Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:38.856Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:41.872Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:41.949Z WARN orders slow request path=/api/users/me dur=1114ms
+2026-12-10T15:22:42.249Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:42.530Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:42.639Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:43.164Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:43.306Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:44.276Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:46.656Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:47.829Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:48.253Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:48.397Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:48.550Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:51.961Z INFO catalog request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T15:22:52.082Z INFO payments GET /health 200 64ms
+2026-12-10T15:22:53.110Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:53.285Z WARN search slow request path=/api/search dur=1245ms
+2026-12-10T15:22:53.765Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:55.177Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:22:57.301Z INFO catalog cache hit key=user:9409
+2026-12-10T15:22:57.512Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:58.750Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:22:59.605Z INFO orders request handled path=/api/prices status=200 dur=77ms
+2026-12-10T15:22:59.795Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:02.034Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:02.792Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:03.343Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:07.696Z WARN checkout slow request path=/api/items dur=1310ms
+2026-12-10T15:23:08.540Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:09.560Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:09.676Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:09.972Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:11.059Z INFO auth GET /health 200 56ms
+2026-12-10T15:23:14.661Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:14.713Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:15.927Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:18.543Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:19.330Z DEBUG orders pool stats active=2 idle=4
+2026-12-10T15:23:19.791Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:20.409Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:22.801Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:24.595Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:25.573Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:28.179Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:29.130Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:23:30.097Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:32.233Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:32.629Z WARN checkout slow request path=/api/prices dur=1286ms
+2026-12-10T15:23:32.665Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:33.038Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:33.490Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:37.307Z INFO orders cache hit key=user:44713
+2026-12-10T15:23:37.396Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:38.798Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:42.250Z INFO checkout GET /health 200 78ms
+2026-12-10T15:23:42.521Z INFO orders cache hit key=user:57779
+2026-12-10T15:23:46.395Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:46.818Z INFO catalog cache hit key=user:13702
+2026-12-10T15:23:54.025Z INFO checkout request handled path=/api/items status=200 dur=48ms
+2026-12-10T15:23:55.685Z WARN auth slow request path=/api/prices dur=908ms
+2026-12-10T15:23:57.541Z DEBUG checkout pool stats active=0 idle=7
+2026-12-10T15:23:58.156Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:23:59.851Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:03.004Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:04.671Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:05.393Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:06.318Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:07.285Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:07.680Z DEBUG payments pool stats active=3 idle=9
+2026-12-10T15:24:07.762Z INFO checkout request handled path=/api/cart status=200 dur=61ms
+2026-12-10T15:24:09.969Z INFO search cache hit key=user:66386
+2026-12-10T15:24:10.013Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:11.658Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:12.175Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:15.646Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:18.617Z INFO catalog request handled path=/api/session status=200 dur=86ms
+2026-12-10T15:24:18.763Z INFO auth request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T15:24:19.426Z INFO payments cache hit key=user:14429
+2026-12-10T15:24:19.747Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:19.979Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:21.016Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:25.702Z INFO catalog cache hit key=user:16270
+2026-12-10T15:24:26.730Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:30.254Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:31.727Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:34.781Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:35.403Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:36.060Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:39.392Z WARN catalog slow request path=/api/orders dur=1121ms
+2026-12-10T15:24:42.149Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:42.753Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:43.234Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:45.361Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:48.236Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:50.165Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:52.963Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:24:53.775Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:53.841Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:56.339Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:56.957Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:24:59.840Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:00.318Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:02.784Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:02.988Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:25:08.330Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:10.498Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:12.270Z INFO auth request handled path=/api/prices status=200 dur=49ms
+2026-12-10T15:25:12.325Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:12.681Z DEBUG orders pool stats active=5 idle=5
+2026-12-10T15:25:16.092Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:16.645Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:21.879Z WARN payments slow request path=/api/search dur=1266ms
+2026-12-10T15:25:22.843Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:28.015Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:29.702Z INFO auth request handled path=/api/cart status=200 dur=38ms
+2026-12-10T15:25:34.389Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:25:34.948Z INFO catalog GET /health 200 54ms
+2026-12-10T15:25:35.366Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:39.907Z INFO auth GET /health 200 79ms
+2026-12-10T15:25:41.484Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:25:42.497Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:43.921Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:45.037Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:45.526Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:47.731Z INFO orders request handled path=/api/session status=200 dur=36ms
+2026-12-10T15:25:49.734Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:25:52.778Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:56.373Z INFO auth cache hit key=user:78115
+2026-12-10T15:25:59.095Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:25:59.318Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:26:01.630Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:01.873Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:03.813Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:10.421Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:11.475Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:12.048Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T15:26:12.123Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:16.094Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:26:18.572Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T15:26:19.511Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:23.351Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:28.145Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:29.682Z INFO auth request handled path=/api/users/me status=200 dur=76ms
+2026-12-10T15:26:29.852Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:30.289Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:32.491Z INFO search GET /health 200 43ms
+2026-12-10T15:26:33.045Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:26:35.354Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:35.604Z DEBUG checkout pool stats active=9 idle=0
+2026-12-10T15:26:38.826Z INFO catalog request handled path=/api/items status=200 dur=52ms
+2026-12-10T15:26:39.193Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:40.508Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:26:44.862Z INFO orders request handled path=/api/orders status=200 dur=68ms
+2026-12-10T15:26:45.713Z INFO orders scheduled job sync_prices finished in 37ms
+2026-12-10T15:26:48.219Z INFO orders request handled path=/api/cart status=200 dur=33ms
+2026-12-10T15:26:53.451Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:26:57.217Z INFO search GET /health 200 38ms
+2026-12-10T15:26:57.363Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:02.830Z INFO payments GET /health 200 72ms
+2026-12-10T15:27:04.218Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:04.982Z INFO catalog GET /health 200 14ms
+2026-12-10T15:27:05.448Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:07.164Z INFO auth cache hit key=user:26111
+2026-12-10T15:27:08.061Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:09.362Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:09.505Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:10.565Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:12.555Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:13.036Z INFO orders GET /health 200 90ms
+2026-12-10T15:27:14.864Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:19.667Z WARN auth slow request path=/api/users/me dur=1459ms
+2026-12-10T15:27:20.195Z INFO payments request handled path=/api/orders status=200 dur=22ms
+2026-12-10T15:27:21.737Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:22.295Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:23.458Z INFO payments request handled path=/api/session status=200 dur=29ms
+2026-12-10T15:27:28.133Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:29.446Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:32.269Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:33.633Z DEBUG catalog pool stats active=5 idle=0
+2026-12-10T15:27:34.048Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:34.414Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:42.659Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:42.966Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:44.878Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:46.821Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:47.565Z INFO checkout cache hit key=user:23067
+2026-12-10T15:27:49.076Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:56.991Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:27:57.376Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:27:59.145Z INFO payments request handled path=/api/cart status=200 dur=80ms
+2026-12-10T15:27:59.409Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:01.322Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:01.530Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:02.490Z INFO search request handled path=/api/items status=200 dur=83ms
+2026-12-10T15:28:03.606Z INFO search GET /health 200 57ms
+2026-12-10T15:28:04.535Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:06.958Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:08.530Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:11.006Z INFO payments GET /health 200 50ms
+2026-12-10T15:28:16.433Z INFO checkout GET /health 200 13ms
+2026-12-10T15:28:17.107Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:17.374Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:17.676Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:28:20.323Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:21.111Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:28:25.807Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:30.345Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:28:32.838Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:36.458Z INFO auth cache hit key=user:59527
+2026-12-10T15:28:38.595Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:38.672Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:28:39.798Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:42.322Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:43.860Z INFO catalog GET /health 200 80ms
+2026-12-10T15:28:44.976Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:47.187Z INFO payments request handled path=/api/cart status=200 dur=72ms
+2026-12-10T15:28:47.520Z INFO auth worker heartbeat ok queue_depth=1
+2026-12-10T15:28:48.882Z INFO search request handled path=/api/prices status=200 dur=18ms
+2026-12-10T15:28:49.084Z INFO search scheduled job sync_prices finished in 89ms
+2026-12-10T15:28:49.659Z INFO payments request handled path=/api/search status=200 dur=15ms
+2026-12-10T15:28:49.774Z INFO payments cache hit key=user:56533
+2026-12-10T15:28:54.207Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:55.080Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:58.334Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:28:58.636Z INFO auth request handled path=/api/search status=200 dur=39ms
+2026-12-10T15:28:58.688Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:28:58.717Z INFO catalog request handled path=/api/session status=200 dur=55ms
+2026-12-10T15:28:59.356Z INFO search GET /health 200 10ms
+2026-12-10T15:28:59.803Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:01.989Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:02.418Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:04.297Z INFO payments cache hit key=user:92942
+2026-12-10T15:29:04.399Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:29:06.559Z INFO checkout request handled path=/api/items status=200 dur=29ms
+2026-12-10T15:29:11.032Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:12.348Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:12.644Z INFO catalog request handled path=/api/search status=200 dur=80ms
+2026-12-10T15:29:14.126Z DEBUG checkout pool stats active=2 idle=7
+2026-12-10T15:29:14.486Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:21.188Z INFO auth request handled path=/api/orders status=200 dur=68ms
+2026-12-10T15:29:21.972Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:22.471Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:23.488Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:24.735Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:27.809Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:28.650Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:29:31.042Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:31.376Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:29:32.836Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:29:38.860Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:40.669Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:41.437Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:45.303Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:46.012Z INFO orders GET /health 200 33ms
+2026-12-10T15:29:46.638Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:47.785Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:48.553Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:50.078Z ERROR orders Temporary failure in name resolution
+2026-12-10T15:29:50.515Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:51.839Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:54.360Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host
+2026-12-10T15:29:58.005Z INFO orders request handled path=/api/prices status=200 dur=27ms
+2026-12-10T15:29:58.176Z INFO orders cache hit key=user:31474
+2026-12-10T15:30:00.504Z INFO checkout request handled path=/api/items status=200 dur=28ms
+2026-12-10T15:30:03.572Z ERROR orders dial tcp: lookup db.internal on 10.0.0.2:53: no such host

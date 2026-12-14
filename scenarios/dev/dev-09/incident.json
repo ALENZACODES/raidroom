@@ -1,0 +1,7 @@
+{
+ "id": "dev-09",
+ "title": "catalog: page latency",
+ "alert": "PagerDuty: catalog error budget burn above 10x",
+ "service": "catalog",
+ "opened_at": "2026-12-10T14:58:00Z"
+}

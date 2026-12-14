@@ -1,0 +1,7 @@
+{
+ "id": "hold-07",
+ "title": "inventory: connection failures",
+ "alert": "PagerDuty: inventory error budget burn above 10x",
+ "service": "inventory",
+ "opened_at": "2026-12-10T14:50:00Z"
+}

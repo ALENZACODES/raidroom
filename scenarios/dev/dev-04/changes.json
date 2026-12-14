@@ -1,0 +1,34 @@
+[
+ {
+  "id": "CHG-834",
+  "ts": "2026-12-10T14:18:00Z",
+  "kind": "deploy",
+  "service": "checkout",
+  "summary": "checkout routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-841",
+  "ts": "2026-12-10T14:38:00Z",
+  "kind": "config",
+  "service": "catalog",
+  "summary": "raise catalog worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-846",
+  "ts": "2026-12-10T14:46:00Z",
+  "kind": "deploy",
+  "service": "payments",
+  "summary": "payments copy and css tweaks",
+  "diff": "update button labels; adjust spacing"
+ },
+ {
+  "id": "CHG-852",
+  "ts": "2026-12-10T15:15:00Z",
+  "kind": "deploy",
+  "service": "search",
+  "summary": "search routine release",
+  "diff": "minor fixes"
+ }
+]

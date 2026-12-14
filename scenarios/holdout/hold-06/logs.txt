@@ -1,0 +1,1966 @@
+2026-12-10T14:00:07.269Z INFO gateway request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:00:07.785Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:00:14.726Z INFO inventory request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:00:16.978Z DEBUG billing pool stats active=3 idle=0
+2026-12-10T14:00:28.504Z INFO notify GET /health 200 75ms
+2026-12-10T14:00:29.059Z INFO gateway request handled path=/api/items status=200 dur=7ms
+2026-12-10T14:00:31.758Z INFO shipping request handled path=/api/cart status=200 dur=62ms
+2026-12-10T14:00:35.286Z INFO profile GET /health 200 90ms
+2026-12-10T14:00:59.905Z DEBUG billing pool stats active=6 idle=5
+2026-12-10T14:01:04.384Z INFO shipping request handled path=/api/search status=200 dur=48ms
+2026-12-10T14:01:08.662Z INFO inventory cache hit key=user:81593
+2026-12-10T14:01:18.571Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:01:21.515Z INFO shipping cache hit key=user:24814
+2026-12-10T14:01:23.002Z INFO shipping GET /health 200 40ms
+2026-12-10T14:01:48.675Z WARN gateway slow request path=/api/cart dur=1451ms
+2026-12-10T14:01:59.973Z INFO billing request handled path=/api/search status=200 dur=60ms
+2026-12-10T14:02:05.231Z INFO gateway request handled path=/api/orders status=200 dur=78ms
+2026-12-10T14:02:22.744Z INFO billing request handled path=/api/search status=200 dur=34ms
+2026-12-10T14:02:31.569Z INFO shipping GET /health 200 83ms
+2026-12-10T14:02:38.111Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:02:40.919Z INFO gateway GET /health 200 10ms
+2026-12-10T14:02:43.996Z WARN gateway slow request path=/api/search dur=1330ms
+2026-12-10T14:02:44.451Z INFO profile request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:02:46.593Z INFO billing GET /health 200 8ms
+2026-12-10T14:02:56.207Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:02:59.843Z INFO gateway cache hit key=user:70817
+2026-12-10T14:03:15.538Z INFO billing GET /health 200 11ms
+2026-12-10T14:03:25.841Z DEBUG shipping pool stats active=3 idle=1
+2026-12-10T14:03:28.007Z INFO notify scheduled job sync_prices finished in 69ms
+2026-12-10T14:03:28.023Z INFO billing request handled path=/api/search status=200 dur=73ms
+2026-12-10T14:03:32.166Z INFO inventory request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:03:36.078Z INFO notify GET /health 200 57ms
+2026-12-10T14:03:43.078Z INFO notify request handled path=/api/session status=200 dur=62ms
+2026-12-10T14:03:43.409Z INFO profile GET /health 200 90ms
+2026-12-10T14:03:54.558Z INFO notify request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:04:12.403Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:04:25.090Z INFO billing GET /health 200 31ms
+2026-12-10T14:04:27.013Z INFO billing cache hit key=user:37843
+2026-12-10T14:04:29.662Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:04:30.407Z DEBUG inventory pool stats active=5 idle=4
+2026-12-10T14:04:30.927Z INFO billing request handled path=/api/cart status=200 dur=22ms
+2026-12-10T14:04:39.490Z INFO inventory GET /health 200 57ms
+2026-12-10T14:04:39.617Z INFO profile request handled path=/api/prices status=200 dur=62ms
+2026-12-10T14:04:41.998Z WARN gateway slow request path=/api/prices dur=1144ms
+2026-12-10T14:04:46.396Z INFO shipping request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:04:48.485Z INFO inventory request handled path=/api/search status=200 dur=27ms
+2026-12-10T14:05:03.193Z INFO gateway GET /health 200 73ms
+2026-12-10T14:05:06.288Z INFO profile cache hit key=user:13745
+2026-12-10T14:05:11.619Z INFO gateway cache hit key=user:45002
+2026-12-10T14:05:38.113Z INFO profile GET /health 200 54ms
+2026-12-10T14:05:43.500Z INFO gateway GET /health 200 25ms
+2026-12-10T14:05:44.301Z INFO notify GET /health 200 69ms
+2026-12-10T14:05:46.489Z INFO gateway cache hit key=user:30583
+2026-12-10T14:05:56.025Z INFO notify request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:05:58.353Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:06:07.507Z INFO billing request handled path=/api/cart status=200 dur=53ms
+2026-12-10T14:06:15.791Z INFO notify GET /health 200 4ms
+2026-12-10T14:06:36.829Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:06:40.003Z INFO inventory GET /health 200 37ms
+2026-12-10T14:06:48.047Z INFO notify request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:07:07.993Z INFO shipping request handled path=/api/items status=200 dur=40ms
+2026-12-10T14:07:08.001Z INFO shipping GET /health 200 22ms
+2026-12-10T14:07:08.117Z INFO gateway request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:07:14.451Z INFO inventory GET /health 200 79ms
+2026-12-10T14:07:17.459Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:07:17.470Z INFO gateway cache hit key=user:93614
+2026-12-10T14:07:21.500Z INFO shipping cache hit key=user:71972
+2026-12-10T14:07:39.059Z INFO billing GET /health 200 12ms
+2026-12-10T14:07:41.797Z INFO notify cache hit key=user:2422
+2026-12-10T14:07:49.580Z INFO shipping scheduled job sync_prices finished in 81ms
+2026-12-10T14:08:01.562Z INFO inventory GET /health 200 36ms
+2026-12-10T14:08:07.017Z INFO profile GET /health 200 64ms
+2026-12-10T14:08:07.730Z INFO inventory request handled path=/api/items status=200 dur=80ms
+2026-12-10T14:08:13.800Z INFO notify GET /health 200 59ms
+2026-12-10T14:08:14.630Z WARN profile slow request path=/api/orders dur=1413ms
+2026-12-10T14:08:20.508Z INFO inventory request handled path=/api/items status=200 dur=78ms
+2026-12-10T14:08:28.629Z INFO billing GET /health 200 18ms
+2026-12-10T14:08:37.220Z INFO billing cache hit key=user:74886
+2026-12-10T14:08:41.795Z INFO shipping cache hit key=user:64535
+2026-12-10T14:08:43.009Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:08:43.378Z INFO billing GET /health 200 72ms
+2026-12-10T14:08:54.774Z INFO profile GET /health 200 7ms
+2026-12-10T14:08:58.085Z INFO gateway GET /health 200 23ms
+2026-12-10T14:08:58.782Z INFO gateway request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:08:59.379Z INFO profile cache hit key=user:24910
+2026-12-10T14:09:19.113Z INFO profile GET /health 200 63ms
+2026-12-10T14:09:26.642Z INFO profile GET /health 200 38ms
+2026-12-10T14:09:29.993Z INFO profile cache hit key=user:36194
+2026-12-10T14:09:38.196Z INFO profile cache hit key=user:25292
+2026-12-10T14:09:45.983Z INFO profile cache hit key=user:80393
+2026-12-10T14:09:46.050Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:09:47.729Z INFO gateway request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:09:51.283Z INFO inventory request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:09:53.206Z INFO billing scheduled job sync_prices finished in 85ms
+2026-12-10T14:09:54.859Z DEBUG shipping pool stats active=8 idle=0
+2026-12-10T14:09:58.492Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:10:12.531Z INFO profile cache hit key=user:40140
+2026-12-10T14:10:12.586Z INFO gateway cache hit key=user:34831
+2026-12-10T14:10:36.279Z WARN inventory slow request path=/api/search dur=1083ms
+2026-12-10T14:10:41.153Z INFO notify scheduled job sync_prices finished in 11ms
+2026-12-10T14:10:57.027Z INFO billing request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:11:00.122Z INFO notify request handled path=/api/search status=200 dur=48ms
+2026-12-10T14:11:02.757Z WARN gateway slow request path=/api/cart dur=1509ms
+2026-12-10T14:11:05.663Z INFO shipping cache hit key=user:86834
+2026-12-10T14:11:31.969Z INFO gateway GET /health 200 60ms
+2026-12-10T14:11:44.328Z INFO profile GET /health 200 79ms
+2026-12-10T14:11:46.685Z INFO gateway scheduled job sync_prices finished in 19ms
+2026-12-10T14:11:48.076Z INFO billing cache hit key=user:34020
+2026-12-10T14:11:55.138Z INFO billing request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:11:57.188Z INFO billing GET /health 200 53ms
+2026-12-10T14:11:59.899Z WARN notify slow request path=/api/cart dur=1181ms
+2026-12-10T14:12:00.038Z WARN profile slow request path=/api/cart dur=1228ms
+2026-12-10T14:12:00.329Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:12:14.000Z INFO billing request handled path=/api/cart status=200 dur=53ms
+2026-12-10T14:12:21.025Z INFO billing cache hit key=user:99898
+2026-12-10T14:12:25.062Z INFO inventory request handled path=/api/items status=200 dur=7ms
+2026-12-10T14:12:27.611Z INFO profile request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:12:27.896Z INFO profile request handled path=/api/orders status=200 dur=7ms
+2026-12-10T14:12:32.677Z INFO profile cache hit key=user:74407
+2026-12-10T14:12:37.389Z INFO shipping request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:12:44.481Z INFO shipping cache hit key=user:1736
+2026-12-10T14:13:00.921Z INFO shipping request handled path=/api/orders status=200 dur=66ms
+2026-12-10T14:13:16.232Z INFO profile GET /health 200 32ms
+2026-12-10T14:13:19.319Z INFO profile request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:13:21.615Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:13:24.192Z INFO billing request handled path=/api/session status=200 dur=18ms
+2026-12-10T14:13:26.854Z INFO notify GET /health 200 45ms
+2026-12-10T14:13:29.608Z INFO billing GET /health 200 10ms
+2026-12-10T14:13:32.611Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:13:38.644Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:13:40.443Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:13:44.853Z INFO profile cache hit key=user:40429
+2026-12-10T14:13:50.167Z INFO profile GET /health 200 69ms
+2026-12-10T14:13:51.445Z INFO shipping request handled path=/api/session status=200 dur=40ms
+2026-12-10T14:13:53.310Z INFO shipping request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:13:53.934Z INFO gateway request handled path=/api/search status=200 dur=48ms
+2026-12-10T14:14:02.364Z WARN billing slow request path=/api/orders dur=927ms
+2026-12-10T14:14:03.254Z INFO billing request handled path=/api/items status=200 dur=46ms
+2026-12-10T14:14:03.914Z DEBUG shipping pool stats active=5 idle=3
+2026-12-10T14:14:07.223Z DEBUG billing pool stats active=4 idle=9
+2026-12-10T14:14:07.667Z INFO profile GET /health 200 53ms
+2026-12-10T14:14:08.158Z INFO inventory request handled path=/api/items status=200 dur=16ms
+2026-12-10T14:14:09.617Z DEBUG notify pool stats active=0 idle=4
+2026-12-10T14:14:16.201Z INFO notify request handled path=/api/users/me status=200 dur=17ms
+2026-12-10T14:14:18.145Z INFO billing request handled path=/api/orders status=200 dur=6ms
+2026-12-10T14:14:20.632Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:14:23.321Z INFO shipping GET /health 200 39ms
+2026-12-10T14:14:25.773Z INFO gateway request handled path=/api/search status=200 dur=46ms
+2026-12-10T14:14:27.833Z INFO profile GET /health 200 8ms
+2026-12-10T14:14:38.715Z INFO billing GET /health 200 69ms
+2026-12-10T14:14:45.303Z INFO notify GET /health 200 90ms
+2026-12-10T14:14:46.064Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:14:53.362Z INFO profile request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:15:02.768Z INFO gateway cache hit key=user:32564
+2026-12-10T14:15:11.500Z INFO shipping request handled path=/api/search status=200 dur=42ms
+2026-12-10T14:15:13.694Z INFO profile request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:15:40.388Z INFO profile cache hit key=user:69714
+2026-12-10T14:15:44.949Z INFO shipping cache hit key=user:8168
+2026-12-10T14:15:48.765Z INFO profile request handled path=/api/users/me status=200 dur=10ms
+2026-12-10T14:15:54.706Z INFO shipping request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T14:15:55.856Z INFO inventory request handled path=/api/orders status=200 dur=7ms
+2026-12-10T14:15:56.078Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:15:57.804Z INFO profile request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:16:07.645Z INFO inventory cache hit key=user:42410
+2026-12-10T14:16:14.688Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:16:16.500Z INFO shipping cache hit key=user:44391
+2026-12-10T14:16:18.097Z INFO shipping request handled path=/api/cart status=200 dur=77ms
+2026-12-10T14:16:19.129Z INFO profile cache hit key=user:11649
+2026-12-10T14:16:34.025Z INFO profile request handled path=/api/items status=200 dur=22ms
+2026-12-10T14:16:45.206Z DEBUG gateway pool stats active=1 idle=7
+2026-12-10T14:16:46.799Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:16:47.545Z INFO notify cache hit key=user:73441
+2026-12-10T14:16:49.008Z INFO shipping GET /health 200 37ms
+2026-12-10T14:16:49.332Z INFO profile request handled path=/api/orders status=200 dur=17ms
+2026-12-10T14:16:57.251Z INFO profile request handled path=/api/cart status=200 dur=8ms
+2026-12-10T14:17:02.864Z INFO notify scheduled job sync_prices finished in 16ms
+2026-12-10T14:17:06.866Z DEBUG inventory pool stats active=3 idle=0
+2026-12-10T14:17:07.910Z INFO notify request handled path=/api/prices status=200 dur=25ms
+2026-12-10T14:17:09.714Z INFO profile request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:17:10.638Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:17:10.756Z INFO billing cache hit key=user:59421
+2026-12-10T14:17:13.095Z INFO gateway GET /health 200 90ms
+2026-12-10T14:17:14.083Z INFO profile cache hit key=user:91549
+2026-12-10T14:17:14.421Z INFO billing scheduled job sync_prices finished in 18ms
+2026-12-10T14:17:32.892Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:17:33.399Z INFO shipping cache hit key=user:33771
+2026-12-10T14:17:38.841Z INFO gateway request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T14:17:39.528Z INFO inventory request handled path=/api/items status=200 dur=21ms
+2026-12-10T14:17:40.622Z INFO profile GET /health 200 24ms
+2026-12-10T14:18:00.630Z DEBUG notify pool stats active=2 idle=9
+2026-12-10T14:18:00.979Z INFO gateway cache hit key=user:94542
+2026-12-10T14:18:04.524Z INFO inventory scheduled job sync_prices finished in 15ms
+2026-12-10T14:18:07.032Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:18:07.380Z INFO billing request handled path=/api/search status=200 dur=89ms
+2026-12-10T14:18:12.030Z INFO gateway request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T14:18:13.726Z WARN profile slow request path=/api/users/me dur=1399ms
+2026-12-10T14:18:17.388Z INFO shipping GET /health 200 51ms
+2026-12-10T14:18:19.166Z INFO inventory request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:18:19.931Z INFO billing request handled path=/api/search status=200 dur=62ms
+2026-12-10T14:18:27.594Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:18:38.926Z INFO gateway GET /health 200 61ms
+2026-12-10T14:18:43.490Z INFO profile request handled path=/api/orders status=200 dur=33ms
+2026-12-10T14:18:58.710Z INFO gateway GET /health 200 45ms
+2026-12-10T14:18:59.425Z INFO profile cache hit key=user:40992
+2026-12-10T14:19:17.490Z INFO billing cache hit key=user:12459
+2026-12-10T14:19:17.731Z INFO profile cache hit key=user:28651
+2026-12-10T14:19:19.514Z INFO billing cache hit key=user:46404
+2026-12-10T14:19:20.787Z WARN inventory slow request path=/api/prices dur=1033ms
+2026-12-10T14:19:21.975Z INFO inventory GET /health 200 55ms
+2026-12-10T14:19:30.561Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:19:32.067Z INFO shipping GET /health 200 74ms
+2026-12-10T14:19:35.397Z INFO gateway GET /health 200 61ms
+2026-12-10T14:19:35.448Z INFO billing request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:19:43.743Z INFO inventory GET /health 200 34ms
+2026-12-10T14:19:44.344Z INFO notify request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:19:50.656Z INFO shipping request handled path=/api/cart status=200 dur=59ms
+2026-12-10T14:19:51.180Z INFO profile request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:19:58.967Z INFO gateway request handled path=/api/prices status=200 dur=12ms
+2026-12-10T14:20:05.659Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:20:05.959Z INFO inventory request handled path=/api/items status=200 dur=78ms
+2026-12-10T14:20:06.377Z DEBUG notify pool stats active=4 idle=9
+2026-12-10T14:20:12.862Z INFO inventory GET /health 200 84ms
+2026-12-10T14:20:20.127Z INFO inventory scheduled job sync_prices finished in 82ms
+2026-12-10T14:20:24.892Z WARN shipping slow request path=/api/prices dur=1411ms
+2026-12-10T14:20:29.884Z INFO billing GET /health 200 89ms
+2026-12-10T14:20:50.888Z INFO notify cache hit key=user:75588
+2026-12-10T14:20:50.955Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T14:20:51.920Z INFO notify cache hit key=user:29283
+2026-12-10T14:20:54.813Z INFO shipping cache hit key=user:37561
+2026-12-10T14:20:55.919Z INFO profile GET /health 200 35ms
+2026-12-10T14:20:57.526Z INFO gateway GET /health 200 80ms
+2026-12-10T14:20:57.685Z INFO profile request handled path=/api/orders status=200 dur=78ms
+2026-12-10T14:20:58.325Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:20:59.937Z INFO billing request handled path=/api/users/me status=200 dur=81ms
+2026-12-10T14:21:01.727Z INFO gateway request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:21:02.355Z DEBUG billing pool stats active=0 idle=9
+2026-12-10T14:21:11.518Z INFO notify request handled path=/api/cart status=200 dur=57ms
+2026-12-10T14:21:18.294Z INFO notify request handled path=/api/prices status=200 dur=66ms
+2026-12-10T14:21:19.811Z INFO notify cache hit key=user:44978
+2026-12-10T14:21:23.795Z INFO gateway request handled path=/api/session status=200 dur=10ms
+2026-12-10T14:21:39.345Z INFO gateway request handled path=/api/search status=200 dur=9ms
+2026-12-10T14:21:39.747Z INFO gateway GET /health 200 63ms
+2026-12-10T14:22:00.221Z INFO profile GET /health 200 81ms
+2026-12-10T14:22:03.404Z INFO shipping request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:22:06.237Z INFO billing cache hit key=user:15296
+2026-12-10T14:22:09.337Z INFO inventory request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:22:11.383Z INFO gateway request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:22:21.325Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:22:33.975Z INFO notify cache hit key=user:67651
+2026-12-10T14:22:40.967Z INFO billing scheduled job sync_prices finished in 60ms
+2026-12-10T14:22:56.777Z INFO gateway GET /health 200 71ms
+2026-12-10T14:23:04.388Z DEBUG billing pool stats active=5 idle=1
+2026-12-10T14:23:05.121Z DEBUG profile pool stats active=9 idle=5
+2026-12-10T14:23:12.245Z DEBUG billing pool stats active=3 idle=3
+2026-12-10T14:23:28.789Z INFO gateway cache hit key=user:1856
+2026-12-10T14:23:33.576Z INFO billing GET /health 200 61ms
+2026-12-10T14:23:36.903Z INFO notify GET /health 200 13ms
+2026-12-10T14:23:40.365Z INFO shipping GET /health 200 34ms
+2026-12-10T14:23:42.518Z INFO notify request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:23:45.000Z INFO shipping scheduled job sync_prices finished in 54ms
+2026-12-10T14:23:50.594Z DEBUG billing pool stats active=8 idle=3
+2026-12-10T14:23:52.103Z INFO profile cache hit key=user:78242
+2026-12-10T14:24:09.034Z INFO billing cache hit key=user:30844
+2026-12-10T14:24:12.416Z INFO profile GET /health 200 24ms
+2026-12-10T14:24:33.995Z INFO inventory request handled path=/api/items status=200 dur=14ms
+2026-12-10T14:24:35.281Z INFO gateway request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:24:36.051Z INFO notify request handled path=/api/orders status=200 dur=70ms
+2026-12-10T14:24:37.675Z INFO inventory request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:24:45.426Z INFO shipping request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:25:02.693Z INFO profile GET /health 200 42ms
+2026-12-10T14:25:10.121Z INFO inventory request handled path=/api/orders status=200 dur=45ms
+2026-12-10T14:25:16.129Z INFO billing request handled path=/api/orders status=200 dur=66ms
+2026-12-10T14:25:17.330Z INFO gateway cache hit key=user:47532
+2026-12-10T14:25:24.594Z INFO notify request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:25:26.384Z INFO profile GET /health 200 23ms
+2026-12-10T14:25:28.864Z INFO profile request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:25:33.803Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:25:34.441Z INFO profile request handled path=/api/items status=200 dur=31ms
+2026-12-10T14:25:38.810Z INFO inventory cache hit key=user:37814
+2026-12-10T14:25:58.166Z INFO gateway cache hit key=user:56221
+2026-12-10T14:26:00.257Z INFO shipping scheduled job sync_prices finished in 25ms
+2026-12-10T14:26:02.399Z INFO shipping GET /health 200 88ms
+2026-12-10T14:26:02.716Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:26:05.387Z INFO billing GET /health 200 77ms
+2026-12-10T14:26:08.655Z INFO inventory cache hit key=user:7770
+2026-12-10T14:26:18.813Z INFO notify GET /health 200 40ms
+2026-12-10T14:26:44.369Z INFO billing request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:26:47.779Z INFO shipping request handled path=/api/prices status=200 dur=4ms
+2026-12-10T14:26:49.095Z INFO billing GET /health 200 4ms
+2026-12-10T14:26:52.412Z INFO shipping request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:26:59.205Z INFO profile cache hit key=user:49983
+2026-12-10T14:27:07.476Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T14:27:26.369Z INFO profile request handled path=/api/cart status=200 dur=77ms
+2026-12-10T14:27:30.283Z INFO notify GET /health 200 73ms
+2026-12-10T14:27:46.819Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:28:04.042Z INFO billing cache hit key=user:63094
+2026-12-10T14:28:09.884Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:28:12.448Z INFO notify request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:28:15.677Z INFO profile GET /health 200 68ms
+2026-12-10T14:28:22.587Z INFO notify request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:28:24.978Z INFO profile GET /health 200 61ms
+2026-12-10T14:28:36.520Z WARN shipping slow request path=/api/users/me dur=1064ms
+2026-12-10T14:28:39.698Z INFO gateway cache hit key=user:85841
+2026-12-10T14:28:39.788Z WARN notify slow request path=/api/session dur=970ms
+2026-12-10T14:28:44.262Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:28:59.628Z INFO shipping request handled path=/api/search status=200 dur=78ms
+2026-12-10T14:29:03.252Z INFO shipping scheduled job sync_prices finished in 61ms
+2026-12-10T14:29:13.665Z INFO inventory cache hit key=user:24798
+2026-12-10T14:29:15.311Z DEBUG shipping pool stats active=7 idle=2
+2026-12-10T14:29:18.686Z INFO notify GET /health 200 20ms
+2026-12-10T14:29:26.629Z INFO profile cache hit key=user:83281
+2026-12-10T14:29:38.523Z INFO profile request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:29:40.318Z INFO billing cache hit key=user:26020
+2026-12-10T14:29:41.514Z INFO billing cache hit key=user:87563
+2026-12-10T14:29:42.501Z INFO shipping request handled path=/api/orders status=200 dur=18ms
+2026-12-10T14:29:44.392Z INFO shipping request handled path=/api/cart status=200 dur=40ms
+2026-12-10T14:29:47.480Z INFO notify request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:29:48.803Z INFO billing GET /health 200 35ms
+2026-12-10T14:29:51.861Z INFO billing request handled path=/api/prices status=200 dur=8ms
+2026-12-10T14:29:55.814Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:29:58.794Z INFO profile cache hit key=user:48484
+2026-12-10T14:30:00.531Z INFO inventory request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T14:30:09.898Z INFO notify request handled path=/api/session status=200 dur=55ms
+2026-12-10T14:30:10.869Z INFO shipping GET /health 200 18ms
+2026-12-10T14:30:11.099Z INFO billing request handled path=/api/orders status=200 dur=62ms
+2026-12-10T14:30:18.849Z INFO inventory request handled path=/api/orders status=200 dur=44ms
+2026-12-10T14:30:34.182Z INFO billing request handled path=/api/search status=200 dur=21ms
+2026-12-10T14:30:35.169Z INFO gateway GET /health 200 36ms
+2026-12-10T14:30:37.509Z INFO profile request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:30:44.740Z INFO gateway request handled path=/api/prices status=200 dur=75ms
+2026-12-10T14:30:46.963Z INFO billing cache hit key=user:76891
+2026-12-10T14:30:59.768Z INFO inventory request handled path=/api/search status=200 dur=89ms
+2026-12-10T14:31:04.540Z INFO billing scheduled job sync_prices finished in 64ms
+2026-12-10T14:31:07.685Z INFO notify request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:31:11.696Z INFO billing cache hit key=user:53270
+2026-12-10T14:31:16.863Z DEBUG profile pool stats active=6 idle=2
+2026-12-10T14:31:22.213Z INFO shipping cache hit key=user:72691
+2026-12-10T14:31:24.774Z INFO inventory GET /health 200 26ms
+2026-12-10T14:31:30.895Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:31:34.926Z INFO gateway GET /health 200 26ms
+2026-12-10T14:31:45.551Z INFO profile cache hit key=user:57684
+2026-12-10T14:31:48.351Z INFO notify cache hit key=user:66754
+2026-12-10T14:31:59.403Z INFO billing GET /health 200 25ms
+2026-12-10T14:32:21.723Z INFO gateway scheduled job sync_prices finished in 34ms
+2026-12-10T14:32:27.504Z INFO inventory cache hit key=user:82305
+2026-12-10T14:32:29.318Z INFO shipping cache hit key=user:77375
+2026-12-10T14:32:36.902Z INFO gateway request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:32:39.509Z INFO gateway cache hit key=user:41887
+2026-12-10T14:32:40.060Z INFO profile GET /health 200 61ms
+2026-12-10T14:32:40.544Z INFO gateway GET /health 200 31ms
+2026-12-10T14:32:48.641Z INFO shipping request handled path=/api/items status=200 dur=23ms
+2026-12-10T14:32:50.666Z INFO gateway request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:32:55.683Z INFO billing GET /health 200 19ms
+2026-12-10T14:33:01.787Z INFO inventory GET /health 200 4ms
+2026-12-10T14:33:09.104Z INFO gateway cache hit key=user:71959
+2026-12-10T14:33:18.017Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:33:29.900Z INFO shipping request handled path=/api/search status=200 dur=90ms
+2026-12-10T14:33:33.460Z INFO shipping request handled path=/api/cart status=200 dur=64ms
+2026-12-10T14:33:39.699Z INFO gateway cache hit key=user:49753
+2026-12-10T14:33:47.223Z INFO notify GET /health 200 44ms
+2026-12-10T14:33:50.909Z INFO billing GET /health 200 20ms
+2026-12-10T14:33:58.080Z INFO notify GET /health 200 47ms
+2026-12-10T14:33:58.454Z INFO gateway GET /health 200 23ms
+2026-12-10T14:34:01.615Z INFO gateway request handled path=/api/prices status=200 dur=44ms
+2026-12-10T14:34:13.003Z WARN inventory slow request path=/api/orders dur=1572ms
+2026-12-10T14:34:13.408Z INFO profile request handled path=/api/items status=200 dur=19ms
+2026-12-10T14:34:17.739Z INFO shipping scheduled job sync_prices finished in 47ms
+2026-12-10T14:34:28.118Z INFO shipping request handled path=/api/orders status=200 dur=71ms
+2026-12-10T14:34:32.126Z DEBUG shipping pool stats active=5 idle=5
+2026-12-10T14:34:38.919Z INFO inventory request handled path=/api/session status=200 dur=63ms
+2026-12-10T14:34:47.872Z INFO gateway request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:34:55.368Z INFO inventory cache hit key=user:68750
+2026-12-10T14:34:58.681Z INFO billing cache hit key=user:56159
+2026-12-10T14:35:01.592Z DEBUG gateway pool stats active=1 idle=7
+2026-12-10T14:35:13.207Z INFO billing request handled path=/api/session status=200 dur=56ms
+2026-12-10T14:35:17.443Z INFO inventory request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:35:17.882Z INFO gateway GET /health 200 57ms
+2026-12-10T14:35:25.220Z INFO gateway GET /health 200 33ms
+2026-12-10T14:35:30.161Z INFO notify request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:35:41.764Z INFO inventory GET /health 200 87ms
+2026-12-10T14:35:50.432Z INFO profile request handled path=/api/cart status=200 dur=40ms
+2026-12-10T14:36:06.730Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:36:11.274Z INFO profile GET /health 200 18ms
+2026-12-10T14:36:11.316Z INFO shipping GET /health 200 19ms
+2026-12-10T14:36:11.443Z INFO profile cache hit key=user:64220
+2026-12-10T14:36:26.152Z INFO shipping GET /health 200 33ms
+2026-12-10T14:36:32.985Z INFO gateway GET /health 200 49ms
+2026-12-10T14:36:40.643Z DEBUG gateway pool stats active=0 idle=1
+2026-12-10T14:36:46.385Z INFO billing request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:36:58.333Z WARN inventory slow request path=/api/search dur=1311ms
+2026-12-10T14:36:58.993Z INFO billing GET /health 200 33ms
+2026-12-10T14:37:07.558Z INFO notify GET /health 200 29ms
+2026-12-10T14:37:11.432Z INFO gateway request handled path=/api/prices status=200 dur=34ms
+2026-12-10T14:37:11.951Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:37:15.112Z INFO inventory request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:37:16.021Z DEBUG billing pool stats active=3 idle=2
+2026-12-10T14:37:21.879Z INFO notify GET /health 200 37ms
+2026-12-10T14:37:21.994Z INFO profile GET /health 200 16ms
+2026-12-10T14:37:22.706Z INFO notify request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:37:23.126Z INFO inventory request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:37:27.835Z INFO inventory request handled path=/api/prices status=200 dur=21ms
+2026-12-10T14:37:35.960Z INFO gateway request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:37:48.840Z INFO shipping cache hit key=user:72080
+2026-12-10T14:37:53.620Z DEBUG gateway pool stats active=7 idle=0
+2026-12-10T14:37:54.860Z INFO billing GET /health 200 88ms
+2026-12-10T14:37:59.122Z INFO profile GET /health 200 5ms
+2026-12-10T14:38:00.643Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:38:01.794Z INFO shipping GET /health 200 34ms
+2026-12-10T14:38:03.602Z INFO notify GET /health 200 86ms
+2026-12-10T14:38:11.822Z INFO billing cache hit key=user:4989
+2026-12-10T14:38:25.013Z INFO notify GET /health 200 90ms
+2026-12-10T14:38:35.795Z INFO profile request handled path=/api/items status=200 dur=39ms
+2026-12-10T14:38:39.813Z INFO notify request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:38:44.050Z INFO profile request handled path=/api/items status=200 dur=41ms
+2026-12-10T14:38:51.478Z INFO inventory request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:38:53.546Z INFO profile request handled path=/api/items status=200 dur=52ms
+2026-12-10T14:38:56.089Z INFO notify GET /health 200 86ms
+2026-12-10T14:38:57.451Z DEBUG gateway pool stats active=2 idle=7
+2026-12-10T14:39:01.052Z DEBUG gateway pool stats active=2 idle=3
+2026-12-10T14:39:03.184Z INFO shipping GET /health 200 49ms
+2026-12-10T14:39:03.652Z INFO inventory request handled path=/api/prices status=200 dur=74ms
+2026-12-10T14:39:17.885Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:39:23.611Z DEBUG notify pool stats active=1 idle=9
+2026-12-10T14:39:24.799Z WARN billing slow request path=/api/cart dur=963ms
+2026-12-10T14:39:27.402Z INFO shipping cache hit key=user:61512
+2026-12-10T14:39:55.591Z INFO gateway request handled path=/api/search status=200 dur=36ms
+2026-12-10T14:39:56.328Z INFO billing scheduled job sync_prices finished in 54ms
+2026-12-10T14:39:56.480Z DEBUG billing pool stats active=6 idle=7
+2026-12-10T14:40:00.027Z DEBUG inventory pool stats active=8 idle=4
+2026-12-10T14:40:11.237Z INFO shipping request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:40:13.083Z INFO gateway GET /health 200 51ms
+2026-12-10T14:40:24.788Z INFO inventory request handled path=/api/search status=200 dur=45ms
+2026-12-10T14:40:44.603Z INFO gateway cache hit key=user:6393
+2026-12-10T14:40:50.029Z INFO shipping request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:40:51.938Z INFO inventory GET /health 200 76ms
+2026-12-10T14:40:53.822Z DEBUG profile pool stats active=0 idle=9
+2026-12-10T14:40:59.769Z INFO gateway request handled path=/api/orders status=200 dur=6ms
+2026-12-10T14:41:05.586Z WARN billing slow request path=/api/orders dur=1159ms
+2026-12-10T14:41:09.867Z INFO notify GET /health 200 70ms
+2026-12-10T14:41:11.929Z INFO notify request handled path=/api/users/me status=200 dur=57ms
+2026-12-10T14:41:16.662Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:41:24.790Z INFO billing request handled path=/api/orders status=200 dur=58ms
+2026-12-10T14:41:31.970Z INFO gateway request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:41:34.511Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:41:40.841Z INFO inventory request handled path=/api/orders status=200 dur=51ms
+2026-12-10T14:41:46.029Z INFO gateway request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:41:56.010Z INFO gateway cache hit key=user:8873
+2026-12-10T14:41:57.489Z DEBUG notify pool stats active=7 idle=5
+2026-12-10T14:42:07.490Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:42:20.979Z INFO profile request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:42:23.598Z INFO shipping request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:42:26.159Z INFO profile request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T14:42:34.759Z INFO profile request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:42:40.843Z INFO shipping cache hit key=user:54023
+2026-12-10T14:42:41.031Z INFO shipping GET /health 200 37ms
+2026-12-10T14:42:43.643Z INFO shipping request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:42:49.956Z INFO notify GET /health 200 41ms
+2026-12-10T14:42:52.436Z INFO profile request handled path=/api/items status=200 dur=90ms
+2026-12-10T14:43:01.075Z INFO notify request handled path=/api/items status=200 dur=22ms
+2026-12-10T14:43:03.415Z INFO notify request handled path=/api/session status=200 dur=83ms
+2026-12-10T14:43:09.540Z INFO billing request handled path=/api/prices status=200 dur=57ms
+2026-12-10T14:43:13.860Z INFO inventory request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:43:36.423Z INFO inventory scheduled job sync_prices finished in 50ms
+2026-12-10T14:43:38.756Z INFO gateway GET /health 200 25ms
+2026-12-10T14:43:45.008Z INFO notify GET /health 200 6ms
+2026-12-10T14:43:47.701Z INFO notify scheduled job sync_prices finished in 75ms
+2026-12-10T14:43:48.195Z INFO profile request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T14:44:19.822Z INFO profile request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:44:55.176Z INFO billing request handled path=/api/orders status=200 dur=5ms
+2026-12-10T14:44:56.780Z INFO shipping request handled path=/api/cart status=200 dur=13ms
+2026-12-10T14:45:02.246Z WARN notify slow request path=/api/items dur=928ms
+2026-12-10T14:45:06.321Z INFO shipping GET /health 200 36ms
+2026-12-10T14:45:21.430Z INFO gateway request handled path=/api/session status=200 dur=52ms
+2026-12-10T14:45:27.114Z INFO profile request handled path=/api/items status=200 dur=66ms
+2026-12-10T14:45:38.586Z INFO gateway request handled path=/api/users/me status=200 dur=8ms
+2026-12-10T14:45:39.441Z INFO inventory request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T14:45:46.628Z INFO gateway request handled path=/api/cart status=200 dur=36ms
+2026-12-10T14:45:49.276Z INFO inventory request handled path=/api/session status=200 dur=85ms
+2026-12-10T14:45:50.269Z INFO inventory cache hit key=user:91035
+2026-12-10T14:46:01.429Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:46:03.091Z INFO profile request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:46:16.061Z INFO notify GET /health 200 87ms
+2026-12-10T14:46:18.548Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:46:27.673Z INFO profile GET /health 200 65ms
+2026-12-10T14:46:30.752Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:46:30.799Z INFO notify request handled path=/api/orders status=200 dur=25ms
+2026-12-10T14:46:36.409Z INFO profile GET /health 200 70ms
+2026-12-10T14:46:37.884Z INFO inventory request handled path=/api/session status=200 dur=29ms
+2026-12-10T14:46:44.368Z INFO billing request handled path=/api/cart status=200 dur=64ms
+2026-12-10T14:46:48.151Z INFO gateway request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:46:53.008Z INFO shipping request handled path=/api/prices status=200 dur=28ms
+2026-12-10T14:47:02.874Z INFO shipping request handled path=/api/search status=200 dur=61ms
+2026-12-10T14:47:12.979Z INFO gateway request handled path=/api/items status=200 dur=13ms
+2026-12-10T14:47:17.154Z WARN billing slow request path=/api/orders dur=1587ms
+2026-12-10T14:47:22.366Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:47:23.599Z INFO inventory cache hit key=user:85696
+2026-12-10T14:47:24.382Z INFO profile request handled path=/api/prices status=200 dur=14ms
+2026-12-10T14:47:24.876Z INFO inventory request handled path=/api/users/me status=200 dur=33ms
+2026-12-10T14:47:25.343Z INFO inventory scheduled job sync_prices finished in 24ms
+2026-12-10T14:47:27.710Z DEBUG profile pool stats active=4 idle=5
+2026-12-10T14:47:29.831Z INFO billing GET /health 200 12ms
+2026-12-10T14:47:31.517Z INFO notify GET /health 200 30ms
+2026-12-10T14:47:43.475Z DEBUG notify pool stats active=4 idle=4
+2026-12-10T14:47:46.561Z INFO inventory request handled path=/api/items status=200 dur=64ms
+2026-12-10T14:47:50.762Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:48:07.791Z INFO profile request handled path=/api/items status=200 dur=90ms
+2026-12-10T14:48:14.748Z INFO inventory request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:48:23.610Z INFO inventory request handled path=/api/items status=200 dur=18ms
+2026-12-10T14:48:24.939Z INFO profile cache hit key=user:29669
+2026-12-10T14:48:28.706Z INFO billing request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:48:31.848Z INFO shipping request handled path=/api/orders status=200 dur=68ms
+2026-12-10T14:48:44.046Z INFO shipping GET /health 200 89ms
+2026-12-10T14:49:08.277Z DEBUG notify pool stats active=0 idle=5
+2026-12-10T14:49:09.481Z DEBUG billing pool stats active=3 idle=3
+2026-12-10T14:49:17.958Z INFO gateway request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:49:21.947Z WARN shipping slow request path=/api/orders dur=1168ms
+2026-12-10T14:49:31.270Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:49:38.932Z INFO inventory GET /health 200 90ms
+2026-12-10T14:49:40.013Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:49:43.301Z INFO gateway request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:49:54.736Z INFO notify GET /health 200 57ms
+2026-12-10T14:50:09.842Z INFO gateway scheduled job sync_prices finished in 23ms
+2026-12-10T14:50:35.736Z INFO shipping cache hit key=user:46161
+2026-12-10T14:50:36.437Z INFO billing cache hit key=user:79135
+2026-12-10T14:50:38.675Z INFO profile GET /health 200 79ms
+2026-12-10T14:50:40.836Z INFO profile request handled path=/api/orders status=200 dur=19ms
+2026-12-10T14:50:45.951Z INFO notify request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T14:50:50.655Z INFO billing GET /health 200 10ms
+2026-12-10T14:50:54.166Z INFO gateway GET /health 200 86ms
+2026-12-10T14:50:54.178Z INFO gateway cache hit key=user:58355
+2026-12-10T14:51:10.107Z INFO billing cache hit key=user:93286
+2026-12-10T14:51:27.445Z INFO shipping request handled path=/api/cart status=200 dur=81ms
+2026-12-10T14:51:44.038Z WARN profile slow request path=/api/items dur=1189ms
+2026-12-10T14:51:45.383Z INFO shipping cache hit key=user:71358
+2026-12-10T14:51:46.874Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:51:48.254Z INFO profile request handled path=/api/cart status=200 dur=52ms
+2026-12-10T14:51:56.629Z INFO notify scheduled job sync_prices finished in 16ms
+2026-12-10T14:52:11.958Z INFO notify cache hit key=user:70100
+2026-12-10T14:52:20.018Z INFO notify request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:52:22.243Z INFO gateway cache hit key=user:5099
+2026-12-10T14:52:26.506Z INFO gateway request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:52:30.660Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:52:31.266Z INFO billing request handled path=/api/cart status=200 dur=87ms
+2026-12-10T14:52:36.068Z INFO profile request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:52:36.474Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:52:39.743Z INFO profile request handled path=/api/prices status=200 dur=16ms
+2026-12-10T14:52:51.468Z INFO gateway cache hit key=user:69114
+2026-12-10T14:53:01.411Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:05.543Z INFO billing GET /health 200 21ms
+2026-12-10T14:53:08.300Z INFO notify GET /health 200 79ms
+2026-12-10T14:53:13.137Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:14.304Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:17.341Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:18.429Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:19.541Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:20.402Z WARN profile heap usage above 90%
+2026-12-10T14:53:20.771Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:22.255Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:23.697Z INFO shipping request handled path=/api/orders status=200 dur=76ms
+2026-12-10T14:53:25.716Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:28.149Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:28.329Z WARN profile heap usage above 90%
+2026-12-10T14:53:29.167Z INFO gateway request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:53:30.925Z DEBUG gateway pool stats active=9 idle=0
+2026-12-10T14:53:31.266Z INFO shipping cache hit key=user:59105
+2026-12-10T14:53:31.867Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:32.021Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:34.829Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:41.167Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:41.200Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:41.443Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:41.796Z INFO inventory request handled path=/api/search status=200 dur=49ms
+2026-12-10T14:53:42.514Z INFO shipping request handled path=/api/search status=200 dur=57ms
+2026-12-10T14:53:47.110Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:47.637Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:53:48.485Z INFO shipping cache hit key=user:70702
+2026-12-10T14:53:56.423Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:53:56.802Z WARN profile heap usage above 90%
+2026-12-10T14:53:57.673Z WARN profile heap usage above 90%
+2026-12-10T14:53:58.731Z INFO shipping request handled path=/api/session status=200 dur=66ms
+2026-12-10T14:53:59.829Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:02.485Z INFO billing GET /health 200 21ms
+2026-12-10T14:54:03.851Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:08.934Z INFO profile request handled path=/api/search status=200 dur=54ms
+2026-12-10T14:54:14.047Z INFO profile request handled path=/api/search status=200 dur=33ms
+2026-12-10T14:54:15.447Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:15.584Z DEBUG notify pool stats active=7 idle=8
+2026-12-10T14:54:18.854Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:20.037Z INFO shipping GET /health 200 33ms
+2026-12-10T14:54:29.412Z INFO notify request handled path=/api/cart status=200 dur=69ms
+2026-12-10T14:54:29.469Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:30.041Z WARN profile heap usage above 90%
+2026-12-10T14:54:31.242Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:32.731Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:33.894Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:37.528Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:54:39.642Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:42.815Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:43.741Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:44.957Z INFO billing request handled path=/api/orders status=200 dur=77ms
+2026-12-10T14:54:45.406Z DEBUG billing pool stats active=7 idle=1
+2026-12-10T14:54:45.695Z WARN profile heap usage above 90%
+2026-12-10T14:54:46.645Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:49.137Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:51.026Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:54:55.479Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:00.627Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:01.588Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:03.565Z WARN profile heap usage above 90%
+2026-12-10T14:55:03.809Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:55:05.324Z WARN profile heap usage above 90%
+2026-12-10T14:55:08.048Z WARN profile heap usage above 90%
+2026-12-10T14:55:08.634Z DEBUG billing pool stats active=8 idle=3
+2026-12-10T14:55:09.061Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:09.114Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:10.950Z WARN profile heap usage above 90%
+2026-12-10T14:55:11.431Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:13.864Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:16.700Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:16.784Z WARN profile heap usage above 90%
+2026-12-10T14:55:16.840Z INFO gateway cache hit key=user:9750
+2026-12-10T14:55:16.900Z WARN profile heap usage above 90%
+2026-12-10T14:55:16.902Z INFO gateway request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:55:16.926Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:17.973Z INFO inventory cache hit key=user:69057
+2026-12-10T14:55:19.214Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:20.141Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:23.369Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:23.995Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:25.554Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:25.603Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:26.042Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:26.349Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:26.722Z WARN profile heap usage above 90%
+2026-12-10T14:55:27.753Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:27.787Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:28.387Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:29.273Z INFO profile request handled path=/api/session status=200 dur=10ms
+2026-12-10T14:55:32.405Z WARN profile heap usage above 90%
+2026-12-10T14:55:32.429Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:33.094Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:33.668Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:35.736Z INFO gateway GET /health 200 18ms
+2026-12-10T14:55:35.937Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:37.139Z WARN profile heap usage above 90%
+2026-12-10T14:55:39.934Z WARN profile heap usage above 90%
+2026-12-10T14:55:44.129Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:45.059Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:46.056Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:46.705Z WARN profile heap usage above 90%
+2026-12-10T14:55:49.579Z WARN profile heap usage above 90%
+2026-12-10T14:55:52.383Z WARN profile heap usage above 90%
+2026-12-10T14:55:52.401Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:56.082Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:55:57.066Z WARN profile heap usage above 90%
+2026-12-10T14:55:59.712Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:00.005Z INFO profile GET /health 200 34ms
+2026-12-10T14:56:01.198Z WARN profile heap usage above 90%
+2026-12-10T14:56:01.950Z WARN profile heap usage above 90%
+2026-12-10T14:56:02.332Z WARN profile heap usage above 90%
+2026-12-10T14:56:03.071Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:04.430Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:06.656Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:06.859Z INFO shipping cache hit key=user:75375
+2026-12-10T14:56:07.229Z INFO gateway cache hit key=user:94747
+2026-12-10T14:56:07.400Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:10.490Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:13.025Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:14.926Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:15.771Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:16.487Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:17.101Z WARN profile heap usage above 90%
+2026-12-10T14:56:20.471Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:20.639Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:23.289Z WARN profile heap usage above 90%
+2026-12-10T14:56:27.258Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:28.364Z INFO billing request handled path=/api/session status=200 dur=46ms
+2026-12-10T14:56:31.230Z WARN profile heap usage above 90%
+2026-12-10T14:56:34.634Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:35.256Z WARN profile heap usage above 90%
+2026-12-10T14:56:35.866Z WARN profile heap usage above 90%
+2026-12-10T14:56:36.227Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:36.610Z WARN profile heap usage above 90%
+2026-12-10T14:56:44.799Z INFO gateway request handled path=/api/cart status=200 dur=17ms
+2026-12-10T14:56:45.308Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:49.390Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:50.889Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:56:52.489Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:53.761Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:57.529Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:57.898Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:56:58.069Z WARN profile heap usage above 90%
+2026-12-10T14:57:02.007Z INFO shipping scheduled job sync_prices finished in 43ms
+2026-12-10T14:57:03.419Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:04.934Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:05.400Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:07.317Z WARN profile heap usage above 90%
+2026-12-10T14:57:07.604Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:07.971Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:13.943Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:15.942Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:57:17.294Z WARN profile heap usage above 90%
+2026-12-10T14:57:17.680Z WARN profile heap usage above 90%
+2026-12-10T14:57:20.102Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:20.400Z INFO notify cache hit key=user:61160
+2026-12-10T14:57:20.999Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:22.578Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:24.865Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:27.711Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:31.617Z WARN profile heap usage above 90%
+2026-12-10T14:57:32.121Z INFO inventory GET /health 200 12ms
+2026-12-10T14:57:35.361Z WARN profile heap usage above 90%
+2026-12-10T14:57:35.638Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:36.182Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:36.189Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:41.659Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:43.634Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:43.837Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:44.835Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:45.391Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:47.929Z INFO gateway cache hit key=user:13601
+2026-12-10T14:57:49.997Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:50.295Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:51.580Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:52.051Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:57:54.086Z WARN profile heap usage above 90%
+2026-12-10T14:57:57.259Z INFO billing GET /health 200 20ms
+2026-12-10T14:57:58.043Z WARN profile heap usage above 90%
+2026-12-10T14:57:58.638Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:01.172Z DEBUG profile pool stats active=9 idle=7
+2026-12-10T14:58:01.379Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:03.288Z WARN profile heap usage above 90%
+2026-12-10T14:58:03.313Z WARN profile heap usage above 90%
+2026-12-10T14:58:04.324Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:05.202Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:07.516Z INFO billing request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:58:09.000Z WARN profile heap usage above 90%
+2026-12-10T14:58:10.137Z INFO billing cache hit key=user:79555
+2026-12-10T14:58:10.626Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:11.320Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:12.433Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:14.865Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:15.610Z INFO profile GET /health 200 64ms
+2026-12-10T14:58:17.166Z DEBUG profile pool stats active=9 idle=8
+2026-12-10T14:58:17.997Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:19.623Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:22.261Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:22.828Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:24.314Z WARN profile heap usage above 90%
+2026-12-10T14:58:25.555Z INFO gateway request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:58:25.823Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:26.757Z WARN profile heap usage above 90%
+2026-12-10T14:58:29.439Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:31.814Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:32.505Z WARN profile heap usage above 90%
+2026-12-10T14:58:33.642Z INFO billing GET /health 200 47ms
+2026-12-10T14:58:34.316Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:38.109Z WARN profile heap usage above 90%
+2026-12-10T14:58:40.788Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:41.956Z INFO gateway request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:58:45.015Z INFO gateway cache hit key=user:89824
+2026-12-10T14:58:48.649Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:49.508Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:50.319Z INFO shipping GET /health 200 50ms
+2026-12-10T14:58:53.449Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:55.908Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:56.149Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:56.249Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:57.308Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:58:58.846Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:01.567Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:02.633Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:02.835Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:05.126Z INFO shipping request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:59:07.346Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:59:09.292Z WARN profile heap usage above 90%
+2026-12-10T14:59:10.466Z WARN profile heap usage above 90%
+2026-12-10T14:59:11.515Z WARN profile heap usage above 90%
+2026-12-10T14:59:18.026Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:19.081Z WARN profile heap usage above 90%
+2026-12-10T14:59:19.511Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:20.814Z WARN profile heap usage above 90%
+2026-12-10T14:59:21.565Z WARN notify slow request path=/api/cart dur=1081ms
+2026-12-10T14:59:21.577Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:22.361Z DEBUG inventory pool stats active=4 idle=5
+2026-12-10T14:59:25.535Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:26.043Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:26.415Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:26.555Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:59:28.161Z INFO billing GET /health 200 36ms
+2026-12-10T14:59:29.857Z INFO notify request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:59:35.669Z WARN profile heap usage above 90%
+2026-12-10T14:59:37.081Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:38.095Z INFO shipping request handled path=/api/prices status=200 dur=69ms
+2026-12-10T14:59:38.495Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:39.359Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:41.177Z WARN profile heap usage above 90%
+2026-12-10T14:59:45.203Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:49.932Z INFO shipping cache hit key=user:11758
+2026-12-10T14:59:51.074Z WARN profile heap usage above 90%
+2026-12-10T14:59:51.409Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:56.719Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:57.147Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T14:59:59.348Z WARN profile heap usage above 90%
+2026-12-10T15:00:02.542Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:04.633Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:06.718Z INFO gateway request handled path=/api/items status=200 dur=8ms
+2026-12-10T15:00:07.373Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:08.283Z WARN profile heap usage above 90%
+2026-12-10T15:00:09.322Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:09.444Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T15:00:10.303Z WARN profile heap usage above 90%
+2026-12-10T15:00:11.234Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:11.515Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:14.277Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:14.423Z INFO billing request handled path=/api/cart status=200 dur=42ms
+2026-12-10T15:00:15.073Z WARN profile heap usage above 90%
+2026-12-10T15:00:15.758Z INFO inventory cache hit key=user:83823
+2026-12-10T15:00:17.118Z INFO profile GET /health 200 32ms
+2026-12-10T15:00:17.208Z INFO notify request handled path=/api/orders status=200 dur=23ms
+2026-12-10T15:00:18.232Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:18.977Z WARN profile heap usage above 90%
+2026-12-10T15:00:20.087Z WARN profile heap usage above 90%
+2026-12-10T15:00:21.523Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:24.473Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:25.138Z WARN profile heap usage above 90%
+2026-12-10T15:00:25.151Z INFO profile request handled path=/api/search status=200 dur=81ms
+2026-12-10T15:00:27.856Z INFO inventory cache hit key=user:94200
+2026-12-10T15:00:33.110Z INFO inventory request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T15:00:35.388Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:35.615Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:38.985Z INFO shipping GET /health 200 51ms
+2026-12-10T15:00:39.425Z INFO billing scheduled job sync_prices finished in 69ms
+2026-12-10T15:00:39.815Z INFO profile request handled path=/api/session status=200 dur=74ms
+2026-12-10T15:00:41.493Z INFO billing scheduled job sync_prices finished in 21ms
+2026-12-10T15:00:42.075Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:44.794Z WARN profile heap usage above 90%
+2026-12-10T15:00:47.137Z INFO shipping request handled path=/api/items status=200 dur=38ms
+2026-12-10T15:00:47.143Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:00:47.199Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:47.515Z INFO shipping GET /health 200 65ms
+2026-12-10T15:00:48.505Z DEBUG shipping pool stats active=8 idle=7
+2026-12-10T15:00:51.108Z INFO inventory cache hit key=user:12565
+2026-12-10T15:00:51.770Z WARN profile heap usage above 90%
+2026-12-10T15:00:54.489Z INFO billing request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T15:00:54.844Z INFO billing request handled path=/api/search status=200 dur=72ms
+2026-12-10T15:00:55.444Z WARN profile heap usage above 90%
+2026-12-10T15:00:58.034Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:00:58.857Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:01.324Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:02.034Z INFO inventory request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:01:02.402Z WARN profile heap usage above 90%
+2026-12-10T15:01:02.794Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:03.023Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:04.792Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:05.072Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:08.967Z WARN profile heap usage above 90%
+2026-12-10T15:01:09.979Z INFO gateway request handled path=/api/orders status=200 dur=31ms
+2026-12-10T15:01:13.842Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:18.605Z WARN profile heap usage above 90%
+2026-12-10T15:01:18.721Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:20.008Z WARN profile heap usage above 90%
+2026-12-10T15:01:20.010Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:21.453Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:25.265Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:25.964Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:28.279Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:28.403Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:29.120Z INFO inventory GET /health 200 8ms
+2026-12-10T15:01:30.239Z WARN profile heap usage above 90%
+2026-12-10T15:01:30.986Z INFO shipping request handled path=/api/search status=200 dur=81ms
+2026-12-10T15:01:33.612Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:39.832Z WARN profile heap usage above 90%
+2026-12-10T15:01:40.083Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:43.527Z INFO notify GET /health 200 75ms
+2026-12-10T15:01:45.432Z WARN profile heap usage above 90%
+2026-12-10T15:01:46.300Z WARN profile heap usage above 90%
+2026-12-10T15:01:47.069Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:52.183Z WARN profile heap usage above 90%
+2026-12-10T15:01:52.449Z WARN profile heap usage above 90%
+2026-12-10T15:01:52.641Z INFO billing scheduled job sync_prices finished in 20ms
+2026-12-10T15:01:53.575Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:56.264Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:56.845Z INFO shipping cache hit key=user:64907
+2026-12-10T15:01:58.119Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:01:58.398Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:01.591Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:01.907Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:03.355Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:04.380Z WARN profile heap usage above 90%
+2026-12-10T15:02:05.135Z INFO gateway cache hit key=user:79672
+2026-12-10T15:02:05.547Z INFO inventory request handled path=/api/search status=200 dur=84ms
+2026-12-10T15:02:18.695Z INFO billing GET /health 200 29ms
+2026-12-10T15:02:19.985Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:21.533Z WARN profile heap usage above 90%
+2026-12-10T15:02:21.716Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:22.841Z INFO shipping cache hit key=user:45676
+2026-12-10T15:02:24.116Z INFO gateway GET /health 200 11ms
+2026-12-10T15:02:24.208Z INFO inventory request handled path=/api/orders status=200 dur=75ms
+2026-12-10T15:02:24.269Z INFO profile cache hit key=user:92062
+2026-12-10T15:02:24.591Z WARN profile heap usage above 90%
+2026-12-10T15:02:27.884Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:27.945Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:28.141Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:31.056Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:32.734Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:37.871Z INFO gateway cache hit key=user:94826
+2026-12-10T15:02:38.177Z INFO shipping GET /health 200 55ms
+2026-12-10T15:02:39.360Z DEBUG billing pool stats active=5 idle=5
+2026-12-10T15:02:40.578Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:41.108Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:41.820Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:42.155Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:43.976Z INFO profile cache hit key=user:21492
+2026-12-10T15:02:52.370Z WARN profile heap usage above 90%
+2026-12-10T15:02:54.558Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:55.949Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:02:56.605Z INFO inventory scheduled job sync_prices finished in 37ms
+2026-12-10T15:02:58.082Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:00.239Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:01.776Z INFO profile request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T15:03:01.888Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:01.973Z WARN profile heap usage above 90%
+2026-12-10T15:03:09.272Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:09.721Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:15.862Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:18.719Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:21.762Z INFO shipping cache hit key=user:91422
+2026-12-10T15:03:23.817Z INFO notify request handled path=/api/prices status=200 dur=58ms
+2026-12-10T15:03:24.517Z INFO shipping request handled path=/api/prices status=200 dur=85ms
+2026-12-10T15:03:24.642Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:26.191Z INFO profile GET /health 200 53ms
+2026-12-10T15:03:28.330Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:30.059Z WARN profile heap usage above 90%
+2026-12-10T15:03:32.172Z INFO profile GET /health 200 52ms
+2026-12-10T15:03:33.316Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:33.419Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:35.660Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:37.141Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:37.947Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:38.104Z INFO profile request handled path=/api/orders status=200 dur=78ms
+2026-12-10T15:03:38.448Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:39.429Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:40.391Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:41.160Z WARN profile heap usage above 90%
+2026-12-10T15:03:41.475Z INFO profile cache hit key=user:75732
+2026-12-10T15:03:41.641Z INFO gateway cache hit key=user:5979
+2026-12-10T15:03:42.928Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:43.166Z WARN profile heap usage above 90%
+2026-12-10T15:03:43.873Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:44.240Z WARN profile heap usage above 90%
+2026-12-10T15:03:45.299Z WARN profile heap usage above 90%
+2026-12-10T15:03:47.324Z WARN profile heap usage above 90%
+2026-12-10T15:03:48.531Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:52.060Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:52.619Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:54.487Z INFO billing GET /health 200 31ms
+2026-12-10T15:03:54.593Z WARN profile heap usage above 90%
+2026-12-10T15:03:56.193Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:57.300Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:03:57.573Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:03:58.445Z INFO profile GET /health 200 23ms
+2026-12-10T15:03:58.592Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:03.041Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:03.346Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:04.178Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:05.219Z INFO shipping cache hit key=user:19758
+2026-12-10T15:04:06.675Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:07.553Z INFO notify request handled path=/api/search status=200 dur=19ms
+2026-12-10T15:04:07.970Z WARN profile heap usage above 90%
+2026-12-10T15:04:08.855Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:10.341Z INFO shipping request handled path=/api/items status=200 dur=12ms
+2026-12-10T15:04:10.656Z WARN profile heap usage above 90%
+2026-12-10T15:04:11.139Z INFO notify request handled path=/api/search status=200 dur=65ms
+2026-12-10T15:04:11.283Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:11.996Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:12.395Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:16.598Z WARN profile heap usage above 90%
+2026-12-10T15:04:17.466Z WARN profile heap usage above 90%
+2026-12-10T15:04:19.237Z WARN billing slow request path=/api/items dur=1333ms
+2026-12-10T15:04:24.398Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:25.849Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:26.515Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:26.724Z INFO shipping request handled path=/api/session status=200 dur=14ms
+2026-12-10T15:04:27.016Z WARN profile heap usage above 90%
+2026-12-10T15:04:28.837Z INFO gateway request handled path=/api/session status=200 dur=77ms
+2026-12-10T15:04:29.928Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:31.069Z WARN profile heap usage above 90%
+2026-12-10T15:04:32.771Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:32.818Z DEBUG shipping pool stats active=5 idle=2
+2026-12-10T15:04:35.730Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:38.105Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:40.367Z WARN profile heap usage above 90%
+2026-12-10T15:04:41.311Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:42.989Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:43.914Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:04:48.249Z WARN profile heap usage above 90%
+2026-12-10T15:04:48.794Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:49.948Z WARN profile heap usage above 90%
+2026-12-10T15:04:52.611Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:53.865Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:55.063Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:55.864Z INFO gateway request handled path=/api/items status=200 dur=27ms
+2026-12-10T15:04:57.437Z INFO inventory request handled path=/api/orders status=200 dur=55ms
+2026-12-10T15:04:58.555Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:04:59.404Z INFO notify request handled path=/api/cart status=200 dur=38ms
+2026-12-10T15:05:02.069Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:03.085Z WARN profile heap usage above 90%
+2026-12-10T15:05:08.514Z INFO shipping GET /health 200 29ms
+2026-12-10T15:05:09.177Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:13.051Z INFO shipping cache hit key=user:21121
+2026-12-10T15:05:14.158Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:15.002Z WARN profile heap usage above 90%
+2026-12-10T15:05:16.614Z INFO notify cache hit key=user:6581
+2026-12-10T15:05:16.783Z INFO gateway cache hit key=user:70154
+2026-12-10T15:05:19.243Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:19.996Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:20.046Z WARN profile heap usage above 90%
+2026-12-10T15:05:20.992Z WARN profile heap usage above 90%
+2026-12-10T15:05:25.729Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:26.899Z INFO notify GET /health 200 71ms
+2026-12-10T15:05:27.684Z WARN profile heap usage above 90%
+2026-12-10T15:05:30.739Z DEBUG shipping pool stats active=0 idle=0
+2026-12-10T15:05:32.394Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:32.485Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:38.259Z INFO shipping cache hit key=user:82942
+2026-12-10T15:05:38.921Z INFO shipping GET /health 200 16ms
+2026-12-10T15:05:40.917Z INFO notify request handled path=/api/orders status=200 dur=54ms
+2026-12-10T15:05:42.488Z WARN profile heap usage above 90%
+2026-12-10T15:05:42.844Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:43.411Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:44.475Z INFO gateway request handled path=/api/prices status=200 dur=56ms
+2026-12-10T15:05:44.483Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:45.084Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:47.434Z WARN profile heap usage above 90%
+2026-12-10T15:05:47.992Z WARN profile heap usage above 90%
+2026-12-10T15:05:51.706Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:52.183Z WARN profile heap usage above 90%
+2026-12-10T15:05:53.191Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:53.511Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:58.006Z INFO gateway GET /health 200 27ms
+2026-12-10T15:05:58.640Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:05:59.532Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:01.203Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:06:01.304Z INFO gateway request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T15:06:04.846Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:06.133Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:08.175Z WARN profile heap usage above 90%
+2026-12-10T15:06:11.887Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:13.680Z WARN profile heap usage above 90%
+2026-12-10T15:06:16.547Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:17.760Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:18.135Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:19.759Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:26.530Z WARN profile heap usage above 90%
+2026-12-10T15:06:26.883Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:26.924Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:28.494Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:31.082Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:31.390Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:34.437Z DEBUG inventory pool stats active=8 idle=6
+2026-12-10T15:06:34.902Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:06:37.299Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:41.047Z INFO shipping GET /health 200 66ms
+2026-12-10T15:06:42.995Z INFO notify request handled path=/api/orders status=200 dur=36ms
+2026-12-10T15:06:46.443Z WARN profile heap usage above 90%
+2026-12-10T15:06:47.145Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:47.580Z WARN profile heap usage above 90%
+2026-12-10T15:06:49.598Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:53.287Z INFO shipping GET /health 200 33ms
+2026-12-10T15:06:55.371Z WARN profile heap usage above 90%
+2026-12-10T15:06:56.585Z WARN profile heap usage above 90%
+2026-12-10T15:06:56.952Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:58.332Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:58.432Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:06:58.440Z WARN profile heap usage above 90%
+2026-12-10T15:06:58.484Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:02.288Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:05.333Z WARN profile heap usage above 90%
+2026-12-10T15:07:09.216Z INFO profile GET /health 200 66ms
+2026-12-10T15:07:09.693Z INFO inventory request handled path=/api/users/me status=200 dur=37ms
+2026-12-10T15:07:12.615Z WARN profile heap usage above 90%
+2026-12-10T15:07:18.920Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:20.265Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:20.292Z INFO billing request handled path=/api/cart status=200 dur=11ms
+2026-12-10T15:07:20.310Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:20.887Z WARN profile heap usage above 90%
+2026-12-10T15:07:22.829Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:25.369Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:29.280Z INFO profile GET /health 200 62ms
+2026-12-10T15:07:30.424Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:35.024Z INFO shipping request handled path=/api/prices status=200 dur=81ms
+2026-12-10T15:07:35.495Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:43.285Z WARN profile heap usage above 90%
+2026-12-10T15:07:44.141Z DEBUG billing pool stats active=7 idle=4
+2026-12-10T15:07:45.102Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:48.178Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:07:49.594Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:50.298Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:51.150Z WARN profile heap usage above 90%
+2026-12-10T15:07:52.717Z INFO shipping request handled path=/api/search status=200 dur=65ms
+2026-12-10T15:07:53.227Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:54.233Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:07:57.279Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:00.120Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:00.781Z INFO notify request handled path=/api/items status=200 dur=29ms
+2026-12-10T15:08:08.010Z INFO profile request handled path=/api/orders status=200 dur=30ms
+2026-12-10T15:08:10.122Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:13.113Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:16.572Z WARN profile heap usage above 90%
+2026-12-10T15:08:17.208Z WARN profile heap usage above 90%
+2026-12-10T15:08:19.293Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:19.724Z INFO gateway GET /health 200 54ms
+2026-12-10T15:08:21.034Z INFO shipping request handled path=/api/orders status=200 dur=52ms
+2026-12-10T15:08:23.998Z WARN profile heap usage above 90%
+2026-12-10T15:08:26.021Z WARN profile heap usage above 90%
+2026-12-10T15:08:26.956Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:27.530Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:27.986Z WARN profile heap usage above 90%
+2026-12-10T15:08:33.933Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:39.126Z WARN profile heap usage above 90%
+2026-12-10T15:08:41.970Z WARN profile heap usage above 90%
+2026-12-10T15:08:43.007Z INFO gateway request handled path=/api/orders status=200 dur=89ms
+2026-12-10T15:08:45.962Z WARN profile heap usage above 90%
+2026-12-10T15:08:46.244Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:46.447Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T15:08:47.646Z INFO gateway scheduled job sync_prices finished in 67ms
+2026-12-10T15:08:49.346Z WARN profile heap usage above 90%
+2026-12-10T15:08:51.183Z DEBUG gateway pool stats active=1 idle=2
+2026-12-10T15:08:51.953Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:53.445Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:56.644Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:57.676Z WARN profile heap usage above 90%
+2026-12-10T15:08:57.713Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:08:58.535Z WARN profile heap usage above 90%
+2026-12-10T15:08:58.749Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:05.784Z WARN profile heap usage above 90%
+2026-12-10T15:09:05.985Z INFO gateway GET /health 200 45ms
+2026-12-10T15:09:08.452Z INFO billing GET /health 200 32ms
+2026-12-10T15:09:09.117Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:10.840Z WARN profile heap usage above 90%
+2026-12-10T15:09:12.658Z INFO shipping GET /health 200 74ms
+2026-12-10T15:09:13.066Z WARN profile heap usage above 90%
+2026-12-10T15:09:13.851Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:15.538Z INFO shipping request handled path=/api/items status=200 dur=9ms
+2026-12-10T15:09:18.625Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:18.766Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:20.634Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:22.096Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:22.231Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T15:09:22.643Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:22.720Z WARN profile heap usage above 90%
+2026-12-10T15:09:23.638Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:24.811Z WARN profile heap usage above 90%
+2026-12-10T15:09:26.763Z WARN profile heap usage above 90%
+2026-12-10T15:09:27.687Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:29.326Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:30.401Z INFO shipping request handled path=/api/items status=200 dur=66ms
+2026-12-10T15:09:30.787Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:31.630Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:33.026Z INFO profile GET /health 200 33ms
+2026-12-10T15:09:38.794Z INFO gateway request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T15:09:38.955Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:40.469Z INFO shipping request handled path=/api/session status=200 dur=66ms
+2026-12-10T15:09:47.807Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:49.535Z INFO gateway request handled path=/api/session status=200 dur=26ms
+2026-12-10T15:09:49.977Z WARN profile heap usage above 90%
+2026-12-10T15:09:50.030Z INFO profile request handled path=/api/cart status=200 dur=7ms
+2026-12-10T15:09:50.145Z WARN profile heap usage above 90%
+2026-12-10T15:09:52.981Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:53.764Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:54.538Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:55.035Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:09:57.609Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:09:58.746Z INFO inventory request handled path=/api/cart status=200 dur=33ms
+2026-12-10T15:10:02.607Z DEBUG billing pool stats active=6 idle=4
+2026-12-10T15:10:02.732Z WARN profile heap usage above 90%
+2026-12-10T15:10:04.844Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:07.040Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:07.496Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:07.521Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:10:07.587Z INFO notify GET /health 200 85ms
+2026-12-10T15:10:09.304Z WARN profile heap usage above 90%
+2026-12-10T15:10:13.520Z WARN profile heap usage above 90%
+2026-12-10T15:10:15.379Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:21.721Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:21.869Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:24.525Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:28.319Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:33.020Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:33.085Z INFO profile request handled path=/api/prices status=200 dur=48ms
+2026-12-10T15:10:34.698Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:35.640Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:36.366Z WARN profile heap usage above 90%
+2026-12-10T15:10:36.677Z INFO billing cache hit key=user:90605
+2026-12-10T15:10:39.097Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:39.181Z WARN profile heap usage above 90%
+2026-12-10T15:10:40.494Z DEBUG billing pool stats active=8 idle=5
+2026-12-10T15:10:41.836Z INFO notify scheduled job sync_prices finished in 24ms
+2026-12-10T15:10:42.735Z INFO profile request handled path=/api/items status=200 dur=56ms
+2026-12-10T15:10:42.946Z INFO profile cache hit key=user:26992
+2026-12-10T15:10:44.400Z WARN profile heap usage above 90%
+2026-12-10T15:10:45.877Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:10:49.175Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:50.512Z WARN profile heap usage above 90%
+2026-12-10T15:10:53.389Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:54.125Z INFO profile cache hit key=user:13578
+2026-12-10T15:10:55.198Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:10:55.742Z WARN profile heap usage above 90%
+2026-12-10T15:10:59.353Z WARN profile heap usage above 90%
+2026-12-10T15:11:01.162Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:03.256Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:03.772Z INFO inventory request handled path=/api/session status=200 dur=29ms
+2026-12-10T15:11:07.521Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:09.147Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:10.063Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:11.404Z INFO billing cache hit key=user:81504
+2026-12-10T15:11:13.043Z INFO notify request handled path=/api/search status=200 dur=42ms
+2026-12-10T15:11:15.670Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:16.063Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:17.842Z WARN gateway slow request path=/api/items dur=967ms
+2026-12-10T15:11:18.044Z WARN profile heap usage above 90%
+2026-12-10T15:11:24.013Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:24.702Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:26.218Z INFO notify cache hit key=user:45787
+2026-12-10T15:11:28.537Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:29.400Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:30.104Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:32.416Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:32.831Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:34.188Z WARN profile heap usage above 90%
+2026-12-10T15:11:37.561Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:38.465Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:40.950Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:43.296Z WARN profile heap usage above 90%
+2026-12-10T15:11:45.065Z INFO profile GET /health 200 68ms
+2026-12-10T15:11:45.617Z WARN profile heap usage above 90%
+2026-12-10T15:11:46.542Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:47.695Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:48.432Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:49.141Z WARN profile heap usage above 90%
+2026-12-10T15:11:49.432Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:11:50.088Z INFO shipping cache hit key=user:33049
+2026-12-10T15:11:50.295Z WARN profile heap usage above 90%
+2026-12-10T15:11:52.676Z INFO profile request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T15:11:53.910Z WARN profile heap usage above 90%
+2026-12-10T15:11:57.602Z WARN profile heap usage above 90%
+2026-12-10T15:11:57.902Z INFO profile cache hit key=user:28085
+2026-12-10T15:11:58.090Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:01.677Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:03.306Z WARN profile heap usage above 90%
+2026-12-10T15:12:04.249Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:04.967Z WARN profile heap usage above 90%
+2026-12-10T15:12:06.833Z WARN profile heap usage above 90%
+2026-12-10T15:12:07.553Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:07.841Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:12:08.145Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:10.561Z INFO billing scheduled job sync_prices finished in 53ms
+2026-12-10T15:12:12.373Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:13.531Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:13.613Z INFO billing GET /health 200 15ms
+2026-12-10T15:12:13.797Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:18.478Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:19.654Z WARN profile heap usage above 90%
+2026-12-10T15:12:23.015Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:23.167Z INFO shipping request handled path=/api/items status=200 dur=25ms
+2026-12-10T15:12:25.558Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:27.658Z INFO gateway scheduled job sync_prices finished in 50ms
+2026-12-10T15:12:27.953Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:28.971Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:29.285Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:29.525Z DEBUG billing pool stats active=6 idle=3
+2026-12-10T15:12:31.737Z WARN profile heap usage above 90%
+2026-12-10T15:12:31.994Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:34.690Z WARN profile heap usage above 90%
+2026-12-10T15:12:47.106Z WARN profile heap usage above 90%
+2026-12-10T15:12:47.411Z WARN profile heap usage above 90%
+2026-12-10T15:12:53.369Z INFO shipping GET /health 200 48ms
+2026-12-10T15:12:53.530Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:57.493Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:12:57.577Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:01.069Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:05.704Z INFO inventory GET /health 200 13ms
+2026-12-10T15:13:05.948Z WARN profile heap usage above 90%
+2026-12-10T15:13:07.753Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:07.779Z WARN profile heap usage above 90%
+2026-12-10T15:13:08.122Z WARN profile heap usage above 90%
+2026-12-10T15:13:09.904Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:12.366Z INFO gateway cache hit key=user:29553
+2026-12-10T15:13:13.126Z INFO gateway GET /health 200 65ms
+2026-12-10T15:13:14.584Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:15.355Z INFO profile request handled path=/api/prices status=200 dur=16ms
+2026-12-10T15:13:16.766Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:17.102Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:17.431Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:22.094Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:26.881Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:27.210Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:31.870Z INFO profile request handled path=/api/items status=200 dur=22ms
+2026-12-10T15:13:34.306Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:34.376Z INFO notify GET /health 200 67ms
+2026-12-10T15:13:35.296Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:39.825Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:41.192Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:41.286Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:41.865Z WARN profile heap usage above 90%
+2026-12-10T15:13:42.555Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:48.150Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:48.410Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:48.928Z INFO inventory GET /health 200 72ms
+2026-12-10T15:13:50.744Z WARN profile heap usage above 90%
+2026-12-10T15:13:52.125Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:56.497Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:58.170Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:13:58.757Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:00.133Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:00.790Z INFO inventory request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:14:00.964Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:02.366Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:02.489Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:06.626Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:08.055Z INFO notify request handled path=/api/cart status=200 dur=78ms
+2026-12-10T15:14:09.371Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:10.715Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:12.420Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:12.479Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:14.584Z WARN profile heap usage above 90%
+2026-12-10T15:14:17.352Z WARN inventory slow request path=/api/session dur=1299ms
+2026-12-10T15:14:18.456Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:18.488Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:19.224Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:20.508Z INFO shipping GET /health 200 30ms
+2026-12-10T15:14:21.237Z WARN profile heap usage above 90%
+2026-12-10T15:14:21.998Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T15:14:23.366Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:24.330Z WARN profile heap usage above 90%
+2026-12-10T15:14:25.518Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:25.568Z WARN profile heap usage above 90%
+2026-12-10T15:14:25.762Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:28.017Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:30.711Z WARN profile heap usage above 90%
+2026-12-10T15:14:30.933Z WARN profile heap usage above 90%
+2026-12-10T15:14:34.078Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T15:14:34.357Z WARN profile heap usage above 90%
+2026-12-10T15:14:37.830Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:40.517Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:40.544Z INFO notify cache hit key=user:20403
+2026-12-10T15:14:41.829Z WARN profile heap usage above 90%
+2026-12-10T15:14:41.849Z INFO billing request handled path=/api/search status=200 dur=45ms
+2026-12-10T15:14:41.947Z INFO notify request handled path=/api/cart status=200 dur=43ms
+2026-12-10T15:14:43.483Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:43.642Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T15:14:44.016Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:47.625Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:49.278Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:52.059Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:14:52.232Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:14:56.976Z INFO inventory request handled path=/api/session status=200 dur=84ms
+2026-12-10T15:14:59.492Z WARN profile heap usage above 90%
+2026-12-10T15:15:01.767Z INFO notify cache hit key=user:30931
+2026-12-10T15:15:02.111Z WARN profile heap usage above 90%
+2026-12-10T15:15:05.438Z INFO profile scheduled job sync_prices finished in 55ms
+2026-12-10T15:15:07.060Z WARN profile heap usage above 90%
+2026-12-10T15:15:07.789Z INFO inventory request handled path=/api/prices status=200 dur=60ms
+2026-12-10T15:15:07.837Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:08.292Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:11.143Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:12.036Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:12.778Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:13.498Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:20.002Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:21.628Z WARN profile heap usage above 90%
+2026-12-10T15:15:21.888Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:22.668Z WARN profile heap usage above 90%
+2026-12-10T15:15:25.927Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T15:15:28.001Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:28.048Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:28.839Z WARN profile heap usage above 90%
+2026-12-10T15:15:29.528Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:34.193Z INFO inventory request handled path=/api/items status=200 dur=7ms
+2026-12-10T15:15:35.683Z WARN profile heap usage above 90%
+2026-12-10T15:15:38.545Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:40.618Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:40.830Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:41.714Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:42.614Z WARN profile slow request path=/api/session dur=1416ms
+2026-12-10T15:15:45.248Z INFO notify cache hit key=user:38567
+2026-12-10T15:15:46.608Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:49.086Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:53.584Z INFO shipping cache hit key=user:95549
+2026-12-10T15:15:55.701Z INFO notify request handled path=/api/search status=200 dur=39ms
+2026-12-10T15:15:57.394Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:15:59.498Z WARN profile heap usage above 90%
+2026-12-10T15:16:00.287Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T15:16:01.131Z INFO notify request handled path=/api/orders status=200 dur=63ms
+2026-12-10T15:16:02.795Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:07.039Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:08.306Z WARN profile heap usage above 90%
+2026-12-10T15:16:08.880Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:11.809Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:12.269Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:15.008Z WARN profile heap usage above 90%
+2026-12-10T15:16:19.544Z INFO inventory GET /health 200 89ms
+2026-12-10T15:16:19.862Z WARN profile heap usage above 90%
+2026-12-10T15:16:21.877Z INFO profile request handled path=/api/session status=200 dur=40ms
+2026-12-10T15:16:23.014Z INFO billing request handled path=/api/session status=200 dur=36ms
+2026-12-10T15:16:24.765Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:26.777Z INFO profile cache hit key=user:93948
+2026-12-10T15:16:28.417Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:29.694Z INFO shipping cache hit key=user:35324
+2026-12-10T15:16:30.214Z INFO shipping request handled path=/api/orders status=200 dur=32ms
+2026-12-10T15:16:31.953Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:37.920Z INFO notify cache hit key=user:4643
+2026-12-10T15:16:38.095Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:39.079Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:39.188Z WARN profile heap usage above 90%
+2026-12-10T15:16:39.326Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T15:16:40.336Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:40.789Z WARN profile heap usage above 90%
+2026-12-10T15:16:41.816Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:46.050Z INFO profile GET /health 200 43ms
+2026-12-10T15:16:47.502Z INFO billing GET /health 200 48ms
+2026-12-10T15:16:48.175Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:48.314Z WARN profile heap usage above 90%
+2026-12-10T15:16:49.164Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:16:50.376Z WARN profile heap usage above 90%
+2026-12-10T15:16:53.100Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:16:53.849Z WARN profile heap usage above 90%
+2026-12-10T15:16:57.557Z INFO profile request handled path=/api/session status=200 dur=53ms
+2026-12-10T15:17:00.351Z INFO gateway request handled path=/api/cart status=200 dur=57ms
+2026-12-10T15:17:04.775Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:08.391Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:09.530Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:10.279Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:10.572Z INFO shipping request handled path=/api/session status=200 dur=44ms
+2026-12-10T15:17:10.663Z WARN profile heap usage above 90%
+2026-12-10T15:17:10.805Z WARN profile heap usage above 90%
+2026-12-10T15:17:11.256Z WARN profile heap usage above 90%
+2026-12-10T15:17:12.972Z WARN profile heap usage above 90%
+2026-12-10T15:17:18.407Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:20.919Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:21.925Z WARN profile heap usage above 90%
+2026-12-10T15:17:23.194Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:23.779Z INFO inventory request handled path=/api/session status=200 dur=90ms
+2026-12-10T15:17:23.810Z WARN profile heap usage above 90%
+2026-12-10T15:17:24.211Z WARN profile heap usage above 90%
+2026-12-10T15:17:25.888Z INFO inventory cache hit key=user:9226
+2026-12-10T15:17:26.475Z INFO shipping GET /health 200 36ms
+2026-12-10T15:17:27.444Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:28.614Z INFO profile GET /health 200 48ms
+2026-12-10T15:17:32.215Z INFO notify request handled path=/api/items status=200 dur=39ms
+2026-12-10T15:17:32.662Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:33.269Z INFO profile request handled path=/api/cart status=200 dur=34ms
+2026-12-10T15:17:34.097Z WARN profile heap usage above 90%
+2026-12-10T15:17:34.300Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:34.928Z INFO profile cache hit key=user:48950
+2026-12-10T15:17:35.269Z INFO billing request handled path=/api/orders status=200 dur=18ms
+2026-12-10T15:17:35.581Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:37.585Z WARN profile heap usage above 90%
+2026-12-10T15:17:38.538Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:39.227Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:40.142Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T15:17:41.481Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:43.123Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:43.221Z INFO billing cache hit key=user:17272
+2026-12-10T15:17:43.640Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T15:17:44.691Z WARN profile heap usage above 90%
+2026-12-10T15:17:45.323Z WARN profile heap usage above 90%
+2026-12-10T15:17:47.683Z INFO inventory scheduled job sync_prices finished in 30ms
+2026-12-10T15:17:50.775Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:51.391Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:53.076Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:17:53.675Z WARN profile heap usage above 90%
+2026-12-10T15:17:54.797Z WARN profile heap usage above 90%
+2026-12-10T15:17:54.858Z INFO profile request handled path=/api/session status=200 dur=89ms
+2026-12-10T15:17:57.289Z WARN profile heap usage above 90%
+2026-12-10T15:17:57.780Z WARN profile heap usage above 90%
+2026-12-10T15:17:57.938Z INFO gateway cache hit key=user:17234
+2026-12-10T15:17:59.969Z WARN profile heap usage above 90%
+2026-12-10T15:18:02.084Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:04.812Z INFO shipping request handled path=/api/users/me status=200 dur=60ms
+2026-12-10T15:18:05.763Z INFO notify GET /health 200 44ms
+2026-12-10T15:18:07.197Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:07.235Z INFO gateway request handled path=/api/orders status=200 dur=11ms
+2026-12-10T15:18:08.092Z INFO shipping request handled path=/api/items status=200 dur=71ms
+2026-12-10T15:18:08.354Z INFO notify request handled path=/api/orders status=200 dur=48ms
+2026-12-10T15:18:09.430Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:10.493Z WARN profile heap usage above 90%
+2026-12-10T15:18:10.648Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:11.295Z WARN profile heap usage above 90%
+2026-12-10T15:18:11.873Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:14.976Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:16.745Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:17.360Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:21.674Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:23.800Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:28.888Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:29.420Z DEBUG profile pool stats active=3 idle=3
+2026-12-10T15:18:30.482Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:31.027Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:31.570Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:33.925Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:34.678Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:36.110Z WARN profile heap usage above 90%
+2026-12-10T15:18:37.238Z WARN profile heap usage above 90%
+2026-12-10T15:18:38.873Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:39.926Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:40.823Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:41.851Z INFO gateway GET /health 200 64ms
+2026-12-10T15:18:42.330Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:44.162Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:48.534Z INFO notify GET /health 200 67ms
+2026-12-10T15:18:48.560Z INFO profile cache hit key=user:8783
+2026-12-10T15:18:50.144Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:51.119Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:52.886Z WARN profile heap usage above 90%
+2026-12-10T15:18:53.171Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:53.426Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:54.790Z INFO notify GET /health 200 47ms
+2026-12-10T15:18:56.229Z INFO profile request handled path=/api/session status=200 dur=9ms
+2026-12-10T15:18:56.966Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:58.220Z INFO inventory request handled path=/api/cart status=200 dur=44ms
+2026-12-10T15:18:58.592Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:18:59.144Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:01.973Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:04.636Z WARN profile heap usage above 90%
+2026-12-10T15:19:05.198Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:07.058Z INFO profile cache hit key=user:13078
+2026-12-10T15:19:12.404Z WARN profile heap usage above 90%
+2026-12-10T15:19:17.005Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:19.303Z INFO billing scheduled job sync_prices finished in 50ms
+2026-12-10T15:19:21.399Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:23.231Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:23.563Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:26.228Z INFO gateway cache hit key=user:84066
+2026-12-10T15:19:30.511Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:31.037Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:31.149Z WARN profile heap usage above 90%
+2026-12-10T15:19:31.443Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:31.761Z WARN profile heap usage above 90%
+2026-12-10T15:19:31.999Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:32.575Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:33.652Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:36.664Z INFO shipping GET /health 200 76ms
+2026-12-10T15:19:36.683Z INFO gateway request handled path=/api/prices status=200 dur=87ms
+2026-12-10T15:19:37.094Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:39.991Z INFO profile request handled path=/api/cart status=200 dur=87ms
+2026-12-10T15:19:41.885Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:42.171Z INFO notify request handled path=/api/orders status=200 dur=76ms
+2026-12-10T15:19:43.100Z WARN profile heap usage above 90%
+2026-12-10T15:19:43.462Z WARN profile heap usage above 90%
+2026-12-10T15:19:46.632Z INFO inventory request handled path=/api/prices status=200 dur=16ms
+2026-12-10T15:19:49.517Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:50.330Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:52.135Z WARN profile heap usage above 90%
+2026-12-10T15:19:55.338Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:19:59.470Z WARN profile heap usage above 90%
+2026-12-10T15:19:59.571Z DEBUG gateway pool stats active=2 idle=0
+2026-12-10T15:20:00.254Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:01.538Z INFO shipping cache hit key=user:1920
+2026-12-10T15:20:02.095Z WARN profile heap usage above 90%
+2026-12-10T15:20:03.272Z INFO gateway cache hit key=user:11484
+2026-12-10T15:20:03.823Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:05.864Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:06.298Z INFO billing GET /health 200 7ms
+2026-12-10T15:20:07.025Z WARN profile heap usage above 90%
+2026-12-10T15:20:07.372Z INFO billing request handled path=/api/orders status=200 dur=63ms
+2026-12-10T15:20:08.101Z WARN profile heap usage above 90%
+2026-12-10T15:20:13.123Z WARN profile heap usage above 90%
+2026-12-10T15:20:15.283Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:16.238Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:17.825Z WARN profile heap usage above 90%
+2026-12-10T15:20:18.459Z INFO notify request handled path=/api/search status=200 dur=22ms
+2026-12-10T15:20:18.703Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:26.272Z WARN profile heap usage above 90%
+2026-12-10T15:20:26.466Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:29.308Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:29.326Z WARN profile heap usage above 90%
+2026-12-10T15:20:31.294Z WARN profile heap usage above 90%
+2026-12-10T15:20:32.041Z WARN profile heap usage above 90%
+2026-12-10T15:20:33.094Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:35.529Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:36.323Z WARN profile heap usage above 90%
+2026-12-10T15:20:37.099Z WARN profile heap usage above 90%
+2026-12-10T15:20:37.639Z INFO gateway cache hit key=user:24838
+2026-12-10T15:20:39.064Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:41.871Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:42.705Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:45.456Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:46.143Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T15:20:51.925Z INFO profile GET /health 200 13ms
+2026-12-10T15:20:55.497Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:56.112Z WARN profile heap usage above 90%
+2026-12-10T15:20:59.546Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:20:59.854Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:02.145Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:04.713Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:05.459Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:08.578Z INFO shipping cache hit key=user:92754
+2026-12-10T15:21:09.839Z WARN profile heap usage above 90%
+2026-12-10T15:21:10.036Z WARN profile heap usage above 90%
+2026-12-10T15:21:13.587Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:14.372Z INFO inventory GET /health 200 86ms
+2026-12-10T15:21:15.665Z WARN profile heap usage above 90%
+2026-12-10T15:21:21.187Z WARN profile heap usage above 90%
+2026-12-10T15:21:24.211Z WARN profile heap usage above 90%
+2026-12-10T15:21:25.129Z WARN profile heap usage above 90%
+2026-12-10T15:21:35.228Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:35.952Z INFO shipping GET /health 200 80ms
+2026-12-10T15:21:36.011Z INFO billing GET /health 200 82ms
+2026-12-10T15:21:39.781Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:40.271Z WARN profile heap usage above 90%
+2026-12-10T15:21:40.407Z INFO notify request handled path=/api/cart status=200 dur=78ms
+2026-12-10T15:21:41.156Z WARN profile heap usage above 90%
+2026-12-10T15:21:43.904Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:44.046Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:44.122Z WARN profile heap usage above 90%
+2026-12-10T15:21:45.911Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:45.984Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:47.555Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T15:21:49.204Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:49.389Z INFO notify GET /health 200 36ms
+2026-12-10T15:21:50.086Z WARN profile heap usage above 90%
+2026-12-10T15:21:50.934Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:21:53.057Z INFO notify cache hit key=user:85866
+2026-12-10T15:21:53.993Z WARN profile heap usage above 90%
+2026-12-10T15:21:55.068Z WARN profile heap usage above 90%
+2026-12-10T15:21:55.132Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:56.080Z WARN profile heap usage above 90%
+2026-12-10T15:21:56.376Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:56.495Z INFO billing cache hit key=user:29567
+2026-12-10T15:21:59.410Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:59.579Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:21:59.636Z INFO billing GET /health 200 27ms
+2026-12-10T15:22:00.564Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:00.928Z DEBUG profile pool stats active=8 idle=2
+2026-12-10T15:22:02.403Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:03.187Z WARN profile heap usage above 90%
+2026-12-10T15:22:04.787Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:05.018Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:11.321Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:12.199Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:15.580Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:16.465Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:17.662Z WARN profile heap usage above 90%
+2026-12-10T15:22:20.355Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:21.373Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:22.378Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T15:22:22.440Z WARN profile heap usage above 90%
+2026-12-10T15:22:23.566Z WARN profile heap usage above 90%
+2026-12-10T15:22:24.280Z INFO billing request handled path=/api/cart status=200 dur=82ms
+2026-12-10T15:22:24.401Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T15:22:24.435Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:25.523Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:28.174Z WARN profile heap usage above 90%
+2026-12-10T15:22:28.632Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:31.515Z INFO profile GET /health 200 22ms
+2026-12-10T15:22:31.605Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:32.590Z INFO billing cache hit key=user:41908
+2026-12-10T15:22:33.145Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T15:22:33.312Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:33.468Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:34.987Z WARN profile heap usage above 90%
+2026-12-10T15:22:36.841Z WARN profile heap usage above 90%
+2026-12-10T15:22:37.354Z INFO shipping GET /health 200 40ms
+2026-12-10T15:22:38.143Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:38.654Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:45.028Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:45.201Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:45.700Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:46.362Z WARN profile heap usage above 90%
+2026-12-10T15:22:47.088Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:47.951Z INFO profile GET /health 200 8ms
+2026-12-10T15:22:47.953Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:48.384Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:49.158Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:54.270Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:22:55.461Z WARN profile heap usage above 90%
+2026-12-10T15:22:59.698Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:02.729Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:03.659Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:04.923Z INFO inventory request handled path=/api/session status=200 dur=90ms
+2026-12-10T15:23:05.739Z INFO gateway cache hit key=user:34079
+2026-12-10T15:23:07.811Z INFO gateway cache hit key=user:10057
+2026-12-10T15:23:08.735Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:09.639Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:10.260Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:10.413Z DEBUG shipping pool stats active=1 idle=0
+2026-12-10T15:23:11.205Z INFO shipping request handled path=/api/search status=200 dur=75ms
+2026-12-10T15:23:11.532Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:11.722Z INFO billing GET /health 200 50ms
+2026-12-10T15:23:14.564Z INFO profile request handled path=/api/orders status=200 dur=52ms
+2026-12-10T15:23:16.203Z DEBUG shipping pool stats active=3 idle=1
+2026-12-10T15:23:16.268Z WARN profile heap usage above 90%
+2026-12-10T15:23:18.264Z INFO inventory GET /health 200 90ms
+2026-12-10T15:23:19.355Z INFO shipping cache hit key=user:88376
+2026-12-10T15:23:20.337Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:23.500Z WARN profile heap usage above 90%
+2026-12-10T15:23:23.596Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:24.538Z WARN profile heap usage above 90%
+2026-12-10T15:23:27.649Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:29.527Z WARN profile heap usage above 90%
+2026-12-10T15:23:29.605Z WARN profile heap usage above 90%
+2026-12-10T15:23:29.743Z INFO shipping request handled path=/api/cart status=200 dur=26ms
+2026-12-10T15:23:30.490Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:33.707Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:33.907Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:34.318Z WARN profile heap usage above 90%
+2026-12-10T15:23:36.498Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:36.796Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:37.419Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:39.174Z INFO gateway request handled path=/api/search status=200 dur=24ms
+2026-12-10T15:23:40.955Z INFO shipping cache hit key=user:14394
+2026-12-10T15:23:42.199Z WARN profile heap usage above 90%
+2026-12-10T15:23:43.142Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:46.421Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:47.262Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:48.225Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:49.015Z INFO notify request handled path=/api/orders status=200 dur=74ms
+2026-12-10T15:23:50.773Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:51.183Z INFO shipping request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:23:52.597Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:54.266Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:55.209Z WARN profile heap usage above 90%
+2026-12-10T15:23:56.840Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:56.845Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:57.222Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:23:58.048Z WARN profile heap usage above 90%
+2026-12-10T15:23:59.043Z WARN profile heap usage above 90%
+2026-12-10T15:23:59.508Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:02.310Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:02.846Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:06.203Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:06.389Z INFO profile request handled path=/api/search status=200 dur=85ms
+2026-12-10T15:24:07.289Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:10.471Z INFO inventory GET /health 200 58ms
+2026-12-10T15:24:11.283Z INFO billing request handled path=/api/prices status=200 dur=30ms
+2026-12-10T15:24:12.783Z WARN profile heap usage above 90%
+2026-12-10T15:24:13.977Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:14.147Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:14.162Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:19.651Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:19.996Z WARN profile heap usage above 90%
+2026-12-10T15:24:20.807Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:20.897Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:21.986Z INFO billing request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:24:24.608Z INFO profile request handled path=/api/search status=200 dur=48ms
+2026-12-10T15:24:24.931Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:25.944Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:26.015Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:29.393Z WARN profile heap usage above 90%
+2026-12-10T15:24:29.501Z WARN profile heap usage above 90%
+2026-12-10T15:24:29.880Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:31.678Z WARN profile heap usage above 90%
+2026-12-10T15:24:32.452Z WARN profile heap usage above 90%
+2026-12-10T15:24:35.683Z INFO billing GET /health 200 38ms
+2026-12-10T15:24:37.141Z WARN profile heap usage above 90%
+2026-12-10T15:24:37.880Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:38.238Z WARN profile heap usage above 90%
+2026-12-10T15:24:39.431Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:41.766Z DEBUG gateway pool stats active=4 idle=5
+2026-12-10T15:24:42.054Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:42.157Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:42.789Z INFO profile GET /health 200 13ms
+2026-12-10T15:24:45.572Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:51.506Z DEBUG shipping pool stats active=5 idle=5
+2026-12-10T15:24:53.648Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:24:55.279Z WARN profile heap usage above 90%
+2026-12-10T15:25:04.839Z WARN profile heap usage above 90%
+2026-12-10T15:25:07.100Z WARN profile heap usage above 90%
+2026-12-10T15:25:07.883Z WARN profile heap usage above 90%
+2026-12-10T15:25:09.135Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:13.221Z INFO shipping cache hit key=user:31569
+2026-12-10T15:25:14.513Z WARN profile heap usage above 90%
+2026-12-10T15:25:15.179Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:18.066Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:20.856Z INFO gateway GET /health 200 6ms
+2026-12-10T15:25:26.080Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:27.498Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:28.424Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:28.694Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:29.334Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:29.574Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:30.320Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:33.526Z INFO shipping cache hit key=user:75077
+2026-12-10T15:25:39.421Z WARN profile heap usage above 90%
+2026-12-10T15:25:42.090Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:42.108Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:43.993Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:44.103Z INFO profile scheduled job sync_prices finished in 12ms
+2026-12-10T15:25:44.952Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:45.794Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:49.292Z WARN profile heap usage above 90%
+2026-12-10T15:25:49.452Z INFO profile cache hit key=user:32959
+2026-12-10T15:25:56.962Z WARN profile heap usage above 90%
+2026-12-10T15:25:57.511Z WARN billing slow request path=/api/prices dur=1543ms
+2026-12-10T15:25:58.273Z WARN profile heap usage above 90%
+2026-12-10T15:25:58.309Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:25:58.839Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:04.856Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:05.423Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:06.560Z WARN profile heap usage above 90%
+2026-12-10T15:26:07.355Z WARN profile heap usage above 90%
+2026-12-10T15:26:07.780Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:08.462Z WARN profile heap usage above 90%
+2026-12-10T15:26:08.647Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:09.938Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:10.845Z WARN profile heap usage above 90%
+2026-12-10T15:26:11.912Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:15.353Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:17.768Z DEBUG shipping pool stats active=6 idle=5
+2026-12-10T15:26:23.436Z INFO shipping GET /health 200 57ms
+2026-12-10T15:26:25.753Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:27.344Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:27.977Z INFO profile request handled path=/api/users/me status=200 dur=81ms
+2026-12-10T15:26:30.557Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:31.401Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:33.988Z INFO notify request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T15:26:34.562Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:37.833Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:41.615Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:42.569Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:43.116Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:46.004Z INFO shipping cache hit key=user:99344
+2026-12-10T15:26:46.824Z WARN profile heap usage above 90%
+2026-12-10T15:26:50.163Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:51.480Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:52.508Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:56.531Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:26:57.811Z INFO profile scheduled job sync_prices finished in 28ms
+2026-12-10T15:26:58.953Z WARN profile heap usage above 90%
+2026-12-10T15:26:59.480Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:02.258Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:02.598Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:04.703Z INFO notify cache hit key=user:68190
+2026-12-10T15:27:05.308Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:05.575Z WARN profile heap usage above 90%
+2026-12-10T15:27:08.275Z WARN profile heap usage above 90%
+2026-12-10T15:27:10.757Z WARN shipping slow request path=/api/prices dur=1247ms
+2026-12-10T15:27:11.500Z INFO gateway GET /health 200 22ms
+2026-12-10T15:27:12.331Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:14.717Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:15.882Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:16.614Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:17.318Z WARN profile heap usage above 90%
+2026-12-10T15:27:17.364Z WARN profile heap usage above 90%
+2026-12-10T15:27:17.972Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:18.040Z WARN profile heap usage above 90%
+2026-12-10T15:27:25.479Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:27:25.968Z WARN profile heap usage above 90%
+2026-12-10T15:27:26.977Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:28.280Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:30.082Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:30.285Z WARN profile heap usage above 90%
+2026-12-10T15:27:32.670Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:32.687Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:33.366Z INFO notify request handled path=/api/search status=200 dur=31ms
+2026-12-10T15:27:34.322Z INFO notify GET /health 200 16ms
+2026-12-10T15:27:34.980Z WARN profile heap usage above 90%
+2026-12-10T15:27:35.819Z WARN profile heap usage above 90%
+2026-12-10T15:27:35.996Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:37.555Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:38.698Z INFO inventory request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T15:27:43.739Z DEBUG notify pool stats active=8 idle=3
+2026-12-10T15:27:44.850Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T15:27:45.354Z WARN profile heap usage above 90%
+2026-12-10T15:27:46.315Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:47.870Z WARN profile heap usage above 90%
+2026-12-10T15:27:49.402Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:50.679Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:55.316Z WARN profile heap usage above 90%
+2026-12-10T15:27:56.328Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:27:59.160Z WARN profile heap usage above 90%
+2026-12-10T15:28:00.762Z DEBUG gateway pool stats active=9 idle=5
+2026-12-10T15:28:02.577Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:02.663Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:03.363Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:05.601Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:07.167Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:09.591Z INFO profile GET /health 200 83ms
+2026-12-10T15:28:10.886Z WARN profile heap usage above 90%
+2026-12-10T15:28:11.407Z INFO inventory GET /health 200 40ms
+2026-12-10T15:28:11.427Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:12.354Z INFO billing request handled path=/api/search status=200 dur=21ms
+2026-12-10T15:28:12.546Z WARN profile heap usage above 90%
+2026-12-10T15:28:13.875Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:15.746Z INFO inventory request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T15:28:16.494Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:18.627Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:19.401Z WARN profile heap usage above 90%
+2026-12-10T15:28:22.397Z WARN profile heap usage above 90%
+2026-12-10T15:28:22.984Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:24.463Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:24.665Z INFO gateway GET /health 200 9ms
+2026-12-10T15:28:24.859Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:25.686Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:26.494Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:26.498Z INFO notify request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T15:28:26.916Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:27.355Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T15:28:29.450Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:31.118Z WARN profile heap usage above 90%
+2026-12-10T15:28:33.266Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:33.443Z INFO notify request handled path=/api/session status=200 dur=70ms
+2026-12-10T15:28:35.440Z INFO shipping cache hit key=user:27144
+2026-12-10T15:28:36.170Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:36.257Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:37.780Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:38.530Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:39.604Z INFO inventory GET /health 200 58ms
+2026-12-10T15:28:42.392Z WARN profile heap usage above 90%
+2026-12-10T15:28:43.732Z WARN profile heap usage above 90%
+2026-12-10T15:28:43.801Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:44.370Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:46.866Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:49.215Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:50.413Z WARN profile heap usage above 90%
+2026-12-10T15:28:50.730Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:51.469Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:54.166Z WARN profile heap usage above 90%
+2026-12-10T15:28:54.429Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:54.451Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:28:59.812Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:00.788Z INFO profile request handled path=/api/search status=200 dur=29ms
+2026-12-10T15:29:03.522Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:05.291Z INFO billing cache hit key=user:4584
+2026-12-10T15:29:08.587Z INFO shipping request handled path=/api/users/me status=200 dur=64ms
+2026-12-10T15:29:08.729Z INFO billing GET /health 200 85ms
+2026-12-10T15:29:10.200Z WARN profile heap usage above 90%
+2026-12-10T15:29:10.889Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:11.085Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:12.160Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:17.532Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:18.183Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:18.628Z INFO billing GET /health 200 74ms
+2026-12-10T15:29:19.969Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:20.086Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:20.357Z INFO gateway cache hit key=user:40381
+2026-12-10T15:29:20.790Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:22.014Z WARN profile heap usage above 90%
+2026-12-10T15:29:26.242Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:27.612Z WARN profile heap usage above 90%
+2026-12-10T15:29:29.679Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:31.727Z WARN profile heap usage above 90%
+2026-12-10T15:29:32.215Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:32.592Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:36.956Z WARN profile heap usage above 90%
+2026-12-10T15:29:37.189Z INFO billing GET /health 200 7ms
+2026-12-10T15:29:37.793Z WARN profile heap usage above 90%
+2026-12-10T15:29:38.154Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:38.542Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:38.754Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:40.234Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:42.621Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:43.844Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T15:29:43.978Z INFO billing request handled path=/api/cart status=200 dur=63ms
+2026-12-10T15:29:45.162Z DEBUG billing pool stats active=3 idle=6
+2026-12-10T15:29:46.441Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:49.337Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:49.587Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:52.756Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:56.299Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:57.028Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:29:57.161Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:30:01.350Z ERROR profile java.lang.OutOfMemoryError: Java heap space
+2026-12-10T15:30:22.372Z WARN notify slow request path=/api/items dur=1464ms

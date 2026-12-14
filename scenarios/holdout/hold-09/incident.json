@@ -1,0 +1,7 @@
+{
+ "id": "hold-09",
+ "title": "inventory: page latency",
+ "alert": "PagerDuty: inventory error budget burn above 10x",
+ "service": "inventory",
+ "opened_at": "2026-12-10T14:56:00Z"
+}

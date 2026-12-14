@@ -1,0 +1,1899 @@
+2026-12-10T14:00:14.624Z INFO notify GET /health 200 26ms
+2026-12-10T14:00:35.479Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:00:43.392Z INFO shipping request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:00:44.462Z INFO shipping GET /health 200 4ms
+2026-12-10T14:00:50.065Z INFO billing scheduled job sync_prices finished in 80ms
+2026-12-10T14:00:57.605Z INFO gateway request handled path=/api/orders status=200 dur=57ms
+2026-12-10T14:00:57.644Z INFO profile request handled path=/api/prices status=200 dur=36ms
+2026-12-10T14:01:08.723Z INFO profile cache hit key=user:50842
+2026-12-10T14:01:09.384Z DEBUG gateway pool stats active=3 idle=5
+2026-12-10T14:01:21.298Z INFO profile request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:01:34.758Z INFO shipping GET /health 200 78ms
+2026-12-10T14:01:38.693Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:01:44.369Z INFO gateway request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:01:45.323Z INFO profile GET /health 200 30ms
+2026-12-10T14:01:46.958Z INFO gateway request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:01:53.295Z INFO billing GET /health 200 62ms
+2026-12-10T14:02:01.421Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:02:03.680Z INFO profile cache hit key=user:75905
+2026-12-10T14:02:14.778Z INFO billing request handled path=/api/cart status=200 dur=17ms
+2026-12-10T14:02:18.021Z INFO notify request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:02:18.991Z INFO notify cache hit key=user:89238
+2026-12-10T14:02:20.689Z INFO shipping request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:02:21.832Z INFO inventory request handled path=/api/orders status=200 dur=22ms
+2026-12-10T14:02:22.890Z INFO notify request handled path=/api/session status=200 dur=46ms
+2026-12-10T14:02:58.395Z DEBUG inventory pool stats active=3 idle=3
+2026-12-10T14:02:59.499Z INFO gateway request handled path=/api/prices status=200 dur=54ms
+2026-12-10T14:03:09.639Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:03:09.797Z DEBUG inventory pool stats active=4 idle=7
+2026-12-10T14:03:25.923Z DEBUG billing pool stats active=8 idle=9
+2026-12-10T14:03:28.470Z DEBUG notify pool stats active=6 idle=7
+2026-12-10T14:03:29.005Z INFO inventory request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:03:39.142Z INFO notify cache hit key=user:47856
+2026-12-10T14:03:45.036Z INFO notify request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:03:50.462Z INFO inventory cache hit key=user:20678
+2026-12-10T14:03:59.471Z INFO shipping request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:04:02.448Z INFO billing cache hit key=user:83355
+2026-12-10T14:04:05.793Z INFO shipping request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:04:06.349Z INFO notify request handled path=/api/items status=200 dur=31ms
+2026-12-10T14:04:09.942Z INFO inventory request handled path=/api/cart status=200 dur=11ms
+2026-12-10T14:04:12.776Z INFO notify request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:04:37.934Z INFO notify cache hit key=user:28747
+2026-12-10T14:04:42.329Z INFO billing cache hit key=user:62762
+2026-12-10T14:04:42.346Z INFO notify cache hit key=user:24804
+2026-12-10T14:04:43.992Z INFO gateway scheduled job sync_prices finished in 11ms
+2026-12-10T14:04:47.693Z DEBUG billing pool stats active=0 idle=3
+2026-12-10T14:04:49.786Z DEBUG gateway pool stats active=5 idle=3
+2026-12-10T14:05:03.737Z INFO billing GET /health 200 89ms
+2026-12-10T14:05:10.747Z INFO notify scheduled job sync_prices finished in 88ms
+2026-12-10T14:05:14.587Z INFO profile request handled path=/api/session status=200 dur=20ms
+2026-12-10T14:05:16.392Z INFO gateway request handled path=/api/items status=200 dur=22ms
+2026-12-10T14:05:20.688Z INFO shipping scheduled job sync_prices finished in 86ms
+2026-12-10T14:05:25.315Z INFO inventory request handled path=/api/orders status=200 dur=33ms
+2026-12-10T14:05:33.010Z INFO gateway cache hit key=user:96980
+2026-12-10T14:05:50.508Z INFO profile request handled path=/api/search status=200 dur=78ms
+2026-12-10T14:05:53.129Z INFO billing cache hit key=user:63140
+2026-12-10T14:06:10.895Z INFO billing request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:06:13.394Z INFO billing request handled path=/api/prices status=200 dur=26ms
+2026-12-10T14:06:15.838Z INFO inventory request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T14:06:16.171Z INFO billing request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:06:20.102Z INFO shipping GET /health 200 4ms
+2026-12-10T14:06:21.451Z DEBUG billing pool stats active=6 idle=5
+2026-12-10T14:06:21.818Z INFO profile GET /health 200 27ms
+2026-12-10T14:06:29.811Z INFO inventory GET /health 200 65ms
+2026-12-10T14:06:48.153Z INFO inventory GET /health 200 25ms
+2026-12-10T14:06:48.831Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:06:49.105Z INFO inventory request handled path=/api/items status=200 dur=24ms
+2026-12-10T14:06:55.696Z INFO notify request handled path=/api/prices status=200 dur=14ms
+2026-12-10T14:07:01.267Z INFO profile request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:07:03.223Z INFO shipping GET /health 200 44ms
+2026-12-10T14:07:05.012Z INFO shipping request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:07:07.364Z INFO gateway GET /health 200 82ms
+2026-12-10T14:07:08.303Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:07:26.086Z INFO notify request handled path=/api/search status=200 dur=83ms
+2026-12-10T14:07:37.347Z INFO inventory GET /health 200 50ms
+2026-12-10T14:07:41.992Z INFO billing request handled path=/api/session status=200 dur=22ms
+2026-12-10T14:07:45.197Z INFO shipping request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T14:07:58.903Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:08:04.179Z INFO inventory request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:08:07.213Z INFO inventory GET /health 200 88ms
+2026-12-10T14:08:10.761Z INFO inventory request handled path=/api/orders status=200 dur=69ms
+2026-12-10T14:08:26.848Z INFO gateway request handled path=/api/prices status=200 dur=43ms
+2026-12-10T14:08:36.761Z INFO billing request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T14:08:41.716Z INFO gateway request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:08:49.122Z INFO shipping GET /health 200 29ms
+2026-12-10T14:08:49.757Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:09:15.182Z INFO profile GET /health 200 30ms
+2026-12-10T14:09:17.204Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:09:17.959Z INFO shipping GET /health 200 7ms
+2026-12-10T14:09:27.477Z INFO gateway cache hit key=user:74731
+2026-12-10T14:09:30.018Z INFO gateway GET /health 200 58ms
+2026-12-10T14:09:37.214Z INFO profile GET /health 200 7ms
+2026-12-10T14:09:48.827Z INFO billing cache hit key=user:17420
+2026-12-10T14:10:04.528Z INFO inventory request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T14:10:10.608Z INFO gateway cache hit key=user:52501
+2026-12-10T14:10:12.350Z INFO billing request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:10:16.927Z INFO billing GET /health 200 5ms
+2026-12-10T14:10:26.302Z INFO shipping request handled path=/api/orders status=200 dur=87ms
+2026-12-10T14:10:33.776Z INFO notify request handled path=/api/session status=200 dur=37ms
+2026-12-10T14:10:35.486Z INFO profile request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:10:38.138Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:10:46.339Z INFO billing cache hit key=user:47390
+2026-12-10T14:10:47.798Z INFO inventory request handled path=/api/prices status=200 dur=85ms
+2026-12-10T14:10:52.435Z INFO notify cache hit key=user:43736
+2026-12-10T14:10:56.215Z INFO profile scheduled job sync_prices finished in 69ms
+2026-12-10T14:10:58.650Z INFO notify GET /health 200 60ms
+2026-12-10T14:10:58.718Z INFO gateway request handled path=/api/orders status=200 dur=25ms
+2026-12-10T14:11:04.744Z INFO inventory request handled path=/api/cart status=200 dur=12ms
+2026-12-10T14:11:16.549Z DEBUG shipping pool stats active=7 idle=9
+2026-12-10T14:11:22.905Z INFO notify cache hit key=user:57797
+2026-12-10T14:11:42.191Z INFO profile cache hit key=user:88686
+2026-12-10T14:11:46.802Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:11:55.816Z INFO inventory request handled path=/api/users/me status=200 dur=66ms
+2026-12-10T14:11:57.646Z WARN profile slow request path=/api/search dur=1284ms
+2026-12-10T14:12:01.589Z INFO inventory request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T14:12:02.365Z INFO billing GET /health 200 78ms
+2026-12-10T14:12:03.709Z INFO billing request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:12:06.324Z INFO gateway request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:12:07.030Z INFO notify cache hit key=user:97038
+2026-12-10T14:12:25.975Z INFO billing request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:12:34.160Z WARN inventory slow request path=/api/items dur=1365ms
+2026-12-10T14:12:39.747Z DEBUG shipping pool stats active=0 idle=1
+2026-12-10T14:12:43.369Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:12:53.705Z INFO shipping request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:13:00.377Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T14:13:08.210Z INFO inventory request handled path=/api/items status=200 dur=27ms
+2026-12-10T14:13:10.118Z WARN gateway slow request path=/api/session dur=1377ms
+2026-12-10T14:13:25.103Z INFO shipping GET /health 200 64ms
+2026-12-10T14:13:39.409Z INFO billing request handled path=/api/items status=200 dur=45ms
+2026-12-10T14:13:40.433Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T14:13:49.145Z INFO billing cache hit key=user:83800
+2026-12-10T14:14:02.637Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:14:03.376Z INFO inventory cache hit key=user:1654
+2026-12-10T14:14:24.105Z WARN inventory slow request path=/api/cart dur=1186ms
+2026-12-10T14:14:28.270Z INFO inventory GET /health 200 12ms
+2026-12-10T14:14:30.364Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:14:32.202Z INFO notify request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:14:35.136Z INFO notify GET /health 200 15ms
+2026-12-10T14:14:39.161Z INFO profile cache hit key=user:68930
+2026-12-10T14:14:44.514Z DEBUG profile pool stats active=7 idle=9
+2026-12-10T14:14:59.729Z INFO profile GET /health 200 48ms
+2026-12-10T14:15:01.397Z INFO gateway cache hit key=user:93302
+2026-12-10T14:15:13.381Z DEBUG billing pool stats active=6 idle=3
+2026-12-10T14:15:24.676Z INFO gateway cache hit key=user:71647
+2026-12-10T14:15:25.246Z INFO gateway request handled path=/api/users/me status=200 dur=54ms
+2026-12-10T14:15:32.503Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T14:15:35.402Z INFO profile request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:15:37.150Z INFO gateway GET /health 200 4ms
+2026-12-10T14:15:37.263Z DEBUG inventory pool stats active=0 idle=0
+2026-12-10T14:15:38.912Z INFO profile cache hit key=user:27557
+2026-12-10T14:15:54.964Z INFO profile request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:16:10.256Z INFO profile request handled path=/api/cart status=200 dur=15ms
+2026-12-10T14:16:13.531Z INFO inventory request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:16:15.137Z INFO profile cache hit key=user:97653
+2026-12-10T14:16:21.380Z INFO inventory request handled path=/api/prices status=200 dur=72ms
+2026-12-10T14:16:34.776Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:16:35.689Z INFO inventory request handled path=/api/cart status=200 dur=22ms
+2026-12-10T14:16:58.384Z INFO notify cache hit key=user:3424
+2026-12-10T14:16:59.874Z INFO billing request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:17:03.965Z INFO profile GET /health 200 32ms
+2026-12-10T14:17:22.453Z INFO notify request handled path=/api/search status=200 dur=34ms
+2026-12-10T14:17:25.899Z INFO gateway request handled path=/api/items status=200 dur=27ms
+2026-12-10T14:17:28.513Z INFO shipping cache hit key=user:23309
+2026-12-10T14:17:39.855Z INFO inventory request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:17:44.564Z INFO inventory cache hit key=user:44560
+2026-12-10T14:17:50.042Z INFO notify GET /health 200 52ms
+2026-12-10T14:17:50.244Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:18:13.329Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:18:28.706Z INFO billing request handled path=/api/prices status=200 dur=68ms
+2026-12-10T14:18:34.513Z INFO billing cache hit key=user:62120
+2026-12-10T14:18:36.091Z INFO shipping request handled path=/api/items status=200 dur=36ms
+2026-12-10T14:18:40.278Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:18:40.965Z INFO inventory GET /health 200 21ms
+2026-12-10T14:18:44.255Z INFO profile cache hit key=user:51861
+2026-12-10T14:18:48.210Z INFO gateway GET /health 200 80ms
+2026-12-10T14:18:48.607Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:19:10.384Z INFO gateway cache hit key=user:84841
+2026-12-10T14:19:26.394Z INFO profile cache hit key=user:86505
+2026-12-10T14:19:27.179Z INFO billing GET /health 200 81ms
+2026-12-10T14:19:32.237Z INFO billing request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:19:34.863Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:19:38.766Z INFO profile scheduled job sync_prices finished in 43ms
+2026-12-10T14:19:42.181Z DEBUG shipping pool stats active=4 idle=5
+2026-12-10T14:19:44.276Z INFO profile GET /health 200 7ms
+2026-12-10T14:19:46.781Z INFO notify cache hit key=user:20259
+2026-12-10T14:19:49.704Z INFO profile request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:19:50.375Z DEBUG notify pool stats active=8 idle=9
+2026-12-10T14:19:53.846Z WARN billing slow request path=/api/users/me dur=1254ms
+2026-12-10T14:19:55.068Z INFO shipping GET /health 200 36ms
+2026-12-10T14:20:10.337Z INFO inventory request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:20:10.442Z INFO gateway request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:20:17.752Z INFO shipping request handled path=/api/items status=200 dur=31ms
+2026-12-10T14:20:23.808Z INFO shipping GET /health 200 30ms
+2026-12-10T14:20:25.339Z INFO inventory GET /health 200 48ms
+2026-12-10T14:20:25.387Z INFO shipping request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:20:40.363Z INFO profile request handled path=/api/orders status=200 dur=75ms
+2026-12-10T14:20:49.735Z INFO profile cache hit key=user:27945
+2026-12-10T14:20:59.753Z INFO profile request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:21:00.450Z INFO shipping request handled path=/api/prices status=200 dur=10ms
+2026-12-10T14:21:14.767Z INFO profile cache hit key=user:33944
+2026-12-10T14:21:17.861Z INFO notify request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:21:19.792Z DEBUG notify pool stats active=9 idle=0
+2026-12-10T14:21:21.794Z INFO notify request handled path=/api/orders status=200 dur=83ms
+2026-12-10T14:21:26.408Z INFO inventory cache hit key=user:77136
+2026-12-10T14:21:34.900Z WARN shipping slow request path=/api/prices dur=1146ms
+2026-12-10T14:21:38.972Z INFO notify request handled path=/api/session status=200 dur=34ms
+2026-12-10T14:21:39.359Z INFO notify cache hit key=user:47415
+2026-12-10T14:21:49.649Z INFO shipping GET /health 200 9ms
+2026-12-10T14:21:55.913Z INFO inventory cache hit key=user:89890
+2026-12-10T14:21:56.077Z INFO shipping GET /health 200 51ms
+2026-12-10T14:21:56.585Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:22:11.341Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:22:18.087Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:22:30.137Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:22:33.307Z DEBUG inventory pool stats active=2 idle=4
+2026-12-10T14:22:34.449Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:22:37.780Z INFO inventory request handled path=/api/search status=200 dur=19ms
+2026-12-10T14:22:41.832Z INFO billing request handled path=/api/items status=200 dur=47ms
+2026-12-10T14:22:42.799Z INFO inventory GET /health 200 56ms
+2026-12-10T14:23:09.475Z INFO billing request handled path=/api/search status=200 dur=86ms
+2026-12-10T14:23:29.683Z DEBUG notify pool stats active=2 idle=5
+2026-12-10T14:23:33.319Z INFO gateway GET /health 200 55ms
+2026-12-10T14:23:41.017Z INFO notify GET /health 200 89ms
+2026-12-10T14:24:03.070Z DEBUG inventory pool stats active=0 idle=6
+2026-12-10T14:24:16.407Z INFO profile request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:24:21.063Z INFO shipping GET /health 200 41ms
+2026-12-10T14:24:27.140Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:24:36.884Z INFO shipping request handled path=/api/cart status=200 dur=44ms
+2026-12-10T14:24:41.762Z INFO notify request handled path=/api/search status=200 dur=83ms
+2026-12-10T14:24:57.898Z INFO gateway scheduled job sync_prices finished in 77ms
+2026-12-10T14:25:07.340Z INFO notify GET /health 200 86ms
+2026-12-10T14:25:09.927Z INFO gateway request handled path=/api/session status=200 dur=26ms
+2026-12-10T14:25:10.734Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:25:21.951Z INFO shipping request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:25:22.571Z INFO shipping cache hit key=user:59968
+2026-12-10T14:25:29.022Z INFO gateway request handled path=/api/prices status=200 dur=88ms
+2026-12-10T14:25:38.567Z INFO gateway cache hit key=user:62580
+2026-12-10T14:25:42.833Z INFO profile GET /health 200 31ms
+2026-12-10T14:25:46.335Z DEBUG inventory pool stats active=0 idle=8
+2026-12-10T14:25:47.642Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:25:58.248Z INFO shipping cache hit key=user:24777
+2026-12-10T14:26:04.765Z INFO profile request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:26:18.618Z INFO inventory cache hit key=user:52853
+2026-12-10T14:26:20.256Z INFO shipping request handled path=/api/prices status=200 dur=40ms
+2026-12-10T14:26:29.117Z INFO gateway request handled path=/api/search status=200 dur=41ms
+2026-12-10T14:26:30.600Z INFO billing request handled path=/api/orders status=200 dur=87ms
+2026-12-10T14:26:48.402Z WARN inventory slow request path=/api/items dur=1395ms
+2026-12-10T14:26:55.449Z INFO billing request handled path=/api/prices status=200 dur=43ms
+2026-12-10T14:27:05.085Z INFO shipping GET /health 200 86ms
+2026-12-10T14:27:13.477Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:27:14.845Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:27:19.947Z INFO billing GET /health 200 41ms
+2026-12-10T14:27:21.548Z WARN notify slow request path=/api/users/me dur=953ms
+2026-12-10T14:27:23.476Z INFO shipping cache hit key=user:60975
+2026-12-10T14:27:25.213Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:27:26.913Z INFO profile GET /health 200 31ms
+2026-12-10T14:27:35.438Z INFO notify cache hit key=user:65389
+2026-12-10T14:27:35.461Z INFO gateway scheduled job sync_prices finished in 54ms
+2026-12-10T14:27:43.504Z DEBUG gateway pool stats active=5 idle=2
+2026-12-10T14:27:50.292Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:27:51.639Z INFO notify request handled path=/api/items status=200 dur=69ms
+2026-12-10T14:27:52.451Z INFO billing request handled path=/api/orders status=200 dur=47ms
+2026-12-10T14:27:53.467Z INFO gateway request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:28:06.380Z INFO profile cache hit key=user:71743
+2026-12-10T14:28:06.770Z INFO shipping GET /health 200 90ms
+2026-12-10T14:28:08.674Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:28:14.473Z INFO profile request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:28:14.639Z INFO shipping request handled path=/api/items status=200 dur=70ms
+2026-12-10T14:28:19.834Z INFO gateway request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:28:22.244Z INFO shipping request handled path=/api/cart status=200 dur=64ms
+2026-12-10T14:28:30.996Z INFO billing request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:28:37.450Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:28:45.466Z INFO notify GET /health 200 13ms
+2026-12-10T14:29:02.773Z INFO billing GET /health 200 68ms
+2026-12-10T14:29:06.428Z DEBUG billing pool stats active=5 idle=0
+2026-12-10T14:29:17.554Z DEBUG gateway pool stats active=2 idle=3
+2026-12-10T14:29:24.177Z INFO inventory GET /health 200 30ms
+2026-12-10T14:29:35.088Z INFO gateway request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T14:29:41.290Z INFO profile GET /health 200 80ms
+2026-12-10T14:29:42.221Z INFO shipping request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:29:48.128Z INFO shipping cache hit key=user:51226
+2026-12-10T14:29:57.006Z INFO profile request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:29:57.611Z INFO gateway cache hit key=user:7841
+2026-12-10T14:29:59.874Z INFO inventory request handled path=/api/prices status=200 dur=56ms
+2026-12-10T14:30:10.197Z INFO inventory GET /health 200 9ms
+2026-12-10T14:30:21.801Z INFO gateway request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T14:30:23.070Z INFO shipping cache hit key=user:35101
+2026-12-10T14:30:39.767Z DEBUG inventory pool stats active=6 idle=1
+2026-12-10T14:30:46.350Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:30:47.608Z INFO inventory cache hit key=user:25270
+2026-12-10T14:30:55.910Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:30:56.391Z INFO shipping GET /health 200 25ms
+2026-12-10T14:31:05.969Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:31:12.535Z INFO notify cache hit key=user:96712
+2026-12-10T14:31:14.261Z INFO inventory GET /health 200 49ms
+2026-12-10T14:31:17.875Z INFO billing cache hit key=user:81395
+2026-12-10T14:31:23.964Z INFO profile request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:31:24.202Z INFO notify GET /health 200 47ms
+2026-12-10T14:31:26.758Z INFO shipping cache hit key=user:51177
+2026-12-10T14:31:31.462Z INFO inventory request handled path=/api/prices status=200 dur=19ms
+2026-12-10T14:31:34.084Z INFO shipping request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:31:37.004Z INFO gateway request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:31:42.201Z INFO notify request handled path=/api/prices status=200 dur=57ms
+2026-12-10T14:31:45.308Z DEBUG gateway pool stats active=1 idle=9
+2026-12-10T14:31:46.247Z INFO notify request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:31:47.679Z INFO gateway GET /health 200 90ms
+2026-12-10T14:31:55.626Z INFO shipping request handled path=/api/cart status=200 dur=20ms
+2026-12-10T14:32:12.255Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:32:20.114Z INFO notify request handled path=/api/prices status=200 dur=77ms
+2026-12-10T14:32:27.563Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:32:28.318Z INFO inventory cache hit key=user:22231
+2026-12-10T14:32:32.192Z DEBUG notify pool stats active=3 idle=8
+2026-12-10T14:32:37.652Z INFO inventory GET /health 200 50ms
+2026-12-10T14:32:46.015Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:32:48.020Z DEBUG inventory pool stats active=6 idle=2
+2026-12-10T14:32:56.624Z INFO profile GET /health 200 87ms
+2026-12-10T14:33:03.113Z INFO gateway request handled path=/api/cart status=200 dur=76ms
+2026-12-10T14:33:05.223Z INFO gateway GET /health 200 84ms
+2026-12-10T14:33:11.532Z INFO billing request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:33:16.017Z INFO notify scheduled job sync_prices finished in 53ms
+2026-12-10T14:33:26.575Z INFO gateway request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:33:42.842Z INFO inventory GET /health 200 62ms
+2026-12-10T14:33:46.955Z INFO gateway request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:33:48.939Z WARN inventory slow request path=/api/prices dur=1314ms
+2026-12-10T14:33:52.352Z INFO inventory GET /health 200 26ms
+2026-12-10T14:33:52.800Z INFO gateway request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:33:58.011Z INFO gateway GET /health 200 65ms
+2026-12-10T14:33:59.715Z INFO notify GET /health 200 61ms
+2026-12-10T14:34:06.435Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:34:15.906Z INFO shipping GET /health 200 8ms
+2026-12-10T14:34:18.384Z INFO profile cache hit key=user:24102
+2026-12-10T14:34:23.103Z INFO notify request handled path=/api/orders status=200 dur=51ms
+2026-12-10T14:34:27.857Z INFO gateway GET /health 200 49ms
+2026-12-10T14:34:27.923Z INFO gateway request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:34:46.314Z WARN notify slow request path=/api/search dur=1422ms
+2026-12-10T14:34:55.450Z INFO profile request handled path=/api/prices status=200 dur=33ms
+2026-12-10T14:34:59.265Z INFO billing request handled path=/api/orders status=200 dur=39ms
+2026-12-10T14:35:02.098Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:35:11.646Z INFO gateway GET /health 200 57ms
+2026-12-10T14:35:13.191Z INFO profile request handled path=/api/search status=200 dur=60ms
+2026-12-10T14:35:22.473Z INFO inventory request handled path=/api/prices status=200 dur=59ms
+2026-12-10T14:35:25.822Z INFO shipping GET /health 200 13ms
+2026-12-10T14:35:29.983Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:35:31.754Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:35:34.048Z DEBUG inventory pool stats active=1 idle=3
+2026-12-10T14:35:37.035Z INFO gateway cache hit key=user:38881
+2026-12-10T14:35:37.622Z INFO inventory GET /health 200 17ms
+2026-12-10T14:35:40.741Z INFO profile cache hit key=user:14015
+2026-12-10T14:35:42.683Z INFO billing GET /health 200 80ms
+2026-12-10T14:35:53.981Z INFO notify GET /health 200 15ms
+2026-12-10T14:35:54.785Z WARN gateway slow request path=/api/users/me dur=984ms
+2026-12-10T14:35:58.030Z INFO inventory cache hit key=user:15181
+2026-12-10T14:35:58.644Z INFO profile request handled path=/api/orders status=200 dur=62ms
+2026-12-10T14:36:23.942Z INFO shipping GET /health 200 65ms
+2026-12-10T14:36:26.760Z INFO profile cache hit key=user:55841
+2026-12-10T14:36:35.161Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:36:38.065Z INFO notify request handled path=/api/search status=200 dur=73ms
+2026-12-10T14:36:51.837Z INFO shipping cache hit key=user:52265
+2026-12-10T14:36:53.933Z INFO notify cache hit key=user:88411
+2026-12-10T14:37:07.774Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:37:27.486Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:37:34.024Z INFO billing request handled path=/api/session status=200 dur=38ms
+2026-12-10T14:37:41.606Z INFO gateway request handled path=/api/search status=200 dur=78ms
+2026-12-10T14:37:50.027Z WARN shipping slow request path=/api/users/me dur=913ms
+2026-12-10T14:37:57.081Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:38:04.215Z INFO inventory GET /health 200 5ms
+2026-12-10T14:38:04.500Z INFO inventory GET /health 200 70ms
+2026-12-10T14:38:07.900Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:38:12.156Z INFO inventory cache hit key=user:38898
+2026-12-10T14:38:22.571Z INFO billing request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:38:33.516Z INFO billing request handled path=/api/items status=200 dur=89ms
+2026-12-10T14:38:33.818Z INFO shipping request handled path=/api/session status=200 dur=68ms
+2026-12-10T14:38:37.401Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:38:46.967Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:38:52.498Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:39:00.278Z INFO notify cache hit key=user:79137
+2026-12-10T14:39:06.893Z INFO inventory GET /health 200 62ms
+2026-12-10T14:39:12.506Z INFO billing GET /health 200 50ms
+2026-12-10T14:39:16.568Z INFO billing request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:39:17.604Z INFO shipping GET /health 200 39ms
+2026-12-10T14:39:22.347Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:39:23.312Z INFO gateway GET /health 200 69ms
+2026-12-10T14:39:26.516Z INFO profile GET /health 200 57ms
+2026-12-10T14:39:30.780Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:39:35.731Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:39:42.113Z DEBUG profile pool stats active=5 idle=0
+2026-12-10T14:39:42.185Z INFO notify request handled path=/api/cart status=200 dur=44ms
+2026-12-10T14:39:58.843Z INFO gateway cache hit key=user:91219
+2026-12-10T14:40:05.536Z INFO notify GET /health 200 78ms
+2026-12-10T14:40:08.922Z INFO gateway request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:40:17.224Z INFO gateway request handled path=/api/prices status=200 dur=43ms
+2026-12-10T14:40:26.618Z INFO notify request handled path=/api/cart status=200 dur=58ms
+2026-12-10T14:40:29.833Z INFO gateway cache hit key=user:97759
+2026-12-10T14:40:35.533Z INFO notify GET /health 200 84ms
+2026-12-10T14:40:37.206Z INFO gateway cache hit key=user:78361
+2026-12-10T14:40:46.247Z INFO billing request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:40:50.448Z DEBUG inventory pool stats active=9 idle=9
+2026-12-10T14:40:55.215Z INFO billing scheduled job sync_prices finished in 26ms
+2026-12-10T14:40:57.628Z INFO notify cache hit key=user:33749
+2026-12-10T14:40:58.464Z INFO shipping GET /health 200 18ms
+2026-12-10T14:41:00.305Z INFO gateway GET /health 200 60ms
+2026-12-10T14:41:01.416Z INFO notify request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:41:05.954Z INFO gateway GET /health 200 67ms
+2026-12-10T14:41:08.407Z INFO billing request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:41:15.904Z INFO gateway GET /health 200 44ms
+2026-12-10T14:41:48.543Z INFO gateway GET /health 200 30ms
+2026-12-10T14:41:57.861Z DEBUG inventory pool stats active=7 idle=3
+2026-12-10T14:42:02.625Z INFO notify request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:42:14.677Z INFO notify cache hit key=user:87738
+2026-12-10T14:42:18.250Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:42:27.531Z INFO inventory cache hit key=user:32312
+2026-12-10T14:42:31.175Z INFO shipping request handled path=/api/session status=200 dur=5ms
+2026-12-10T14:42:34.545Z INFO billing request handled path=/api/prices status=200 dur=79ms
+2026-12-10T14:42:39.188Z INFO notify GET /health 200 4ms
+2026-12-10T14:43:06.291Z INFO profile cache hit key=user:76608
+2026-12-10T14:43:13.983Z INFO profile GET /health 200 87ms
+2026-12-10T14:43:15.959Z INFO profile request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:43:23.817Z INFO inventory scheduled job sync_prices finished in 34ms
+2026-12-10T14:43:30.776Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:43:31.098Z INFO profile scheduled job sync_prices finished in 14ms
+2026-12-10T14:43:34.702Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:43:38.551Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:43:45.228Z INFO billing request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:44:09.864Z INFO inventory GET /health 200 18ms
+2026-12-10T14:44:10.288Z INFO billing cache hit key=user:60820
+2026-12-10T14:44:15.153Z WARN inventory slow request path=/api/orders dur=1480ms
+2026-12-10T14:44:21.646Z INFO billing cache hit key=user:92412
+2026-12-10T14:44:27.963Z INFO inventory request handled path=/api/session status=200 dur=12ms
+2026-12-10T14:44:30.354Z INFO profile GET /health 200 10ms
+2026-12-10T14:44:32.387Z DEBUG inventory pool stats active=0 idle=0
+2026-12-10T14:44:36.134Z INFO gateway cache hit key=user:16984
+2026-12-10T14:44:44.875Z INFO notify request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:44:45.917Z INFO billing request handled path=/api/search status=200 dur=43ms
+2026-12-10T14:44:46.103Z INFO inventory cache hit key=user:64657
+2026-12-10T14:44:46.801Z INFO inventory scheduled job sync_prices finished in 37ms
+2026-12-10T14:44:54.029Z INFO notify scheduled job sync_prices finished in 53ms
+2026-12-10T14:44:57.839Z INFO notify cache hit key=user:30480
+2026-12-10T14:45:01.105Z WARN inventory slow request path=/api/search dur=1202ms
+2026-12-10T14:45:03.999Z INFO gateway cache hit key=user:87750
+2026-12-10T14:45:06.601Z INFO notify request handled path=/api/session status=200 dur=17ms
+2026-12-10T14:45:09.781Z INFO billing cache hit key=user:33823
+2026-12-10T14:45:25.024Z INFO notify request handled path=/api/orders status=200 dur=81ms
+2026-12-10T14:45:32.334Z INFO shipping request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:45:39.235Z DEBUG notify pool stats active=2 idle=2
+2026-12-10T14:45:39.501Z DEBUG shipping pool stats active=6 idle=6
+2026-12-10T14:45:45.080Z INFO gateway scheduled job sync_prices finished in 18ms
+2026-12-10T14:46:04.934Z INFO shipping cache hit key=user:19679
+2026-12-10T14:46:08.293Z INFO gateway cache hit key=user:59976
+2026-12-10T14:46:09.959Z INFO billing cache hit key=user:8821
+2026-12-10T14:46:14.043Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:46:14.723Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:46:16.370Z DEBUG inventory pool stats active=5 idle=0
+2026-12-10T14:46:38.329Z DEBUG shipping pool stats active=5 idle=4
+2026-12-10T14:46:41.644Z INFO billing cache hit key=user:10979
+2026-12-10T14:46:51.030Z INFO notify scheduled job sync_prices finished in 10ms
+2026-12-10T14:47:00.904Z INFO notify GET /health 200 35ms
+2026-12-10T14:47:08.308Z INFO inventory request handled path=/api/cart status=200 dur=53ms
+2026-12-10T14:47:08.531Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:47:15.485Z INFO billing request handled path=/api/session status=200 dur=57ms
+2026-12-10T14:47:16.922Z DEBUG inventory pool stats active=0 idle=2
+2026-12-10T14:47:22.332Z INFO profile request handled path=/api/search status=200 dur=64ms
+2026-12-10T14:47:23.445Z INFO notify cache hit key=user:15954
+2026-12-10T14:47:24.033Z INFO inventory GET /health 200 81ms
+2026-12-10T14:47:33.147Z INFO gateway GET /health 200 55ms
+2026-12-10T14:47:33.238Z DEBUG gateway pool stats active=3 idle=8
+2026-12-10T14:47:33.522Z INFO inventory GET /health 200 45ms
+2026-12-10T14:47:33.785Z INFO inventory GET /health 200 69ms
+2026-12-10T14:47:40.368Z INFO notify GET /health 200 31ms
+2026-12-10T14:47:44.782Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:47:46.171Z INFO billing cache hit key=user:5055
+2026-12-10T14:47:47.130Z INFO notify GET /health 200 54ms
+2026-12-10T14:47:49.197Z INFO profile request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:47:56.594Z INFO inventory GET /health 200 39ms
+2026-12-10T14:48:12.127Z INFO billing request handled path=/api/session status=200 dur=72ms
+2026-12-10T14:48:18.568Z INFO inventory cache hit key=user:25747
+2026-12-10T14:48:22.413Z INFO profile request handled path=/api/items status=200 dur=43ms
+2026-12-10T14:48:25.910Z INFO inventory GET /health 200 83ms
+2026-12-10T14:48:31.018Z INFO inventory request handled path=/api/prices status=200 dur=77ms
+2026-12-10T14:48:34.238Z INFO inventory request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:48:39.109Z INFO notify request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:48:49.828Z INFO billing cache hit key=user:24826
+2026-12-10T14:48:58.106Z INFO billing GET /health 200 18ms
+2026-12-10T14:48:59.187Z INFO notify GET /health 200 40ms
+2026-12-10T14:48:59.423Z INFO gateway GET /health 200 53ms
+2026-12-10T14:49:03.656Z INFO gateway GET /health 200 73ms
+2026-12-10T14:49:13.575Z INFO gateway cache hit key=user:85690
+2026-12-10T14:49:19.691Z INFO gateway cache hit key=user:80213
+2026-12-10T14:49:21.075Z INFO inventory GET /health 200 20ms
+2026-12-10T14:49:23.340Z INFO shipping GET /health 200 81ms
+2026-12-10T14:49:24.163Z WARN shipping slow request path=/api/prices dur=1462ms
+2026-12-10T14:49:27.367Z INFO billing request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:49:46.201Z INFO billing GET /health 200 57ms
+2026-12-10T14:49:46.507Z INFO profile request handled path=/api/items status=200 dur=36ms
+2026-12-10T14:49:52.627Z INFO billing GET /health 200 62ms
+2026-12-10T14:49:58.463Z INFO shipping scheduled job sync_prices finished in 24ms
+2026-12-10T14:49:59.219Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:50:07.714Z DEBUG notify pool stats active=0 idle=8
+2026-12-10T14:50:15.237Z INFO shipping request handled path=/api/session status=200 dur=73ms
+2026-12-10T14:50:35.492Z INFO shipping GET /health 200 81ms
+2026-12-10T14:50:39.294Z INFO gateway request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:50:44.366Z INFO billing GET /health 200 44ms
+2026-12-10T14:50:44.381Z INFO gateway GET /health 200 6ms
+2026-12-10T14:51:05.470Z INFO billing request handled path=/api/users/me status=200 dur=10ms
+2026-12-10T14:51:06.629Z INFO notify GET /health 200 70ms
+2026-12-10T14:51:24.094Z INFO profile request handled path=/api/prices status=200 dur=83ms
+2026-12-10T14:51:31.111Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:51:31.451Z INFO notify request handled path=/api/orders status=200 dur=80ms
+2026-12-10T14:51:35.235Z INFO inventory request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:51:49.723Z INFO billing request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:51:55.928Z INFO billing request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:51:56.346Z INFO billing request handled path=/api/prices status=200 dur=67ms
+2026-12-10T14:52:37.396Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:52:56.523Z INFO notify request handled path=/api/items status=200 dur=19ms
+2026-12-10T14:53:00.161Z INFO inventory GET /health 200 83ms
+2026-12-10T14:53:08.960Z WARN profile slow request path=/api/users/me dur=1002ms
+2026-12-10T14:53:10.464Z DEBUG profile pool stats active=0 idle=3
+2026-12-10T14:53:19.540Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:53:19.837Z INFO inventory request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:53:27.972Z INFO profile cache hit key=user:36761
+2026-12-10T14:53:29.247Z INFO billing cache hit key=user:52838
+2026-12-10T14:53:48.226Z INFO notify request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:54:03.805Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:04.792Z DEBUG notify pool stats active=9 idle=9
+2026-12-10T14:54:06.896Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:07.211Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:07.996Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:09.040Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:12.556Z INFO gateway scheduled job sync_prices finished in 76ms
+2026-12-10T14:54:12.708Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:15.787Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:16.932Z INFO notify cache hit key=user:55019
+2026-12-10T14:54:17.009Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:17.148Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:17.816Z INFO billing request handled path=/api/orders status=200 dur=8ms
+2026-12-10T14:54:18.552Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:22.229Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:23.373Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:23.925Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:54:25.878Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:26.236Z INFO profile GET /health 200 9ms
+2026-12-10T14:54:27.384Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:54:30.922Z INFO inventory request handled path=/api/session status=200 dur=46ms
+2026-12-10T14:54:31.921Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:33.508Z DEBUG shipping pool stats active=1 idle=8
+2026-12-10T14:54:34.568Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:35.058Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:54:36.949Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:54:40.214Z INFO profile GET /health 200 90ms
+2026-12-10T14:54:40.559Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:54:46.645Z INFO notify request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:54:49.358Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:54:50.847Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:54:54.684Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:04.354Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:05.737Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:06.335Z INFO gateway request handled path=/api/cart status=200 dur=63ms
+2026-12-10T14:55:06.634Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:08.594Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:08.931Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:09.771Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:10.043Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:55:12.425Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:12.770Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:13.468Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:15.682Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:16.583Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:18.898Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:22.258Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:22.422Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:23.274Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:25.007Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:27.633Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:28.195Z INFO shipping GET /health 200 13ms
+2026-12-10T14:55:29.417Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:29.907Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:31.830Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:32.753Z INFO billing request handled path=/api/orders status=200 dur=14ms
+2026-12-10T14:55:35.901Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:35.912Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:36.920Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:41.602Z INFO gateway request handled path=/api/search status=200 dur=4ms
+2026-12-10T14:55:44.311Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:46.335Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:49.680Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:49.866Z INFO profile request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T14:55:50.927Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:55:54.147Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:54.245Z INFO profile cache hit key=user:26950
+2026-12-10T14:55:56.962Z INFO gateway cache hit key=user:20099
+2026-12-10T14:55:58.288Z INFO profile cache hit key=user:45691
+2026-12-10T14:55:58.345Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:55:59.794Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:02.327Z INFO profile cache hit key=user:8188
+2026-12-10T14:56:02.856Z WARN inventory slow request path=/api/session dur=1506ms
+2026-12-10T14:56:03.745Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:04.185Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:04.452Z INFO profile cache hit key=user:82948
+2026-12-10T14:56:05.832Z INFO shipping request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:56:09.298Z INFO notify cache hit key=user:36095
+2026-12-10T14:56:09.911Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:10.259Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:12.060Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:13.197Z DEBUG notify pool stats active=6 idle=1
+2026-12-10T14:56:15.392Z INFO inventory cache hit key=user:99841
+2026-12-10T14:56:18.406Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:19.554Z INFO notify GET /health 200 24ms
+2026-12-10T14:56:20.782Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:20.871Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:21.333Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:22.489Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:23.673Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:24.118Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:24.596Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:29.313Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:34.134Z INFO gateway request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:56:36.119Z INFO profile cache hit key=user:87701
+2026-12-10T14:56:38.180Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:38.635Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:39.364Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:41.224Z INFO profile GET /health 200 62ms
+2026-12-10T14:56:42.068Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:56:44.673Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:45.135Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:46.380Z INFO profile request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T14:56:48.594Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:49.931Z INFO notify request handled path=/api/cart status=200 dur=78ms
+2026-12-10T14:56:53.272Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:57.679Z INFO billing GET /health 200 34ms
+2026-12-10T14:56:57.744Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:56:58.768Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:02.627Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:02.949Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:06.745Z INFO gateway cache hit key=user:55982
+2026-12-10T14:57:08.016Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:09.464Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:57:10.496Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:11.692Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:12.190Z DEBUG shipping pool stats active=8 idle=6
+2026-12-10T14:57:13.510Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:13.801Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:57:17.084Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:18.581Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:18.899Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:22.537Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:27.236Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:27.764Z INFO inventory request handled path=/api/prices status=200 dur=86ms
+2026-12-10T14:57:28.547Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:57:28.578Z INFO shipping cache hit key=user:60289
+2026-12-10T14:57:29.510Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:31.429Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:32.473Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:33.766Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:37.643Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:57:38.383Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:39.942Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:44.884Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:48.353Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:50.221Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:51.481Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:51.999Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:57:56.190Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:56.705Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:57:58.175Z INFO profile cache hit key=user:3023
+2026-12-10T14:57:58.816Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:00.386Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:04.030Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:06.624Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:07.984Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:11.023Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:11.431Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:58:11.592Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:11.753Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:12.312Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:13.071Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:16.035Z INFO profile request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:58:17.191Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:17.399Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:17.888Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:19.285Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:20.594Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:26.073Z INFO shipping cache hit key=user:72570
+2026-12-10T14:58:28.168Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:28.999Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:30.486Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:31.357Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:37.470Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:39.064Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:39.212Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:41.944Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:42.360Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:43.340Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:45.965Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:46.352Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:47.998Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:58:48.304Z INFO billing request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:58:48.544Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:49.854Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:50.163Z INFO shipping cache hit key=user:43433
+2026-12-10T14:58:50.379Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:52.130Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:54.442Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:55.635Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:58:57.125Z INFO notify cache hit key=user:42455
+2026-12-10T14:58:58.946Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:01.718Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:09.244Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:10.501Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:10.749Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:11.885Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:12.371Z INFO billing request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:59:12.373Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:13.594Z INFO shipping cache hit key=user:21353
+2026-12-10T14:59:14.153Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:16.326Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:20.129Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:23.135Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:25.561Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:28.127Z INFO profile cache hit key=user:8095
+2026-12-10T14:59:34.626Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:36.731Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:36.899Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:36.919Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:37.744Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:39.782Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:43.695Z INFO inventory cache hit key=user:35525
+2026-12-10T14:59:43.723Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:45.906Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:59:52.840Z INFO gateway request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:59:53.076Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:53.102Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T14:59:53.553Z INFO gateway cache hit key=user:22227
+2026-12-10T14:59:54.628Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T14:59:56.625Z DEBUG notify pool stats active=1 idle=6
+2026-12-10T14:59:58.873Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:01.086Z INFO notify scheduled job sync_prices finished in 19ms
+2026-12-10T15:00:01.252Z INFO profile scheduled job sync_prices finished in 61ms
+2026-12-10T15:00:01.368Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:00:02.668Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:03.296Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:08.263Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:08.881Z INFO inventory scheduled job sync_prices finished in 22ms
+2026-12-10T15:00:10.932Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:00:12.607Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:00:12.766Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:13.715Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:13.886Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:14.358Z INFO gateway request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T15:00:16.416Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T15:00:16.452Z INFO notify GET /health 200 90ms
+2026-12-10T15:00:17.037Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:00:17.765Z DEBUG notify pool stats active=7 idle=5
+2026-12-10T15:00:19.213Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:19.601Z INFO shipping GET /health 200 68ms
+2026-12-10T15:00:19.806Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:23.738Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:23.881Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:28.169Z INFO shipping request handled path=/api/prices status=200 dur=22ms
+2026-12-10T15:00:31.715Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:32.398Z INFO billing request handled path=/api/orders status=200 dur=60ms
+2026-12-10T15:00:33.632Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:34.410Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:34.612Z INFO shipping GET /health 200 75ms
+2026-12-10T15:00:36.674Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:36.830Z INFO notify cache hit key=user:24790
+2026-12-10T15:00:38.542Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:40.225Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:40.446Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:40.842Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:41.368Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:42.899Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:43.988Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:00:45.779Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:46.877Z INFO profile request handled path=/api/cart status=200 dur=45ms
+2026-12-10T15:00:46.959Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:00:51.784Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:52.947Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:00:54.911Z INFO billing request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T15:00:57.972Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:00.976Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:01.602Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:01.864Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:03.354Z INFO inventory request handled path=/api/orders status=200 dur=17ms
+2026-12-10T15:01:03.549Z INFO profile request handled path=/api/orders status=200 dur=66ms
+2026-12-10T15:01:04.571Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:05.394Z INFO shipping GET /health 200 5ms
+2026-12-10T15:01:05.909Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:08.007Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:08.304Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:08.422Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:10.658Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:11.716Z INFO inventory request handled path=/api/session status=200 dur=61ms
+2026-12-10T15:01:12.055Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:12.137Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:15.690Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:18.814Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:20.322Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:21.318Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:22.056Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:24.903Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:25.894Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:28.864Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:30.651Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:31.655Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:33.596Z INFO gateway request handled path=/api/search status=200 dur=42ms
+2026-12-10T15:01:36.419Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:37.052Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:38.078Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:39.359Z WARN profile slow request path=/api/prices dur=1278ms
+2026-12-10T15:01:39.854Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:41.706Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:46.007Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:50.302Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:56.704Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:01:57.485Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:01:59.450Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:01.336Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:01.789Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:02.283Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:02.381Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:02.619Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T15:02:03.239Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:03.472Z INFO shipping request handled path=/api/session status=200 dur=89ms
+2026-12-10T15:02:03.785Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:04.178Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:09.347Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:09.888Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:13.386Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T15:02:13.621Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:14.807Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:14.841Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:16.623Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T15:02:18.396Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:23.666Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:24.089Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:24.711Z INFO billing request handled path=/api/prices status=200 dur=72ms
+2026-12-10T15:02:24.731Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:26.331Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:26.849Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:32.168Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:33.473Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:34.211Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:34.804Z INFO gateway request handled path=/api/session status=200 dur=34ms
+2026-12-10T15:02:39.734Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:40.750Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:40.826Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:40.936Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:41.271Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:42.293Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:43.062Z DEBUG inventory pool stats active=8 idle=5
+2026-12-10T15:02:44.854Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:46.765Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:47.261Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:51.707Z DEBUG profile pool stats active=7 idle=0
+2026-12-10T15:02:53.435Z DEBUG profile pool stats active=7 idle=9
+2026-12-10T15:02:55.121Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:02:55.529Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:02:55.717Z INFO gateway request handled path=/api/search status=200 dur=28ms
+2026-12-10T15:02:59.966Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T15:03:01.661Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:03:01.783Z WARN profile slow request path=/api/orders dur=1125ms
+2026-12-10T15:03:02.346Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:06.807Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:08.788Z INFO inventory request handled path=/api/orders status=200 dur=21ms
+2026-12-10T15:03:09.052Z DEBUG notify pool stats active=3 idle=1
+2026-12-10T15:03:09.960Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:10.700Z INFO gateway GET /health 200 69ms
+2026-12-10T15:03:12.840Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:18.321Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:03:19.564Z INFO inventory request handled path=/api/cart status=200 dur=4ms
+2026-12-10T15:03:19.751Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:21.115Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:22.909Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:24.829Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:26.010Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:26.718Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:29.370Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:29.928Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:32.476Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:35.419Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:35.577Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:03:36.296Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:03:38.169Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:39.640Z DEBUG shipping pool stats active=5 idle=7
+2026-12-10T15:03:40.234Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:40.494Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:43.716Z INFO inventory cache hit key=user:92790
+2026-12-10T15:03:44.639Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:44.922Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:47.437Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:47.666Z INFO gateway request handled path=/api/prices status=200 dur=25ms
+2026-12-10T15:03:48.831Z INFO inventory request handled path=/api/session status=200 dur=56ms
+2026-12-10T15:03:49.016Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:49.694Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:03:51.461Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:58.048Z INFO profile request handled path=/api/search status=200 dur=35ms
+2026-12-10T15:03:58.502Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:03:58.557Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:02.351Z INFO shipping request handled path=/api/search status=200 dur=39ms
+2026-12-10T15:04:03.517Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:03.753Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:03.891Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:04.076Z INFO profile cache hit key=user:18695
+2026-12-10T15:04:05.526Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:09.071Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:13.719Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:14.142Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:15.069Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:18.335Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:21.155Z INFO billing GET /health 200 6ms
+2026-12-10T15:04:26.813Z INFO shipping GET /health 200 90ms
+2026-12-10T15:04:26.867Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:27.260Z INFO notify request handled path=/api/items status=200 dur=44ms
+2026-12-10T15:04:28.333Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:28.715Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:28.781Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:33.307Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:33.792Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:34.112Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:37.783Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:37.980Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:42.058Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:42.489Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:45.685Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:46.100Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:46.110Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:47.978Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:48.302Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:50.537Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:04:52.378Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:53.330Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:54.125Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:04:54.725Z INFO billing GET /health 200 22ms
+2026-12-10T15:04:55.540Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:00.581Z INFO billing GET /health 200 6ms
+2026-12-10T15:05:00.587Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:00.804Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:02.079Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:03.036Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:05.615Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:08.945Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:09.664Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:10.600Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:13.796Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:14.690Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:15.295Z WARN billing slow request path=/api/cart dur=1396ms
+2026-12-10T15:05:18.011Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:19.491Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:20.505Z INFO notify GET /health 200 68ms
+2026-12-10T15:05:20.830Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:21.210Z INFO billing request handled path=/api/items status=200 dur=81ms
+2026-12-10T15:05:22.182Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:24.350Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:26.084Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:26.858Z INFO notify request handled path=/api/session status=200 dur=9ms
+2026-12-10T15:05:26.895Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:27.393Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:29.132Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:29.596Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:30.493Z INFO inventory request handled path=/api/items status=200 dur=78ms
+2026-12-10T15:05:34.348Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:34.616Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:37.322Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:05:37.950Z INFO inventory request handled path=/api/prices status=200 dur=33ms
+2026-12-10T15:05:39.234Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:43.479Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:46.672Z INFO profile request handled path=/api/orders status=200 dur=56ms
+2026-12-10T15:05:48.382Z INFO notify request handled path=/api/session status=200 dur=12ms
+2026-12-10T15:05:48.921Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:48.991Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:52.145Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:52.849Z INFO gateway request handled path=/api/search status=200 dur=40ms
+2026-12-10T15:05:58.055Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:05:59.146Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:00.556Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:02.855Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:03.537Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:04.270Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:06.477Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:07.912Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:08.565Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:09.031Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:09.119Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:10.753Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:11.083Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:12.285Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:13.595Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:14.801Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:14.869Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:18.011Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:18.806Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:19.582Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:19.715Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:22.853Z INFO profile request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T15:06:23.126Z INFO shipping request handled path=/api/prices status=200 dur=88ms
+2026-12-10T15:06:26.337Z INFO notify scheduled job sync_prices finished in 40ms
+2026-12-10T15:06:26.857Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:29.231Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:29.992Z INFO profile request handled path=/api/cart status=200 dur=82ms
+2026-12-10T15:06:32.249Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:34.170Z INFO inventory GET /health 200 30ms
+2026-12-10T15:06:35.235Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:37.235Z INFO billing GET /health 200 35ms
+2026-12-10T15:06:37.851Z INFO billing GET /health 200 56ms
+2026-12-10T15:06:39.624Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:40.708Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:42.945Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:43.976Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:44.499Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:45.193Z INFO billing request handled path=/api/session status=200 dur=38ms
+2026-12-10T15:06:47.428Z INFO inventory request handled path=/api/session status=200 dur=79ms
+2026-12-10T15:06:48.041Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:56.546Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:06:57.503Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:06:58.152Z INFO inventory scheduled job sync_prices finished in 87ms
+2026-12-10T15:06:59.698Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:00.315Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:00.702Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:02.024Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:03.007Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:04.145Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:06.520Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:07:11.991Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:13.076Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:07:15.356Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:16.435Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:17.148Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:18.338Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:18.690Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T15:07:19.360Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:20.142Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:23.220Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:24.333Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:07:24.959Z INFO billing scheduled job sync_prices finished in 33ms
+2026-12-10T15:07:26.137Z INFO inventory cache hit key=user:8824
+2026-12-10T15:07:27.938Z INFO shipping request handled path=/api/search status=200 dur=40ms
+2026-12-10T15:07:28.380Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:28.389Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:30.015Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:07:32.113Z INFO shipping GET /health 200 39ms
+2026-12-10T15:07:32.173Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:07:32.685Z INFO notify request handled path=/api/cart status=200 dur=85ms
+2026-12-10T15:07:33.606Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:33.991Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:34.909Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:35.962Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:38.009Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:42.094Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:43.080Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T15:07:49.155Z INFO inventory request handled path=/api/users/me status=200 dur=33ms
+2026-12-10T15:07:49.818Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:50.776Z INFO gateway GET /health 200 71ms
+2026-12-10T15:07:50.998Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:53.631Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:53.805Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:07:54.309Z WARN profile slow request path=/api/prices dur=1278ms
+2026-12-10T15:07:56.983Z INFO gateway GET /health 200 37ms
+2026-12-10T15:07:57.146Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:07:59.400Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:02.678Z INFO notify request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T15:08:02.891Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:03.964Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:04.332Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:04.553Z INFO inventory cache hit key=user:28841
+2026-12-10T15:08:07.109Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:07.267Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:08.116Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:11.360Z INFO inventory GET /health 200 32ms
+2026-12-10T15:08:11.911Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:13.898Z INFO billing request handled path=/api/cart status=200 dur=74ms
+2026-12-10T15:08:14.104Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:14.149Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:19.118Z INFO billing cache hit key=user:64568
+2026-12-10T15:08:21.811Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:22.861Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:24.670Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:24.783Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:24.955Z INFO notify request handled path=/api/items status=200 dur=55ms
+2026-12-10T15:08:26.909Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:29.683Z INFO billing GET /health 200 34ms
+2026-12-10T15:08:31.547Z WARN shipping slow request path=/api/orders dur=1239ms
+2026-12-10T15:08:32.251Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:32.288Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:33.815Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:36.553Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:38.437Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:39.553Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:39.653Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:42.431Z INFO inventory GET /health 200 89ms
+2026-12-10T15:08:44.709Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:44.709Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:44.851Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:45.627Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:48.148Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:48.569Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:51.498Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:53.284Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:53.839Z INFO inventory request handled path=/api/orders status=200 dur=67ms
+2026-12-10T15:08:53.908Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:54.008Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:08:54.168Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:08:55.130Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:00.684Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:00.733Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:02.722Z INFO gateway request handled path=/api/users/me status=200 dur=62ms
+2026-12-10T15:09:03.059Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:07.751Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:09:08.154Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:09.546Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:10.237Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:12.470Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:12.912Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:14.417Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:15.102Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:17.033Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:19.224Z INFO billing GET /health 200 85ms
+2026-12-10T15:09:21.219Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:24.092Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:26.281Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:26.896Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:28.013Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:28.068Z INFO notify GET /health 200 33ms
+2026-12-10T15:09:28.419Z INFO shipping request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T15:09:28.830Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:29.517Z INFO notify cache hit key=user:78897
+2026-12-10T15:09:29.683Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:31.634Z INFO shipping request handled path=/api/cart status=200 dur=61ms
+2026-12-10T15:09:32.575Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:34.979Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T15:09:37.532Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:38.996Z INFO shipping cache hit key=user:52686
+2026-12-10T15:09:41.491Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T15:09:41.532Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:43.653Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:46.990Z INFO gateway scheduled job sync_prices finished in 29ms
+2026-12-10T15:09:50.999Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:09:51.236Z INFO inventory cache hit key=user:24068
+2026-12-10T15:09:52.872Z INFO gateway request handled path=/api/orders status=200 dur=57ms
+2026-12-10T15:09:54.028Z INFO inventory request handled path=/api/search status=200 dur=16ms
+2026-12-10T15:09:56.546Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:58.017Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:09:59.113Z INFO billing GET /health 200 18ms
+2026-12-10T15:10:04.181Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:05.635Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:07.142Z INFO profile cache hit key=user:55851
+2026-12-10T15:10:08.824Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:11.516Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:15.009Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:15.993Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:18.664Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:21.325Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:23.423Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:24.147Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:24.807Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:24.854Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:25.958Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:26.182Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:28.952Z INFO notify cache hit key=user:95053
+2026-12-10T15:10:30.045Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:31.783Z INFO billing request handled path=/api/prices status=200 dur=39ms
+2026-12-10T15:10:32.630Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:36.466Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T15:10:37.222Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:39.324Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:40.006Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:42.386Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:45.144Z INFO inventory GET /health 200 22ms
+2026-12-10T15:10:48.663Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:49.196Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:49.708Z INFO profile request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T15:10:51.964Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:10:56.281Z INFO shipping request handled path=/api/cart status=200 dur=90ms
+2026-12-10T15:10:56.623Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:10:57.316Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:00.876Z INFO shipping request handled path=/api/cart status=200 dur=85ms
+2026-12-10T15:11:01.657Z WARN profile slow request path=/api/session dur=1283ms
+2026-12-10T15:11:01.776Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:01.821Z INFO shipping scheduled job sync_prices finished in 67ms
+2026-12-10T15:11:03.502Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:06.134Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:06.222Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:06.846Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:07.348Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:07.773Z INFO shipping request handled path=/api/prices status=200 dur=77ms
+2026-12-10T15:11:08.675Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:10.489Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:11.116Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:11.318Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:15.273Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T15:11:16.153Z WARN gateway slow request path=/api/session dur=1205ms
+2026-12-10T15:11:18.717Z INFO notify cache hit key=user:73184
+2026-12-10T15:11:20.305Z INFO shipping cache hit key=user:31028
+2026-12-10T15:11:20.441Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:28.415Z DEBUG inventory pool stats active=5 idle=0
+2026-12-10T15:11:31.567Z INFO gateway request handled path=/api/search status=200 dur=23ms
+2026-12-10T15:11:34.865Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:35.792Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:36.696Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T15:11:37.952Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:38.386Z INFO billing cache hit key=user:25483
+2026-12-10T15:11:38.850Z WARN gateway slow request path=/api/users/me dur=1319ms
+2026-12-10T15:11:39.883Z INFO inventory scheduled job sync_prices finished in 48ms
+2026-12-10T15:11:40.671Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:41.748Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:44.070Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:46.993Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:50.245Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:51.399Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:11:51.452Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:53.228Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:53.634Z INFO shipping GET /health 200 7ms
+2026-12-10T15:11:59.464Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:11:59.792Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:00.293Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:12:01.257Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:01.425Z INFO billing scheduled job sync_prices finished in 7ms
+2026-12-10T15:12:01.527Z WARN notify slow request path=/api/items dur=1086ms
+2026-12-10T15:12:02.502Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:10.234Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:10.853Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:13.511Z INFO notify request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T15:12:15.607Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:18.573Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:19.625Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:20.624Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:21.420Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:22.394Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:12:23.595Z INFO profile GET /health 200 13ms
+2026-12-10T15:12:28.601Z INFO notify cache hit key=user:15094
+2026-12-10T15:12:28.724Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:32.413Z INFO billing GET /health 200 73ms
+2026-12-10T15:12:32.566Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:32.729Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:32.957Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:32.963Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:35.048Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:35.061Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:37.614Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:40.816Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:40.840Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:41.626Z INFO profile request handled path=/api/prices status=200 dur=29ms
+2026-12-10T15:12:42.874Z INFO billing GET /health 200 11ms
+2026-12-10T15:12:43.040Z INFO gateway request handled path=/api/orders status=200 dur=4ms
+2026-12-10T15:12:48.744Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:12:51.238Z INFO gateway cache hit key=user:50932
+2026-12-10T15:12:52.676Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:53.670Z INFO inventory cache hit key=user:61882
+2026-12-10T15:12:56.835Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:12:57.414Z INFO profile GET /health 200 11ms
+2026-12-10T15:12:58.244Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:00.437Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:13:04.370Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:09.612Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:19.226Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:19.993Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:20.746Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:21.668Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:21.875Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:21.958Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:23.395Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:23.810Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:24.020Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:27.666Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:28.821Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:28.880Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:31.743Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:35.981Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:36.022Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:36.462Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:36.744Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:37.604Z INFO notify cache hit key=user:24762
+2026-12-10T15:13:38.238Z INFO billing request handled path=/api/prices status=200 dur=72ms
+2026-12-10T15:13:39.245Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:42.550Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:43.597Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:47.984Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:53.578Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:13:58.138Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:13:58.928Z INFO profile GET /health 200 22ms
+2026-12-10T15:13:59.407Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:00.864Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:03.853Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:05.971Z INFO notify GET /health 200 23ms
+2026-12-10T15:14:10.579Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:11.893Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:13.723Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:15.374Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:15.411Z INFO shipping request handled path=/api/cart status=200 dur=51ms
+2026-12-10T15:14:15.952Z INFO gateway request handled path=/api/search status=200 dur=84ms
+2026-12-10T15:14:17.203Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:18.103Z INFO shipping request handled path=/api/items status=200 dur=12ms
+2026-12-10T15:14:19.070Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:19.085Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:22.482Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:23.594Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:23.802Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:26.733Z INFO shipping GET /health 200 57ms
+2026-12-10T15:14:26.887Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:27.140Z INFO notify request handled path=/api/session status=200 dur=21ms
+2026-12-10T15:14:29.065Z INFO gateway request handled path=/api/items status=200 dur=12ms
+2026-12-10T15:14:29.499Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:33.214Z INFO notify scheduled job sync_prices finished in 40ms
+2026-12-10T15:14:33.260Z INFO notify GET /health 200 84ms
+2026-12-10T15:14:37.204Z WARN profile slow request path=/api/search dur=1145ms
+2026-12-10T15:14:37.435Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T15:14:37.527Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:43.724Z INFO notify cache hit key=user:78877
+2026-12-10T15:14:46.271Z INFO shipping cache hit key=user:32331
+2026-12-10T15:14:46.735Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:49.023Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:14:53.007Z INFO gateway cache hit key=user:4074
+2026-12-10T15:14:54.163Z INFO shipping request handled path=/api/cart status=200 dur=83ms
+2026-12-10T15:14:54.894Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:55.200Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:14:57.854Z INFO notify request handled path=/api/cart status=200 dur=90ms
+2026-12-10T15:14:58.930Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:00.654Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:01.229Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:01.676Z INFO billing cache hit key=user:7235
+2026-12-10T15:15:02.215Z INFO shipping request handled path=/api/cart status=200 dur=56ms
+2026-12-10T15:15:02.233Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:15:03.006Z INFO profile request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T15:15:03.054Z INFO gateway request handled path=/api/search status=200 dur=23ms
+2026-12-10T15:15:05.904Z INFO inventory request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:15:08.372Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:08.603Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:10.906Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:11.124Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:11.658Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:18.366Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:19.106Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:21.165Z INFO shipping cache hit key=user:71794
+2026-12-10T15:15:21.406Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:21.619Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:24.112Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:25.987Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:32.110Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:32.666Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:34.779Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:15:35.426Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:37.302Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:38.595Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:38.766Z INFO shipping cache hit key=user:99010
+2026-12-10T15:15:39.057Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:39.758Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:42.570Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:43.500Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:15:48.449Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:48.560Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:48.800Z INFO notify cache hit key=user:3105
+2026-12-10T15:15:48.807Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:49.230Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:50.071Z INFO inventory GET /health 200 27ms
+2026-12-10T15:15:50.545Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:52.621Z WARN gateway slow request path=/api/cart dur=1450ms
+2026-12-10T15:15:54.263Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:56.366Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:15:56.482Z INFO inventory request handled path=/api/items status=200 dur=51ms
+2026-12-10T15:15:59.346Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:00.146Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:02.899Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:05.541Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:07.455Z INFO notify request handled path=/api/session status=200 dur=76ms
+2026-12-10T15:16:08.557Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:09.600Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:10.488Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:12.531Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:15.063Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:16.936Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:17.244Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:25.305Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:29.409Z INFO gateway request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T15:16:29.538Z INFO gateway cache hit key=user:53251
+2026-12-10T15:16:30.601Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:31.389Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:31.705Z INFO notify request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T15:16:32.819Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:33.711Z INFO notify request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T15:16:35.507Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:35.678Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:36.439Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:36.794Z INFO billing GET /health 200 11ms
+2026-12-10T15:16:36.870Z INFO shipping request handled path=/api/items status=200 dur=59ms
+2026-12-10T15:16:37.595Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:37.695Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:39.671Z INFO inventory GET /health 200 80ms
+2026-12-10T15:16:40.579Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:44.264Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:45.071Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:45.467Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:45.773Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:48.388Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:50.708Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:50.788Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:53.387Z INFO shipping GET /health 200 82ms
+2026-12-10T15:16:54.537Z INFO inventory cache hit key=user:18209
+2026-12-10T15:16:56.289Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:16:56.600Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:57.513Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:16:58.277Z INFO profile cache hit key=user:77163
+2026-12-10T15:16:59.963Z INFO billing request handled path=/api/search status=200 dur=80ms
+2026-12-10T15:17:00.531Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T15:17:07.798Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:10.446Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:12.145Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:12.292Z INFO profile cache hit key=user:18147
+2026-12-10T15:17:13.563Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:14.946Z INFO gateway cache hit key=user:3765
+2026-12-10T15:17:16.237Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:19.340Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:21.401Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:21.560Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:22.258Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:22.830Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:24.733Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:26.462Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:26.554Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:27.113Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:28.441Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:30.144Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:30.234Z INFO inventory request handled path=/api/orders status=200 dur=82ms
+2026-12-10T15:17:31.876Z INFO inventory cache hit key=user:87674
+2026-12-10T15:17:32.971Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:33.368Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:36.375Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:37.007Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:37.572Z INFO profile request handled path=/api/orders status=200 dur=85ms
+2026-12-10T15:17:37.817Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:38.260Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:39.638Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:40.014Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:41.800Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:42.624Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:45.135Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:48.960Z INFO inventory request handled path=/api/prices status=200 dur=77ms
+2026-12-10T15:17:49.038Z INFO notify cache hit key=user:95398
+2026-12-10T15:17:51.072Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:52.610Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:56.142Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:17:57.103Z INFO notify request handled path=/api/cart status=200 dur=27ms
+2026-12-10T15:17:57.979Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:17:58.611Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:02.637Z INFO billing request handled path=/api/orders status=200 dur=32ms
+2026-12-10T15:18:06.121Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:11.568Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:14.203Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:14.997Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:16.245Z INFO gateway GET /health 200 79ms
+2026-12-10T15:18:16.566Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:17.682Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:17.841Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:25.460Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:26.778Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:29.140Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:32.230Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:37.456Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:40.184Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:41.847Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:44.425Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:45.684Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:47.270Z INFO gateway scheduled job sync_prices finished in 80ms
+2026-12-10T15:18:50.370Z INFO notify request handled path=/api/prices status=200 dur=43ms
+2026-12-10T15:18:51.146Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:51.912Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:51.955Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:18:52.023Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:52.353Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:18:57.277Z DEBUG notify pool stats active=8 idle=3
+2026-12-10T15:19:00.079Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:00.858Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:01.223Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:02.518Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:02.592Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:03.644Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:04.651Z INFO billing cache hit key=user:85862
+2026-12-10T15:19:05.138Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:06.746Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:06.902Z INFO profile request handled path=/api/cart status=200 dur=80ms
+2026-12-10T15:19:07.048Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:09.203Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:10.020Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:11.785Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:14.163Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:17.256Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:20.598Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:19:20.614Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:22.546Z INFO billing GET /health 200 30ms
+2026-12-10T15:19:22.919Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:23.165Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:23.999Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:25.649Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:25.935Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:28.806Z INFO shipping GET /health 200 73ms
+2026-12-10T15:19:30.420Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:34.081Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:34.371Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:34.780Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:38.618Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:40.461Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:44.445Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:45.592Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:47.568Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:48.353Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:49.604Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:50.961Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:51.522Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:53.717Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:54.127Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:54.886Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:19:56.265Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:19:57.843Z INFO inventory request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:19:59.502Z INFO inventory cache hit key=user:53439
+2026-12-10T15:19:59.798Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:00.732Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:03.836Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:04.895Z DEBUG billing pool stats active=8 idle=2
+2026-12-10T15:20:06.074Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:06.911Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:08.288Z INFO shipping cache hit key=user:7470
+2026-12-10T15:20:09.194Z DEBUG gateway pool stats active=7 idle=2
+2026-12-10T15:20:12.077Z INFO notify cache hit key=user:84604
+2026-12-10T15:20:12.973Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:13.547Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:14.592Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:15.246Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:15.260Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:18.392Z DEBUG billing pool stats active=3 idle=9
+2026-12-10T15:20:20.214Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:20:20.568Z INFO gateway GET /health 200 16ms
+2026-12-10T15:20:24.533Z INFO notify request handled path=/api/cart status=200 dur=19ms
+2026-12-10T15:20:25.040Z DEBUG shipping pool stats active=8 idle=9
+2026-12-10T15:20:25.095Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:25.713Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:26.294Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:27.676Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:28.632Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:30.318Z WARN billing slow request path=/api/cart dur=1296ms
+2026-12-10T15:20:30.691Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:20:31.544Z INFO profile request handled path=/api/prices status=200 dur=62ms
+2026-12-10T15:20:33.189Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:33.551Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:33.801Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:20:37.307Z INFO billing request handled path=/api/cart status=200 dur=20ms
+2026-12-10T15:20:37.912Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:38.728Z WARN billing slow request path=/api/search dur=1062ms
+2026-12-10T15:20:41.933Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:42.233Z INFO profile request handled path=/api/prices status=200 dur=15ms
+2026-12-10T15:20:42.909Z WARN shipping slow request path=/api/items dur=1449ms
+2026-12-10T15:20:43.016Z INFO billing request handled path=/api/prices status=200 dur=74ms
+2026-12-10T15:20:45.260Z INFO shipping scheduled job sync_prices finished in 50ms
+2026-12-10T15:20:46.625Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:46.703Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:47.041Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:47.120Z INFO notify cache hit key=user:86912
+2026-12-10T15:20:48.437Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:49.566Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:50.643Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:50.918Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:51.655Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:52.252Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:20:55.694Z INFO gateway scheduled job sync_prices finished in 88ms
+2026-12-10T15:20:58.017Z INFO profile GET /health 200 4ms
+2026-12-10T15:20:58.084Z INFO inventory cache hit key=user:79463
+2026-12-10T15:20:59.381Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:20:59.762Z INFO billing request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T15:21:00.533Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:00.585Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:02.463Z INFO gateway request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T15:21:05.772Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:21:05.903Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:07.807Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:08.365Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:21:12.038Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:21:12.723Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:21:13.522Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:13.652Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:14.440Z INFO shipping cache hit key=user:31319
+2026-12-10T15:21:14.658Z INFO shipping request handled path=/api/cart status=200 dur=60ms
+2026-12-10T15:21:16.166Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:16.603Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:21:18.264Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:19.878Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:21.260Z INFO inventory cache hit key=user:45837
+2026-12-10T15:21:21.685Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:22.444Z DEBUG inventory pool stats active=8 idle=5
+2026-12-10T15:21:23.409Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:21:24.343Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T15:21:26.019Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:27.789Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:30.363Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:30.487Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:32.703Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:35.421Z INFO gateway GET /health 200 14ms
+2026-12-10T15:21:38.169Z INFO billing cache hit key=user:56229
+2026-12-10T15:21:39.845Z INFO billing request handled path=/api/items status=200 dur=10ms
+2026-12-10T15:21:42.267Z INFO profile request handled path=/api/items status=200 dur=80ms
+2026-12-10T15:21:44.394Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:44.830Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:46.940Z INFO profile request handled path=/api/items status=200 dur=15ms
+2026-12-10T15:21:50.626Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T15:21:54.128Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:54.967Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:21:57.112Z INFO gateway cache hit key=user:66314
+2026-12-10T15:21:58.669Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:01.544Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:04.819Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:05.058Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:05.626Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:09.219Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:10.803Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:10.836Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:11.911Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:17.102Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:20.751Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:20.854Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:20.895Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:21.593Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:22.078Z INFO gateway scheduled job sync_prices finished in 28ms
+2026-12-10T15:22:22.783Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:23.628Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:24.020Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:24.361Z INFO notify GET /health 200 14ms
+2026-12-10T15:22:25.629Z INFO profile cache hit key=user:74839
+2026-12-10T15:22:25.698Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:25.856Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:27.793Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:29.547Z INFO gateway request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T15:22:31.032Z INFO inventory request handled path=/api/prices status=200 dur=65ms
+2026-12-10T15:22:33.453Z INFO notify request handled path=/api/items status=200 dur=67ms
+2026-12-10T15:22:34.041Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:34.327Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:36.296Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:41.936Z INFO notify request handled path=/api/cart status=200 dur=11ms
+2026-12-10T15:22:42.440Z INFO inventory GET /health 200 60ms
+2026-12-10T15:22:42.923Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:42.991Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:43.312Z INFO billing request handled path=/api/cart status=200 dur=20ms
+2026-12-10T15:22:44.648Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:45.142Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:46.980Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:50.749Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:50.762Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:55.268Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:58.425Z INFO gateway GET /health 200 19ms
+2026-12-10T15:22:59.208Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:22:59.214Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:22:59.350Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:00.159Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:00.412Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:23:01.253Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:02.349Z INFO notify request handled path=/api/session status=200 dur=44ms
+2026-12-10T15:23:04.362Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:23:08.422Z INFO shipping request handled path=/api/session status=200 dur=41ms
+2026-12-10T15:23:08.472Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:10.006Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:23:14.486Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:15.936Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:16.091Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:23:18.215Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:20.614Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:22.422Z INFO profile GET /health 200 42ms
+2026-12-10T15:23:25.425Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:29.143Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:29.780Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:29.931Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:30.551Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:23:30.744Z INFO shipping request handled path=/api/search status=200 dur=18ms
+2026-12-10T15:23:31.313Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:40.772Z INFO inventory request handled path=/api/cart status=200 dur=27ms
+2026-12-10T15:23:41.713Z INFO shipping GET /health 200 16ms
+2026-12-10T15:23:41.997Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:42.735Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:23:42.957Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:45.159Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:23:45.170Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:46.466Z INFO shipping request handled path=/api/prices status=200 dur=75ms
+2026-12-10T15:23:47.360Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:50.157Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:50.533Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:57.835Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:23:58.836Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:23:59.447Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:00.974Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:02.827Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:03.156Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:03.602Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:05.335Z INFO inventory cache hit key=user:76837
+2026-12-10T15:24:05.679Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:24:05.823Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:06.520Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:07.638Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:09.777Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:10.004Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:11.525Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:13.853Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:16.412Z INFO gateway GET /health 200 72ms
+2026-12-10T15:24:18.383Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:26.293Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:26.363Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:26.414Z INFO gateway GET /health 200 11ms
+2026-12-10T15:24:28.010Z INFO notify request handled path=/api/prices status=200 dur=32ms
+2026-12-10T15:24:29.352Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:30.660Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:31.901Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:33.586Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:39.277Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:39.892Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:24:43.859Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:45.064Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:46.482Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:49.308Z INFO billing GET /health 200 80ms
+2026-12-10T15:24:49.525Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:50.692Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:51.817Z INFO notify GET /health 200 14ms
+2026-12-10T15:24:54.255Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:56.518Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:24:56.939Z INFO inventory cache hit key=user:71788
+2026-12-10T15:24:57.079Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:24:58.192Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:00.988Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:01.962Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:25:02.609Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:25:04.480Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:07.484Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:09.844Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:25:09.884Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:25:10.093Z INFO gateway cache hit key=user:93907
+2026-12-10T15:25:10.754Z INFO gateway request handled path=/api/session status=200 dur=41ms
+2026-12-10T15:25:12.165Z INFO inventory cache hit key=user:47179
+2026-12-10T15:25:16.723Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:18.588Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:22.783Z INFO inventory cache hit key=user:11211
+2026-12-10T15:25:23.524Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:25:26.659Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:26.952Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:29.392Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:34.425Z INFO inventory request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T15:25:37.311Z INFO gateway request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:25:39.534Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:41.933Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:42.416Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:44.290Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:45.064Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:46.090Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:49.898Z INFO profile cache hit key=user:17682
+2026-12-10T15:25:51.091Z INFO gateway request handled path=/api/cart status=200 dur=47ms
+2026-12-10T15:25:53.161Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:53.511Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:55.702Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:25:56.714Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:57.243Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:57.985Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:58.074Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:25:59.767Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:01.228Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:02.273Z INFO shipping cache hit key=user:1599
+2026-12-10T15:26:04.717Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:06.039Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:06.884Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:08.240Z INFO inventory cache hit key=user:47381
+2026-12-10T15:26:09.242Z INFO billing request handled path=/api/prices status=200 dur=54ms
+2026-12-10T15:26:11.827Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:11.925Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:12.239Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:13.330Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:13.654Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T15:26:14.245Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:14.890Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:14.948Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:16.037Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:16.768Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:16.836Z INFO profile GET /health 200 37ms
+2026-12-10T15:26:17.516Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:18.112Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:21.094Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:21.135Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:22.242Z INFO shipping cache hit key=user:25917
+2026-12-10T15:26:29.301Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:30.720Z INFO gateway request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T15:26:33.243Z INFO profile request handled path=/api/session status=200 dur=68ms
+2026-12-10T15:26:33.483Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:33.911Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:35.195Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:36.152Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:36.771Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:37.666Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:39.511Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:40.109Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:40.152Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:43.996Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:44.743Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:45.558Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:46.977Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:26:55.728Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:56.710Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:56.870Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:26:59.231Z INFO inventory cache hit key=user:98091
+2026-12-10T15:27:02.378Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:02.435Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:03.451Z INFO inventory cache hit key=user:97628
+2026-12-10T15:27:04.302Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:07.033Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:09.200Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:09.613Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:27:09.888Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:12.371Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:13.622Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:14.005Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:17.374Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:18.664Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:23.182Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:23.302Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:23.833Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:25.082Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:27:25.829Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:26.558Z INFO profile GET /health 200 75ms
+2026-12-10T15:27:26.879Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:26.969Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:27:30.379Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:32.043Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:33.321Z INFO billing request handled path=/api/cart status=200 dur=26ms
+2026-12-10T15:27:37.963Z DEBUG profile pool stats active=1 idle=4
+2026-12-10T15:27:40.246Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:40.420Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:42.844Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:43.285Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:48.319Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:49.943Z INFO billing GET /health 200 70ms
+2026-12-10T15:27:51.049Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:52.529Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:53.541Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:54.290Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:27:54.709Z INFO shipping request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:28:05.647Z INFO profile scheduled job sync_prices finished in 53ms
+2026-12-10T15:28:06.390Z INFO inventory request handled path=/api/items status=200 dur=42ms
+2026-12-10T15:28:06.609Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:28:11.651Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:28:11.879Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:13.215Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:13.932Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:14.200Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:16.006Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:16.034Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T15:28:21.625Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:22.029Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:22.442Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:23.726Z INFO billing request handled path=/api/prices status=200 dur=74ms
+2026-12-10T15:28:23.821Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:25.054Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:25.599Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:27.040Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:27.608Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:29.909Z INFO inventory request handled path=/api/items status=200 dur=69ms
+2026-12-10T15:28:31.433Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:28:35.626Z INFO inventory GET /health 200 47ms
+2026-12-10T15:28:36.888Z INFO shipping cache hit key=user:37144
+2026-12-10T15:28:37.185Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:28:38.791Z DEBUG shipping pool stats active=9 idle=7
+2026-12-10T15:28:39.237Z INFO profile request handled path=/api/items status=200 dur=88ms
+2026-12-10T15:28:39.774Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:40.775Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:28:46.754Z INFO gateway request handled path=/api/items status=200 dur=14ms
+2026-12-10T15:28:53.356Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:28:55.247Z INFO profile request handled path=/api/orders status=200 dur=41ms
+2026-12-10T15:28:59.294Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:29:03.886Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:03.935Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:04.911Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:06.315Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:08.169Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:09.689Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:09.814Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:12.150Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:19.556Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:22.971Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:25.488Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:26.052Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:26.187Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:28.096Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:28.256Z INFO profile request handled path=/api/prices status=200 dur=24ms
+2026-12-10T15:29:30.031Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:30.389Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:30.827Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:31.556Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:33.406Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:33.810Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:33.900Z DEBUG billing pool stats active=6 idle=0
+2026-12-10T15:29:34.779Z INFO billing cache hit key=user:55712
+2026-12-10T15:29:34.993Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:36.067Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:36.175Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:44.557Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T15:29:44.670Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:47.911Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:48.256Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:49.125Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:29:52.812Z ERROR inventory database overloaded while rebuilding cache
+2026-12-10T15:29:54.598Z INFO billing request handled path=/api/prices status=200 dur=28ms
+2026-12-10T15:29:55.705Z WARN inventory redis GET miss rate 97%, recomputing keys
+2026-12-10T15:30:01.608Z INFO inventory request handled path=/api/cart status=200 dur=31ms
+2026-12-10T15:30:03.379Z WARN inventory redis GET miss rate 97%, recomputing keys

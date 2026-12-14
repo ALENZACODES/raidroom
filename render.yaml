@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: raidroom
+    runtime: python
+    plan: free
+    buildCommand: python3 -m unittest -q
+    startCommand: python3 server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: COHERE_API_KEY
+        sync: false
+      - key: ZAI_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false

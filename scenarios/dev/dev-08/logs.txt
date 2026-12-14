@@ -1,0 +1,1689 @@
+2026-12-10T14:00:00.196Z INFO search GET /health 200 43ms
+2026-12-10T14:00:08.095Z INFO search GET /health 200 59ms
+2026-12-10T14:00:10.148Z INFO orders GET /health 200 77ms
+2026-12-10T14:00:18.743Z INFO catalog scheduled job sync_prices finished in 52ms
+2026-12-10T14:00:27.957Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:00:33.844Z INFO catalog cache hit key=user:74672
+2026-12-10T14:00:40.017Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:00:56.908Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:00:58.918Z DEBUG orders pool stats active=7 idle=4
+2026-12-10T14:01:05.660Z INFO orders GET /health 200 81ms
+2026-12-10T14:01:10.929Z INFO search request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:01:12.013Z INFO catalog request handled path=/api/prices status=200 dur=5ms
+2026-12-10T14:01:13.382Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:01:14.721Z DEBUG catalog pool stats active=2 idle=4
+2026-12-10T14:01:16.487Z INFO auth request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:01:16.652Z INFO catalog cache hit key=user:27815
+2026-12-10T14:01:19.164Z DEBUG orders pool stats active=3 idle=6
+2026-12-10T14:01:22.769Z INFO catalog GET /health 200 88ms
+2026-12-10T14:01:24.660Z INFO orders request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:01:33.990Z INFO auth cache hit key=user:30865
+2026-12-10T14:01:34.488Z INFO catalog scheduled job sync_prices finished in 66ms
+2026-12-10T14:02:02.719Z INFO auth request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:02:05.460Z INFO checkout cache hit key=user:48250
+2026-12-10T14:02:07.035Z INFO search request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:02:10.479Z INFO auth cache hit key=user:25053
+2026-12-10T14:02:11.936Z INFO auth cache hit key=user:70057
+2026-12-10T14:02:21.601Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:02:21.828Z INFO orders request handled path=/api/items status=200 dur=83ms
+2026-12-10T14:02:29.665Z INFO catalog request handled path=/api/users/me status=200 dur=71ms
+2026-12-10T14:02:35.734Z DEBUG catalog pool stats active=8 idle=7
+2026-12-10T14:02:49.465Z INFO orders GET /health 200 88ms
+2026-12-10T14:02:50.454Z INFO search request handled path=/api/orders status=200 dur=39ms
+2026-12-10T14:02:57.438Z INFO search request handled path=/api/session status=200 dur=81ms
+2026-12-10T14:03:04.034Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:03:07.520Z INFO orders GET /health 200 61ms
+2026-12-10T14:03:17.706Z DEBUG catalog pool stats active=1 idle=1
+2026-12-10T14:03:19.866Z INFO catalog cache hit key=user:20833
+2026-12-10T14:03:24.716Z INFO payments request handled path=/api/session status=200 dur=11ms
+2026-12-10T14:03:25.382Z INFO orders request handled path=/api/session status=200 dur=6ms
+2026-12-10T14:03:29.815Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:03:32.316Z INFO checkout cache hit key=user:7764
+2026-12-10T14:03:42.465Z INFO orders cache hit key=user:51350
+2026-12-10T14:03:52.804Z WARN auth slow request path=/api/prices dur=1316ms
+2026-12-10T14:03:53.476Z INFO orders GET /health 200 83ms
+2026-12-10T14:03:56.906Z INFO auth cache hit key=user:64459
+2026-12-10T14:04:01.490Z INFO search cache hit key=user:88359
+2026-12-10T14:04:05.309Z INFO catalog request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:04:12.489Z INFO catalog request handled path=/api/orders status=200 dur=40ms
+2026-12-10T14:04:25.452Z INFO checkout cache hit key=user:37931
+2026-12-10T14:04:30.918Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:04:35.734Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:04:36.429Z INFO auth request handled path=/api/items status=200 dur=60ms
+2026-12-10T14:04:37.594Z INFO payments GET /health 200 67ms
+2026-12-10T14:04:48.354Z INFO search request handled path=/api/prices status=200 dur=47ms
+2026-12-10T14:04:49.732Z INFO auth cache hit key=user:12425
+2026-12-10T14:04:51.458Z DEBUG search pool stats active=5 idle=3
+2026-12-10T14:04:54.380Z INFO auth cache hit key=user:45381
+2026-12-10T14:05:01.442Z INFO checkout cache hit key=user:41009
+2026-12-10T14:05:05.920Z INFO catalog request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:05:08.205Z INFO orders request handled path=/api/prices status=200 dur=16ms
+2026-12-10T14:05:10.819Z DEBUG auth pool stats active=9 idle=1
+2026-12-10T14:05:31.534Z DEBUG auth pool stats active=6 idle=8
+2026-12-10T14:05:38.167Z INFO checkout cache hit key=user:12791
+2026-12-10T14:05:42.951Z INFO catalog request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:05:48.273Z INFO auth request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:05:50.853Z DEBUG search pool stats active=3 idle=1
+2026-12-10T14:05:54.169Z INFO search GET /health 200 73ms
+2026-12-10T14:05:54.341Z INFO checkout scheduled job sync_prices finished in 83ms
+2026-12-10T14:06:05.822Z DEBUG catalog pool stats active=0 idle=1
+2026-12-10T14:06:08.856Z INFO checkout scheduled job sync_prices finished in 90ms
+2026-12-10T14:06:10.125Z INFO auth request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:06:16.247Z INFO catalog request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:06:25.015Z INFO checkout worker heartbeat ok queue_depth=9
+2026-12-10T14:06:28.131Z INFO payments cache hit key=user:70941
+2026-12-10T14:06:31.645Z INFO search cache hit key=user:49770
+2026-12-10T14:06:33.054Z INFO search request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:06:42.092Z INFO checkout request handled path=/api/cart status=200 dur=86ms
+2026-12-10T14:06:44.891Z INFO catalog request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:06:46.948Z INFO search worker heartbeat ok queue_depth=9
+2026-12-10T14:06:53.101Z INFO search request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T14:06:53.735Z INFO orders request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:06:53.940Z INFO catalog request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:07:03.623Z INFO checkout GET /health 200 59ms
+2026-12-10T14:07:09.471Z INFO catalog request handled path=/api/search status=200 dur=80ms
+2026-12-10T14:07:10.613Z INFO search request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:07:14.367Z INFO orders request handled path=/api/cart status=200 dur=62ms
+2026-12-10T14:07:18.779Z INFO auth GET /health 200 52ms
+2026-12-10T14:07:26.893Z INFO checkout GET /health 200 36ms
+2026-12-10T14:07:33.106Z INFO payments cache hit key=user:63575
+2026-12-10T14:07:36.711Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:07:38.686Z INFO checkout request handled path=/api/cart status=200 dur=49ms
+2026-12-10T14:07:50.371Z INFO payments request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:07:50.924Z INFO search cache hit key=user:78826
+2026-12-10T14:07:53.270Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:07:53.322Z DEBUG payments pool stats active=1 idle=2
+2026-12-10T14:08:02.760Z INFO catalog GET /health 200 70ms
+2026-12-10T14:08:03.429Z DEBUG payments pool stats active=9 idle=0
+2026-12-10T14:08:07.314Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:08:39.573Z INFO auth worker heartbeat ok queue_depth=6
+2026-12-10T14:08:40.036Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T14:08:48.182Z INFO payments request handled path=/api/orders status=200 dur=22ms
+2026-12-10T14:09:00.883Z INFO search GET /health 200 61ms
+2026-12-10T14:09:03.969Z INFO search request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:09:22.053Z INFO search GET /health 200 48ms
+2026-12-10T14:09:23.787Z INFO checkout GET /health 200 71ms
+2026-12-10T14:09:28.525Z INFO payments request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:09:29.253Z INFO checkout request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:09:32.007Z DEBUG catalog pool stats active=7 idle=3
+2026-12-10T14:09:37.675Z INFO auth GET /health 200 26ms
+2026-12-10T14:09:40.114Z INFO search GET /health 200 85ms
+2026-12-10T14:09:48.026Z INFO checkout request handled path=/api/items status=200 dur=27ms
+2026-12-10T14:09:53.431Z INFO search request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:09:55.211Z INFO checkout cache hit key=user:19849
+2026-12-10T14:10:01.139Z INFO catalog cache hit key=user:67983
+2026-12-10T14:10:18.295Z INFO orders request handled path=/api/prices status=200 dur=85ms
+2026-12-10T14:10:20.089Z INFO payments cache hit key=user:64356
+2026-12-10T14:10:29.804Z INFO payments cache hit key=user:26526
+2026-12-10T14:10:31.494Z INFO catalog GET /health 200 26ms
+2026-12-10T14:10:32.356Z INFO auth request handled path=/api/prices status=200 dur=40ms
+2026-12-10T14:10:44.701Z INFO orders GET /health 200 58ms
+2026-12-10T14:10:47.453Z INFO search GET /health 200 4ms
+2026-12-10T14:10:51.281Z INFO catalog request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:10:51.868Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:10:57.648Z DEBUG search pool stats active=7 idle=9
+2026-12-10T14:10:57.726Z INFO checkout request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:11:07.504Z INFO catalog cache hit key=user:23867
+2026-12-10T14:11:27.279Z INFO orders GET /health 200 8ms
+2026-12-10T14:11:30.182Z INFO auth request handled path=/api/search status=200 dur=39ms
+2026-12-10T14:11:42.987Z INFO payments GET /health 200 33ms
+2026-12-10T14:11:46.066Z INFO checkout request handled path=/api/orders status=200 dur=37ms
+2026-12-10T14:11:52.607Z INFO search cache hit key=user:9269
+2026-12-10T14:12:00.598Z INFO payments cache hit key=user:98600
+2026-12-10T14:12:08.053Z INFO checkout GET /health 200 60ms
+2026-12-10T14:12:12.571Z INFO orders request handled path=/api/session status=200 dur=78ms
+2026-12-10T14:12:19.906Z INFO auth request handled path=/api/search status=200 dur=20ms
+2026-12-10T14:12:20.201Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:12:21.398Z INFO orders cache hit key=user:12426
+2026-12-10T14:12:22.975Z INFO auth request handled path=/api/orders status=200 dur=82ms
+2026-12-10T14:12:35.924Z INFO orders cache hit key=user:96813
+2026-12-10T14:12:43.550Z INFO search cache hit key=user:82474
+2026-12-10T14:12:52.252Z DEBUG catalog pool stats active=7 idle=5
+2026-12-10T14:12:58.656Z INFO auth request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:13:16.147Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T14:13:16.192Z INFO search scheduled job sync_prices finished in 68ms
+2026-12-10T14:13:17.849Z INFO auth request handled path=/api/cart status=200 dur=84ms
+2026-12-10T14:13:21.399Z INFO checkout request handled path=/api/prices status=200 dur=84ms
+2026-12-10T14:13:24.190Z INFO checkout request handled path=/api/users/me status=200 dur=60ms
+2026-12-10T14:13:30.266Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:13:32.843Z INFO orders request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:13:42.201Z DEBUG payments pool stats active=0 idle=6
+2026-12-10T14:13:51.284Z INFO orders GET /health 200 71ms
+2026-12-10T14:13:53.534Z INFO orders request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:13:54.871Z INFO payments GET /health 200 32ms
+2026-12-10T14:13:55.057Z INFO checkout cache hit key=user:45068
+2026-12-10T14:14:01.537Z DEBUG catalog pool stats active=6 idle=2
+2026-12-10T14:14:08.507Z INFO payments request handled path=/api/search status=200 dur=13ms
+2026-12-10T14:14:12.449Z INFO search request handled path=/api/session status=200 dur=32ms
+2026-12-10T14:14:15.624Z INFO checkout GET /health 200 50ms
+2026-12-10T14:14:16.246Z WARN auth slow request path=/api/users/me dur=1135ms
+2026-12-10T14:14:35.345Z INFO catalog request handled path=/api/cart status=200 dur=18ms
+2026-12-10T14:14:37.604Z INFO payments worker heartbeat ok queue_depth=4
+2026-12-10T14:14:43.077Z INFO auth scheduled job sync_prices finished in 17ms
+2026-12-10T14:14:45.357Z INFO payments request handled path=/api/items status=200 dur=80ms
+2026-12-10T14:14:51.123Z INFO search worker heartbeat ok queue_depth=9
+2026-12-10T14:14:59.431Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:15:06.012Z INFO payments request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:15:08.003Z DEBUG catalog pool stats active=0 idle=8
+2026-12-10T14:15:13.897Z INFO catalog request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:15:14.494Z INFO orders request handled path=/api/items status=200 dur=66ms
+2026-12-10T14:15:16.065Z INFO payments request handled path=/api/orders status=200 dur=24ms
+2026-12-10T14:15:18.183Z INFO catalog request handled path=/api/orders status=200 dur=73ms
+2026-12-10T14:15:42.878Z INFO search request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:15:46.236Z INFO orders GET /health 200 80ms
+2026-12-10T14:15:50.360Z INFO search cache hit key=user:13548
+2026-12-10T14:15:50.417Z INFO search cache hit key=user:45868
+2026-12-10T14:15:52.537Z INFO orders GET /health 200 39ms
+2026-12-10T14:16:14.470Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:16:33.388Z INFO payments cache hit key=user:90889
+2026-12-10T14:16:38.891Z INFO auth GET /health 200 77ms
+2026-12-10T14:16:48.108Z INFO payments request handled path=/api/cart status=200 dur=22ms
+2026-12-10T14:16:57.836Z DEBUG catalog pool stats active=6 idle=0
+2026-12-10T14:16:58.719Z DEBUG auth pool stats active=2 idle=2
+2026-12-10T14:17:00.350Z INFO checkout request handled path=/api/prices status=200 dur=80ms
+2026-12-10T14:17:00.458Z INFO auth request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:17:05.420Z INFO checkout cache hit key=user:91601
+2026-12-10T14:17:09.592Z WARN checkout slow request path=/api/orders dur=1567ms
+2026-12-10T14:17:16.205Z DEBUG auth pool stats active=7 idle=3
+2026-12-10T14:17:18.345Z INFO auth GET /health 200 63ms
+2026-12-10T14:17:21.747Z INFO payments cache hit key=user:89650
+2026-12-10T14:17:27.620Z INFO checkout cache hit key=user:9988
+2026-12-10T14:17:49.306Z INFO checkout request handled path=/api/orders status=200 dur=31ms
+2026-12-10T14:17:57.062Z INFO orders request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:17:58.260Z INFO checkout GET /health 200 48ms
+2026-12-10T14:18:10.140Z INFO orders request handled path=/api/session status=200 dur=40ms
+2026-12-10T14:18:18.196Z INFO orders GET /health 200 43ms
+2026-12-10T14:18:20.857Z INFO search request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T14:18:26.749Z INFO auth scheduled job sync_prices finished in 73ms
+2026-12-10T14:18:28.470Z INFO auth request handled path=/api/prices status=200 dur=25ms
+2026-12-10T14:18:29.386Z INFO checkout request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:18:30.100Z INFO search GET /health 200 16ms
+2026-12-10T14:18:34.318Z INFO orders cache hit key=user:57542
+2026-12-10T14:18:41.510Z INFO orders GET /health 200 44ms
+2026-12-10T14:18:44.574Z DEBUG auth pool stats active=6 idle=3
+2026-12-10T14:18:47.605Z INFO payments GET /health 200 85ms
+2026-12-10T14:19:00.005Z INFO catalog request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T14:19:13.884Z DEBUG auth pool stats active=5 idle=5
+2026-12-10T14:19:14.356Z DEBUG checkout pool stats active=0 idle=4
+2026-12-10T14:19:16.947Z INFO catalog scheduled job sync_prices finished in 13ms
+2026-12-10T14:19:17.321Z INFO orders request handled path=/api/prices status=200 dur=52ms
+2026-12-10T14:19:17.335Z INFO payments request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:19:29.875Z INFO payments request handled path=/api/prices status=200 dur=18ms
+2026-12-10T14:19:43.685Z INFO orders request handled path=/api/cart status=200 dur=10ms
+2026-12-10T14:19:45.047Z INFO payments scheduled job sync_prices finished in 16ms
+2026-12-10T14:19:55.770Z INFO auth request handled path=/api/cart status=200 dur=51ms
+2026-12-10T14:19:58.325Z INFO checkout GET /health 200 61ms
+2026-12-10T14:20:01.730Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:20:04.038Z INFO auth request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:20:06.508Z INFO auth GET /health 200 46ms
+2026-12-10T14:20:19.705Z INFO search GET /health 200 42ms
+2026-12-10T14:20:21.240Z INFO catalog cache hit key=user:69746
+2026-12-10T14:20:21.910Z INFO orders request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:20:34.250Z INFO search GET /health 200 28ms
+2026-12-10T14:20:45.909Z INFO payments request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:20:53.975Z INFO auth GET /health 200 22ms
+2026-12-10T14:20:56.289Z INFO orders request handled path=/api/session status=200 dur=47ms
+2026-12-10T14:21:01.345Z INFO auth cache hit key=user:83222
+2026-12-10T14:21:15.503Z DEBUG checkout pool stats active=7 idle=4
+2026-12-10T14:21:31.391Z INFO search request handled path=/api/session status=200 dur=46ms
+2026-12-10T14:21:58.681Z INFO auth GET /health 200 26ms
+2026-12-10T14:22:01.903Z INFO payments GET /health 200 43ms
+2026-12-10T14:22:05.689Z INFO payments cache hit key=user:81499
+2026-12-10T14:22:11.900Z INFO checkout request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:22:12.549Z INFO checkout GET /health 200 52ms
+2026-12-10T14:22:26.013Z INFO auth request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:22:27.667Z INFO auth request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:22:50.463Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T14:23:03.959Z INFO payments GET /health 200 77ms
+2026-12-10T14:23:09.453Z INFO checkout request handled path=/api/users/me status=200 dur=70ms
+2026-12-10T14:23:12.978Z INFO checkout GET /health 200 62ms
+2026-12-10T14:23:15.672Z INFO payments GET /health 200 53ms
+2026-12-10T14:23:24.235Z INFO checkout GET /health 200 71ms
+2026-12-10T14:23:30.300Z INFO payments cache hit key=user:54774
+2026-12-10T14:23:45.419Z INFO catalog request handled path=/api/session status=200 dur=38ms
+2026-12-10T14:23:58.258Z INFO catalog request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T14:23:58.652Z INFO orders cache hit key=user:6457
+2026-12-10T14:24:12.529Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T14:24:13.802Z INFO catalog request handled path=/api/prices status=200 dur=60ms
+2026-12-10T14:24:15.468Z INFO checkout cache hit key=user:69607
+2026-12-10T14:24:18.314Z INFO catalog GET /health 200 19ms
+2026-12-10T14:24:29.592Z WARN search slow request path=/api/cart dur=1220ms
+2026-12-10T14:24:36.682Z INFO checkout request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:24:37.417Z INFO catalog request handled path=/api/items status=200 dur=34ms
+2026-12-10T14:24:40.256Z WARN payments slow request path=/api/search dur=1598ms
+2026-12-10T14:24:40.562Z INFO payments GET /health 200 33ms
+2026-12-10T14:24:42.911Z INFO catalog request handled path=/api/orders status=200 dur=61ms
+2026-12-10T14:24:52.384Z INFO catalog request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T14:24:54.690Z INFO checkout GET /health 200 51ms
+2026-12-10T14:24:56.648Z INFO search request handled path=/api/search status=200 dur=57ms
+2026-12-10T14:25:13.466Z INFO search cache hit key=user:38453
+2026-12-10T14:25:14.612Z INFO auth request handled path=/api/items status=200 dur=68ms
+2026-12-10T14:25:20.076Z INFO checkout cache hit key=user:4692
+2026-12-10T14:25:22.681Z DEBUG payments pool stats active=6 idle=9
+2026-12-10T14:25:25.528Z INFO orders request handled path=/api/prices status=200 dur=65ms
+2026-12-10T14:25:26.648Z DEBUG checkout pool stats active=7 idle=9
+2026-12-10T14:25:45.295Z INFO search request handled path=/api/items status=200 dur=66ms
+2026-12-10T14:25:46.316Z INFO auth cache hit key=user:40165
+2026-12-10T14:25:47.045Z INFO search cache hit key=user:44980
+2026-12-10T14:25:48.677Z INFO catalog request handled path=/api/orders status=200 dur=46ms
+2026-12-10T14:25:49.179Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:26:00.005Z INFO auth GET /health 200 7ms
+2026-12-10T14:26:03.933Z INFO checkout cache hit key=user:56415
+2026-12-10T14:26:14.874Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:26:15.463Z INFO search request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:26:16.370Z INFO auth cache hit key=user:88368
+2026-12-10T14:26:16.876Z INFO payments request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:26:19.715Z INFO payments cache hit key=user:29541
+2026-12-10T14:26:22.668Z INFO search request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:26:52.074Z INFO auth scheduled job sync_prices finished in 22ms
+2026-12-10T14:27:00.429Z INFO auth scheduled job sync_prices finished in 72ms
+2026-12-10T14:27:04.430Z INFO checkout request handled path=/api/prices status=200 dur=79ms
+2026-12-10T14:27:04.457Z INFO orders GET /health 200 32ms
+2026-12-10T14:27:04.862Z INFO checkout GET /health 200 10ms
+2026-12-10T14:27:14.328Z INFO auth request handled path=/api/prices status=200 dur=34ms
+2026-12-10T14:27:18.283Z INFO orders cache hit key=user:25478
+2026-12-10T14:27:28.121Z INFO search GET /health 200 82ms
+2026-12-10T14:27:50.388Z INFO orders cache hit key=user:42927
+2026-12-10T14:27:59.782Z INFO payments request handled path=/api/cart status=200 dur=71ms
+2026-12-10T14:28:02.310Z INFO catalog GET /health 200 32ms
+2026-12-10T14:28:06.198Z INFO auth request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:28:08.632Z WARN search slow request path=/api/prices dur=1358ms
+2026-12-10T14:28:17.348Z INFO auth request handled path=/api/session status=200 dur=27ms
+2026-12-10T14:28:29.275Z INFO checkout GET /health 200 14ms
+2026-12-10T14:28:31.310Z INFO orders cache hit key=user:6999
+2026-12-10T14:28:31.734Z INFO orders GET /health 200 45ms
+2026-12-10T14:28:32.050Z DEBUG payments pool stats active=0 idle=3
+2026-12-10T14:28:39.700Z INFO search GET /health 200 75ms
+2026-12-10T14:28:42.392Z INFO catalog request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T14:28:44.411Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:28:57.761Z INFO catalog GET /health 200 42ms
+2026-12-10T14:29:04.990Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:29:13.898Z INFO checkout request handled path=/api/search status=200 dur=37ms
+2026-12-10T14:29:19.662Z INFO search GET /health 200 18ms
+2026-12-10T14:29:19.969Z INFO catalog GET /health 200 55ms
+2026-12-10T14:29:30.704Z INFO search request handled path=/api/items status=200 dur=37ms
+2026-12-10T14:29:31.136Z INFO search worker heartbeat ok queue_depth=9
+2026-12-10T14:29:44.954Z INFO search request handled path=/api/prices status=200 dur=48ms
+2026-12-10T14:29:50.128Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T14:29:51.692Z INFO checkout GET /health 200 64ms
+2026-12-10T14:29:53.503Z DEBUG auth pool stats active=4 idle=2
+2026-12-10T14:29:53.755Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:29:57.131Z INFO auth request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:29:57.969Z INFO checkout cache hit key=user:96080
+2026-12-10T14:29:59.970Z INFO orders cache hit key=user:9481
+2026-12-10T14:30:02.245Z DEBUG search pool stats active=0 idle=3
+2026-12-10T14:30:18.364Z INFO checkout request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:30:18.874Z INFO orders request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:30:21.350Z INFO search cache hit key=user:92286
+2026-12-10T14:30:24.628Z INFO catalog request handled path=/api/search status=200 dur=17ms
+2026-12-10T14:30:33.072Z INFO catalog request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:30:34.601Z INFO payments cache hit key=user:79470
+2026-12-10T14:30:36.747Z DEBUG checkout pool stats active=5 idle=8
+2026-12-10T14:30:41.789Z INFO payments request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T14:30:46.571Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:30:56.156Z INFO catalog request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T14:30:57.706Z INFO search request handled path=/api/prices status=200 dur=65ms
+2026-12-10T14:31:06.053Z INFO checkout request handled path=/api/search status=200 dur=76ms
+2026-12-10T14:31:24.735Z INFO catalog request handled path=/api/orders status=200 dur=49ms
+2026-12-10T14:31:29.102Z INFO checkout cache hit key=user:9832
+2026-12-10T14:31:33.322Z INFO checkout GET /health 200 15ms
+2026-12-10T14:31:36.933Z INFO checkout request handled path=/api/session status=200 dur=38ms
+2026-12-10T14:31:39.884Z INFO search GET /health 200 62ms
+2026-12-10T14:31:41.754Z INFO search GET /health 200 52ms
+2026-12-10T14:31:42.039Z INFO orders request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:31:43.595Z INFO payments GET /health 200 12ms
+2026-12-10T14:31:44.756Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:32:05.758Z INFO auth request handled path=/api/orders status=200 dur=19ms
+2026-12-10T14:32:06.311Z INFO payments request handled path=/api/search status=200 dur=64ms
+2026-12-10T14:32:06.412Z DEBUG auth pool stats active=2 idle=8
+2026-12-10T14:32:14.326Z INFO catalog GET /health 200 50ms
+2026-12-10T14:32:24.402Z INFO checkout cache hit key=user:77956
+2026-12-10T14:32:39.920Z DEBUG payments pool stats active=6 idle=1
+2026-12-10T14:32:41.022Z INFO auth cache hit key=user:94308
+2026-12-10T14:32:54.249Z INFO checkout scheduled job sync_prices finished in 22ms
+2026-12-10T14:33:04.268Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:33:15.351Z INFO catalog request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T14:33:37.469Z INFO search request handled path=/api/items status=200 dur=67ms
+2026-12-10T14:33:42.427Z INFO auth cache hit key=user:5414
+2026-12-10T14:33:48.239Z INFO checkout GET /health 200 24ms
+2026-12-10T14:33:58.495Z INFO payments request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:34:10.821Z INFO payments GET /health 200 5ms
+2026-12-10T14:34:22.894Z INFO search cache hit key=user:43976
+2026-12-10T14:34:23.427Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:34:23.701Z INFO orders GET /health 200 69ms
+2026-12-10T14:34:26.894Z INFO payments request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:34:29.721Z INFO checkout request handled path=/api/search status=200 dur=87ms
+2026-12-10T14:34:32.679Z INFO auth request handled path=/api/orders status=200 dur=59ms
+2026-12-10T14:34:35.219Z INFO payments GET /health 200 56ms
+2026-12-10T14:34:36.492Z INFO catalog cache hit key=user:79825
+2026-12-10T14:34:40.834Z INFO auth request handled path=/api/session status=200 dur=69ms
+2026-12-10T14:34:45.992Z WARN auth slow request path=/api/orders dur=1308ms
+2026-12-10T14:34:56.238Z INFO orders request handled path=/api/cart status=200 dur=68ms
+2026-12-10T14:34:56.404Z DEBUG search pool stats active=8 idle=8
+2026-12-10T14:35:00.402Z INFO search cache hit key=user:44982
+2026-12-10T14:35:00.857Z INFO checkout cache hit key=user:19804
+2026-12-10T14:35:07.935Z INFO checkout request handled path=/api/items status=200 dur=46ms
+2026-12-10T14:35:11.552Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:35:12.338Z INFO orders scheduled job sync_prices finished in 39ms
+2026-12-10T14:35:14.129Z INFO catalog scheduled job sync_prices finished in 62ms
+2026-12-10T14:35:27.036Z INFO auth GET /health 200 10ms
+2026-12-10T14:35:29.988Z DEBUG catalog pool stats active=9 idle=4
+2026-12-10T14:35:36.197Z INFO auth request handled path=/api/search status=200 dur=11ms
+2026-12-10T14:35:41.590Z INFO catalog GET /health 200 87ms
+2026-12-10T14:35:47.090Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:35:52.512Z DEBUG auth pool stats active=0 idle=3
+2026-12-10T14:36:02.096Z INFO catalog cache hit key=user:33131
+2026-12-10T14:36:09.028Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T14:36:10.735Z INFO checkout request handled path=/api/items status=200 dur=89ms
+2026-12-10T14:36:10.914Z INFO auth GET /health 200 33ms
+2026-12-10T14:36:16.305Z INFO checkout GET /health 200 47ms
+2026-12-10T14:36:26.148Z INFO auth request handled path=/api/items status=200 dur=7ms
+2026-12-10T14:36:28.343Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:36:28.614Z DEBUG payments pool stats active=0 idle=8
+2026-12-10T14:36:41.520Z INFO orders cache hit key=user:30136
+2026-12-10T14:36:58.449Z INFO checkout GET /health 200 5ms
+2026-12-10T14:36:59.755Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:37:03.999Z INFO orders cache hit key=user:83867
+2026-12-10T14:37:11.402Z DEBUG auth pool stats active=7 idle=2
+2026-12-10T14:37:11.650Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T14:37:17.495Z INFO auth request handled path=/api/prices status=200 dur=4ms
+2026-12-10T14:37:39.578Z INFO checkout GET /health 200 66ms
+2026-12-10T14:37:42.734Z INFO checkout request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:37:43.224Z WARN orders slow request path=/api/cart dur=1037ms
+2026-12-10T14:37:52.977Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:37:56.708Z WARN checkout slow request path=/api/orders dur=900ms
+2026-12-10T14:38:03.861Z INFO payments GET /health 200 32ms
+2026-12-10T14:38:11.995Z INFO catalog request handled path=/api/cart status=200 dur=65ms
+2026-12-10T14:38:17.237Z INFO payments GET /health 200 25ms
+2026-12-10T14:38:22.975Z INFO auth scheduled job sync_prices finished in 21ms
+2026-12-10T14:38:28.555Z INFO catalog cache hit key=user:51123
+2026-12-10T14:38:38.933Z WARN catalog slow request path=/api/prices dur=1238ms
+2026-12-10T14:38:40.550Z INFO catalog GET /health 200 64ms
+2026-12-10T14:38:40.997Z INFO checkout GET /health 200 47ms
+2026-12-10T14:38:44.953Z INFO orders request handled path=/api/search status=200 dur=35ms
+2026-12-10T14:38:52.308Z DEBUG catalog pool stats active=9 idle=3
+2026-12-10T14:39:13.316Z INFO catalog GET /health 200 54ms
+2026-12-10T14:39:29.159Z INFO search cache hit key=user:63221
+2026-12-10T14:39:40.122Z INFO search request handled path=/api/prices status=200 dur=18ms
+2026-12-10T14:39:52.562Z INFO payments cache hit key=user:43577
+2026-12-10T14:40:08.755Z INFO payments cache hit key=user:56272
+2026-12-10T14:40:09.120Z WARN payments slow request path=/api/users/me dur=1403ms
+2026-12-10T14:40:21.106Z INFO search request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:40:24.959Z DEBUG checkout pool stats active=2 idle=3
+2026-12-10T14:40:35.554Z DEBUG payments pool stats active=8 idle=3
+2026-12-10T14:40:37.689Z INFO catalog request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:40:45.407Z INFO search cache hit key=user:25360
+2026-12-10T14:40:49.984Z INFO auth request handled path=/api/orders status=200 dur=58ms
+2026-12-10T14:40:53.182Z INFO auth cache hit key=user:37814
+2026-12-10T14:40:53.391Z DEBUG checkout pool stats active=5 idle=0
+2026-12-10T14:41:05.184Z INFO search request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:41:10.963Z INFO catalog request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:41:12.709Z DEBUG payments pool stats active=9 idle=5
+2026-12-10T14:41:18.434Z INFO payments GET /health 200 35ms
+2026-12-10T14:41:21.514Z INFO orders GET /health 200 89ms
+2026-12-10T14:41:22.368Z INFO checkout request handled path=/api/search status=200 dur=65ms
+2026-12-10T14:41:29.044Z INFO orders request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:41:40.408Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:41:40.705Z INFO orders GET /health 200 58ms
+2026-12-10T14:41:46.929Z DEBUG search pool stats active=5 idle=1
+2026-12-10T14:41:50.823Z DEBUG catalog pool stats active=6 idle=9
+2026-12-10T14:41:54.314Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T14:42:12.112Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:42:13.166Z INFO checkout request handled path=/api/prices status=200 dur=40ms
+2026-12-10T14:42:13.477Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:42:31.081Z INFO auth request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:42:31.345Z INFO auth request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:42:40.286Z INFO catalog request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:42:50.476Z INFO catalog request handled path=/api/search status=200 dur=58ms
+2026-12-10T14:42:56.841Z INFO search GET /health 200 34ms
+2026-12-10T14:42:57.311Z INFO search cache hit key=user:96434
+2026-12-10T14:43:10.280Z INFO catalog scheduled job sync_prices finished in 20ms
+2026-12-10T14:43:12.326Z INFO search cache hit key=user:31799
+2026-12-10T14:43:12.407Z INFO catalog GET /health 200 36ms
+2026-12-10T14:43:12.553Z DEBUG checkout pool stats active=4 idle=0
+2026-12-10T14:43:13.914Z INFO payments GET /health 200 81ms
+2026-12-10T14:44:04.568Z INFO payments cache hit key=user:43003
+2026-12-10T14:44:08.614Z INFO search GET /health 200 33ms
+2026-12-10T14:44:15.857Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:44:21.456Z INFO auth scheduled job sync_prices finished in 30ms
+2026-12-10T14:44:37.179Z INFO catalog GET /health 200 46ms
+2026-12-10T14:44:45.846Z INFO auth request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:44:51.225Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:44:55.612Z INFO checkout GET /health 200 66ms
+2026-12-10T14:44:56.502Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:44:59.395Z INFO checkout cache hit key=user:61884
+2026-12-10T14:45:03.214Z INFO checkout request handled path=/api/search status=200 dur=89ms
+2026-12-10T14:45:03.503Z INFO orders request handled path=/api/orders status=200 dur=41ms
+2026-12-10T14:45:10.978Z INFO checkout GET /health 200 41ms
+2026-12-10T14:45:11.376Z DEBUG auth pool stats active=8 idle=2
+2026-12-10T14:45:18.534Z INFO search request handled path=/api/cart status=200 dur=33ms
+2026-12-10T14:45:19.466Z INFO catalog request handled path=/api/cart status=200 dur=57ms
+2026-12-10T14:45:20.161Z INFO checkout request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:45:47.128Z INFO orders request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:45:47.348Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:45:48.708Z DEBUG auth pool stats active=5 idle=8
+2026-12-10T14:45:51.675Z INFO search request handled path=/api/session status=200 dur=29ms
+2026-12-10T14:45:59.582Z INFO payments GET /health 200 39ms
+2026-12-10T14:46:06.729Z INFO search GET /health 200 22ms
+2026-12-10T14:46:11.238Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:46:13.970Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T14:46:17.943Z WARN auth slow request path=/api/cart dur=1092ms
+2026-12-10T14:46:19.039Z INFO payments request handled path=/api/prices status=200 dur=56ms
+2026-12-10T14:46:35.713Z DEBUG checkout pool stats active=0 idle=1
+2026-12-10T14:46:36.822Z DEBUG auth pool stats active=3 idle=8
+2026-12-10T14:46:45.605Z INFO checkout request handled path=/api/session status=200 dur=39ms
+2026-12-10T14:46:54.287Z INFO search GET /health 200 24ms
+2026-12-10T14:46:55.810Z INFO payments request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:47:03.581Z INFO auth request handled path=/api/items status=200 dur=17ms
+2026-12-10T14:47:16.668Z INFO payments GET /health 200 68ms
+2026-12-10T14:47:22.331Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T14:47:25.388Z INFO orders request handled path=/api/session status=200 dur=77ms
+2026-12-10T14:47:29.299Z INFO checkout GET /health 200 24ms
+2026-12-10T14:47:40.224Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:47:42.941Z INFO search request handled path=/api/session status=200 dur=75ms
+2026-12-10T14:47:50.575Z INFO checkout request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:47:50.774Z INFO catalog request handled path=/api/prices status=200 dur=70ms
+2026-12-10T14:47:51.693Z DEBUG payments pool stats active=1 idle=9
+2026-12-10T14:47:54.963Z INFO payments scheduled job sync_prices finished in 14ms
+2026-12-10T14:48:06.406Z INFO catalog request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:48:07.223Z WARN checkout slow request path=/api/orders dur=1181ms
+2026-12-10T14:48:07.960Z INFO catalog request handled path=/api/search status=200 dur=48ms
+2026-12-10T14:48:29.012Z INFO checkout GET /health 200 17ms
+2026-12-10T14:48:34.694Z INFO catalog scheduled job sync_prices finished in 86ms
+2026-12-10T14:48:35.123Z INFO auth request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T14:48:38.625Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T14:48:39.748Z INFO checkout scheduled job sync_prices finished in 18ms
+2026-12-10T14:48:54.157Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T14:49:06.380Z INFO auth GET /health 200 27ms
+2026-12-10T14:49:16.708Z INFO checkout request handled path=/api/session status=200 dur=25ms
+2026-12-10T14:49:17.387Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:49:22.640Z INFO orders GET /health 200 25ms
+2026-12-10T14:49:24.024Z INFO search GET /health 200 27ms
+2026-12-10T14:49:27.665Z INFO search request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:49:27.692Z DEBUG orders pool stats active=2 idle=8
+2026-12-10T14:49:45.189Z INFO checkout cache hit key=user:81547
+2026-12-10T14:49:57.798Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:50:29.778Z INFO auth cache hit key=user:54726
+2026-12-10T14:50:32.413Z INFO auth request handled path=/api/prices status=200 dur=51ms
+2026-12-10T14:50:32.485Z INFO auth request handled path=/api/search status=200 dur=41ms
+2026-12-10T14:50:43.751Z INFO search cache hit key=user:69190
+2026-12-10T14:50:52.821Z INFO payments request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:50:54.071Z INFO payments request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T14:50:55.506Z INFO orders cache hit key=user:2666
+2026-12-10T14:50:58.905Z INFO catalog scheduled job sync_prices finished in 43ms
+2026-12-10T14:51:05.933Z DEBUG payments pool stats active=9 idle=1
+2026-12-10T14:51:10.216Z DEBUG payments pool stats active=6 idle=4
+2026-12-10T14:51:21.937Z INFO checkout cache hit key=user:72760
+2026-12-10T14:51:32.341Z DEBUG orders pool stats active=7 idle=8
+2026-12-10T14:51:34.510Z INFO auth request handled path=/api/prices status=200 dur=71ms
+2026-12-10T14:51:34.599Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:51:48.414Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:51:51.944Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T14:51:56.624Z INFO search scheduled job sync_prices finished in 68ms
+2026-12-10T14:52:05.805Z DEBUG catalog pool stats active=3 idle=7
+2026-12-10T14:52:08.548Z INFO payments cache hit key=user:73082
+2026-12-10T14:52:18.208Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T14:52:21.256Z INFO catalog cache hit key=user:44656
+2026-12-10T14:52:25.299Z INFO checkout cache hit key=user:85963
+2026-12-10T14:52:31.208Z WARN checkout slow request path=/api/items dur=1184ms
+2026-12-10T14:52:32.848Z DEBUG orders pool stats active=9 idle=3
+2026-12-10T14:52:38.434Z INFO orders GET /health 200 5ms
+2026-12-10T14:52:43.911Z DEBUG catalog pool stats active=0 idle=2
+2026-12-10T14:52:53.797Z DEBUG auth pool stats active=1 idle=1
+2026-12-10T14:52:59.396Z INFO orders cache hit key=user:12826
+2026-12-10T14:53:11.834Z INFO search request handled path=/api/search status=200 dur=61ms
+2026-12-10T14:53:13.584Z INFO catalog GET /health 200 25ms
+2026-12-10T14:53:33.065Z WARN search slow request path=/api/cart dur=1391ms
+2026-12-10T14:53:35.492Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:53:41.508Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T14:53:47.179Z WARN checkout slow request path=/api/session dur=1583ms
+2026-12-10T14:53:49.820Z INFO catalog cache hit key=user:90118
+2026-12-10T14:53:50.272Z INFO auth request handled path=/api/search status=200 dur=41ms
+2026-12-10T14:53:51.475Z INFO payments GET /health 200 73ms
+2026-12-10T14:54:04.531Z INFO auth GET /health 200 57ms
+2026-12-10T14:54:04.927Z INFO orders request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:54:05.217Z INFO payments request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:54:10.269Z INFO catalog request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:54:13.668Z DEBUG payments pool stats active=5 idle=1
+2026-12-10T14:54:15.191Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:54:16.408Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T14:54:58.941Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:55:06.893Z INFO search GET /health 200 72ms
+2026-12-10T14:55:07.290Z INFO payments request handled path=/api/session status=200 dur=11ms
+2026-12-10T14:55:19.156Z INFO orders request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:55:26.650Z INFO payments GET /health 200 44ms
+2026-12-10T14:55:30.418Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:55:38.465Z DEBUG payments pool stats active=8 idle=2
+2026-12-10T14:55:46.725Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:55:52.738Z INFO catalog request handled path=/api/search status=200 dur=43ms
+2026-12-10T14:56:07.511Z INFO catalog cache hit key=user:5125
+2026-12-10T14:56:09.741Z INFO auth request handled path=/api/users/me status=200 dur=69ms
+2026-12-10T14:56:29.211Z INFO search request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:56:31.021Z INFO payments request handled path=/api/search status=200 dur=86ms
+2026-12-10T14:56:32.489Z INFO search GET /health 200 66ms
+2026-12-10T14:56:49.469Z INFO payments request handled path=/api/prices status=200 dur=26ms
+2026-12-10T14:56:56.848Z INFO payments request handled path=/api/prices status=200 dur=39ms
+2026-12-10T14:57:00.097Z INFO payments GET /health 200 64ms
+2026-12-10T14:57:01.630Z INFO orders GET /health 200 51ms
+2026-12-10T14:57:05.291Z INFO orders request handled path=/api/items status=200 dur=70ms
+2026-12-10T14:57:21.032Z INFO payments request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:57:26.056Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:57:44.218Z INFO auth GET /health 200 23ms
+2026-12-10T14:57:55.312Z DEBUG auth pool stats active=8 idle=8
+2026-12-10T14:58:02.247Z INFO orders cache hit key=user:34776
+2026-12-10T14:58:02.412Z INFO orders request handled path=/api/users/me status=200 dur=56ms
+2026-12-10T14:58:05.422Z INFO checkout cache hit key=user:90409
+2026-12-10T14:58:19.472Z INFO payments request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:58:37.436Z DEBUG orders pool stats active=5 idle=0
+2026-12-10T14:58:38.225Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T14:58:39.269Z INFO catalog cache hit key=user:56551
+2026-12-10T14:58:40.252Z INFO auth request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:58:45.147Z INFO search request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:58:45.376Z INFO catalog cache hit key=user:88877
+2026-12-10T14:58:47.766Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:58:49.411Z DEBUG auth pool stats active=7 idle=0
+2026-12-10T14:58:57.842Z INFO search cache hit key=user:87478
+2026-12-10T14:58:58.976Z INFO checkout request handled path=/api/items status=200 dur=55ms
+2026-12-10T14:59:03.050Z DEBUG orders pool stats active=7 idle=5
+2026-12-10T14:59:03.079Z INFO checkout GET /health 200 18ms
+2026-12-10T14:59:03.391Z INFO payments cache hit key=user:33172
+2026-12-10T14:59:04.986Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:59:05.117Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:59:09.449Z INFO search GET /health 200 9ms
+2026-12-10T14:59:19.060Z INFO catalog GET /health 200 38ms
+2026-12-10T14:59:46.372Z INFO auth GET /health 200 5ms
+2026-12-10T14:59:47.192Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T15:00:03.562Z WARN catalog slow request path=/api/search dur=941ms
+2026-12-10T15:00:23.081Z INFO payments request handled path=/api/users/me status=200 dur=66ms
+2026-12-10T15:00:42.002Z INFO search GET /health 200 10ms
+2026-12-10T15:00:50.503Z INFO catalog worker heartbeat ok queue_depth=6
+2026-12-10T15:01:01.369Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:03.426Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:04.386Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:07.018Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:10.328Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:13.304Z DEBUG auth pool stats active=6 idle=2
+2026-12-10T15:01:13.641Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:17.026Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:20.261Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:24.420Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:24.509Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:26.009Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:27.078Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:29.157Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:31.751Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:32.507Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:34.733Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:35.945Z INFO orders request handled path=/api/session status=200 dur=74ms
+2026-12-10T15:01:37.191Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:40.947Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:41.165Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:41.636Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:42.002Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:44.960Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:46.557Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:47.157Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:48.440Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:48.575Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:49.491Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:50.688Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:51.339Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:52.965Z INFO catalog request handled path=/api/prices status=200 dur=25ms
+2026-12-10T15:01:53.883Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:53.950Z DEBUG catalog pool stats active=8 idle=8
+2026-12-10T15:01:55.509Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:56.347Z INFO auth request handled path=/api/items status=200 dur=40ms
+2026-12-10T15:01:56.519Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:01:57.222Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:01:58.112Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:00.053Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:00.275Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:03.919Z INFO catalog request handled path=/api/prices status=200 dur=5ms
+2026-12-10T15:02:04.925Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:02:06.307Z WARN catalog slow request path=/api/search dur=1435ms
+2026-12-10T15:02:07.648Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:07.881Z INFO auth GET /health 200 58ms
+2026-12-10T15:02:08.403Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:02:09.774Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:11.312Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:15.905Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:17.135Z INFO orders cache hit key=user:24460
+2026-12-10T15:02:17.517Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:17.551Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:18.100Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:18.286Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:02:18.825Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:18.971Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:23.962Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:24.060Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:26.190Z DEBUG auth pool stats active=9 idle=0
+2026-12-10T15:02:27.752Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:28.559Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:31.747Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:36.742Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:37.175Z DEBUG auth pool stats active=8 idle=4
+2026-12-10T15:02:40.072Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:46.378Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:46.457Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:46.770Z INFO auth cache hit key=user:79938
+2026-12-10T15:02:47.865Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:48.916Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:52.281Z INFO payments request handled path=/api/session status=200 dur=53ms
+2026-12-10T15:02:53.076Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:55.164Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:55.276Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:56.155Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:56.481Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:02:58.860Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:01.248Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:01.557Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:04.985Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:05.251Z INFO orders worker heartbeat ok queue_depth=4
+2026-12-10T15:03:07.067Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:08.991Z INFO catalog GET /health 200 65ms
+2026-12-10T15:03:12.164Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:12.758Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:13.793Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:13.878Z INFO checkout request handled path=/api/orders status=200 dur=26ms
+2026-12-10T15:03:16.208Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:16.506Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:16.658Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:19.803Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:20.056Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:20.735Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:23.261Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:29.609Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:30.007Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:32.189Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:32.325Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:34.243Z INFO checkout request handled path=/api/search status=200 dur=24ms
+2026-12-10T15:03:35.350Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:36.351Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:38.180Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:38.418Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:38.868Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:40.306Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:41.795Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:44.406Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:46.472Z INFO search worker heartbeat ok queue_depth=9
+2026-12-10T15:03:47.482Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:48.328Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:48.549Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:50.281Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:51.538Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:51.561Z INFO search request handled path=/api/search status=200 dur=21ms
+2026-12-10T15:03:52.650Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:03:55.579Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:03:59.653Z INFO checkout request handled path=/api/session status=200 dur=80ms
+2026-12-10T15:04:06.695Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:09.673Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:13.398Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:15.481Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:17.798Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:19.637Z INFO auth request handled path=/api/cart status=200 dur=56ms
+2026-12-10T15:04:22.086Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:22.512Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:04:24.385Z INFO orders GET /health 200 87ms
+2026-12-10T15:04:25.078Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:25.123Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:25.972Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:28.338Z WARN orders slow request path=/api/users/me dur=1223ms
+2026-12-10T15:04:29.448Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:04:29.620Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:31.026Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:31.755Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:32.229Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:04:34.901Z INFO payments GET /health 200 78ms
+2026-12-10T15:04:36.912Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:37.925Z DEBUG orders pool stats active=8 idle=6
+2026-12-10T15:04:38.461Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:38.676Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:04:40.307Z INFO catalog request handled path=/api/search status=200 dur=31ms
+2026-12-10T15:04:43.408Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:43.911Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:04:49.420Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:52.459Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:53.700Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:04:54.041Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:59.145Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:59.806Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:04:59.833Z INFO catalog request handled path=/api/prices status=200 dur=37ms
+2026-12-10T15:05:04.207Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:05.090Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:08.079Z INFO payments cache hit key=user:15679
+2026-12-10T15:05:08.196Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:08.289Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:08.598Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:08.632Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:09.794Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:11.980Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T15:05:12.227Z INFO search request handled path=/api/orders status=200 dur=63ms
+2026-12-10T15:05:14.863Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:21.321Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:21.654Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:21.808Z DEBUG search pool stats active=8 idle=2
+2026-12-10T15:05:21.992Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:26.081Z INFO payments cache hit key=user:93909
+2026-12-10T15:05:27.610Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:28.753Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:29.135Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:29.512Z DEBUG payments pool stats active=4 idle=6
+2026-12-10T15:05:31.234Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:32.393Z INFO search request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T15:05:32.708Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:33.758Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:34.992Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:38.126Z WARN orders slow request path=/api/cart dur=1097ms
+2026-12-10T15:05:40.848Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:41.297Z INFO search cache hit key=user:79483
+2026-12-10T15:05:41.430Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:42.748Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:45.436Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:47.397Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:47.737Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:49.468Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:49.619Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:49.715Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:50.112Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:51.331Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:52.500Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:57.470Z INFO catalog GET /health 200 29ms
+2026-12-10T15:05:58.216Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:05:58.845Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:05:59.458Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T15:06:01.876Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:05.610Z INFO orders cache hit key=user:31149
+2026-12-10T15:06:07.983Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:09.166Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:13.346Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:19.236Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:19.616Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:23.212Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T15:06:23.460Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:23.626Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:24.958Z WARN auth slow request path=/api/users/me dur=1339ms
+2026-12-10T15:06:27.783Z INFO search GET /health 200 48ms
+2026-12-10T15:06:31.696Z INFO catalog cache hit key=user:15645
+2026-12-10T15:06:31.700Z WARN catalog slow request path=/api/cart dur=1352ms
+2026-12-10T15:06:33.207Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:34.110Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:34.855Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:37.011Z INFO search request handled path=/api/cart status=200 dur=44ms
+2026-12-10T15:06:37.633Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:38.398Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:39.313Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:43.080Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:45.282Z INFO checkout GET /health 200 49ms
+2026-12-10T15:06:49.356Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:49.600Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:50.691Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:53.716Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:55.192Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:55.978Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:06:56.003Z DEBUG payments pool stats active=5 idle=9
+2026-12-10T15:06:56.140Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:56.348Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:06:59.827Z INFO orders cache hit key=user:68866
+2026-12-10T15:07:00.924Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:00.978Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:01.114Z INFO auth GET /health 200 11ms
+2026-12-10T15:07:01.126Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:02.017Z INFO orders GET /health 200 53ms
+2026-12-10T15:07:03.757Z INFO orders cache hit key=user:70816
+2026-12-10T15:07:04.309Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:04.314Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:04.889Z INFO search GET /health 200 34ms
+2026-12-10T15:07:04.993Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:06.195Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:06.742Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:10.442Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:10.938Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:12.160Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:12.482Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:13.455Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:18.796Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:19.070Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:19.464Z INFO catalog worker heartbeat ok queue_depth=2
+2026-12-10T15:07:19.759Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:21.262Z INFO payments cache hit key=user:51364
+2026-12-10T15:07:23.659Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:25.338Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:27.283Z INFO search request handled path=/api/search status=200 dur=64ms
+2026-12-10T15:07:28.996Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:29.277Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:31.348Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:32.540Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:33.690Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T15:07:33.784Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:40.261Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:40.274Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:42.768Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:44.648Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:45.571Z WARN auth slow request path=/api/cart dur=1018ms
+2026-12-10T15:07:47.662Z INFO orders request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T15:07:51.421Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:52.438Z INFO payments request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T15:07:52.595Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:07:53.948Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:07:54.329Z INFO catalog GET /health 200 64ms
+2026-12-10T15:07:54.719Z INFO orders cache hit key=user:57752
+2026-12-10T15:07:56.289Z INFO search request handled path=/api/session status=200 dur=83ms
+2026-12-10T15:07:56.312Z INFO payments request handled path=/api/prices status=200 dur=46ms
+2026-12-10T15:07:57.150Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:04.910Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:11.677Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:13.752Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:13.786Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:14.728Z DEBUG search pool stats active=6 idle=5
+2026-12-10T15:08:17.105Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:19.236Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:19.803Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:20.359Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:24.638Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:31.814Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:32.605Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:33.406Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:34.881Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:36.115Z INFO search request handled path=/api/session status=200 dur=78ms
+2026-12-10T15:08:36.655Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:37.655Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:40.704Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:43.407Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:43.616Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:45.857Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:47.156Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:49.893Z INFO search cache hit key=user:21106
+2026-12-10T15:08:49.939Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:52.923Z WARN auth slow request path=/api/orders dur=1396ms
+2026-12-10T15:08:53.867Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:57.017Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:57.539Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:08:58.160Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:58.447Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:08:59.081Z INFO search request handled path=/api/items status=200 dur=10ms
+2026-12-10T15:09:00.994Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:02.877Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:04.413Z INFO catalog GET /health 200 75ms
+2026-12-10T15:09:04.813Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:06.532Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:06.655Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:11.427Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:11.586Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:13.602Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:14.113Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:18.805Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:19.198Z DEBUG checkout pool stats active=6 idle=2
+2026-12-10T15:09:20.533Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:23.060Z INFO payments GET /health 200 78ms
+2026-12-10T15:09:24.823Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:25.916Z INFO search GET /health 200 55ms
+2026-12-10T15:09:28.131Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:28.264Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:29.536Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:30.440Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:37.940Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:39.417Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:40.094Z DEBUG payments pool stats active=9 idle=0
+2026-12-10T15:09:40.237Z INFO search cache hit key=user:48413
+2026-12-10T15:09:40.588Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:40.769Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:47.508Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:48.181Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:51.052Z INFO catalog GET /health 200 54ms
+2026-12-10T15:09:51.255Z INFO payments request handled path=/api/prices status=200 dur=65ms
+2026-12-10T15:09:51.370Z INFO catalog GET /health 200 22ms
+2026-12-10T15:09:53.966Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:54.226Z DEBUG payments pool stats active=0 idle=3
+2026-12-10T15:09:56.111Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:09:56.815Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:09:57.133Z DEBUG checkout pool stats active=1 idle=6
+2026-12-10T15:09:58.917Z INFO orders GET /health 200 62ms
+2026-12-10T15:10:04.331Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:06.588Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:09.293Z INFO payments GET /health 200 46ms
+2026-12-10T15:10:10.213Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:12.107Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:12.948Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:13.772Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:14.274Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:16.147Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:16.188Z DEBUG checkout pool stats active=8 idle=2
+2026-12-10T15:10:19.839Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:20.066Z INFO catalog request handled path=/api/prices status=200 dur=29ms
+2026-12-10T15:10:22.543Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:23.720Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:26.658Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:34.811Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:35.618Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:35.642Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:37.570Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:39.859Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:39.915Z INFO checkout cache hit key=user:32939
+2026-12-10T15:10:41.047Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:41.973Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:43.208Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:46.519Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:46.778Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:48.347Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:48.348Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:48.618Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:51.608Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:10:51.941Z WARN checkout slow request path=/api/orders dur=1076ms
+2026-12-10T15:10:53.554Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:54.130Z INFO search request handled path=/api/cart status=200 dur=66ms
+2026-12-10T15:10:59.060Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:10:59.491Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:02.301Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:02.708Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:03.160Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T15:11:06.067Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:07.580Z INFO orders request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T15:11:09.514Z INFO orders request handled path=/api/cart status=200 dur=29ms
+2026-12-10T15:11:09.929Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:13.947Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:14.125Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:14.349Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:15.799Z INFO auth worker heartbeat ok queue_depth=5
+2026-12-10T15:11:17.513Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:18.809Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:11:20.498Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:23.113Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:23.363Z INFO payments cache hit key=user:77923
+2026-12-10T15:11:25.411Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:27.832Z INFO catalog worker heartbeat ok queue_depth=2
+2026-12-10T15:11:28.344Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:28.551Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:30.312Z WARN payments slow request path=/api/search dur=900ms
+2026-12-10T15:11:33.058Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:33.120Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:34.001Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:11:39.380Z DEBUG catalog pool stats active=1 idle=4
+2026-12-10T15:11:39.898Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:40.769Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:43.791Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:43.915Z INFO search request handled path=/api/search status=200 dur=8ms
+2026-12-10T15:11:44.230Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:46.039Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:49.201Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:50.055Z INFO catalog GET /health 200 36ms
+2026-12-10T15:11:50.835Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:51.430Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:52.162Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:52.448Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:55.112Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:11:57.280Z INFO orders GET /health 200 54ms
+2026-12-10T15:11:57.735Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:58.944Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:11:58.970Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:12:00.141Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:12:01.539Z INFO orders request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T15:12:01.967Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:06.353Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:06.447Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:11.711Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T15:12:16.006Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:16.026Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:16.099Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:17.294Z INFO orders GET /health 200 37ms
+2026-12-10T15:12:17.386Z INFO search GET /health 200 70ms
+2026-12-10T15:12:17.601Z INFO search cache hit key=user:3011
+2026-12-10T15:12:19.461Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:20.261Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:21.302Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:24.797Z WARN orders slow request path=/api/cart dur=1313ms
+2026-12-10T15:12:25.395Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:25.653Z INFO auth scheduled job sync_prices finished in 81ms
+2026-12-10T15:12:28.300Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:12:28.910Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:32.537Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:12:34.358Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:34.837Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:35.763Z INFO orders cache hit key=user:40551
+2026-12-10T15:12:35.790Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:36.378Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:12:37.314Z INFO checkout scheduled job sync_prices finished in 40ms
+2026-12-10T15:12:38.866Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:39.188Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:40.645Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:41.203Z INFO catalog cache hit key=user:54637
+2026-12-10T15:12:42.123Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:43.131Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:45.438Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:49.649Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:55.137Z INFO orders scheduled job sync_prices finished in 21ms
+2026-12-10T15:12:56.032Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:57.802Z INFO search GET /health 200 22ms
+2026-12-10T15:12:58.533Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:12:58.632Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:00.653Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:03.190Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:03.429Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:03.522Z INFO catalog request handled path=/api/orders status=200 dur=54ms
+2026-12-10T15:13:03.847Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:04.174Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:06.465Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:06.654Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:10.693Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:10.935Z INFO orders request handled path=/api/search status=200 dur=28ms
+2026-12-10T15:13:11.311Z INFO payments cache hit key=user:94094
+2026-12-10T15:13:12.504Z INFO catalog request handled path=/api/cart status=200 dur=54ms
+2026-12-10T15:13:14.293Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:17.197Z INFO orders GET /health 200 63ms
+2026-12-10T15:13:17.863Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:18.504Z INFO orders request handled path=/api/cart status=200 dur=33ms
+2026-12-10T15:13:18.651Z INFO checkout GET /health 200 13ms
+2026-12-10T15:13:19.031Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:22.418Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:24.020Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:26.648Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:27.029Z INFO auth cache hit key=user:91401
+2026-12-10T15:13:28.515Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:28.856Z INFO auth request handled path=/api/items status=200 dur=21ms
+2026-12-10T15:13:29.703Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:30.739Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:33.444Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:36.663Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:38.668Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:43.207Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:44.705Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:44.902Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:44.981Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:47.772Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T15:13:49.893Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:50.768Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:50.915Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:54.514Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:55.435Z INFO payments request handled path=/api/session status=200 dur=13ms
+2026-12-10T15:13:55.757Z INFO auth GET /health 200 46ms
+2026-12-10T15:13:55.918Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:13:56.533Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:13:59.059Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:02.263Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:14:02.963Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:03.470Z INFO catalog scheduled job sync_prices finished in 44ms
+2026-12-10T15:14:04.679Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:07.312Z INFO orders GET /health 200 22ms
+2026-12-10T15:14:08.305Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:12.060Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:12.477Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:15.209Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:20.068Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T15:14:20.999Z INFO catalog cache hit key=user:98868
+2026-12-10T15:14:22.597Z INFO orders request handled path=/api/orders status=200 dur=66ms
+2026-12-10T15:14:22.806Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:23.037Z INFO catalog GET /health 200 44ms
+2026-12-10T15:14:23.384Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:23.413Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:23.904Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:24.532Z DEBUG orders pool stats active=6 idle=4
+2026-12-10T15:14:25.104Z INFO orders GET /health 200 26ms
+2026-12-10T15:14:26.487Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:30.606Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:32.438Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:34.512Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:37.816Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:38.354Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:38.398Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:38.677Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:40.033Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:40.236Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:42.243Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:43.012Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:43.132Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:46.055Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:46.372Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:50.268Z INFO search cache hit key=user:2649
+2026-12-10T15:14:51.078Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:14:54.288Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:55.504Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:56.617Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:57.928Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:14:58.353Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:01.147Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:01.601Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:01.846Z INFO checkout scheduled job sync_prices finished in 40ms
+2026-12-10T15:15:04.696Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:04.933Z INFO checkout GET /health 200 33ms
+2026-12-10T15:15:16.460Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T15:15:25.457Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:28.092Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:28.233Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:30.234Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:30.298Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:31.214Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:33.514Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:33.713Z INFO orders cache hit key=user:87070
+2026-12-10T15:15:35.141Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T15:15:38.969Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:45.205Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:46.371Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:46.517Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:49.022Z INFO orders request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:15:49.541Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:52.874Z INFO search request handled path=/api/items status=200 dur=29ms
+2026-12-10T15:15:53.225Z INFO orders request handled path=/api/items status=200 dur=30ms
+2026-12-10T15:15:54.065Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:54.224Z INFO auth cache hit key=user:55543
+2026-12-10T15:15:56.034Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:56.138Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:56.156Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:56.354Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:56.455Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:15:57.751Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:15:58.527Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T15:16:00.548Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:01.394Z INFO payments GET /health 200 79ms
+2026-12-10T15:16:02.267Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:05.589Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:07.253Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:07.353Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:10.209Z INFO catalog cache hit key=user:45432
+2026-12-10T15:16:10.294Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:11.302Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:11.580Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T15:16:12.852Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:13.240Z INFO catalog cache hit key=user:11967
+2026-12-10T15:16:14.630Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T15:16:17.020Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:17.300Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:19.479Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:20.619Z INFO catalog cache hit key=user:9061
+2026-12-10T15:16:20.718Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:22.643Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:22.663Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:23.345Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:26.102Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:26.558Z DEBUG checkout pool stats active=7 idle=3
+2026-12-10T15:16:26.627Z WARN catalog slow request path=/api/cart dur=1386ms
+2026-12-10T15:16:33.304Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:34.490Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:34.798Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:35.793Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:36.703Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:41.782Z INFO auth request handled path=/api/orders status=200 dur=9ms
+2026-12-10T15:16:42.780Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:43.561Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:44.434Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:44.734Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:16:45.293Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:16:47.018Z INFO search GET /health 200 23ms
+2026-12-10T15:16:57.484Z INFO auth request handled path=/api/items status=200 dur=55ms
+2026-12-10T15:17:02.136Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T15:17:03.049Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:03.099Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:05.863Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:08.214Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:10.268Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:10.967Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:12.744Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:14.187Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:14.957Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:17.434Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:19.179Z INFO auth GET /health 200 71ms
+2026-12-10T15:17:19.494Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:22.554Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:24.274Z INFO auth request handled path=/api/users/me status=200 dur=64ms
+2026-12-10T15:17:24.742Z DEBUG orders pool stats active=4 idle=5
+2026-12-10T15:17:27.881Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:33.431Z INFO auth GET /health 200 39ms
+2026-12-10T15:17:37.798Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:38.846Z INFO auth GET /health 200 18ms
+2026-12-10T15:17:41.690Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:41.826Z INFO orders scheduled job sync_prices finished in 42ms
+2026-12-10T15:17:43.194Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:43.200Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:44.509Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:47.003Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:47.034Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:51.564Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:52.436Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:55.132Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:17:57.479Z INFO checkout scheduled job sync_prices finished in 70ms
+2026-12-10T15:17:57.805Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:17:59.257Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:00.088Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:01.507Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:18:03.287Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:03.806Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:04.692Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:08.385Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:10.009Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T15:18:11.873Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:13.187Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:15.303Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:15.398Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:16.730Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:17.683Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T15:18:21.132Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:21.911Z INFO orders request handled path=/api/orders status=200 dur=8ms
+2026-12-10T15:18:22.329Z INFO catalog GET /health 200 11ms
+2026-12-10T15:18:23.377Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:26.779Z INFO auth cache hit key=user:95533
+2026-12-10T15:18:26.894Z INFO checkout cache hit key=user:6648
+2026-12-10T15:18:28.258Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:30.556Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:30.570Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:31.027Z INFO search request handled path=/api/prices status=200 dur=44ms
+2026-12-10T15:18:32.456Z INFO checkout request handled path=/api/prices status=200 dur=73ms
+2026-12-10T15:18:33.888Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:34.161Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:36.944Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:42.935Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:43.926Z INFO payments request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T15:18:45.340Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:47.685Z INFO auth cache hit key=user:17627
+2026-12-10T15:18:47.888Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:48.073Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:49.590Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:50.639Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:50.799Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:55.785Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:18:56.560Z INFO catalog request handled path=/api/cart status=200 dur=10ms
+2026-12-10T15:18:57.178Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:18:58.262Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:00.400Z INFO payments request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T15:19:01.601Z INFO search request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T15:19:04.817Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:05.623Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:05.735Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:06.399Z INFO orders request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T15:19:07.070Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:07.370Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:10.380Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:12.413Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:12.890Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:14.331Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:17.520Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:23.081Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:31.122Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:32.326Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:33.144Z INFO orders GET /health 200 47ms
+2026-12-10T15:19:35.685Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:36.621Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:36.814Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:36.968Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:37.331Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:38.224Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:38.613Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:40.598Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:19:45.895Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:48.278Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:50.326Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:19:53.696Z INFO orders GET /health 200 4ms
+2026-12-10T15:19:53.868Z INFO checkout GET /health 200 14ms
+2026-12-10T15:19:59.999Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:04.611Z INFO auth scheduled job sync_prices finished in 47ms
+2026-12-10T15:20:05.442Z INFO auth GET /health 200 16ms
+2026-12-10T15:20:07.991Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:11.292Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:12.787Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:13.878Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:14.832Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:14.839Z INFO catalog request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T15:20:15.331Z INFO auth cache hit key=user:98541
+2026-12-10T15:20:15.849Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:16.010Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:16.762Z INFO orders cache hit key=user:88960
+2026-12-10T15:20:19.116Z INFO payments request handled path=/api/cart status=200 dur=60ms
+2026-12-10T15:20:19.392Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:20.744Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:20.865Z INFO checkout request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:20:21.217Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:21.703Z INFO auth cache hit key=user:63004
+2026-12-10T15:20:22.380Z INFO payments cache hit key=user:76387
+2026-12-10T15:20:25.136Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:28.379Z INFO orders scheduled job sync_prices finished in 87ms
+2026-12-10T15:20:29.842Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:29.926Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:33.630Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:33.958Z INFO payments cache hit key=user:51133
+2026-12-10T15:20:34.763Z INFO orders GET /health 200 48ms
+2026-12-10T15:20:36.653Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:36.994Z INFO orders request handled path=/api/search status=200 dur=46ms
+2026-12-10T15:20:37.205Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:39.375Z INFO checkout request handled path=/api/items status=200 dur=37ms
+2026-12-10T15:20:40.053Z INFO search request handled path=/api/search status=200 dur=29ms
+2026-12-10T15:20:41.853Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:41.878Z INFO payments request handled path=/api/search status=200 dur=65ms
+2026-12-10T15:20:43.445Z INFO search request handled path=/api/prices status=200 dur=73ms
+2026-12-10T15:20:44.435Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:45.145Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:46.098Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:46.560Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:46.677Z DEBUG checkout pool stats active=0 idle=2
+2026-12-10T15:20:47.752Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:51.443Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:52.999Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:53.774Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:53.848Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:54.308Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:54.684Z INFO orders request handled path=/api/orders status=200 dur=42ms
+2026-12-10T15:20:55.347Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:20:56.150Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:20:57.593Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:03.176Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:03.187Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:04.567Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:05.198Z INFO orders request handled path=/api/items status=200 dur=68ms
+2026-12-10T15:21:05.552Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:05.832Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:06.038Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T15:21:06.621Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:10.111Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:10.899Z INFO catalog scheduled job sync_prices finished in 57ms
+2026-12-10T15:21:12.444Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:12.798Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:14.197Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:14.685Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:15.452Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:18.097Z INFO search GET /health 200 86ms
+2026-12-10T15:21:25.092Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:25.260Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T15:21:26.241Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:33.399Z INFO search GET /health 200 59ms
+2026-12-10T15:21:39.696Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:39.725Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:41.555Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:42.665Z INFO auth cache hit key=user:54414
+2026-12-10T15:21:42.772Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:43.304Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:43.450Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:50.275Z INFO search GET /health 200 39ms
+2026-12-10T15:21:52.361Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:52.626Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:21:55.061Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:21:58.334Z INFO auth GET /health 200 46ms
+2026-12-10T15:22:00.665Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:03.135Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:04.086Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:05.194Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:06.134Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:07.017Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:07.679Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:09.816Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:10.912Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:12.924Z INFO search cache hit key=user:97179
+2026-12-10T15:22:13.889Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:14.200Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:15.435Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:15.969Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:17.345Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:18.886Z INFO payments request handled path=/api/cart status=200 dur=70ms
+2026-12-10T15:22:23.736Z INFO search request handled path=/api/cart status=200 dur=66ms
+2026-12-10T15:22:24.592Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T15:22:26.414Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:27.957Z DEBUG checkout pool stats active=8 idle=0
+2026-12-10T15:22:28.323Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:29.298Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:30.926Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T15:22:31.919Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:34.806Z INFO checkout cache hit key=user:66965
+2026-12-10T15:22:36.796Z INFO checkout cache hit key=user:3405
+2026-12-10T15:22:37.667Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:43.314Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:44.843Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T15:22:46.282Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:22:47.167Z INFO checkout request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T15:22:50.775Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:51.507Z INFO auth GET /health 200 39ms
+2026-12-10T15:22:54.443Z INFO payments request handled path=/api/prices status=200 dur=86ms
+2026-12-10T15:22:57.483Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:22:57.921Z INFO auth cache hit key=user:8174
+2026-12-10T15:23:03.244Z INFO checkout cache hit key=user:30349
+2026-12-10T15:23:05.014Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:06.589Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:07.152Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:08.676Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:09.784Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:10.559Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:13.328Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:16.113Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:16.125Z DEBUG catalog pool stats active=2 idle=6
+2026-12-10T15:23:21.447Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:25.268Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:25.276Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:28.994Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:32.493Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:33.971Z INFO auth request handled path=/api/session status=200 dur=66ms
+2026-12-10T15:23:34.893Z INFO search GET /health 200 21ms
+2026-12-10T15:23:36.165Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:36.534Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:41.074Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:42.687Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:23:47.950Z INFO search cache hit key=user:76040
+2026-12-10T15:23:48.503Z INFO payments GET /health 200 23ms
+2026-12-10T15:23:48.697Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:48.796Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T15:23:50.603Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:51.464Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:53.740Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:53.987Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:55.534Z INFO orders cache hit key=user:81386
+2026-12-10T15:23:58.383Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:23:58.533Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:02.166Z INFO payments cache hit key=user:46718
+2026-12-10T15:24:03.408Z INFO orders worker heartbeat ok queue_depth=2
+2026-12-10T15:24:03.685Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:06.012Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:06.490Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:09.932Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:13.204Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:17.033Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:17.214Z INFO catalog request handled path=/api/orders status=200 dur=23ms
+2026-12-10T15:24:17.282Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:20.011Z INFO auth GET /health 200 56ms
+2026-12-10T15:24:20.439Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:23.280Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:24.076Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:28.027Z DEBUG orders pool stats active=7 idle=7
+2026-12-10T15:24:28.059Z INFO auth request handled path=/api/items status=200 dur=69ms
+2026-12-10T15:24:29.493Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:32.952Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:35.387Z DEBUG auth pool stats active=9 idle=6
+2026-12-10T15:24:35.799Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:37.906Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:38.835Z INFO payments GET /health 200 83ms
+2026-12-10T15:24:39.286Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:41.047Z INFO payments request handled path=/api/orders status=200 dur=81ms
+2026-12-10T15:24:41.718Z INFO auth cache hit key=user:58970
+2026-12-10T15:24:43.767Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:44.603Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:46.974Z INFO catalog request handled path=/api/search status=200 dur=59ms
+2026-12-10T15:24:53.119Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:54.401Z INFO checkout request handled path=/api/search status=200 dur=88ms
+2026-12-10T15:24:54.434Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:24:55.721Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:55.969Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:56.378Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:57.293Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:57.871Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:58.545Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:24:59.697Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:04.009Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:04.577Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:04.928Z INFO auth scheduled job sync_prices finished in 16ms
+2026-12-10T15:25:08.588Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:08.720Z DEBUG checkout pool stats active=1 idle=0
+2026-12-10T15:25:08.824Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:11.542Z INFO catalog request handled path=/api/search status=200 dur=23ms
+2026-12-10T15:25:14.561Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:14.882Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:15.400Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:15.764Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:16.058Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:16.847Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:18.328Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:24.303Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:26.423Z INFO orders request handled path=/api/prices status=200 dur=33ms
+2026-12-10T15:25:28.052Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:30.207Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:30.733Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:31.082Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:31.727Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:38.715Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:38.796Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:39.365Z INFO orders scheduled job sync_prices finished in 63ms
+2026-12-10T15:25:41.893Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:48.127Z INFO auth request handled path=/api/items status=200 dur=28ms
+2026-12-10T15:25:49.024Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:51.371Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:51.573Z INFO catalog request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:25:52.031Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:52.364Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:54.283Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:25:54.283Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:54.439Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:25:56.223Z INFO checkout request handled path=/api/cart status=200 dur=47ms
+2026-12-10T15:25:58.499Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:00.047Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:04.234Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:04.774Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:08.453Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:08.547Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:09.281Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:10.973Z INFO checkout cache hit key=user:59672
+2026-12-10T15:26:11.595Z INFO catalog worker heartbeat ok queue_depth=5
+2026-12-10T15:26:12.565Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:12.666Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:13.107Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:13.607Z INFO payments cache hit key=user:67949
+2026-12-10T15:26:14.695Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:16.535Z INFO checkout cache hit key=user:53682
+2026-12-10T15:26:16.783Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:18.380Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:21.484Z INFO checkout request handled path=/api/cart status=200 dur=76ms
+2026-12-10T15:26:22.924Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:23.793Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:24.415Z INFO catalog request handled path=/api/cart status=200 dur=68ms
+2026-12-10T15:26:24.562Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T15:26:25.431Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:26.914Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:33.506Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:34.606Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:35.503Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:35.702Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:35.795Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:35.813Z DEBUG auth pool stats active=0 idle=6
+2026-12-10T15:26:37.001Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:38.234Z INFO payments GET /health 200 17ms
+2026-12-10T15:26:41.989Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:43.346Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:45.378Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:45.388Z INFO search request handled path=/api/cart status=200 dur=11ms
+2026-12-10T15:26:47.743Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:50.143Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:51.017Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:26:54.299Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:54.458Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:26:57.370Z INFO catalog request handled path=/api/cart status=200 dur=59ms
+2026-12-10T15:26:57.924Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:03.036Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:03.483Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:04.046Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:04.288Z INFO orders cache hit key=user:88285
+2026-12-10T15:27:05.506Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:06.397Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:10.646Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:11.526Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:13.211Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:13.595Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:14.019Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:16.485Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:18.247Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:23.345Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:23.802Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:30.372Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:34.121Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:34.693Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:34.853Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:35.068Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:35.400Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:36.687Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:39.208Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:42.999Z INFO catalog scheduled job sync_prices finished in 52ms
+2026-12-10T15:27:43.121Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:43.677Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:46.807Z INFO catalog request handled path=/api/cart status=200 dur=27ms
+2026-12-10T15:27:47.202Z DEBUG auth pool stats active=4 idle=6
+2026-12-10T15:27:50.304Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:50.705Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:52.872Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:57.911Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:27:58.261Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:27:59.653Z INFO catalog GET /health 200 56ms
+2026-12-10T15:28:01.297Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:02.789Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:03.832Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:05.342Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:06.423Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:15.703Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:17.151Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:17.400Z DEBUG payments pool stats active=8 idle=2
+2026-12-10T15:28:20.699Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:21.939Z INFO payments scheduled job sync_prices finished in 4ms
+2026-12-10T15:28:27.798Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:28.113Z INFO checkout cache hit key=user:30136
+2026-12-10T15:28:33.110Z INFO checkout cache hit key=user:98407
+2026-12-10T15:28:33.363Z INFO auth GET /health 200 32ms
+2026-12-10T15:28:34.952Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:35.057Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:37.608Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:38.798Z DEBUG orders pool stats active=7 idle=0
+2026-12-10T15:28:42.912Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:28:44.469Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:47.631Z INFO search request handled path=/api/search status=200 dur=68ms
+2026-12-10T15:28:51.805Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:28:52.226Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:53.474Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:28:55.389Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:28:57.978Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:28:58.772Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:00.705Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:01.246Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:05.874Z INFO orders GET /health 200 78ms
+2026-12-10T15:29:06.009Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:07.025Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:07.553Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:08.888Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:09.607Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:09.723Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:10.506Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:12.117Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:12.556Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:12.858Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:14.896Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:15.240Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:15.954Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:17.839Z INFO auth cache hit key=user:44797
+2026-12-10T15:29:20.213Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:21.991Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:22.026Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:22.521Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:22.579Z INFO search scheduled job sync_prices finished in 44ms
+2026-12-10T15:29:23.356Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:23.992Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:23.992Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:24.693Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:29.662Z INFO checkout request handled path=/api/session status=200 dur=75ms
+2026-12-10T15:29:29.903Z INFO checkout cache hit key=user:78765
+2026-12-10T15:29:30.133Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:36.210Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:36.418Z INFO payments cache hit key=user:81945
+2026-12-10T15:29:37.407Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:38.402Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:39.708Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:40.186Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:40.353Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:41.254Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:42.375Z DEBUG auth pool stats active=0 idle=3
+2026-12-10T15:29:43.048Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:43.345Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:43.852Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:44.261Z WARN payments backing off for 30s after upstream throttling
+2026-12-10T15:29:48.479Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:48.912Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:51.572Z WARN search slow request path=/api/users/me dur=1014ms
+2026-12-10T15:29:52.234Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:29:55.952Z INFO orders GET /health 200 20ms
+2026-12-10T15:30:01.929Z ERROR payments payment provider returned 429 Too Many Requests (retry-after=30)
+2026-12-10T15:30:09.629Z INFO orders scheduled job sync_prices finished in 64ms

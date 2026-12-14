@@ -1,0 +1,5 @@
+{
+ "category": "db_pool_exhaustion",
+ "culprit_change": null,
+ "twist": "traffic_spike"
+}

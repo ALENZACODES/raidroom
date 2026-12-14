@@ -1,0 +1,7 @@
+{
+ "id": "dev-05",
+ "title": "catalog: write failures",
+ "alert": "PagerDuty: catalog error budget burn above 10x",
+ "service": "catalog",
+ "opened_at": "2026-12-10T14:56:00Z"
+}

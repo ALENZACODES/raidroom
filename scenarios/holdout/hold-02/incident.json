@@ -1,0 +1,7 @@
+{
+ "id": "hold-02",
+ "title": "shipping: requests rejected",
+ "alert": "PagerDuty: shipping error budget burn above 10x",
+ "service": "shipping",
+ "opened_at": "2026-12-10T15:02:00Z"
+}

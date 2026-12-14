@@ -1,0 +1,7 @@
+{
+ "id": "dev-02",
+ "title": "payments: requests rejected",
+ "alert": "PagerDuty: payments error budget burn above 10x",
+ "service": "payments",
+ "opened_at": "2026-12-10T15:02:00Z"
+}

@@ -1,0 +1,2066 @@
+2026-12-10T14:00:01.797Z INFO shipping GET /health 200 39ms
+2026-12-10T14:00:16.580Z INFO gateway cache hit key=user:83003
+2026-12-10T14:00:20.322Z INFO inventory request handled path=/api/search status=200 dur=60ms
+2026-12-10T14:00:36.255Z INFO profile request handled path=/api/users/me status=200 dur=86ms
+2026-12-10T14:00:38.376Z WARN shipping slow request path=/api/items dur=1590ms
+2026-12-10T14:00:46.749Z INFO notify request handled path=/api/orders status=200 dur=52ms
+2026-12-10T14:00:48.017Z INFO inventory request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:00:59.374Z INFO billing request handled path=/api/orders status=200 dur=36ms
+2026-12-10T14:01:04.609Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:01:05.203Z INFO billing request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:01:07.973Z INFO profile request handled path=/api/prices status=200 dur=74ms
+2026-12-10T14:01:08.813Z INFO profile cache hit key=user:52895
+2026-12-10T14:01:09.044Z INFO inventory cache hit key=user:62102
+2026-12-10T14:01:24.697Z DEBUG billing pool stats active=3 idle=7
+2026-12-10T14:01:25.211Z DEBUG gateway pool stats active=1 idle=0
+2026-12-10T14:01:30.298Z DEBUG shipping pool stats active=8 idle=3
+2026-12-10T14:01:34.070Z INFO gateway request handled path=/api/prices status=200 dur=77ms
+2026-12-10T14:01:49.815Z INFO profile request handled path=/api/items status=200 dur=23ms
+2026-12-10T14:01:56.323Z INFO shipping request handled path=/api/search status=200 dur=49ms
+2026-12-10T14:02:00.267Z INFO gateway scheduled job sync_prices finished in 12ms
+2026-12-10T14:02:02.892Z INFO notify request handled path=/api/search status=200 dur=18ms
+2026-12-10T14:02:24.028Z INFO billing cache hit key=user:91803
+2026-12-10T14:02:39.223Z INFO profile cache hit key=user:17858
+2026-12-10T14:02:42.533Z INFO inventory GET /health 200 49ms
+2026-12-10T14:02:50.031Z INFO inventory GET /health 200 43ms
+2026-12-10T14:02:54.070Z INFO notify request handled path=/api/orders status=200 dur=59ms
+2026-12-10T14:02:57.577Z INFO shipping GET /health 200 15ms
+2026-12-10T14:02:59.660Z INFO profile request handled path=/api/users/me status=200 dur=8ms
+2026-12-10T14:03:00.106Z INFO gateway GET /health 200 85ms
+2026-12-10T14:03:09.560Z INFO billing GET /health 200 36ms
+2026-12-10T14:03:13.115Z DEBUG profile pool stats active=3 idle=4
+2026-12-10T14:03:17.354Z INFO inventory scheduled job sync_prices finished in 82ms
+2026-12-10T14:03:20.756Z INFO billing cache hit key=user:45172
+2026-12-10T14:03:20.783Z DEBUG gateway pool stats active=3 idle=7
+2026-12-10T14:03:21.497Z WARN shipping slow request path=/api/prices dur=1363ms
+2026-12-10T14:03:26.387Z WARN gateway slow request path=/api/search dur=1287ms
+2026-12-10T14:03:30.118Z INFO inventory cache hit key=user:36381
+2026-12-10T14:03:34.245Z DEBUG notify pool stats active=6 idle=4
+2026-12-10T14:03:44.948Z DEBUG inventory pool stats active=3 idle=1
+2026-12-10T14:03:49.246Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:03:49.623Z INFO gateway request handled path=/api/cart status=200 dur=46ms
+2026-12-10T14:03:58.133Z WARN profile slow request path=/api/items dur=1106ms
+2026-12-10T14:04:06.117Z INFO profile request handled path=/api/session status=200 dur=74ms
+2026-12-10T14:04:06.290Z INFO gateway cache hit key=user:2608
+2026-12-10T14:04:13.368Z INFO profile GET /health 200 59ms
+2026-12-10T14:04:20.357Z INFO inventory request handled path=/api/search status=200 dur=26ms
+2026-12-10T14:04:22.134Z INFO notify request handled path=/api/orders status=200 dur=66ms
+2026-12-10T14:04:31.996Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:04:35.250Z INFO gateway request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:05:07.921Z INFO gateway request handled path=/api/search status=200 dur=86ms
+2026-12-10T14:05:11.119Z INFO billing request handled path=/api/prices status=200 dur=71ms
+2026-12-10T14:05:12.114Z INFO gateway GET /health 200 82ms
+2026-12-10T14:05:13.303Z INFO billing cache hit key=user:86607
+2026-12-10T14:05:23.037Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:05:23.886Z INFO inventory cache hit key=user:45965
+2026-12-10T14:05:32.182Z INFO profile cache hit key=user:39703
+2026-12-10T14:05:35.541Z INFO billing GET /health 200 37ms
+2026-12-10T14:05:43.024Z DEBUG gateway pool stats active=8 idle=1
+2026-12-10T14:05:46.606Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:05:55.123Z INFO inventory request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:05:55.491Z INFO billing request handled path=/api/items status=200 dur=66ms
+2026-12-10T14:06:16.404Z INFO inventory cache hit key=user:39882
+2026-12-10T14:06:22.088Z INFO billing request handled path=/api/users/me status=200 dur=86ms
+2026-12-10T14:06:22.965Z INFO billing cache hit key=user:78136
+2026-12-10T14:06:28.115Z INFO profile request handled path=/api/cart status=200 dur=88ms
+2026-12-10T14:06:29.519Z INFO inventory scheduled job sync_prices finished in 72ms
+2026-12-10T14:06:30.777Z INFO inventory cache hit key=user:65911
+2026-12-10T14:06:43.979Z INFO gateway cache hit key=user:85888
+2026-12-10T14:06:47.393Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:06:51.016Z DEBUG notify pool stats active=7 idle=3
+2026-12-10T14:07:06.171Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:07:15.733Z INFO profile GET /health 200 82ms
+2026-12-10T14:07:16.070Z INFO gateway request handled path=/api/prices status=200 dur=52ms
+2026-12-10T14:07:17.577Z INFO notify GET /health 200 89ms
+2026-12-10T14:07:36.789Z INFO shipping request handled path=/api/items status=200 dur=75ms
+2026-12-10T14:07:53.387Z INFO gateway scheduled job sync_prices finished in 86ms
+2026-12-10T14:07:55.892Z INFO inventory GET /health 200 44ms
+2026-12-10T14:07:56.464Z DEBUG profile pool stats active=6 idle=9
+2026-12-10T14:07:57.421Z INFO gateway request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:07:58.894Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:07:59.559Z DEBUG billing pool stats active=8 idle=7
+2026-12-10T14:08:23.690Z INFO billing request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T14:08:37.180Z WARN notify slow request path=/api/items dur=1219ms
+2026-12-10T14:08:37.435Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:08:38.704Z DEBUG notify pool stats active=8 idle=8
+2026-12-10T14:09:13.448Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:09:14.742Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:09:21.644Z INFO profile request handled path=/api/orders status=200 dur=86ms
+2026-12-10T14:09:24.145Z INFO notify GET /health 200 89ms
+2026-12-10T14:09:25.565Z INFO billing request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:09:31.087Z WARN gateway slow request path=/api/prices dur=1128ms
+2026-12-10T14:09:43.828Z INFO profile scheduled job sync_prices finished in 25ms
+2026-12-10T14:09:46.894Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:09:53.734Z DEBUG billing pool stats active=6 idle=0
+2026-12-10T14:09:55.340Z INFO notify GET /health 200 4ms
+2026-12-10T14:10:02.718Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:10:09.954Z INFO billing scheduled job sync_prices finished in 80ms
+2026-12-10T14:10:11.225Z INFO billing request handled path=/api/items status=200 dur=56ms
+2026-12-10T14:10:16.655Z INFO gateway GET /health 200 81ms
+2026-12-10T14:10:23.201Z WARN notify slow request path=/api/items dur=1388ms
+2026-12-10T14:10:31.029Z INFO gateway GET /health 200 41ms
+2026-12-10T14:10:32.330Z INFO notify request handled path=/api/orders status=200 dur=25ms
+2026-12-10T14:11:00.271Z WARN inventory slow request path=/api/cart dur=980ms
+2026-12-10T14:11:07.427Z INFO notify cache hit key=user:52770
+2026-12-10T14:11:08.267Z DEBUG inventory pool stats active=1 idle=3
+2026-12-10T14:11:09.631Z INFO notify cache hit key=user:4819
+2026-12-10T14:11:12.658Z INFO profile scheduled job sync_prices finished in 37ms
+2026-12-10T14:11:18.987Z INFO gateway request handled path=/api/search status=200 dur=39ms
+2026-12-10T14:11:39.896Z INFO billing request handled path=/api/search status=200 dur=11ms
+2026-12-10T14:11:47.001Z INFO notify request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:11:58.654Z INFO shipping request handled path=/api/search status=200 dur=70ms
+2026-12-10T14:12:01.752Z INFO inventory request handled path=/api/cart status=200 dur=8ms
+2026-12-10T14:12:03.418Z INFO notify request handled path=/api/prices status=200 dur=70ms
+2026-12-10T14:12:19.563Z INFO profile cache hit key=user:83132
+2026-12-10T14:12:20.477Z INFO profile GET /health 200 85ms
+2026-12-10T14:12:21.231Z INFO shipping GET /health 200 49ms
+2026-12-10T14:12:30.047Z INFO gateway request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:12:41.978Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:12:49.013Z INFO notify request handled path=/api/cart status=200 dur=86ms
+2026-12-10T14:12:57.263Z INFO notify scheduled job sync_prices finished in 85ms
+2026-12-10T14:12:57.870Z DEBUG billing pool stats active=7 idle=4
+2026-12-10T14:12:59.683Z INFO billing GET /health 200 52ms
+2026-12-10T14:13:04.266Z INFO notify request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:13:06.590Z INFO billing request handled path=/api/cart status=200 dur=52ms
+2026-12-10T14:13:10.310Z INFO gateway cache hit key=user:59399
+2026-12-10T14:13:19.765Z WARN billing slow request path=/api/search dur=1343ms
+2026-12-10T14:13:34.560Z INFO billing request handled path=/api/session status=200 dur=34ms
+2026-12-10T14:13:43.852Z INFO gateway request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:13:49.206Z INFO profile request handled path=/api/search status=200 dur=32ms
+2026-12-10T14:13:51.446Z DEBUG inventory pool stats active=2 idle=4
+2026-12-10T14:13:52.081Z INFO profile request handled path=/api/cart status=200 dur=55ms
+2026-12-10T14:13:52.251Z INFO profile cache hit key=user:79627
+2026-12-10T14:14:00.738Z INFO inventory GET /health 200 75ms
+2026-12-10T14:14:15.804Z INFO shipping GET /health 200 82ms
+2026-12-10T14:14:26.775Z INFO shipping request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:14:28.951Z WARN profile slow request path=/api/prices dur=1162ms
+2026-12-10T14:14:38.398Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:14:40.012Z INFO profile request handled path=/api/items status=200 dur=52ms
+2026-12-10T14:14:41.278Z INFO notify cache hit key=user:8117
+2026-12-10T14:14:43.085Z INFO billing request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:14:44.241Z INFO profile request handled path=/api/search status=200 dur=86ms
+2026-12-10T14:14:49.511Z INFO billing GET /health 200 60ms
+2026-12-10T14:14:51.068Z INFO profile GET /health 200 46ms
+2026-12-10T14:15:01.333Z INFO inventory cache hit key=user:91332
+2026-12-10T14:15:07.312Z INFO billing GET /health 200 51ms
+2026-12-10T14:15:13.899Z INFO inventory GET /health 200 20ms
+2026-12-10T14:15:15.640Z INFO gateway GET /health 200 59ms
+2026-12-10T14:15:16.045Z INFO profile GET /health 200 60ms
+2026-12-10T14:15:19.506Z INFO shipping request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:15:22.927Z INFO notify cache hit key=user:65419
+2026-12-10T14:15:27.118Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:15:32.078Z INFO billing request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:15:33.305Z INFO gateway GET /health 200 84ms
+2026-12-10T14:15:41.348Z INFO inventory GET /health 200 21ms
+2026-12-10T14:15:42.312Z INFO inventory GET /health 200 4ms
+2026-12-10T14:15:43.993Z INFO profile scheduled job sync_prices finished in 44ms
+2026-12-10T14:16:07.253Z INFO billing GET /health 200 51ms
+2026-12-10T14:16:08.648Z INFO inventory request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:16:17.501Z INFO billing request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:16:25.778Z INFO inventory request handled path=/api/cart status=200 dur=66ms
+2026-12-10T14:16:51.107Z INFO billing cache hit key=user:39509
+2026-12-10T14:16:53.067Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:16:58.244Z WARN notify slow request path=/api/search dur=1307ms
+2026-12-10T14:17:07.538Z INFO notify request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:17:14.531Z INFO shipping request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:17:20.115Z INFO billing request handled path=/api/items status=200 dur=9ms
+2026-12-10T14:17:21.897Z INFO shipping request handled path=/api/orders status=200 dur=44ms
+2026-12-10T14:17:25.499Z INFO shipping request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:17:36.658Z INFO shipping request handled path=/api/orders status=200 dur=64ms
+2026-12-10T14:17:42.392Z DEBUG shipping pool stats active=8 idle=3
+2026-12-10T14:17:43.492Z INFO inventory scheduled job sync_prices finished in 23ms
+2026-12-10T14:17:55.677Z INFO billing cache hit key=user:80923
+2026-12-10T14:18:04.210Z INFO shipping cache hit key=user:21768
+2026-12-10T14:18:16.087Z INFO notify request handled path=/api/session status=200 dur=4ms
+2026-12-10T14:18:20.145Z WARN notify slow request path=/api/items dur=1039ms
+2026-12-10T14:18:22.322Z INFO notify GET /health 200 80ms
+2026-12-10T14:18:23.088Z INFO shipping cache hit key=user:81451
+2026-12-10T14:18:25.542Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:18:25.579Z INFO profile cache hit key=user:74370
+2026-12-10T14:18:31.146Z INFO shipping request handled path=/api/prices status=200 dur=9ms
+2026-12-10T14:18:37.524Z INFO notify cache hit key=user:5657
+2026-12-10T14:18:45.657Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:18:49.465Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:18:53.295Z WARN shipping slow request path=/api/session dur=1422ms
+2026-12-10T14:19:14.332Z INFO gateway request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:19:23.074Z WARN notify slow request path=/api/search dur=1233ms
+2026-12-10T14:19:37.283Z INFO notify GET /health 200 43ms
+2026-12-10T14:19:41.687Z INFO profile request handled path=/api/session status=200 dur=81ms
+2026-12-10T14:19:44.550Z INFO profile request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:19:54.982Z INFO inventory GET /health 200 48ms
+2026-12-10T14:19:57.047Z INFO gateway request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:19:57.694Z INFO notify request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:19:57.800Z INFO profile request handled path=/api/users/me status=200 dur=70ms
+2026-12-10T14:20:00.138Z INFO profile GET /health 200 35ms
+2026-12-10T14:20:03.310Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:20:10.957Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T14:20:20.047Z INFO profile GET /health 200 27ms
+2026-12-10T14:20:23.341Z DEBUG inventory pool stats active=1 idle=5
+2026-12-10T14:20:29.945Z INFO notify request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:20:30.616Z INFO shipping GET /health 200 56ms
+2026-12-10T14:20:32.537Z DEBUG profile pool stats active=7 idle=1
+2026-12-10T14:20:35.581Z INFO shipping cache hit key=user:44604
+2026-12-10T14:20:38.545Z INFO billing scheduled job sync_prices finished in 75ms
+2026-12-10T14:20:42.370Z DEBUG notify pool stats active=9 idle=7
+2026-12-10T14:20:44.096Z INFO gateway GET /health 200 44ms
+2026-12-10T14:20:49.934Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:20:52.525Z INFO gateway cache hit key=user:13355
+2026-12-10T14:21:08.899Z INFO shipping request handled path=/api/orders status=200 dur=71ms
+2026-12-10T14:21:09.593Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:21:19.480Z INFO gateway GET /health 200 11ms
+2026-12-10T14:21:23.016Z INFO billing GET /health 200 13ms
+2026-12-10T14:21:23.344Z INFO notify cache hit key=user:27145
+2026-12-10T14:21:39.424Z DEBUG billing pool stats active=6 idle=8
+2026-12-10T14:21:42.035Z WARN notify slow request path=/api/search dur=941ms
+2026-12-10T14:21:48.756Z INFO inventory GET /health 200 19ms
+2026-12-10T14:21:57.756Z INFO shipping cache hit key=user:41211
+2026-12-10T14:22:07.901Z INFO shipping GET /health 200 36ms
+2026-12-10T14:22:15.378Z INFO shipping request handled path=/api/orders status=200 dur=79ms
+2026-12-10T14:22:15.822Z DEBUG notify pool stats active=3 idle=0
+2026-12-10T14:22:17.913Z INFO inventory GET /health 200 66ms
+2026-12-10T14:22:34.473Z INFO shipping GET /health 200 50ms
+2026-12-10T14:22:34.829Z WARN inventory slow request path=/api/prices dur=1200ms
+2026-12-10T14:22:46.064Z INFO profile GET /health 200 87ms
+2026-12-10T14:22:52.409Z INFO gateway GET /health 200 7ms
+2026-12-10T14:23:16.524Z INFO shipping GET /health 200 31ms
+2026-12-10T14:23:21.339Z INFO profile request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T14:23:24.455Z INFO shipping request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:23:28.680Z INFO notify GET /health 200 29ms
+2026-12-10T14:23:33.176Z INFO shipping GET /health 200 22ms
+2026-12-10T14:23:39.569Z INFO profile GET /health 200 60ms
+2026-12-10T14:23:43.557Z INFO notify request handled path=/api/session status=200 dur=52ms
+2026-12-10T14:23:59.772Z INFO notify request handled path=/api/users/me status=200 dur=90ms
+2026-12-10T14:23:59.813Z DEBUG billing pool stats active=7 idle=8
+2026-12-10T14:24:02.842Z INFO gateway scheduled job sync_prices finished in 18ms
+2026-12-10T14:24:07.059Z INFO billing request handled path=/api/orders status=200 dur=74ms
+2026-12-10T14:24:10.329Z INFO notify GET /health 200 15ms
+2026-12-10T14:24:11.598Z INFO inventory GET /health 200 86ms
+2026-12-10T14:24:13.266Z INFO shipping request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:24:17.820Z INFO notify request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:24:18.047Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:24:18.835Z INFO gateway request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T14:24:26.997Z INFO notify request handled path=/api/search status=200 dur=24ms
+2026-12-10T14:24:38.946Z INFO notify cache hit key=user:83381
+2026-12-10T14:24:39.010Z WARN profile slow request path=/api/users/me dur=1330ms
+2026-12-10T14:24:40.814Z INFO notify scheduled job sync_prices finished in 26ms
+2026-12-10T14:24:48.472Z INFO shipping GET /health 200 53ms
+2026-12-10T14:24:53.079Z DEBUG gateway pool stats active=2 idle=1
+2026-12-10T14:24:53.588Z INFO inventory cache hit key=user:83017
+2026-12-10T14:25:00.336Z INFO billing GET /health 200 35ms
+2026-12-10T14:25:08.873Z DEBUG notify pool stats active=0 idle=2
+2026-12-10T14:25:17.840Z INFO inventory GET /health 200 16ms
+2026-12-10T14:25:24.340Z INFO gateway request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:25:43.550Z INFO inventory GET /health 200 50ms
+2026-12-10T14:25:50.761Z WARN shipping slow request path=/api/orders dur=1342ms
+2026-12-10T14:25:59.051Z INFO notify request handled path=/api/items status=200 dur=77ms
+2026-12-10T14:26:00.765Z INFO inventory request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:26:11.513Z DEBUG notify pool stats active=2 idle=2
+2026-12-10T14:26:13.304Z INFO gateway GET /health 200 68ms
+2026-12-10T14:26:15.623Z INFO profile request handled path=/api/items status=200 dur=13ms
+2026-12-10T14:26:18.659Z INFO inventory GET /health 200 27ms
+2026-12-10T14:26:25.526Z INFO inventory request handled path=/api/prices status=200 dur=90ms
+2026-12-10T14:26:41.465Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:26:45.320Z INFO notify request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:26:45.800Z INFO gateway GET /health 200 59ms
+2026-12-10T14:26:47.409Z INFO shipping GET /health 200 60ms
+2026-12-10T14:26:52.794Z DEBUG gateway pool stats active=1 idle=5
+2026-12-10T14:27:05.154Z INFO gateway GET /health 200 46ms
+2026-12-10T14:27:08.145Z INFO shipping request handled path=/api/prices status=200 dur=65ms
+2026-12-10T14:27:09.059Z INFO profile request handled path=/api/search status=200 dur=76ms
+2026-12-10T14:27:09.664Z INFO notify request handled path=/api/users/me status=200 dur=59ms
+2026-12-10T14:27:19.348Z INFO profile request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T14:27:20.543Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:27:30.083Z INFO billing GET /health 200 39ms
+2026-12-10T14:27:30.758Z INFO notify cache hit key=user:5644
+2026-12-10T14:27:48.592Z WARN inventory slow request path=/api/session dur=1589ms
+2026-12-10T14:27:53.512Z INFO shipping scheduled job sync_prices finished in 10ms
+2026-12-10T14:27:55.491Z INFO gateway request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:27:58.748Z INFO shipping cache hit key=user:4119
+2026-12-10T14:28:19.540Z INFO gateway GET /health 200 62ms
+2026-12-10T14:28:22.411Z WARN gateway slow request path=/api/search dur=973ms
+2026-12-10T14:28:24.789Z INFO gateway request handled path=/api/search status=200 dur=78ms
+2026-12-10T14:28:32.169Z INFO billing GET /health 200 84ms
+2026-12-10T14:28:34.638Z DEBUG inventory pool stats active=5 idle=1
+2026-12-10T14:28:36.685Z INFO billing request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:28:43.786Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:28:45.973Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:28:48.866Z INFO shipping GET /health 200 77ms
+2026-12-10T14:28:57.264Z INFO shipping request handled path=/api/cart status=200 dur=81ms
+2026-12-10T14:28:59.625Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:29:00.988Z DEBUG billing pool stats active=5 idle=1
+2026-12-10T14:29:02.366Z INFO billing request handled path=/api/prices status=200 dur=25ms
+2026-12-10T14:29:02.695Z WARN gateway slow request path=/api/search dur=1592ms
+2026-12-10T14:29:11.634Z INFO billing GET /health 200 41ms
+2026-12-10T14:29:15.239Z DEBUG notify pool stats active=6 idle=7
+2026-12-10T14:29:19.596Z INFO shipping GET /health 200 17ms
+2026-12-10T14:29:21.008Z INFO shipping scheduled job sync_prices finished in 24ms
+2026-12-10T14:29:22.912Z INFO gateway request handled path=/api/orders status=200 dur=31ms
+2026-12-10T14:29:27.786Z INFO shipping GET /health 200 46ms
+2026-12-10T14:29:32.730Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:29:34.268Z INFO inventory GET /health 200 48ms
+2026-12-10T14:29:34.650Z INFO gateway cache hit key=user:32412
+2026-12-10T14:29:40.409Z DEBUG profile pool stats active=9 idle=5
+2026-12-10T14:29:41.481Z INFO inventory request handled path=/api/prices status=200 dur=5ms
+2026-12-10T14:29:41.919Z INFO shipping cache hit key=user:39242
+2026-12-10T14:29:47.384Z INFO gateway request handled path=/api/orders status=200 dur=80ms
+2026-12-10T14:30:07.705Z INFO profile cache hit key=user:94899
+2026-12-10T14:30:10.009Z INFO notify request handled path=/api/orders status=200 dur=24ms
+2026-12-10T14:30:25.581Z INFO shipping cache hit key=user:38015
+2026-12-10T14:30:25.877Z INFO shipping cache hit key=user:49958
+2026-12-10T14:30:35.794Z INFO shipping GET /health 200 29ms
+2026-12-10T14:30:44.710Z INFO profile GET /health 200 70ms
+2026-12-10T14:30:46.508Z INFO gateway cache hit key=user:46621
+2026-12-10T14:31:07.937Z INFO profile request handled path=/api/search status=200 dur=37ms
+2026-12-10T14:31:15.821Z WARN billing slow request path=/api/session dur=1395ms
+2026-12-10T14:31:20.297Z INFO shipping GET /health 200 27ms
+2026-12-10T14:31:21.090Z WARN notify slow request path=/api/cart dur=1442ms
+2026-12-10T14:31:23.388Z DEBUG shipping pool stats active=7 idle=4
+2026-12-10T14:31:26.791Z INFO gateway scheduled job sync_prices finished in 69ms
+2026-12-10T14:31:31.563Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:31:38.245Z INFO billing request handled path=/api/prices status=200 dur=21ms
+2026-12-10T14:31:38.873Z INFO notify cache hit key=user:7584
+2026-12-10T14:31:44.836Z INFO profile request handled path=/api/orders status=200 dur=10ms
+2026-12-10T14:31:51.879Z INFO billing GET /health 200 43ms
+2026-12-10T14:31:53.599Z DEBUG shipping pool stats active=4 idle=7
+2026-12-10T14:31:55.930Z INFO inventory GET /health 200 17ms
+2026-12-10T14:32:00.186Z INFO profile request handled path=/api/orders status=200 dur=21ms
+2026-12-10T14:32:05.556Z INFO shipping request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:32:07.097Z INFO profile scheduled job sync_prices finished in 47ms
+2026-12-10T14:32:13.263Z DEBUG shipping pool stats active=1 idle=2
+2026-12-10T14:32:15.828Z INFO notify request handled path=/api/items status=200 dur=87ms
+2026-12-10T14:32:21.122Z INFO shipping GET /health 200 69ms
+2026-12-10T14:32:26.774Z INFO gateway cache hit key=user:44203
+2026-12-10T14:32:28.025Z INFO gateway cache hit key=user:63413
+2026-12-10T14:32:31.526Z INFO inventory request handled path=/api/session status=200 dur=67ms
+2026-12-10T14:32:32.812Z DEBUG shipping pool stats active=7 idle=1
+2026-12-10T14:32:41.297Z INFO profile request handled path=/api/prices status=200 dur=88ms
+2026-12-10T14:32:41.479Z INFO billing request handled path=/api/items status=200 dur=61ms
+2026-12-10T14:32:44.306Z WARN billing slow request path=/api/prices dur=1310ms
+2026-12-10T14:32:46.418Z INFO notify GET /health 200 25ms
+2026-12-10T14:32:47.661Z INFO notify GET /health 200 32ms
+2026-12-10T14:32:48.165Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:32:49.532Z WARN gateway slow request path=/api/items dur=1289ms
+2026-12-10T14:32:51.581Z INFO billing cache hit key=user:31351
+2026-12-10T14:33:01.378Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:33:02.187Z INFO gateway GET /health 200 53ms
+2026-12-10T14:33:06.138Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:33:06.879Z INFO profile request handled path=/api/session status=200 dur=70ms
+2026-12-10T14:33:23.108Z WARN shipping slow request path=/api/users/me dur=1271ms
+2026-12-10T14:33:31.057Z INFO billing GET /health 200 63ms
+2026-12-10T14:33:34.493Z INFO gateway scheduled job sync_prices finished in 15ms
+2026-12-10T14:33:40.346Z INFO gateway cache hit key=user:63670
+2026-12-10T14:33:41.356Z DEBUG inventory pool stats active=5 idle=4
+2026-12-10T14:33:42.454Z INFO profile cache hit key=user:70472
+2026-12-10T14:33:45.385Z INFO inventory request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T14:33:45.779Z INFO billing request handled path=/api/search status=200 dur=7ms
+2026-12-10T14:33:49.641Z INFO notify cache hit key=user:68602
+2026-12-10T14:33:50.432Z INFO shipping request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:33:57.478Z DEBUG billing pool stats active=6 idle=2
+2026-12-10T14:33:59.540Z INFO profile cache hit key=user:83473
+2026-12-10T14:34:00.740Z INFO notify GET /health 200 32ms
+2026-12-10T14:34:00.852Z DEBUG inventory pool stats active=9 idle=0
+2026-12-10T14:34:16.278Z INFO inventory scheduled job sync_prices finished in 62ms
+2026-12-10T14:34:18.710Z INFO gateway GET /health 200 18ms
+2026-12-10T14:34:21.498Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:34:22.208Z INFO profile cache hit key=user:87848
+2026-12-10T14:34:25.548Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:34:33.560Z INFO inventory request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:34:38.265Z INFO notify GET /health 200 69ms
+2026-12-10T14:34:39.456Z INFO notify GET /health 200 61ms
+2026-12-10T14:34:40.571Z INFO profile GET /health 200 7ms
+2026-12-10T14:34:41.770Z INFO gateway cache hit key=user:89200
+2026-12-10T14:34:47.380Z DEBUG billing pool stats active=4 idle=8
+2026-12-10T14:34:48.009Z INFO profile request handled path=/api/session status=200 dur=70ms
+2026-12-10T14:35:13.633Z INFO billing GET /health 200 24ms
+2026-12-10T14:35:13.762Z INFO gateway scheduled job sync_prices finished in 52ms
+2026-12-10T14:35:22.258Z DEBUG gateway pool stats active=5 idle=9
+2026-12-10T14:35:26.671Z INFO shipping request handled path=/api/search status=200 dur=34ms
+2026-12-10T14:35:29.188Z INFO inventory cache hit key=user:27845
+2026-12-10T14:35:33.402Z INFO gateway cache hit key=user:52691
+2026-12-10T14:35:45.247Z INFO gateway cache hit key=user:25335
+2026-12-10T14:35:48.734Z INFO gateway request handled path=/api/items status=200 dur=9ms
+2026-12-10T14:35:51.128Z INFO notify GET /health 200 85ms
+2026-12-10T14:35:53.683Z INFO inventory scheduled job sync_prices finished in 51ms
+2026-12-10T14:35:55.693Z INFO billing scheduled job sync_prices finished in 29ms
+2026-12-10T14:35:57.337Z INFO notify request handled path=/api/users/me status=200 dur=49ms
+2026-12-10T14:36:00.226Z INFO inventory request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:36:06.955Z INFO profile request handled path=/api/prices status=200 dur=8ms
+2026-12-10T14:36:07.544Z INFO billing cache hit key=user:98976
+2026-12-10T14:36:13.984Z INFO gateway request handled path=/api/items status=200 dur=14ms
+2026-12-10T14:36:17.528Z INFO profile cache hit key=user:43120
+2026-12-10T14:36:19.241Z INFO profile cache hit key=user:46423
+2026-12-10T14:36:19.528Z INFO profile cache hit key=user:64065
+2026-12-10T14:36:21.402Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:36:22.886Z INFO billing request handled path=/api/items status=200 dur=21ms
+2026-12-10T14:36:23.987Z WARN gateway slow request path=/api/search dur=912ms
+2026-12-10T14:36:24.484Z INFO billing scheduled job sync_prices finished in 25ms
+2026-12-10T14:36:28.340Z INFO inventory request handled path=/api/search status=200 dur=57ms
+2026-12-10T14:36:29.772Z INFO billing cache hit key=user:59225
+2026-12-10T14:36:33.714Z INFO inventory request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:36:43.628Z INFO shipping cache hit key=user:43725
+2026-12-10T14:36:48.323Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:36:58.465Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:37:00.178Z INFO shipping cache hit key=user:46176
+2026-12-10T14:37:04.489Z INFO billing GET /health 200 59ms
+2026-12-10T14:37:07.675Z INFO notify request handled path=/api/search status=200 dur=51ms
+2026-12-10T14:37:10.288Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:37:13.622Z INFO billing GET /health 200 25ms
+2026-12-10T14:37:13.880Z INFO inventory request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:37:14.110Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:37:18.759Z INFO gateway GET /health 200 81ms
+2026-12-10T14:37:22.653Z INFO shipping GET /health 200 35ms
+2026-12-10T14:37:27.179Z INFO profile cache hit key=user:38001
+2026-12-10T14:37:27.326Z INFO inventory cache hit key=user:42267
+2026-12-10T14:37:37.454Z INFO profile cache hit key=user:77067
+2026-12-10T14:37:38.978Z INFO profile GET /health 200 89ms
+2026-12-10T14:37:39.208Z INFO inventory request handled path=/api/orders status=200 dur=53ms
+2026-12-10T14:37:39.256Z INFO profile GET /health 200 36ms
+2026-12-10T14:37:43.967Z INFO billing GET /health 200 28ms
+2026-12-10T14:37:57.206Z DEBUG shipping pool stats active=0 idle=2
+2026-12-10T14:37:57.622Z INFO inventory request handled path=/api/items status=200 dur=14ms
+2026-12-10T14:38:01.997Z INFO profile cache hit key=user:84838
+2026-12-10T14:38:04.601Z INFO gateway request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:38:12.002Z INFO notify scheduled job sync_prices finished in 20ms
+2026-12-10T14:38:12.135Z INFO notify GET /health 200 56ms
+2026-12-10T14:38:13.158Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:38:19.452Z INFO gateway request handled path=/api/session status=200 dur=48ms
+2026-12-10T14:38:20.843Z DEBUG inventory pool stats active=5 idle=1
+2026-12-10T14:38:23.296Z INFO notify cache hit key=user:96382
+2026-12-10T14:38:29.375Z INFO notify GET /health 200 29ms
+2026-12-10T14:38:30.452Z INFO inventory request handled path=/api/prices status=200 dur=57ms
+2026-12-10T14:38:34.436Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:38:37.316Z INFO profile request handled path=/api/search status=200 dur=56ms
+2026-12-10T14:39:02.897Z INFO profile cache hit key=user:65375
+2026-12-10T14:39:05.173Z DEBUG gateway pool stats active=6 idle=5
+2026-12-10T14:39:05.949Z INFO billing GET /health 200 66ms
+2026-12-10T14:39:09.015Z INFO inventory GET /health 200 54ms
+2026-12-10T14:39:16.825Z DEBUG notify pool stats active=9 idle=1
+2026-12-10T14:39:30.764Z INFO billing cache hit key=user:34147
+2026-12-10T14:39:32.685Z WARN billing slow request path=/api/session dur=1100ms
+2026-12-10T14:39:34.102Z INFO profile request handled path=/api/session status=200 dur=81ms
+2026-12-10T14:39:42.363Z INFO profile GET /health 200 36ms
+2026-12-10T14:39:45.728Z INFO profile request handled path=/api/orders status=200 dur=64ms
+2026-12-10T14:40:00.827Z INFO inventory request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:40:17.461Z INFO notify request handled path=/api/cart status=200 dur=27ms
+2026-12-10T14:40:21.078Z INFO billing request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:40:24.574Z INFO profile request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:40:25.653Z INFO inventory GET /health 200 75ms
+2026-12-10T14:40:26.281Z INFO shipping cache hit key=user:79068
+2026-12-10T14:40:38.979Z INFO notify GET /health 200 14ms
+2026-12-10T14:40:40.139Z INFO inventory request handled path=/api/cart status=200 dur=29ms
+2026-12-10T14:40:41.345Z INFO billing GET /health 200 57ms
+2026-12-10T14:40:41.629Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:40:42.581Z INFO gateway request handled path=/api/items status=200 dur=52ms
+2026-12-10T14:40:43.843Z INFO profile scheduled job sync_prices finished in 79ms
+2026-12-10T14:40:44.108Z INFO profile GET /health 200 56ms
+2026-12-10T14:40:49.924Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:40:50.064Z INFO gateway request handled path=/api/items status=200 dur=33ms
+2026-12-10T14:40:54.517Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:41:03.233Z INFO gateway request handled path=/api/cart status=200 dur=13ms
+2026-12-10T14:41:07.681Z INFO billing request handled path=/api/items status=200 dur=81ms
+2026-12-10T14:41:20.578Z INFO inventory GET /health 200 59ms
+2026-12-10T14:41:23.684Z INFO notify GET /health 200 78ms
+2026-12-10T14:41:48.781Z DEBUG gateway pool stats active=8 idle=1
+2026-12-10T14:41:52.891Z INFO profile request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:41:56.542Z INFO profile scheduled job sync_prices finished in 62ms
+2026-12-10T14:42:00.330Z INFO profile GET /health 200 74ms
+2026-12-10T14:42:01.114Z INFO gateway GET /health 200 28ms
+2026-12-10T14:42:18.474Z INFO inventory request handled path=/api/cart status=200 dur=35ms
+2026-12-10T14:42:29.461Z INFO billing cache hit key=user:83305
+2026-12-10T14:42:48.998Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:42:52.939Z INFO shipping request handled path=/api/items status=200 dur=56ms
+2026-12-10T14:42:53.616Z WARN billing slow request path=/api/users/me dur=1510ms
+2026-12-10T14:43:01.794Z INFO gateway request handled path=/api/cart status=200 dur=16ms
+2026-12-10T14:43:09.738Z INFO billing cache hit key=user:7195
+2026-12-10T14:43:09.740Z INFO billing cache hit key=user:77655
+2026-12-10T14:43:09.981Z WARN gateway slow request path=/api/users/me dur=922ms
+2026-12-10T14:43:11.285Z INFO billing scheduled job sync_prices finished in 24ms
+2026-12-10T14:43:18.203Z WARN inventory slow request path=/api/cart dur=1327ms
+2026-12-10T14:43:18.675Z INFO gateway cache hit key=user:78544
+2026-12-10T14:43:27.117Z INFO notify GET /health 200 10ms
+2026-12-10T14:43:29.504Z INFO billing GET /health 200 58ms
+2026-12-10T14:43:35.896Z INFO billing request handled path=/api/session status=200 dur=28ms
+2026-12-10T14:43:35.953Z INFO billing request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:43:45.638Z INFO billing cache hit key=user:85216
+2026-12-10T14:43:49.366Z INFO profile GET /health 200 24ms
+2026-12-10T14:43:56.332Z INFO notify GET /health 200 23ms
+2026-12-10T14:44:13.185Z INFO billing request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:44:28.387Z INFO notify request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T14:44:34.544Z DEBUG billing pool stats active=9 idle=1
+2026-12-10T14:44:41.784Z INFO notify scheduled job sync_prices finished in 32ms
+2026-12-10T14:44:50.084Z INFO notify GET /health 200 81ms
+2026-12-10T14:45:05.175Z INFO shipping GET /health 200 83ms
+2026-12-10T14:45:08.817Z INFO gateway request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T14:45:09.706Z INFO profile GET /health 200 84ms
+2026-12-10T14:45:14.345Z INFO shipping cache hit key=user:65602
+2026-12-10T14:45:16.851Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:45:34.900Z INFO profile GET /health 200 43ms
+2026-12-10T14:45:36.318Z DEBUG billing pool stats active=8 idle=3
+2026-12-10T14:45:38.694Z INFO billing request handled path=/api/orders status=200 dur=64ms
+2026-12-10T14:45:40.414Z INFO inventory GET /health 200 61ms
+2026-12-10T14:45:43.069Z INFO gateway request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:46:24.565Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:46:37.880Z INFO notify request handled path=/api/prices status=200 dur=71ms
+2026-12-10T14:46:49.090Z INFO billing request handled path=/api/cart status=200 dur=50ms
+2026-12-10T14:46:53.553Z INFO notify GET /health 200 15ms
+2026-12-10T14:47:12.881Z INFO shipping cache hit key=user:72510
+2026-12-10T14:47:40.087Z INFO gateway cache hit key=user:93918
+2026-12-10T14:48:00.117Z INFO gateway request handled path=/api/prices status=200 dur=87ms
+2026-12-10T14:48:00.442Z INFO gateway GET /health 200 54ms
+2026-12-10T14:48:01.059Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:05.457Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:05.795Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:08.119Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:09.195Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:48:09.963Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:48:10.014Z INFO profile GET /health 200 38ms
+2026-12-10T14:48:12.330Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:14.693Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:15.752Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:16.255Z DEBUG gateway pool stats active=6 idle=6
+2026-12-10T14:48:20.837Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:23.266Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:24.448Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:24.849Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:29.045Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:30.089Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:31.493Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:48:36.126Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:36.437Z INFO shipping cache hit key=user:77760
+2026-12-10T14:48:37.263Z INFO shipping cache hit key=user:14580
+2026-12-10T14:48:37.768Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:39.500Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:48:40.652Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:42.916Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:44.590Z WARN notify slow request path=/api/prices dur=1054ms
+2026-12-10T14:48:44.706Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:47.777Z WARN gateway slow request path=/api/cart dur=1182ms
+2026-12-10T14:48:47.946Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:48:48.048Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:49.689Z INFO billing request handled path=/api/users/me status=200 dur=63ms
+2026-12-10T14:48:49.736Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:48:52.303Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:48:52.364Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:48:52.531Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:48:53.231Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:48:55.616Z DEBUG shipping pool stats active=0 idle=2
+2026-12-10T14:48:59.282Z DEBUG profile pool stats active=2 idle=1
+2026-12-10T14:48:59.805Z WARN notify slow request path=/api/prices dur=1166ms
+2026-12-10T14:49:01.143Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:02.372Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:03.409Z INFO shipping request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T14:49:05.227Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:49:05.284Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:49:07.962Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:12.300Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:12.570Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:49:13.048Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:14.274Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:15.787Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:22.943Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:25.334Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:49:26.208Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:26.662Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:27.012Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:29.171Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:49:30.073Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:34.951Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:37.223Z INFO notify request handled path=/api/session status=200 dur=86ms
+2026-12-10T14:49:40.977Z INFO billing GET /health 200 58ms
+2026-12-10T14:49:41.574Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:42.139Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:46.866Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:49:47.452Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:49.106Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:49.252Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:51.616Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:49:55.982Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:49:56.136Z INFO billing request handled path=/api/session status=200 dur=43ms
+2026-12-10T14:49:56.212Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:02.301Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:04.667Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:50:08.678Z INFO profile cache hit key=user:79359
+2026-12-10T14:50:11.059Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:14.733Z INFO shipping scheduled job sync_prices finished in 26ms
+2026-12-10T14:50:18.121Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:50:21.623Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:21.832Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:21.919Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:50:26.396Z INFO inventory request handled path=/api/items status=200 dur=18ms
+2026-12-10T14:50:30.746Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:32.494Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:33.301Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:33.381Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:33.936Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:34.169Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:35.980Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:36.431Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:39.046Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:39.261Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:41.005Z INFO inventory request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T14:50:44.094Z INFO inventory GET /health 200 65ms
+2026-12-10T14:50:44.689Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:50:47.494Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:50:49.243Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:49.758Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:50:55.837Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:00.179Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:01.926Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:03.249Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:51:03.788Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:51:04.632Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:51:04.791Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:04.911Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:06.257Z INFO gateway request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:51:08.316Z INFO profile request handled path=/api/session status=200 dur=48ms
+2026-12-10T14:51:10.621Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:51:11.747Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:16.896Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:51:18.086Z INFO gateway cache hit key=user:15790
+2026-12-10T14:51:18.708Z INFO billing cache hit key=user:90353
+2026-12-10T14:51:19.543Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:51:21.611Z INFO profile request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:51:21.912Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:51:25.529Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:25.707Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:29.243Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:51:29.822Z INFO billing request handled path=/api/items status=200 dur=9ms
+2026-12-10T14:51:29.992Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:51:30.600Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:35.252Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:36.618Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:37.846Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:51:38.642Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:39.433Z INFO billing cache hit key=user:9122
+2026-12-10T14:51:39.859Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:40.830Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:42.365Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:42.757Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:51:43.348Z INFO shipping request handled path=/api/session status=200 dur=60ms
+2026-12-10T14:51:44.346Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:44.409Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:48.634Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:51.523Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:51:52.184Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:51:54.424Z WARN gateway slow request path=/api/search dur=1369ms
+2026-12-10T14:51:58.041Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:52:00.942Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:52:02.107Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:05.431Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:05.473Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:52:05.749Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:07.531Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:52:08.402Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:08.586Z INFO profile cache hit key=user:48024
+2026-12-10T14:52:11.422Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:52:12.928Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:13.443Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:14.039Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:17.543Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:17.838Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:52:18.096Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:19.362Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:52:19.703Z INFO gateway GET /health 200 52ms
+2026-12-10T14:52:25.374Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:52:27.198Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:27.876Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:29.028Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:29.071Z INFO billing GET /health 200 13ms
+2026-12-10T14:52:32.627Z INFO notify cache hit key=user:38971
+2026-12-10T14:52:34.381Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:52:37.154Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:41.053Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:42.912Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:52:44.437Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:50.103Z INFO shipping GET /health 200 66ms
+2026-12-10T14:52:50.117Z INFO profile cache hit key=user:16692
+2026-12-10T14:52:50.508Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:52:52.116Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:52:59.233Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:00.915Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:02.878Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:03.610Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:03.967Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:53:04.910Z DEBUG profile pool stats active=4 idle=6
+2026-12-10T14:53:07.865Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:11.953Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:13.386Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:13.806Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:17.364Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:53:18.441Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:18.833Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:53:20.749Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:53:22.154Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:27.301Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:27.742Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:27.760Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:30.103Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:32.394Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:32.454Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:33.450Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:37.102Z INFO gateway cache hit key=user:96773
+2026-12-10T14:53:38.393Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:39.572Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:53:40.516Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:42.757Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:53:46.963Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:53:47.260Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:53:47.373Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:53:53.618Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:54:00.532Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:04.256Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:05.629Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:06.384Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:06.582Z INFO notify cache hit key=user:58778
+2026-12-10T14:54:07.063Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:07.941Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:09.974Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:11.520Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:54:12.047Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:13.752Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:54:17.627Z INFO gateway request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:54:18.813Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:19.410Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:19.978Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:20.043Z INFO profile GET /health 200 50ms
+2026-12-10T14:54:24.580Z INFO notify GET /health 200 31ms
+2026-12-10T14:54:25.410Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:26.858Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:29.291Z DEBUG inventory pool stats active=5 idle=5
+2026-12-10T14:54:29.328Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:30.453Z INFO billing GET /health 200 13ms
+2026-12-10T14:54:34.034Z INFO profile GET /health 200 90ms
+2026-12-10T14:54:37.843Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:38.390Z INFO profile request handled path=/api/items status=200 dur=84ms
+2026-12-10T14:54:41.134Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:41.290Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:42.273Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:42.723Z INFO shipping GET /health 200 36ms
+2026-12-10T14:54:44.014Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:54:47.172Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:54:48.227Z INFO shipping request handled path=/api/session status=200 dur=8ms
+2026-12-10T14:54:48.343Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:54:50.724Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:51.746Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:53.161Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:54.171Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:55.889Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:55.950Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:55.955Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:54:56.836Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:54:57.337Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:00.519Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:00.756Z INFO inventory GET /health 200 59ms
+2026-12-10T14:55:02.415Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:55:03.453Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:55:05.402Z DEBUG profile pool stats active=0 idle=3
+2026-12-10T14:55:06.792Z INFO notify scheduled job sync_prices finished in 66ms
+2026-12-10T14:55:08.163Z DEBUG inventory pool stats active=2 idle=1
+2026-12-10T14:55:09.605Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:09.899Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:14.263Z DEBUG billing pool stats active=0 idle=8
+2026-12-10T14:55:15.658Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:16.709Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:18.441Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:55:22.115Z INFO billing cache hit key=user:39077
+2026-12-10T14:55:23.485Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:24.324Z INFO notify request handled path=/api/cart status=200 dur=31ms
+2026-12-10T14:55:27.188Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:29.069Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:38.523Z INFO shipping GET /health 200 22ms
+2026-12-10T14:55:39.749Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:40.305Z INFO billing request handled path=/api/search status=200 dur=66ms
+2026-12-10T14:55:40.421Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:55:42.311Z INFO gateway GET /health 200 21ms
+2026-12-10T14:55:42.886Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:47.552Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:55:48.799Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:55:48.973Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:55:50.137Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:50.967Z INFO inventory request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:55:51.741Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:55:54.415Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:54.434Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:54.906Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:55:58.565Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:02.840Z INFO billing cache hit key=user:33247
+2026-12-10T14:56:03.650Z INFO billing request handled path=/api/search status=200 dur=38ms
+2026-12-10T14:56:05.081Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:56:07.817Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:56:08.223Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:10.265Z INFO inventory request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:56:11.062Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:13.357Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:16.387Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:56:16.977Z INFO notify request handled path=/api/users/me status=200 dur=79ms
+2026-12-10T14:56:17.349Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:19.188Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:56:23.799Z INFO billing request handled path=/api/session status=200 dur=35ms
+2026-12-10T14:56:23.893Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:24.446Z INFO profile cache hit key=user:27177
+2026-12-10T14:56:24.883Z INFO shipping request handled path=/api/items status=200 dur=86ms
+2026-12-10T14:56:24.892Z INFO profile request handled path=/api/items status=200 dur=42ms
+2026-12-10T14:56:31.492Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:33.324Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:56:36.114Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:56:40.511Z INFO profile request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:56:42.075Z WARN inventory DNS resolution retry 2/5
+2026-12-10T14:56:42.130Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:43.315Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:45.133Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:56:49.333Z INFO profile GET /health 200 85ms
+2026-12-10T14:56:49.857Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:56:51.242Z INFO shipping cache hit key=user:94823
+2026-12-10T14:56:54.061Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:56:56.359Z INFO notify request handled path=/api/search status=200 dur=39ms
+2026-12-10T14:56:57.159Z WARN gateway slow request path=/api/session dur=1433ms
+2026-12-10T14:56:57.640Z INFO notify scheduled job sync_prices finished in 16ms
+2026-12-10T14:56:58.655Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:02.263Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:03.323Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:04.146Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:57:04.394Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:57:04.568Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:57:05.663Z INFO inventory GET /health 200 25ms
+2026-12-10T14:57:05.902Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:06.236Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:07.288Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:10.787Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:10.929Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:57:11.298Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:14.362Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:57:14.919Z INFO shipping request handled path=/api/prices status=200 dur=61ms
+2026-12-10T14:57:15.163Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:17.053Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:18.845Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:21.867Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:22.342Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:57:22.469Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:57:23.144Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:27.915Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:57:28.123Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:57:29.007Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:29.506Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:57:39.250Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:57:39.326Z INFO notify request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:57:41.695Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:42.554Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:45.742Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:57:49.198Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T14:57:50.731Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:50.989Z INFO notify GET /health 200 47ms
+2026-12-10T14:57:54.661Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:56.525Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:56.930Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:57:57.857Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:04.488Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:04.873Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:06.320Z INFO notify request handled path=/api/items status=200 dur=63ms
+2026-12-10T14:58:09.519Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:09.654Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:14.628Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:19.890Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:58:21.421Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:21.810Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:22.357Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:58:23.011Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:25.932Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:58:25.965Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:58:31.020Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:33.258Z INFO inventory GET /health 200 41ms
+2026-12-10T14:58:33.741Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:33.896Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:58:33.914Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:58:34.376Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:34.906Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:58:35.837Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:35.924Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:41.497Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:58:41.502Z INFO profile GET /health 200 24ms
+2026-12-10T14:58:43.576Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:58:44.847Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:44.955Z INFO shipping request handled path=/api/session status=200 dur=11ms
+2026-12-10T14:58:52.366Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:53.792Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:57.819Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:58:58.057Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:04.213Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:07.112Z INFO inventory request handled path=/api/orders status=200 dur=83ms
+2026-12-10T14:59:09.891Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:59:10.060Z INFO notify request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T14:59:10.524Z INFO gateway cache hit key=user:70546
+2026-12-10T14:59:12.428Z INFO shipping request handled path=/api/cart status=200 dur=21ms
+2026-12-10T14:59:15.736Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:59:16.333Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:17.690Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:20.409Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:21.002Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T14:59:24.001Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:28.247Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:59:29.758Z WARN inventory DNS resolution retry 4/5
+2026-12-10T14:59:30.193Z INFO billing cache hit key=user:4752
+2026-12-10T14:59:30.899Z INFO profile GET /health 200 84ms
+2026-12-10T14:59:31.361Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:39.128Z DEBUG inventory pool stats active=2 idle=2
+2026-12-10T14:59:41.110Z WARN inventory slow request path=/api/cart dur=1397ms
+2026-12-10T14:59:43.228Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:47.942Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:59:48.801Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:48.918Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:59:49.254Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:50.069Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:51.860Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:59:51.915Z INFO inventory GET /health 200 64ms
+2026-12-10T14:59:52.570Z WARN inventory DNS resolution retry 5/5
+2026-12-10T14:59:55.599Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:56.479Z WARN inventory DNS resolution retry 3/5
+2026-12-10T14:59:57.587Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:58.705Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T14:59:58.797Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:00.551Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:00.735Z INFO gateway GET /health 200 28ms
+2026-12-10T15:00:01.828Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:00:04.553Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:05.353Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:08.048Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:09.931Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:11.194Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:13.216Z INFO profile request handled path=/api/session status=200 dur=37ms
+2026-12-10T15:00:13.442Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:00:15.308Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:17.650Z INFO profile cache hit key=user:1729
+2026-12-10T15:00:18.260Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:19.525Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:19.741Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:21.221Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:00:25.841Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:35.191Z INFO gateway request handled path=/api/items status=200 dur=40ms
+2026-12-10T15:00:37.278Z INFO notify request handled path=/api/cart status=200 dur=85ms
+2026-12-10T15:00:38.941Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:00:41.591Z INFO shipping scheduled job sync_prices finished in 4ms
+2026-12-10T15:00:41.750Z INFO notify GET /health 200 46ms
+2026-12-10T15:00:42.388Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:00:42.877Z INFO gateway request handled path=/api/items status=200 dur=87ms
+2026-12-10T15:00:43.746Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:00:44.008Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:45.071Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:46.098Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:00:46.983Z INFO billing cache hit key=user:29409
+2026-12-10T15:00:48.636Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:00:49.227Z INFO billing request handled path=/api/items status=200 dur=60ms
+2026-12-10T15:00:49.242Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:00:49.370Z INFO notify request handled path=/api/prices status=200 dur=16ms
+2026-12-10T15:00:49.565Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:51.853Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:56.371Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:58.029Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:58.040Z INFO billing cache hit key=user:64504
+2026-12-10T15:00:58.515Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:00:59.769Z INFO notify request handled path=/api/search status=200 dur=72ms
+2026-12-10T15:01:00.640Z INFO billing request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T15:01:02.784Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:01:05.122Z INFO inventory cache hit key=user:98117
+2026-12-10T15:01:11.972Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:12.181Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:01:14.037Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:15.358Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:17.080Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:18.874Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:19.625Z INFO notify request handled path=/api/session status=200 dur=69ms
+2026-12-10T15:01:20.330Z INFO billing cache hit key=user:39157
+2026-12-10T15:01:20.483Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:26.024Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:26.489Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:26.631Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:29.774Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:31.606Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:35.981Z INFO gateway request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:01:35.987Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:37.803Z INFO billing cache hit key=user:62540
+2026-12-10T15:01:38.080Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:01:40.883Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:01:40.942Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:42.297Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:44.550Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:01:45.766Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:01:46.171Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:46.740Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:47.758Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:48.061Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:48.790Z INFO gateway cache hit key=user:89499
+2026-12-10T15:01:51.546Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:52.705Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:01:52.984Z INFO gateway request handled path=/api/orders status=200 dur=67ms
+2026-12-10T15:01:53.578Z INFO inventory GET /health 200 62ms
+2026-12-10T15:01:53.852Z INFO profile request handled path=/api/search status=200 dur=25ms
+2026-12-10T15:01:57.104Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:02:00.108Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:02:02.289Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:02.790Z WARN gateway slow request path=/api/items dur=1487ms
+2026-12-10T15:02:04.371Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:11.100Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:12.258Z INFO profile cache hit key=user:68978
+2026-12-10T15:02:15.094Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:02:16.056Z INFO profile request handled path=/api/search status=200 dur=24ms
+2026-12-10T15:02:17.619Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:18.523Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:02:21.663Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:02:22.224Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:02:24.438Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:25.278Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:02:26.863Z INFO gateway cache hit key=user:30048
+2026-12-10T15:02:27.543Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:02:27.791Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:02:28.739Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:29.094Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:30.132Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:31.176Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:34.738Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:02:35.018Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:35.270Z DEBUG billing pool stats active=1 idle=9
+2026-12-10T15:02:35.607Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:02:36.464Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:36.918Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:38.128Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:38.426Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:38.937Z INFO gateway request handled path=/api/users/me status=200 dur=62ms
+2026-12-10T15:02:39.417Z INFO billing GET /health 200 20ms
+2026-12-10T15:02:40.335Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:41.015Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:02:46.764Z INFO gateway scheduled job sync_prices finished in 22ms
+2026-12-10T15:02:51.222Z INFO notify request handled path=/api/prices status=200 dur=44ms
+2026-12-10T15:02:51.849Z INFO notify request handled path=/api/session status=200 dur=55ms
+2026-12-10T15:02:54.784Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:02:56.252Z INFO shipping scheduled job sync_prices finished in 26ms
+2026-12-10T15:02:58.786Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:03:01.028Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:03:02.282Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:03.672Z INFO gateway cache hit key=user:65088
+2026-12-10T15:03:03.895Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:05.516Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:07.842Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:09.559Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:11.738Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:12.080Z INFO inventory GET /health 200 34ms
+2026-12-10T15:03:13.160Z DEBUG shipping pool stats active=8 idle=4
+2026-12-10T15:03:13.850Z INFO notify cache hit key=user:85922
+2026-12-10T15:03:13.852Z INFO notify request handled path=/api/cart status=200 dur=7ms
+2026-12-10T15:03:15.475Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:03:15.995Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:03:17.939Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:03:18.030Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:24.853Z INFO notify request handled path=/api/cart status=200 dur=39ms
+2026-12-10T15:03:27.808Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:30.075Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:30.616Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:03:34.939Z INFO shipping cache hit key=user:86503
+2026-12-10T15:03:39.988Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:03:41.074Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:03:41.248Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:03:43.340Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:03:44.632Z INFO notify request handled path=/api/prices status=200 dur=39ms
+2026-12-10T15:03:44.638Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:46.036Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:46.942Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:52.585Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:03:53.890Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:03:54.842Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:03:57.430Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:00.368Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:00.757Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:00.872Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:01.359Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:04:01.769Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:05.552Z INFO inventory request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T15:04:05.641Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:09.135Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:09.838Z INFO inventory cache hit key=user:14945
+2026-12-10T15:04:10.844Z INFO inventory cache hit key=user:51814
+2026-12-10T15:04:11.586Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:13.273Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:14.323Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:14.459Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:14.988Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:04:20.561Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:22.282Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T15:04:22.378Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:04:23.005Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:30.134Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:34.342Z INFO profile cache hit key=user:3315
+2026-12-10T15:04:37.206Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:04:38.334Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:04:38.934Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:04:39.667Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:41.135Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:04:41.246Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:42.119Z INFO gateway request handled path=/api/orders status=200 dur=21ms
+2026-12-10T15:04:44.558Z DEBUG gateway pool stats active=5 idle=2
+2026-12-10T15:04:44.606Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:04:47.129Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T15:04:47.797Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:49.409Z INFO shipping request handled path=/api/orders status=200 dur=13ms
+2026-12-10T15:04:50.818Z INFO billing request handled path=/api/users/me status=200 dur=89ms
+2026-12-10T15:04:51.457Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:53.722Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:04:55.597Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:04:56.949Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:05:00.316Z INFO billing cache hit key=user:65589
+2026-12-10T15:05:00.614Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:05:02.403Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:03.831Z INFO shipping GET /health 200 27ms
+2026-12-10T15:05:05.390Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:05.965Z INFO profile request handled path=/api/prices status=200 dur=70ms
+2026-12-10T15:05:07.214Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:09.300Z INFO billing GET /health 200 28ms
+2026-12-10T15:05:10.574Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:12.772Z WARN gateway slow request path=/api/orders dur=1225ms
+2026-12-10T15:05:14.081Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:15.755Z WARN notify slow request path=/api/items dur=1447ms
+2026-12-10T15:05:17.223Z INFO profile GET /health 200 51ms
+2026-12-10T15:05:20.668Z INFO shipping request handled path=/api/search status=200 dur=13ms
+2026-12-10T15:05:20.716Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:20.757Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:22.384Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:25.797Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:27.355Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:30.396Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:30.957Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:05:34.894Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:35.958Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T15:05:36.264Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:38.710Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:05:40.589Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:42.536Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:05:42.862Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:43.980Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:45.628Z INFO inventory GET /health 200 21ms
+2026-12-10T15:05:51.570Z DEBUG notify pool stats active=7 idle=4
+2026-12-10T15:05:52.467Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:05:53.162Z INFO profile request handled path=/api/users/me status=200 dur=81ms
+2026-12-10T15:05:53.690Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:05:58.849Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:05:59.926Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:02.854Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:04.526Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:05.004Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:05.940Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:09.940Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:06:11.151Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:06:11.523Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T15:06:13.027Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:13.088Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:06:13.552Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:13.645Z INFO gateway scheduled job sync_prices finished in 6ms
+2026-12-10T15:06:13.693Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:15.306Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:17.170Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:18.998Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T15:06:22.355Z DEBUG inventory pool stats active=3 idle=3
+2026-12-10T15:06:24.108Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:24.778Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:27.646Z DEBUG profile pool stats active=8 idle=5
+2026-12-10T15:06:28.111Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:06:28.626Z INFO shipping cache hit key=user:38695
+2026-12-10T15:06:29.031Z INFO shipping scheduled job sync_prices finished in 68ms
+2026-12-10T15:06:29.241Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:06:29.393Z INFO profile GET /health 200 44ms
+2026-12-10T15:06:31.229Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:36.098Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:39.779Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:40.291Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:06:44.158Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:06:45.795Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:46.727Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:06:49.315Z INFO notify request handled path=/api/orders status=200 dur=6ms
+2026-12-10T15:06:50.266Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:51.126Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:51.960Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:54.896Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:55.272Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:55.886Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:06:57.249Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:07:01.595Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:01.706Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:02.431Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:02.864Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:05.526Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:06.666Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:09.286Z INFO gateway cache hit key=user:38400
+2026-12-10T15:07:09.460Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:14.195Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:15.572Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:16.297Z INFO billing request handled path=/api/search status=200 dur=69ms
+2026-12-10T15:07:16.457Z INFO shipping scheduled job sync_prices finished in 81ms
+2026-12-10T15:07:18.973Z INFO profile cache hit key=user:83536
+2026-12-10T15:07:19.235Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:20.458Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:21.973Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:23.412Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:24.334Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:07:28.349Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:28.723Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:07:30.813Z INFO profile GET /health 200 81ms
+2026-12-10T15:07:31.105Z INFO gateway GET /health 200 13ms
+2026-12-10T15:07:31.542Z INFO shipping GET /health 200 56ms
+2026-12-10T15:07:33.422Z INFO billing GET /health 200 70ms
+2026-12-10T15:07:39.016Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:40.532Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:41.029Z INFO profile GET /health 200 74ms
+2026-12-10T15:07:42.633Z INFO gateway GET /health 200 78ms
+2026-12-10T15:07:43.451Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:43.458Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:43.631Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:07:46.004Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:07:46.650Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:07:54.954Z INFO shipping request handled path=/api/orders status=200 dur=4ms
+2026-12-10T15:07:57.881Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:01.192Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:03.986Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:08:04.287Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:04.427Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:06.298Z INFO billing request handled path=/api/users/me status=200 dur=69ms
+2026-12-10T15:08:10.326Z INFO shipping cache hit key=user:91762
+2026-12-10T15:08:11.907Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:12.798Z INFO inventory request handled path=/api/search status=200 dur=22ms
+2026-12-10T15:08:16.127Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T15:08:16.404Z INFO billing request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:08:16.566Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:16.916Z INFO gateway cache hit key=user:50069
+2026-12-10T15:08:17.102Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:18.371Z INFO notify GET /health 200 13ms
+2026-12-10T15:08:18.461Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:19.015Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:21.689Z INFO shipping GET /health 200 73ms
+2026-12-10T15:08:22.970Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:25.987Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:26.043Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:08:26.416Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:26.664Z INFO billing request handled path=/api/search status=200 dur=62ms
+2026-12-10T15:08:26.884Z INFO billing GET /health 200 47ms
+2026-12-10T15:08:31.138Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:32.248Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:34.451Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:34.942Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:35.968Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:37.673Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:40.255Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:43.366Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:44.977Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:46.239Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:50.421Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:52.785Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:53.018Z WARN notify slow request path=/api/orders dur=1558ms
+2026-12-10T15:08:53.037Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:08:55.465Z INFO inventory cache hit key=user:52154
+2026-12-10T15:08:57.413Z INFO gateway cache hit key=user:70384
+2026-12-10T15:08:58.794Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:00.435Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:09:00.532Z INFO gateway request handled path=/api/items status=200 dur=10ms
+2026-12-10T15:09:05.334Z DEBUG shipping pool stats active=2 idle=7
+2026-12-10T15:09:09.084Z INFO profile GET /health 200 75ms
+2026-12-10T15:09:10.596Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:09:11.234Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:09:11.834Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:12.357Z INFO gateway GET /health 200 47ms
+2026-12-10T15:09:12.490Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:09:12.646Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:16.132Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:16.193Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:17.157Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:19.696Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:20.624Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:20.644Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:23.114Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:25.766Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:28.887Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:29.200Z DEBUG billing pool stats active=1 idle=9
+2026-12-10T15:09:30.197Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:32.422Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:34.117Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:34.758Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:34.836Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:09:37.724Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:39.463Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T15:09:39.733Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:42.714Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:42.956Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:43.167Z DEBUG shipping pool stats active=6 idle=6
+2026-12-10T15:09:43.617Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:09:47.977Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:48.876Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:49.466Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:53.370Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:54.226Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:54.609Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:55.062Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:55.806Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:57.797Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:09:58.636Z WARN inventory slow request path=/api/items dur=1091ms
+2026-12-10T15:10:01.011Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:01.129Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:10:01.392Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T15:10:01.821Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:02.127Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:05.970Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:06.374Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:08.588Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:09.541Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:10:10.325Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:10:11.468Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:12.680Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:10:13.192Z INFO billing GET /health 200 66ms
+2026-12-10T15:10:13.487Z INFO inventory request handled path=/api/session status=200 dur=84ms
+2026-12-10T15:10:14.117Z WARN profile slow request path=/api/session dur=1150ms
+2026-12-10T15:10:14.860Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:10:18.969Z INFO billing request handled path=/api/cart status=200 dur=47ms
+2026-12-10T15:10:20.151Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:20.340Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:21.590Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:21.663Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:10:24.515Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:24.604Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:26.258Z INFO notify request handled path=/api/orders status=200 dur=77ms
+2026-12-10T15:10:30.701Z WARN inventory slow request path=/api/users/me dur=1210ms
+2026-12-10T15:10:31.530Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:10:34.004Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:34.393Z INFO billing request handled path=/api/orders status=200 dur=14ms
+2026-12-10T15:10:35.594Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:10:36.015Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T15:10:37.491Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:37.664Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:44.873Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:45.845Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:46.466Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:10:49.044Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:10:50.887Z INFO billing request handled path=/api/items status=200 dur=46ms
+2026-12-10T15:10:55.656Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:10:56.207Z INFO profile cache hit key=user:20760
+2026-12-10T15:10:58.764Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:10:59.193Z INFO notify request handled path=/api/users/me status=200 dur=10ms
+2026-12-10T15:11:00.135Z INFO notify GET /health 200 60ms
+2026-12-10T15:11:02.893Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:11:07.113Z INFO gateway GET /health 200 67ms
+2026-12-10T15:11:07.615Z INFO notify request handled path=/api/users/me status=200 dur=17ms
+2026-12-10T15:11:08.820Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:11:09.113Z INFO notify request handled path=/api/session status=200 dur=25ms
+2026-12-10T15:11:12.862Z INFO notify request handled path=/api/cart status=200 dur=89ms
+2026-12-10T15:11:13.746Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:13.922Z INFO profile request handled path=/api/orders status=200 dur=48ms
+2026-12-10T15:11:14.069Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:11:16.675Z INFO profile request handled path=/api/items status=200 dur=43ms
+2026-12-10T15:11:17.254Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:11:17.707Z INFO notify GET /health 200 10ms
+2026-12-10T15:11:22.182Z INFO shipping request handled path=/api/cart status=200 dur=60ms
+2026-12-10T15:11:23.904Z INFO notify scheduled job sync_prices finished in 12ms
+2026-12-10T15:11:25.857Z INFO billing GET /health 200 69ms
+2026-12-10T15:11:25.936Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:29.647Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:31.852Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:11:35.011Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:35.247Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:35.291Z INFO billing cache hit key=user:27836
+2026-12-10T15:11:36.902Z INFO profile cache hit key=user:80747
+2026-12-10T15:11:37.051Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:37.304Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:42.010Z DEBUG gateway pool stats active=9 idle=9
+2026-12-10T15:11:43.248Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:11:43.459Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:11:44.180Z INFO gateway request handled path=/api/users/me status=200 dur=31ms
+2026-12-10T15:11:45.178Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:46.297Z INFO shipping request handled path=/api/cart status=200 dur=33ms
+2026-12-10T15:11:47.234Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:51.969Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:11:52.666Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:11:54.120Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:11:55.691Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:00.328Z INFO inventory GET /health 200 76ms
+2026-12-10T15:12:01.628Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:12:10.659Z INFO inventory request handled path=/api/search status=200 dur=87ms
+2026-12-10T15:12:11.951Z INFO notify request handled path=/api/items status=200 dur=14ms
+2026-12-10T15:12:12.837Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:15.691Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:16.113Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:16.730Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:18.224Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:27.644Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:12:28.100Z INFO shipping cache hit key=user:1842
+2026-12-10T15:12:28.635Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:12:28.820Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:29.683Z INFO billing GET /health 200 74ms
+2026-12-10T15:12:33.195Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:35.913Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:39.316Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:12:41.922Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:42.438Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:43.152Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:12:43.886Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:44.065Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:45.516Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:45.841Z DEBUG notify pool stats active=2 idle=4
+2026-12-10T15:12:46.959Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:48.838Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:48.847Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:49.987Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:12:50.311Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:53.385Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:12:54.841Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:12:56.815Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:13:01.204Z INFO gateway GET /health 200 13ms
+2026-12-10T15:13:01.279Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:01.617Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:13:03.068Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:03.797Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:03.809Z INFO notify request handled path=/api/users/me status=200 dur=34ms
+2026-12-10T15:13:04.033Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:06.895Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:08.112Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:13:09.325Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:12.171Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:13:14.749Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:13:15.106Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:15.215Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:16.417Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:17.188Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:17.961Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:18.633Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:19.210Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:13:20.366Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:13:20.632Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:21.474Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:21.803Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:13:22.382Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:23.418Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:23.592Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:31.046Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:32.585Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:32.846Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:13:34.538Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:35.713Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:36.343Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:13:40.092Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:40.135Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:40.525Z INFO gateway scheduled job sync_prices finished in 69ms
+2026-12-10T15:13:41.996Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:43.287Z INFO gateway request handled path=/api/items status=200 dur=75ms
+2026-12-10T15:13:44.222Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:13:45.080Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:46.161Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:46.174Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:51.229Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:51.962Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:52.628Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:53.779Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:13:56.994Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:13:58.379Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:13:58.698Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:14:00.337Z INFO gateway cache hit key=user:80275
+2026-12-10T15:14:02.813Z WARN billing slow request path=/api/items dur=1295ms
+2026-12-10T15:14:03.524Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:04.363Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:14:05.416Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:07.141Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:08.706Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:11.426Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:14:13.692Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:13.786Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:14:14.670Z INFO shipping GET /health 200 21ms
+2026-12-10T15:14:14.866Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:16.993Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:17.139Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:21.894Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:22.513Z INFO notify cache hit key=user:49464
+2026-12-10T15:14:24.179Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:14:26.776Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:27.356Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:29.067Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:14:30.371Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:14:30.626Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:32.026Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:32.646Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:14:32.882Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:14:35.216Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:36.524Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:38.008Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:38.282Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:39.228Z INFO notify GET /health 200 48ms
+2026-12-10T15:14:42.593Z INFO profile cache hit key=user:89114
+2026-12-10T15:14:42.981Z INFO billing request handled path=/api/orders status=200 dur=17ms
+2026-12-10T15:14:43.513Z INFO inventory GET /health 200 14ms
+2026-12-10T15:14:45.375Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:45.799Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:14:48.938Z INFO profile GET /health 200 62ms
+2026-12-10T15:14:49.223Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:50.797Z INFO billing request handled path=/api/cart status=200 dur=47ms
+2026-12-10T15:14:51.730Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:53.363Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:54.213Z DEBUG notify pool stats active=1 idle=5
+2026-12-10T15:14:55.559Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:14:55.833Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:15:00.697Z INFO billing request handled path=/api/cart status=200 dur=64ms
+2026-12-10T15:15:05.941Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:06.206Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:07.282Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T15:15:08.296Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:10.337Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:15:13.180Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:14.654Z WARN inventory slow request path=/api/search dur=1464ms
+2026-12-10T15:15:15.435Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:17.351Z INFO inventory cache hit key=user:60645
+2026-12-10T15:15:18.634Z INFO notify GET /health 200 27ms
+2026-12-10T15:15:19.883Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:15:20.193Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:21.135Z INFO profile request handled path=/api/items status=200 dur=71ms
+2026-12-10T15:15:21.766Z INFO profile request handled path=/api/orders status=200 dur=29ms
+2026-12-10T15:15:23.292Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:26.776Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:15:27.030Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:29.913Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:34.001Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:36.010Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:37.988Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:39.388Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:41.316Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:41.525Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:15:42.747Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:45.760Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:46.186Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:48.710Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:15:49.262Z INFO inventory request handled path=/api/prices status=200 dur=6ms
+2026-12-10T15:15:50.363Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:15:50.753Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:15:54.096Z DEBUG notify pool stats active=3 idle=6
+2026-12-10T15:15:56.527Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:15:56.583Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:15:58.275Z DEBUG billing pool stats active=8 idle=8
+2026-12-10T15:15:58.581Z INFO profile cache hit key=user:93726
+2026-12-10T15:15:58.932Z INFO profile request handled path=/api/session status=200 dur=42ms
+2026-12-10T15:16:01.955Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:02.082Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:16:05.598Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:05.863Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:06.371Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:08.246Z INFO gateway cache hit key=user:16859
+2026-12-10T15:16:11.005Z INFO gateway cache hit key=user:17069
+2026-12-10T15:16:15.554Z INFO shipping request handled path=/api/orders status=200 dur=10ms
+2026-12-10T15:16:19.846Z INFO gateway request handled path=/api/cart status=200 dur=62ms
+2026-12-10T15:16:20.419Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:20.965Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:21.354Z INFO profile request handled path=/api/orders status=200 dur=41ms
+2026-12-10T15:16:21.687Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:23.445Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:26.343Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:16:26.537Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:16:27.241Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:16:28.273Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T15:16:28.565Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:29.108Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:32.853Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:33.409Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:33.718Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:39.626Z INFO billing GET /health 200 48ms
+2026-12-10T15:16:40.044Z INFO gateway request handled path=/api/cart status=200 dur=60ms
+2026-12-10T15:16:40.303Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:40.731Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:16:41.618Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:16:43.207Z INFO profile cache hit key=user:48862
+2026-12-10T15:16:47.889Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:16:48.315Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:48.651Z INFO profile request handled path=/api/orders status=200 dur=26ms
+2026-12-10T15:16:49.633Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:54.158Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:54.317Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:54.513Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:54.749Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:55.491Z INFO inventory request handled path=/api/search status=200 dur=36ms
+2026-12-10T15:16:55.921Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:16:56.384Z INFO notify GET /health 200 23ms
+2026-12-10T15:16:58.973Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:16:59.101Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:17:01.865Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:04.762Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:17:05.902Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:11.636Z INFO inventory GET /health 200 65ms
+2026-12-10T15:17:12.755Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:16.424Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:16.452Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:17:18.482Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:17:19.513Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:17:19.909Z DEBUG inventory pool stats active=7 idle=8
+2026-12-10T15:17:20.452Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:21.193Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:25.008Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:25.282Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:27.469Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:28.207Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T15:17:28.656Z INFO notify request handled path=/api/cart status=200 dur=28ms
+2026-12-10T15:17:29.181Z INFO profile request handled path=/api/session status=200 dur=36ms
+2026-12-10T15:17:29.223Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:31.806Z INFO shipping cache hit key=user:83901
+2026-12-10T15:17:34.918Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:35.000Z INFO shipping scheduled job sync_prices finished in 48ms
+2026-12-10T15:17:39.865Z DEBUG gateway pool stats active=4 idle=8
+2026-12-10T15:17:40.483Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:41.342Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:17:41.789Z DEBUG gateway pool stats active=5 idle=0
+2026-12-10T15:17:45.170Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:46.460Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:46.702Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:17:51.582Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:53.783Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:55.238Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:58.422Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:59.780Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:17:59.986Z INFO gateway GET /health 200 58ms
+2026-12-10T15:18:01.065Z INFO inventory GET /health 200 19ms
+2026-12-10T15:18:02.129Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:03.045Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:08.277Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:11.042Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:12.463Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:13.809Z INFO gateway request handled path=/api/session status=200 dur=80ms
+2026-12-10T15:18:17.666Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:18:18.311Z INFO billing request handled path=/api/prices status=200 dur=84ms
+2026-12-10T15:18:21.230Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:18:22.746Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:18:26.203Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:18:27.792Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T15:18:29.283Z INFO shipping cache hit key=user:86132
+2026-12-10T15:18:29.737Z INFO billing GET /health 200 39ms
+2026-12-10T15:18:30.057Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:32.798Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:32.859Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:18:36.555Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:18:36.700Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:37.257Z DEBUG shipping pool stats active=3 idle=7
+2026-12-10T15:18:37.794Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:18:38.792Z INFO inventory cache hit key=user:82498
+2026-12-10T15:18:39.012Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:18:39.175Z INFO shipping cache hit key=user:67249
+2026-12-10T15:18:39.216Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:18:40.710Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:18:40.785Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:46.742Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:18:47.415Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:48.839Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:52.850Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:53.699Z INFO profile GET /health 200 58ms
+2026-12-10T15:18:56.038Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:56.417Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:18:58.469Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:18:59.361Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:00.752Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:19:01.007Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:02.209Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:04.082Z INFO notify request handled path=/api/prices status=200 dur=84ms
+2026-12-10T15:19:05.446Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:08.111Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:12.404Z INFO shipping request handled path=/api/prices status=200 dur=10ms
+2026-12-10T15:19:13.969Z INFO gateway GET /health 200 32ms
+2026-12-10T15:19:16.127Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:16.322Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:18.672Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T15:19:25.382Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:28.214Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:31.204Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:19:33.092Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:34.606Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:35.080Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:19:35.682Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:19:36.028Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:38.788Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:41.608Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:19:42.035Z INFO profile request handled path=/api/prices status=200 dur=33ms
+2026-12-10T15:19:42.914Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:19:52.873Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:56.961Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:19:57.063Z INFO gateway GET /health 200 87ms
+2026-12-10T15:19:57.916Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:06.970Z INFO profile scheduled job sync_prices finished in 14ms
+2026-12-10T15:20:07.377Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:20:08.661Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:13.018Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:20:15.678Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:18.901Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:20.126Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:20.681Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:20.864Z INFO profile request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T15:20:23.146Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:20:23.662Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:20:23.881Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:26.092Z DEBUG shipping pool stats active=1 idle=9
+2026-12-10T15:20:26.564Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:27.195Z INFO shipping cache hit key=user:23117
+2026-12-10T15:20:27.513Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:28.421Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:30.268Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:30.630Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:20:31.773Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:31.837Z INFO profile request handled path=/api/prices status=200 dur=27ms
+2026-12-10T15:20:33.042Z INFO shipping request handled path=/api/items status=200 dur=90ms
+2026-12-10T15:20:33.752Z INFO profile GET /health 200 11ms
+2026-12-10T15:20:33.898Z INFO gateway cache hit key=user:22850
+2026-12-10T15:20:34.321Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:35.212Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:35.257Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:20:38.348Z DEBUG profile pool stats active=2 idle=4
+2026-12-10T15:20:39.594Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:20:43.973Z INFO notify cache hit key=user:85646
+2026-12-10T15:20:44.781Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:20:45.044Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:20:46.950Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:47.311Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:47.647Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:48.178Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:20:54.670Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:20:55.433Z INFO billing cache hit key=user:96566
+2026-12-10T15:20:59.897Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:00.678Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:02.421Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:03.386Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:05.250Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:21:05.372Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:06.132Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:09.090Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:09.984Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:12.089Z INFO profile GET /health 200 54ms
+2026-12-10T15:21:14.538Z INFO profile request handled path=/api/prices status=200 dur=27ms
+2026-12-10T15:21:14.780Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:18.999Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:21:20.151Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:20.945Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:25.790Z INFO gateway GET /health 200 30ms
+2026-12-10T15:21:26.001Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:27.362Z INFO gateway GET /health 200 74ms
+2026-12-10T15:21:27.934Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:21:28.378Z INFO gateway GET /health 200 33ms
+2026-12-10T15:21:30.099Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:31.906Z DEBUG profile pool stats active=8 idle=8
+2026-12-10T15:21:33.718Z INFO inventory request handled path=/api/cart status=200 dur=17ms
+2026-12-10T15:21:34.035Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:21:34.118Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:34.303Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:36.452Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:36.489Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:37.112Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:21:37.702Z INFO billing cache hit key=user:43348
+2026-12-10T15:21:38.260Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:40.497Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:41.045Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:43.083Z INFO profile cache hit key=user:35022
+2026-12-10T15:21:44.047Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:21:46.073Z INFO notify request handled path=/api/prices status=200 dur=87ms
+2026-12-10T15:21:47.511Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:50.645Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:50.949Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:21:50.963Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:51.844Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:21:53.692Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:55.793Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:21:56.940Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:00.017Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:00.236Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:22:07.486Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:22:09.018Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:22:09.897Z INFO billing request handled path=/api/prices status=200 dur=40ms
+2026-12-10T15:22:12.262Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:19.816Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:23.765Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:22:25.502Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:22:27.664Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:30.347Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:33.087Z INFO shipping request handled path=/api/users/me status=200 dur=8ms
+2026-12-10T15:22:33.268Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:36.593Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:36.653Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:41.440Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:22:43.139Z INFO notify request handled path=/api/session status=200 dur=10ms
+2026-12-10T15:22:45.533Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:47.862Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:48.204Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:49.012Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:49.292Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T15:22:55.509Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:55.644Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:22:55.794Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:00.195Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:01.806Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:04.380Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:04.809Z INFO shipping GET /health 200 79ms
+2026-12-10T15:23:06.096Z INFO inventory request handled path=/api/prices status=200 dur=65ms
+2026-12-10T15:23:14.162Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:14.943Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:15.467Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:17.309Z INFO gateway request handled path=/api/search status=200 dur=58ms
+2026-12-10T15:23:17.593Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:18.190Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:18.521Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:23:18.753Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:22.680Z INFO inventory GET /health 200 76ms
+2026-12-10T15:23:23.556Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T15:23:25.975Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:26.126Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:23:28.337Z DEBUG gateway pool stats active=4 idle=7
+2026-12-10T15:23:29.118Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:29.233Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:29.971Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:30.161Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:30.580Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:32.402Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:34.275Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:39.304Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:40.488Z INFO inventory GET /health 200 80ms
+2026-12-10T15:23:41.750Z INFO shipping cache hit key=user:99230
+2026-12-10T15:23:42.484Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:43.024Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:43.118Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:44.930Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:45.715Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:23:45.900Z INFO profile GET /health 200 74ms
+2026-12-10T15:23:46.780Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:23:47.424Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:23:47.436Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:23:47.437Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:48.328Z INFO profile GET /health 200 70ms
+2026-12-10T15:23:49.517Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:50.487Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T15:23:54.211Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:54.933Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:55.660Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:23:55.723Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:55.793Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:23:56.735Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:23:58.029Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:24:00.565Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:02.282Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:03.612Z INFO profile GET /health 200 35ms
+2026-12-10T15:24:06.884Z INFO profile cache hit key=user:51845
+2026-12-10T15:24:08.430Z INFO shipping request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T15:24:08.442Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:12.167Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:24:16.125Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:18.288Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:18.759Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:21.125Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:24:21.468Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:24:21.597Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:24.765Z INFO inventory request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T15:24:25.568Z INFO inventory cache hit key=user:61544
+2026-12-10T15:24:26.608Z INFO inventory request handled path=/api/items status=200 dur=9ms
+2026-12-10T15:24:30.311Z INFO profile GET /health 200 57ms
+2026-12-10T15:24:31.685Z INFO inventory request handled path=/api/prices status=200 dur=32ms
+2026-12-10T15:24:37.184Z INFO gateway cache hit key=user:8698
+2026-12-10T15:24:39.867Z INFO notify GET /health 200 6ms
+2026-12-10T15:24:42.729Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:43.090Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:44.287Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:45.033Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:45.870Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:47.074Z INFO inventory cache hit key=user:77680
+2026-12-10T15:24:50.345Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:56.492Z DEBUG inventory pool stats active=3 idle=2
+2026-12-10T15:24:56.705Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:59.579Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:24:59.941Z INFO billing GET /health 200 46ms
+2026-12-10T15:25:00.248Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:03.316Z INFO inventory request handled path=/api/search status=200 dur=60ms
+2026-12-10T15:25:03.888Z INFO shipping GET /health 200 5ms
+2026-12-10T15:25:04.542Z INFO inventory cache hit key=user:61031
+2026-12-10T15:25:05.387Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:08.980Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:12.798Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:25:17.048Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:17.226Z INFO profile scheduled job sync_prices finished in 83ms
+2026-12-10T15:25:17.239Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:19.684Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:25.749Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:25.881Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:25:28.128Z DEBUG inventory pool stats active=2 idle=8
+2026-12-10T15:25:28.543Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:29.813Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:32.128Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:33.604Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:33.728Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:25:35.035Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:35.849Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:36.174Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:25:36.683Z INFO gateway request handled path=/api/search status=200 dur=12ms
+2026-12-10T15:25:37.132Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:25:37.384Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:39.029Z DEBUG billing pool stats active=4 idle=6
+2026-12-10T15:25:40.814Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:40.965Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:25:42.300Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:42.332Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:25:44.230Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:44.426Z INFO profile request handled path=/api/search status=200 dur=35ms
+2026-12-10T15:25:45.808Z WARN shipping slow request path=/api/search dur=1090ms
+2026-12-10T15:25:45.813Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:45.853Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:46.520Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:47.242Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:25:48.073Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:50.352Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:51.638Z DEBUG billing pool stats active=7 idle=5
+2026-12-10T15:25:53.907Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:25:55.525Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:57.468Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:57.728Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:25:57.866Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:25:59.496Z INFO gateway request handled path=/api/orders status=200 dur=69ms
+2026-12-10T15:25:59.985Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:00.905Z INFO billing cache hit key=user:40367
+2026-12-10T15:26:03.085Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:03.560Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:04.882Z WARN gateway slow request path=/api/users/me dur=1124ms
+2026-12-10T15:26:05.284Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:05.691Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:26:06.835Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:07.936Z INFO billing request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T15:26:08.949Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:09.669Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:26:10.816Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:26:12.047Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:26:15.100Z DEBUG shipping pool stats active=2 idle=0
+2026-12-10T15:26:15.996Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:17.905Z INFO shipping GET /health 200 65ms
+2026-12-10T15:26:19.547Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:26:20.129Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:23.625Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:24.013Z INFO billing request handled path=/api/items status=200 dur=13ms
+2026-12-10T15:26:24.961Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:26:26.501Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:26:28.016Z INFO billing GET /health 200 64ms
+2026-12-10T15:26:29.112Z INFO notify GET /health 200 86ms
+2026-12-10T15:26:31.506Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:33.132Z DEBUG gateway pool stats active=0 idle=1
+2026-12-10T15:26:33.709Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:26:34.508Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T15:26:36.581Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:26:36.649Z DEBUG shipping pool stats active=1 idle=4
+2026-12-10T15:26:37.282Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:37.585Z INFO profile request handled path=/api/items status=200 dur=25ms
+2026-12-10T15:26:37.869Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:38.911Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:39.491Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:26:40.227Z INFO notify cache hit key=user:12825
+2026-12-10T15:26:40.436Z INFO notify request handled path=/api/search status=200 dur=75ms
+2026-12-10T15:26:40.650Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:41.491Z INFO gateway request handled path=/api/session status=200 dur=87ms
+2026-12-10T15:26:41.697Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:42.278Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:26:42.909Z INFO profile GET /health 200 53ms
+2026-12-10T15:26:43.353Z INFO notify cache hit key=user:49207
+2026-12-10T15:26:43.496Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:46.668Z INFO profile request handled path=/api/users/me status=200 dur=24ms
+2026-12-10T15:26:48.156Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:48.466Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:26:50.209Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:51.634Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:26:53.792Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:56.262Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:57.396Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:26:57.949Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:26:59.987Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:01.135Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:01.533Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:01.869Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:27:04.761Z INFO gateway request handled path=/api/prices status=200 dur=49ms
+2026-12-10T15:27:05.554Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:06.702Z DEBUG profile pool stats active=4 idle=5
+2026-12-10T15:27:08.182Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:08.752Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:09.006Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:27:09.862Z INFO gateway request handled path=/api/items status=200 dur=85ms
+2026-12-10T15:27:12.495Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:21.786Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:27:26.052Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:27.049Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:32.993Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:27:33.036Z DEBUG profile pool stats active=1 idle=3
+2026-12-10T15:27:34.804Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:35.105Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:35.641Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:27:38.096Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:27:38.428Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T15:27:44.134Z DEBUG notify pool stats active=0 idle=2
+2026-12-10T15:27:47.688Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:49.657Z INFO billing request handled path=/api/search status=200 dur=77ms
+2026-12-10T15:27:50.591Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:27:55.247Z INFO shipping scheduled job sync_prices finished in 76ms
+2026-12-10T15:27:55.348Z INFO shipping request handled path=/api/session status=200 dur=18ms
+2026-12-10T15:27:56.251Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:27:58.349Z INFO notify request handled path=/api/prices status=200 dur=88ms
+2026-12-10T15:27:58.789Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:04.194Z INFO notify scheduled job sync_prices finished in 85ms
+2026-12-10T15:28:04.239Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:04.437Z INFO notify cache hit key=user:90265
+2026-12-10T15:28:05.569Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:28:05.814Z INFO profile cache hit key=user:87725
+2026-12-10T15:28:08.631Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:09.445Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:28:13.394Z DEBUG profile pool stats active=8 idle=3
+2026-12-10T15:28:13.980Z INFO billing cache hit key=user:51995
+2026-12-10T15:28:14.995Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:17.999Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:28:19.250Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:28:19.733Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:28:20.227Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:21.041Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:21.303Z INFO notify cache hit key=user:25239
+2026-12-10T15:28:26.535Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:26.857Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:28.022Z INFO billing GET /health 200 48ms
+2026-12-10T15:28:28.175Z INFO gateway request handled path=/api/users/me status=200 dur=49ms
+2026-12-10T15:28:29.315Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:30.099Z WARN notify slow request path=/api/cart dur=906ms
+2026-12-10T15:28:31.213Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:32.848Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:34.222Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:36.741Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:28:37.249Z INFO gateway cache hit key=user:61939
+2026-12-10T15:28:39.428Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:41.028Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:41.858Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:42.230Z INFO notify cache hit key=user:9372
+2026-12-10T15:28:44.041Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:44.384Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:48.353Z INFO shipping cache hit key=user:46758
+2026-12-10T15:28:49.357Z INFO profile GET /health 200 21ms
+2026-12-10T15:28:49.617Z INFO gateway request handled path=/api/prices status=200 dur=67ms
+2026-12-10T15:28:49.897Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:55.877Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:58.051Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:28:58.447Z INFO gateway GET /health 200 11ms
+2026-12-10T15:28:58.477Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:29:01.097Z INFO gateway request handled path=/api/orders status=200 dur=60ms
+2026-12-10T15:29:01.810Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:03.312Z INFO billing cache hit key=user:29739
+2026-12-10T15:29:06.155Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:07.211Z INFO gateway request handled path=/api/search status=200 dur=31ms
+2026-12-10T15:29:07.637Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:09.514Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:29:15.884Z WARN billing slow request path=/api/cart dur=1337ms
+2026-12-10T15:29:18.622Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:18.972Z WARN inventory DNS resolution retry 3/5
+2026-12-10T15:29:20.651Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:28.100Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:29.206Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T15:29:30.182Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:31.139Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:29:31.224Z WARN inventory DNS resolution retry 4/5
+2026-12-10T15:29:33.302Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:33.516Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:33.788Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:38.068Z INFO profile request handled path=/api/orders status=200 dur=61ms
+2026-12-10T15:29:39.878Z WARN inventory DNS resolution retry 5/5
+2026-12-10T15:29:42.921Z INFO billing cache hit key=user:81917
+2026-12-10T15:29:43.248Z WARN inventory DNS resolution retry 2/5
+2026-12-10T15:29:44.371Z INFO billing request handled path=/api/orders status=200 dur=34ms
+2026-12-10T15:29:47.414Z INFO profile GET /health 200 54ms
+2026-12-10T15:29:47.528Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:49.427Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:51.731Z INFO billing GET /health 200 24ms
+2026-12-10T15:29:52.502Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:29:59.813Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:30:00.321Z ERROR inventory getaddrinfo ENOTFOUND cache.internal
+2026-12-10T15:30:00.487Z INFO billing request handled path=/api/items status=200 dur=81ms

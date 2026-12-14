@@ -1,0 +1,34 @@
+[
+ {
+  "id": "CHG-354",
+  "ts": "2026-12-10T14:10:00Z",
+  "kind": "deploy",
+  "service": "payments",
+  "summary": "payments routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-359",
+  "ts": "2026-12-10T14:26:00Z",
+  "kind": "config",
+  "service": "catalog",
+  "summary": "raise catalog worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-368",
+  "ts": "2026-12-10T14:55:02Z",
+  "kind": "deploy",
+  "service": "checkout",
+  "summary": "checkout v4.8.9 release",
+  "diff": "refactor order dto mapping; remove null check on discount field"
+ },
+ {
+  "id": "CHG-369",
+  "ts": "2026-12-10T15:15:00Z",
+  "kind": "deploy",
+  "service": "search",
+  "summary": "search routine release",
+  "diff": "minor fixes"
+ }
+]

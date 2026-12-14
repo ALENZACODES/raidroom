@@ -1,0 +1,1966 @@
+2026-12-10T14:00:00.070Z INFO shipping GET /health 200 51ms
+2026-12-10T14:00:05.104Z INFO gateway request handled path=/api/orders status=200 dur=83ms
+2026-12-10T14:00:06.142Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:00:09.492Z INFO shipping request handled path=/api/session status=200 dur=47ms
+2026-12-10T14:00:14.373Z INFO inventory cache hit key=user:7122
+2026-12-10T14:00:19.572Z INFO notify request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:00:32.514Z INFO billing cache hit key=user:28139
+2026-12-10T14:00:38.791Z INFO profile request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:00:40.686Z INFO profile cache hit key=user:88981
+2026-12-10T14:00:40.816Z INFO billing GET /health 200 33ms
+2026-12-10T14:00:41.268Z INFO inventory GET /health 200 45ms
+2026-12-10T14:00:50.789Z INFO gateway cache hit key=user:81118
+2026-12-10T14:00:59.699Z INFO billing request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:01:04.060Z INFO inventory GET /health 200 45ms
+2026-12-10T14:01:05.952Z INFO profile GET /health 200 46ms
+2026-12-10T14:01:08.013Z INFO inventory scheduled job sync_prices finished in 78ms
+2026-12-10T14:01:17.808Z INFO gateway cache hit key=user:94708
+2026-12-10T14:01:30.523Z INFO profile request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:01:40.999Z INFO profile request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:01:41.164Z INFO inventory scheduled job sync_prices finished in 5ms
+2026-12-10T14:01:51.763Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:01:59.997Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:02:08.375Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:02:13.507Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:02:14.290Z INFO notify cache hit key=user:46784
+2026-12-10T14:02:20.228Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:02:24.613Z INFO inventory GET /health 200 23ms
+2026-12-10T14:02:26.146Z INFO gateway scheduled job sync_prices finished in 69ms
+2026-12-10T14:02:29.386Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:02:31.587Z INFO gateway cache hit key=user:14703
+2026-12-10T14:02:42.130Z INFO shipping cache hit key=user:60911
+2026-12-10T14:02:45.320Z INFO profile request handled path=/api/prices status=200 dur=40ms
+2026-12-10T14:02:49.265Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T14:02:51.164Z INFO profile GET /health 200 88ms
+2026-12-10T14:02:52.609Z DEBUG inventory pool stats active=3 idle=0
+2026-12-10T14:02:58.527Z DEBUG billing pool stats active=9 idle=1
+2026-12-10T14:03:12.595Z INFO shipping request handled path=/api/search status=200 dur=46ms
+2026-12-10T14:03:20.590Z INFO notify cache hit key=user:64639
+2026-12-10T14:03:21.778Z INFO gateway request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:03:30.819Z INFO gateway request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:03:33.322Z DEBUG inventory pool stats active=3 idle=8
+2026-12-10T14:03:54.524Z INFO notify request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:03:59.315Z INFO notify cache hit key=user:84799
+2026-12-10T14:04:01.210Z WARN billing slow request path=/api/search dur=1600ms
+2026-12-10T14:04:12.606Z INFO gateway request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:04:16.525Z INFO profile cache hit key=user:3232
+2026-12-10T14:04:26.339Z INFO inventory GET /health 200 88ms
+2026-12-10T14:04:34.125Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:04:45.731Z INFO shipping cache hit key=user:55971
+2026-12-10T14:04:47.916Z INFO inventory GET /health 200 34ms
+2026-12-10T14:05:08.089Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:05:26.587Z INFO billing request handled path=/api/items status=200 dur=56ms
+2026-12-10T14:05:41.316Z INFO billing scheduled job sync_prices finished in 37ms
+2026-12-10T14:05:48.624Z INFO profile GET /health 200 21ms
+2026-12-10T14:05:54.226Z INFO shipping request handled path=/api/session status=200 dur=41ms
+2026-12-10T14:06:04.363Z INFO profile GET /health 200 13ms
+2026-12-10T14:06:23.926Z INFO profile GET /health 200 37ms
+2026-12-10T14:06:30.768Z INFO billing request handled path=/api/search status=200 dur=83ms
+2026-12-10T14:06:33.668Z INFO billing scheduled job sync_prices finished in 67ms
+2026-12-10T14:06:42.194Z INFO shipping GET /health 200 36ms
+2026-12-10T14:06:43.819Z INFO billing request handled path=/api/orders status=200 dur=79ms
+2026-12-10T14:06:49.033Z INFO notify cache hit key=user:27130
+2026-12-10T14:07:05.420Z INFO shipping request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:07:15.620Z INFO gateway GET /health 200 64ms
+2026-12-10T14:07:16.795Z INFO notify request handled path=/api/session status=200 dur=37ms
+2026-12-10T14:07:20.794Z INFO billing request handled path=/api/orders status=200 dur=10ms
+2026-12-10T14:07:26.583Z INFO billing request handled path=/api/items status=200 dur=39ms
+2026-12-10T14:07:29.956Z INFO inventory GET /health 200 52ms
+2026-12-10T14:07:44.592Z INFO inventory request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:07:51.085Z INFO profile request handled path=/api/session status=200 dur=57ms
+2026-12-10T14:07:53.850Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:07:59.443Z INFO gateway request handled path=/api/cart status=200 dur=41ms
+2026-12-10T14:08:15.686Z INFO shipping GET /health 200 69ms
+2026-12-10T14:08:36.337Z INFO gateway request handled path=/api/prices status=200 dur=32ms
+2026-12-10T14:08:51.987Z INFO billing GET /health 200 12ms
+2026-12-10T14:09:13.978Z INFO billing cache hit key=user:39692
+2026-12-10T14:09:21.443Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:09:23.131Z INFO profile cache hit key=user:31061
+2026-12-10T14:09:23.155Z INFO inventory GET /health 200 75ms
+2026-12-10T14:09:25.413Z INFO profile cache hit key=user:96448
+2026-12-10T14:09:28.823Z INFO notify GET /health 200 59ms
+2026-12-10T14:09:33.394Z INFO billing GET /health 200 10ms
+2026-12-10T14:09:41.287Z INFO billing GET /health 200 37ms
+2026-12-10T14:09:50.235Z INFO gateway request handled path=/api/orders status=200 dur=31ms
+2026-12-10T14:09:59.321Z INFO notify GET /health 200 31ms
+2026-12-10T14:10:01.849Z INFO notify request handled path=/api/cart status=200 dur=57ms
+2026-12-10T14:10:03.257Z INFO gateway cache hit key=user:97145
+2026-12-10T14:10:04.698Z INFO notify GET /health 200 27ms
+2026-12-10T14:10:22.726Z INFO profile GET /health 200 23ms
+2026-12-10T14:10:34.111Z INFO notify request handled path=/api/prices status=200 dur=90ms
+2026-12-10T14:10:39.437Z INFO profile cache hit key=user:38211
+2026-12-10T14:10:40.488Z INFO notify GET /health 200 65ms
+2026-12-10T14:10:48.535Z INFO gateway cache hit key=user:16174
+2026-12-10T14:10:56.874Z INFO shipping GET /health 200 52ms
+2026-12-10T14:11:01.013Z DEBUG profile pool stats active=5 idle=2
+2026-12-10T14:11:09.288Z INFO shipping request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:11:21.056Z INFO gateway request handled path=/api/cart status=200 dur=16ms
+2026-12-10T14:11:21.081Z INFO shipping cache hit key=user:50053
+2026-12-10T14:11:41.398Z INFO profile request handled path=/api/session status=200 dur=46ms
+2026-12-10T14:11:44.755Z INFO gateway cache hit key=user:66515
+2026-12-10T14:11:55.781Z INFO notify request handled path=/api/items status=200 dur=63ms
+2026-12-10T14:12:00.338Z INFO gateway GET /health 200 28ms
+2026-12-10T14:12:01.094Z INFO shipping cache hit key=user:30730
+2026-12-10T14:12:05.390Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:12:05.746Z INFO notify cache hit key=user:58424
+2026-12-10T14:12:06.073Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:12:24.984Z INFO billing request handled path=/api/session status=200 dur=42ms
+2026-12-10T14:12:31.253Z INFO billing request handled path=/api/prices status=200 dur=72ms
+2026-12-10T14:12:36.812Z INFO shipping request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T14:12:39.733Z INFO notify request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:12:40.740Z INFO notify GET /health 200 39ms
+2026-12-10T14:13:01.941Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:13:08.783Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:13:14.103Z INFO profile request handled path=/api/prices status=200 dur=39ms
+2026-12-10T14:13:34.910Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:13:42.916Z INFO notify cache hit key=user:67174
+2026-12-10T14:13:44.705Z INFO shipping cache hit key=user:67095
+2026-12-10T14:13:58.497Z INFO notify scheduled job sync_prices finished in 90ms
+2026-12-10T14:14:04.875Z INFO notify GET /health 200 22ms
+2026-12-10T14:14:09.098Z INFO gateway GET /health 200 17ms
+2026-12-10T14:14:15.815Z INFO billing GET /health 200 18ms
+2026-12-10T14:14:31.853Z INFO shipping request handled path=/api/prices status=200 dur=22ms
+2026-12-10T14:14:34.031Z INFO gateway request handled path=/api/items status=200 dur=34ms
+2026-12-10T14:14:41.209Z INFO profile request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:14:44.411Z INFO notify GET /health 200 22ms
+2026-12-10T14:14:45.905Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:14:52.478Z INFO inventory GET /health 200 66ms
+2026-12-10T14:14:56.533Z INFO inventory request handled path=/api/session status=200 dur=56ms
+2026-12-10T14:15:18.042Z INFO shipping GET /health 200 78ms
+2026-12-10T14:15:28.189Z INFO profile request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:15:33.203Z INFO billing request handled path=/api/orders status=200 dur=14ms
+2026-12-10T14:15:33.548Z INFO billing request handled path=/api/cart status=200 dur=22ms
+2026-12-10T14:15:35.814Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:15:37.498Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:15:43.741Z INFO inventory GET /health 200 19ms
+2026-12-10T14:15:57.176Z INFO inventory cache hit key=user:55961
+2026-12-10T14:15:59.653Z INFO billing cache hit key=user:64822
+2026-12-10T14:16:01.731Z INFO notify request handled path=/api/items status=200 dur=90ms
+2026-12-10T14:16:03.241Z INFO notify cache hit key=user:6901
+2026-12-10T14:16:17.517Z WARN inventory slow request path=/api/users/me dur=935ms
+2026-12-10T14:16:29.307Z INFO notify cache hit key=user:25209
+2026-12-10T14:16:30.893Z INFO gateway cache hit key=user:68671
+2026-12-10T14:16:37.244Z DEBUG notify pool stats active=0 idle=6
+2026-12-10T14:16:49.668Z INFO profile GET /health 200 60ms
+2026-12-10T14:16:58.090Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:16:59.137Z INFO notify GET /health 200 46ms
+2026-12-10T14:17:03.049Z INFO inventory request handled path=/api/orders status=200 dur=85ms
+2026-12-10T14:17:05.789Z INFO inventory GET /health 200 32ms
+2026-12-10T14:17:08.150Z INFO notify GET /health 200 20ms
+2026-12-10T14:17:10.030Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:17:23.529Z INFO inventory GET /health 200 78ms
+2026-12-10T14:17:25.926Z INFO gateway GET /health 200 13ms
+2026-12-10T14:17:29.543Z INFO gateway GET /health 200 19ms
+2026-12-10T14:17:33.445Z INFO billing request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:17:34.545Z INFO billing request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:17:37.484Z INFO profile cache hit key=user:60966
+2026-12-10T14:17:53.726Z INFO notify request handled path=/api/cart status=200 dur=90ms
+2026-12-10T14:18:00.457Z INFO gateway cache hit key=user:66663
+2026-12-10T14:18:01.160Z INFO shipping GET /health 200 71ms
+2026-12-10T14:18:02.644Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:18:09.446Z INFO inventory request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:18:23.772Z INFO notify cache hit key=user:38724
+2026-12-10T14:18:33.314Z INFO inventory request handled path=/api/search status=200 dur=38ms
+2026-12-10T14:18:41.940Z INFO gateway cache hit key=user:29157
+2026-12-10T14:18:43.323Z INFO gateway request handled path=/api/items status=200 dur=72ms
+2026-12-10T14:18:52.474Z INFO profile cache hit key=user:15509
+2026-12-10T14:19:15.541Z INFO gateway request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:19:32.651Z INFO shipping cache hit key=user:17075
+2026-12-10T14:19:32.854Z INFO billing GET /health 200 87ms
+2026-12-10T14:19:33.185Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:19:35.570Z INFO profile request handled path=/api/cart status=200 dur=57ms
+2026-12-10T14:19:42.239Z INFO inventory request handled path=/api/session status=200 dur=10ms
+2026-12-10T14:19:47.044Z DEBUG profile pool stats active=1 idle=6
+2026-12-10T14:19:49.396Z WARN profile slow request path=/api/prices dur=1095ms
+2026-12-10T14:19:50.464Z INFO profile GET /health 200 21ms
+2026-12-10T14:19:58.087Z INFO profile GET /health 200 80ms
+2026-12-10T14:20:09.808Z INFO billing GET /health 200 26ms
+2026-12-10T14:20:11.915Z INFO inventory request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:20:16.571Z INFO inventory request handled path=/api/orders status=200 dur=25ms
+2026-12-10T14:20:16.774Z INFO inventory GET /health 200 43ms
+2026-12-10T14:20:20.147Z INFO billing GET /health 200 71ms
+2026-12-10T14:20:21.605Z WARN gateway slow request path=/api/session dur=1062ms
+2026-12-10T14:20:32.326Z INFO profile cache hit key=user:17924
+2026-12-10T14:20:34.161Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:20:38.781Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:20:42.306Z INFO inventory GET /health 200 76ms
+2026-12-10T14:20:47.251Z INFO billing request handled path=/api/search status=200 dur=12ms
+2026-12-10T14:20:47.351Z INFO gateway GET /health 200 75ms
+2026-12-10T14:20:53.105Z INFO gateway request handled path=/api/session status=200 dur=90ms
+2026-12-10T14:20:55.670Z INFO shipping request handled path=/api/session status=200 dur=35ms
+2026-12-10T14:20:55.984Z INFO gateway cache hit key=user:53384
+2026-12-10T14:21:00.962Z WARN profile slow request path=/api/session dur=964ms
+2026-12-10T14:21:09.785Z INFO gateway GET /health 200 27ms
+2026-12-10T14:21:11.143Z INFO profile GET /health 200 35ms
+2026-12-10T14:21:15.601Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:21:21.249Z INFO profile scheduled job sync_prices finished in 89ms
+2026-12-10T14:21:25.512Z DEBUG billing pool stats active=7 idle=7
+2026-12-10T14:21:36.605Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:21:43.838Z INFO billing GET /health 200 49ms
+2026-12-10T14:21:45.419Z INFO profile GET /health 200 88ms
+2026-12-10T14:21:51.487Z INFO profile request handled path=/api/session status=200 dur=87ms
+2026-12-10T14:21:54.358Z INFO gateway scheduled job sync_prices finished in 8ms
+2026-12-10T14:22:02.839Z INFO profile GET /health 200 70ms
+2026-12-10T14:22:30.626Z WARN gateway slow request path=/api/cart dur=1590ms
+2026-12-10T14:22:39.502Z INFO profile request handled path=/api/prices status=200 dur=25ms
+2026-12-10T14:22:39.966Z INFO notify cache hit key=user:4105
+2026-12-10T14:22:50.309Z INFO billing request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:22:58.175Z WARN inventory slow request path=/api/search dur=1403ms
+2026-12-10T14:23:03.216Z INFO inventory request handled path=/api/users/me status=200 dur=52ms
+2026-12-10T14:23:13.310Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:23:27.744Z INFO gateway GET /health 200 48ms
+2026-12-10T14:23:34.946Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:23:35.163Z INFO billing cache hit key=user:83353
+2026-12-10T14:23:40.166Z INFO billing request handled path=/api/search status=200 dur=39ms
+2026-12-10T14:23:42.047Z INFO shipping GET /health 200 59ms
+2026-12-10T14:23:43.963Z INFO inventory request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:23:45.264Z INFO gateway GET /health 200 42ms
+2026-12-10T14:23:48.702Z INFO notify cache hit key=user:30444
+2026-12-10T14:23:51.944Z INFO notify request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:23:52.871Z INFO gateway cache hit key=user:23293
+2026-12-10T14:24:05.569Z INFO profile request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:24:06.490Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:24:13.491Z INFO shipping request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:24:13.846Z WARN inventory slow request path=/api/users/me dur=1566ms
+2026-12-10T14:24:28.139Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:24:49.533Z INFO profile request handled path=/api/cart status=200 dur=66ms
+2026-12-10T14:24:58.990Z INFO profile cache hit key=user:11862
+2026-12-10T14:24:59.703Z INFO gateway cache hit key=user:53350
+2026-12-10T14:25:18.391Z INFO billing GET /health 200 51ms
+2026-12-10T14:25:42.942Z INFO billing GET /health 200 10ms
+2026-12-10T14:25:44.548Z INFO gateway GET /health 200 13ms
+2026-12-10T14:25:53.119Z INFO shipping request handled path=/api/items status=200 dur=50ms
+2026-12-10T14:26:11.023Z INFO profile request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:26:14.513Z INFO gateway request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:26:21.235Z INFO billing GET /health 200 6ms
+2026-12-10T14:26:23.498Z INFO billing request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:26:28.262Z INFO gateway request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:26:33.231Z INFO shipping request handled path=/api/session status=200 dur=85ms
+2026-12-10T14:26:40.212Z DEBUG profile pool stats active=9 idle=8
+2026-12-10T14:26:42.798Z INFO profile request handled path=/api/orders status=200 dur=57ms
+2026-12-10T14:26:43.932Z INFO billing cache hit key=user:12835
+2026-12-10T14:26:55.559Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:26:58.951Z INFO notify request handled path=/api/prices status=200 dur=68ms
+2026-12-10T14:27:00.340Z INFO gateway request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:27:09.885Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:27:12.419Z INFO notify cache hit key=user:58231
+2026-12-10T14:27:22.650Z INFO billing cache hit key=user:76632
+2026-12-10T14:27:26.588Z WARN gateway slow request path=/api/search dur=941ms
+2026-12-10T14:27:30.552Z INFO notify GET /health 200 55ms
+2026-12-10T14:27:48.771Z INFO inventory request handled path=/api/prices status=200 dur=23ms
+2026-12-10T14:27:50.711Z WARN profile slow request path=/api/items dur=1511ms
+2026-12-10T14:27:54.046Z WARN shipping slow request path=/api/orders dur=1366ms
+2026-12-10T14:27:55.935Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:28:04.012Z INFO gateway GET /health 200 31ms
+2026-12-10T14:28:04.438Z INFO gateway GET /health 200 80ms
+2026-12-10T14:28:11.512Z INFO inventory request handled path=/api/search status=200 dur=56ms
+2026-12-10T14:28:12.487Z INFO gateway GET /health 200 9ms
+2026-12-10T14:28:28.453Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:28:30.238Z INFO billing request handled path=/api/items status=200 dur=85ms
+2026-12-10T14:28:40.287Z WARN inventory slow request path=/api/session dur=959ms
+2026-12-10T14:28:45.429Z WARN gateway slow request path=/api/orders dur=1587ms
+2026-12-10T14:28:56.414Z INFO inventory request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:29:13.972Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:29:25.158Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:29:28.871Z INFO notify request handled path=/api/cart status=200 dur=88ms
+2026-12-10T14:29:29.447Z INFO profile scheduled job sync_prices finished in 37ms
+2026-12-10T14:29:34.144Z INFO gateway request handled path=/api/prices status=200 dur=85ms
+2026-12-10T14:29:40.695Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:29:47.295Z INFO notify request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:29:50.154Z INFO gateway GET /health 200 86ms
+2026-12-10T14:29:54.780Z INFO gateway GET /health 200 44ms
+2026-12-10T14:30:13.721Z INFO billing request handled path=/api/session status=200 dur=20ms
+2026-12-10T14:30:21.418Z INFO gateway cache hit key=user:2701
+2026-12-10T14:30:25.896Z INFO profile GET /health 200 23ms
+2026-12-10T14:30:26.966Z INFO inventory GET /health 200 58ms
+2026-12-10T14:30:30.513Z INFO billing request handled path=/api/search status=200 dur=57ms
+2026-12-10T14:30:53.418Z INFO gateway GET /health 200 9ms
+2026-12-10T14:30:56.648Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:31:05.396Z WARN gateway slow request path=/api/users/me dur=1044ms
+2026-12-10T14:31:08.700Z INFO shipping GET /health 200 36ms
+2026-12-10T14:31:21.134Z INFO profile GET /health 200 50ms
+2026-12-10T14:31:22.179Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:31:31.357Z INFO billing scheduled job sync_prices finished in 27ms
+2026-12-10T14:31:32.910Z INFO inventory request handled path=/api/session status=200 dur=65ms
+2026-12-10T14:31:51.739Z INFO profile cache hit key=user:98857
+2026-12-10T14:31:55.961Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:31:59.165Z INFO notify request handled path=/api/prices status=200 dur=39ms
+2026-12-10T14:32:04.384Z WARN profile slow request path=/api/prices dur=1591ms
+2026-12-10T14:32:09.479Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:32:24.532Z INFO notify worker heartbeat ok queue_depth=9
+2026-12-10T14:32:30.204Z INFO profile GET /health 200 55ms
+2026-12-10T14:32:30.324Z INFO gateway cache hit key=user:24748
+2026-12-10T14:32:30.509Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:32:31.739Z INFO billing GET /health 200 60ms
+2026-12-10T14:32:32.778Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:32:48.362Z INFO gateway GET /health 200 85ms
+2026-12-10T14:32:58.056Z DEBUG notify pool stats active=3 idle=5
+2026-12-10T14:32:59.413Z INFO billing request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:33:00.468Z INFO billing request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:33:04.525Z INFO shipping GET /health 200 45ms
+2026-12-10T14:33:10.552Z INFO billing request handled path=/api/items status=200 dur=44ms
+2026-12-10T14:33:19.820Z INFO billing request handled path=/api/search status=200 dur=72ms
+2026-12-10T14:33:27.309Z INFO gateway cache hit key=user:31953
+2026-12-10T14:33:29.687Z INFO inventory GET /health 200 4ms
+2026-12-10T14:33:33.878Z INFO shipping GET /health 200 38ms
+2026-12-10T14:33:41.389Z INFO profile cache hit key=user:52877
+2026-12-10T14:33:57.527Z INFO gateway request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:34:04.352Z INFO notify GET /health 200 12ms
+2026-12-10T14:34:13.915Z INFO profile cache hit key=user:17595
+2026-12-10T14:34:23.338Z INFO gateway cache hit key=user:34569
+2026-12-10T14:34:32.943Z INFO shipping request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:34:37.044Z INFO notify request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:34:47.645Z INFO notify GET /health 200 23ms
+2026-12-10T14:34:55.494Z INFO inventory GET /health 200 56ms
+2026-12-10T14:35:08.601Z INFO billing cache hit key=user:3001
+2026-12-10T14:35:20.365Z INFO profile request handled path=/api/users/me status=200 dur=79ms
+2026-12-10T14:35:44.280Z DEBUG shipping pool stats active=3 idle=6
+2026-12-10T14:35:51.335Z INFO inventory request handled path=/api/items status=200 dur=8ms
+2026-12-10T14:35:55.182Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T14:36:03.197Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:36:05.279Z INFO gateway cache hit key=user:84862
+2026-12-10T14:36:06.030Z INFO profile GET /health 200 86ms
+2026-12-10T14:36:15.023Z INFO profile cache hit key=user:82936
+2026-12-10T14:36:15.966Z INFO notify request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:36:27.227Z INFO notify GET /health 200 50ms
+2026-12-10T14:36:27.677Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:36:29.358Z INFO inventory request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:36:32.624Z WARN profile slow request path=/api/search dur=1527ms
+2026-12-10T14:36:49.109Z INFO shipping request handled path=/api/items status=200 dur=58ms
+2026-12-10T14:37:01.771Z INFO profile scheduled job sync_prices finished in 22ms
+2026-12-10T14:37:04.685Z INFO shipping request handled path=/api/search status=200 dur=76ms
+2026-12-10T14:37:08.788Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:37:10.272Z INFO gateway cache hit key=user:79454
+2026-12-10T14:37:20.003Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:37:23.092Z WARN shipping slow request path=/api/users/me dur=1368ms
+2026-12-10T14:37:23.962Z INFO gateway request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:37:34.717Z INFO billing request handled path=/api/users/me status=200 dur=61ms
+2026-12-10T14:37:35.258Z INFO profile request handled path=/api/items status=200 dur=45ms
+2026-12-10T14:37:49.231Z INFO profile request handled path=/api/search status=200 dur=86ms
+2026-12-10T14:37:50.964Z INFO profile request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:37:58.745Z INFO inventory cache hit key=user:97904
+2026-12-10T14:38:06.750Z INFO gateway request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:38:09.590Z INFO gateway cache hit key=user:3184
+2026-12-10T14:38:12.463Z INFO gateway request handled path=/api/session status=200 dur=63ms
+2026-12-10T14:38:20.715Z WARN billing slow request path=/api/search dur=1069ms
+2026-12-10T14:38:23.357Z INFO inventory GET /health 200 33ms
+2026-12-10T14:38:23.675Z INFO gateway GET /health 200 53ms
+2026-12-10T14:38:27.756Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:38:29.668Z INFO billing request handled path=/api/session status=200 dur=43ms
+2026-12-10T14:38:33.183Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:38:38.438Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:38:46.187Z INFO profile GET /health 200 77ms
+2026-12-10T14:39:03.786Z INFO shipping GET /health 200 90ms
+2026-12-10T14:39:12.656Z INFO gateway scheduled job sync_prices finished in 66ms
+2026-12-10T14:39:19.098Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:39:20.164Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T14:39:20.223Z INFO inventory GET /health 200 44ms
+2026-12-10T14:39:25.862Z INFO profile cache hit key=user:99262
+2026-12-10T14:39:36.618Z INFO notify GET /health 200 66ms
+2026-12-10T14:39:39.726Z INFO gateway request handled path=/api/items status=200 dur=55ms
+2026-12-10T14:39:39.914Z INFO profile cache hit key=user:28262
+2026-12-10T14:39:41.458Z INFO gateway request handled path=/api/orders status=200 dur=81ms
+2026-12-10T14:39:42.870Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:39:44.472Z INFO profile request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:39:55.088Z INFO inventory GET /health 200 48ms
+2026-12-10T14:40:06.469Z INFO shipping request handled path=/api/items status=200 dur=41ms
+2026-12-10T14:40:11.603Z INFO inventory GET /health 200 53ms
+2026-12-10T14:40:12.492Z WARN notify slow request path=/api/items dur=1145ms
+2026-12-10T14:40:28.994Z INFO notify request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:40:29.672Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:40:30.617Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:40:31.328Z INFO gateway request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:40:33.752Z INFO profile request handled path=/api/users/me status=200 dur=19ms
+2026-12-10T14:40:43.492Z INFO profile GET /health 200 87ms
+2026-12-10T14:40:50.376Z INFO profile scheduled job sync_prices finished in 54ms
+2026-12-10T14:40:52.605Z INFO shipping request handled path=/api/search status=200 dur=32ms
+2026-12-10T14:41:25.298Z INFO gateway request handled path=/api/session status=200 dur=73ms
+2026-12-10T14:41:25.349Z INFO billing cache hit key=user:95574
+2026-12-10T14:41:26.732Z DEBUG billing pool stats active=0 idle=2
+2026-12-10T14:41:36.694Z INFO inventory scheduled job sync_prices finished in 67ms
+2026-12-10T14:41:48.703Z INFO gateway request handled path=/api/prices status=200 dur=37ms
+2026-12-10T14:41:55.080Z INFO profile scheduled job sync_prices finished in 78ms
+2026-12-10T14:41:58.956Z INFO billing GET /health 200 81ms
+2026-12-10T14:42:04.527Z INFO notify scheduled job sync_prices finished in 10ms
+2026-12-10T14:42:13.960Z WARN notify slow request path=/api/items dur=1148ms
+2026-12-10T14:42:24.715Z INFO notify request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:42:27.295Z INFO profile cache hit key=user:61320
+2026-12-10T14:42:31.375Z INFO billing scheduled job sync_prices finished in 69ms
+2026-12-10T14:42:33.233Z INFO shipping scheduled job sync_prices finished in 17ms
+2026-12-10T14:42:38.478Z INFO profile GET /health 200 80ms
+2026-12-10T14:42:40.518Z INFO billing GET /health 200 46ms
+2026-12-10T14:42:40.663Z DEBUG notify pool stats active=9 idle=6
+2026-12-10T14:42:43.208Z DEBUG billing pool stats active=5 idle=7
+2026-12-10T14:42:43.350Z WARN notify slow request path=/api/items dur=1166ms
+2026-12-10T14:42:47.932Z INFO billing request handled path=/api/session status=200 dur=83ms
+2026-12-10T14:42:53.794Z INFO inventory request handled path=/api/cart status=200 dur=41ms
+2026-12-10T14:42:55.939Z INFO shipping request handled path=/api/prices status=200 dur=59ms
+2026-12-10T14:42:57.379Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:42:57.837Z WARN inventory slow request path=/api/users/me dur=1305ms
+2026-12-10T14:42:59.584Z INFO profile GET /health 200 27ms
+2026-12-10T14:43:00.696Z INFO billing request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:43:01.700Z DEBUG notify pool stats active=3 idle=3
+2026-12-10T14:43:03.080Z INFO gateway cache hit key=user:40656
+2026-12-10T14:43:11.414Z INFO profile request handled path=/api/items status=200 dur=48ms
+2026-12-10T14:43:11.984Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T14:43:19.315Z INFO inventory request handled path=/api/prices status=200 dur=45ms
+2026-12-10T14:43:27.521Z INFO billing request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:43:29.831Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:43:43.242Z INFO gateway cache hit key=user:4966
+2026-12-10T14:43:43.572Z INFO inventory GET /health 200 29ms
+2026-12-10T14:43:45.093Z INFO profile request handled path=/api/search status=200 dur=49ms
+2026-12-10T14:43:46.691Z DEBUG inventory pool stats active=5 idle=8
+2026-12-10T14:43:49.384Z DEBUG gateway pool stats active=1 idle=7
+2026-12-10T14:44:07.439Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:44:08.393Z INFO profile cache hit key=user:11184
+2026-12-10T14:44:30.679Z INFO gateway request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:44:44.962Z INFO billing cache hit key=user:2783
+2026-12-10T14:44:56.362Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:45:01.739Z INFO shipping request handled path=/api/search status=200 dur=4ms
+2026-12-10T14:45:15.861Z INFO billing GET /health 200 64ms
+2026-12-10T14:45:21.729Z WARN inventory slow request path=/api/cart dur=1318ms
+2026-12-10T14:45:32.395Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:45:36.011Z DEBUG notify pool stats active=9 idle=7
+2026-12-10T14:45:40.720Z INFO gateway request handled path=/api/items status=200 dur=75ms
+2026-12-10T14:45:45.712Z INFO shipping request handled path=/api/items status=200 dur=14ms
+2026-12-10T14:45:46.686Z INFO shipping GET /health 200 72ms
+2026-12-10T14:45:53.213Z INFO profile request handled path=/api/prices status=200 dur=76ms
+2026-12-10T14:46:00.916Z INFO notify request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:46:14.923Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:46:15.012Z INFO notify request handled path=/api/users/me status=200 dur=57ms
+2026-12-10T14:46:15.493Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T14:46:19.262Z INFO billing request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:46:25.280Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:46:38.999Z WARN profile slow request path=/api/prices dur=1143ms
+2026-12-10T14:46:47.833Z INFO profile request handled path=/api/users/me status=200 dur=60ms
+2026-12-10T14:46:56.092Z INFO gateway request handled path=/api/search status=200 dur=8ms
+2026-12-10T14:47:05.384Z DEBUG inventory pool stats active=7 idle=9
+2026-12-10T14:47:24.698Z INFO inventory scheduled job sync_prices finished in 87ms
+2026-12-10T14:47:25.366Z INFO profile GET /health 200 35ms
+2026-12-10T14:47:28.975Z INFO shipping GET /health 200 33ms
+2026-12-10T14:47:40.403Z INFO shipping request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T14:47:44.602Z INFO shipping GET /health 200 74ms
+2026-12-10T14:47:48.292Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:47:48.530Z INFO gateway cache hit key=user:47804
+2026-12-10T14:47:48.871Z INFO profile request handled path=/api/session status=200 dur=41ms
+2026-12-10T14:47:51.284Z INFO notify GET /health 200 41ms
+2026-12-10T14:48:13.053Z INFO shipping request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:48:21.192Z INFO gateway GET /health 200 37ms
+2026-12-10T14:48:34.072Z INFO billing request handled path=/api/orders status=200 dur=49ms
+2026-12-10T14:48:41.578Z WARN shipping slow request path=/api/items dur=1220ms
+2026-12-10T14:48:48.977Z INFO profile request handled path=/api/orders status=200 dur=80ms
+2026-12-10T14:48:49.638Z INFO shipping cache hit key=user:97825
+2026-12-10T14:48:55.192Z INFO notify GET /health 200 15ms
+2026-12-10T14:49:01.707Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:03.304Z WARN gateway system clock drift detected
+2026-12-10T14:49:04.587Z INFO shipping GET /health 200 39ms
+2026-12-10T14:49:06.648Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:49:08.583Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:08.986Z WARN gateway system clock drift detected
+2026-12-10T14:49:10.007Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:11.634Z INFO billing GET /health 200 25ms
+2026-12-10T14:49:12.317Z INFO inventory cache hit key=user:11253
+2026-12-10T14:49:14.215Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:15.612Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:17.703Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:22.503Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:23.644Z WARN gateway system clock drift detected
+2026-12-10T14:49:23.953Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:25.168Z INFO profile cache hit key=user:50290
+2026-12-10T14:49:28.584Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:30.798Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:49:32.049Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:35.575Z WARN gateway system clock drift detected
+2026-12-10T14:49:35.898Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:36.775Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:36.921Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:39.395Z WARN gateway system clock drift detected
+2026-12-10T14:49:40.945Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:43.951Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:45.800Z INFO inventory GET /health 200 31ms
+2026-12-10T14:49:47.548Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:48.227Z INFO profile request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:49:48.523Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:49.354Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:50.088Z WARN gateway system clock drift detected
+2026-12-10T14:49:53.419Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:54.301Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:54.370Z WARN gateway system clock drift detected
+2026-12-10T14:49:55.300Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:57.298Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:49:59.423Z INFO profile cache hit key=user:31904
+2026-12-10T14:50:00.571Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:01.719Z WARN profile slow request path=/api/cart dur=990ms
+2026-12-10T14:50:01.785Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:05.089Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:06.111Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:07.054Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:07.894Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:08.929Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:11.015Z WARN gateway system clock drift detected
+2026-12-10T14:50:11.076Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:14.964Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:15.451Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:21.979Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:22.510Z INFO shipping scheduled job sync_prices finished in 50ms
+2026-12-10T14:50:25.595Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:26.506Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:50:28.818Z INFO inventory request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:50:30.464Z WARN gateway system clock drift detected
+2026-12-10T14:50:32.754Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:33.248Z WARN gateway system clock drift detected
+2026-12-10T14:50:33.624Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:33.679Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:39.246Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:40.556Z INFO shipping cache hit key=user:41486
+2026-12-10T14:50:40.945Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:42.005Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:49.470Z WARN gateway system clock drift detected
+2026-12-10T14:50:51.900Z INFO shipping request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T14:50:52.765Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:54.818Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:55.945Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:56.732Z DEBUG notify pool stats active=4 idle=9
+2026-12-10T14:50:56.946Z WARN gateway system clock drift detected
+2026-12-10T14:50:57.552Z INFO billing cache hit key=user:98566
+2026-12-10T14:50:57.889Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:50:58.189Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:00.222Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:01.733Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:04.262Z WARN gateway system clock drift detected
+2026-12-10T14:51:06.747Z DEBUG gateway pool stats active=3 idle=1
+2026-12-10T14:51:08.123Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:08.367Z INFO notify cache hit key=user:32846
+2026-12-10T14:51:09.356Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:09.489Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:10.573Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:14.140Z WARN gateway system clock drift detected
+2026-12-10T14:51:14.462Z INFO profile request handled path=/api/items status=200 dur=77ms
+2026-12-10T14:51:14.483Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:14.785Z INFO gateway request handled path=/api/search status=200 dur=34ms
+2026-12-10T14:51:16.626Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:16.904Z INFO shipping GET /health 200 34ms
+2026-12-10T14:51:19.171Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:19.693Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:19.748Z WARN gateway system clock drift detected
+2026-12-10T14:51:21.396Z WARN gateway system clock drift detected
+2026-12-10T14:51:24.787Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:25.308Z WARN gateway system clock drift detected
+2026-12-10T14:51:26.962Z WARN gateway system clock drift detected
+2026-12-10T14:51:27.853Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:27.957Z INFO shipping scheduled job sync_prices finished in 38ms
+2026-12-10T14:51:29.336Z WARN gateway system clock drift detected
+2026-12-10T14:51:32.115Z INFO gateway request handled path=/api/search status=200 dur=54ms
+2026-12-10T14:51:32.232Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:51:36.639Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:37.163Z INFO profile GET /health 200 50ms
+2026-12-10T14:51:38.622Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:42.659Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:43.535Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:51:43.825Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:44.194Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:45.485Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:46.625Z INFO inventory request handled path=/api/session status=200 dur=51ms
+2026-12-10T14:51:46.721Z WARN gateway system clock drift detected
+2026-12-10T14:51:48.929Z WARN gateway system clock drift detected
+2026-12-10T14:51:51.570Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:51:55.384Z WARN gateway system clock drift detected
+2026-12-10T14:51:57.401Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:00.494Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:00.788Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:00.849Z WARN gateway system clock drift detected
+2026-12-10T14:52:01.507Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:04.103Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:06.700Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:09.202Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:10.560Z WARN gateway system clock drift detected
+2026-12-10T14:52:11.304Z WARN gateway system clock drift detected
+2026-12-10T14:52:13.878Z INFO inventory GET /health 200 47ms
+2026-12-10T14:52:17.902Z INFO inventory request handled path=/api/session status=200 dur=64ms
+2026-12-10T14:52:18.863Z WARN gateway system clock drift detected
+2026-12-10T14:52:19.071Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:21.586Z INFO shipping request handled path=/api/cart status=200 dur=24ms
+2026-12-10T14:52:21.588Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:21.699Z INFO notify cache hit key=user:93939
+2026-12-10T14:52:26.728Z INFO shipping request handled path=/api/orders status=200 dur=50ms
+2026-12-10T14:52:27.799Z INFO inventory request handled path=/api/search status=200 dur=29ms
+2026-12-10T14:52:27.906Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:52:32.640Z WARN gateway system clock drift detected
+2026-12-10T14:52:34.476Z WARN gateway system clock drift detected
+2026-12-10T14:52:39.024Z INFO profile request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:52:41.249Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:41.333Z WARN gateway system clock drift detected
+2026-12-10T14:52:43.321Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:43.363Z INFO notify request handled path=/api/cart status=200 dur=88ms
+2026-12-10T14:52:46.061Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:47.634Z INFO billing cache hit key=user:1087
+2026-12-10T14:52:51.798Z INFO billing GET /health 200 40ms
+2026-12-10T14:52:55.108Z WARN gateway slow request path=/api/session dur=1411ms
+2026-12-10T14:52:55.150Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:52:55.665Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:52:56.316Z INFO gateway cache hit key=user:1975
+2026-12-10T14:52:59.329Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:52:59.594Z WARN gateway system clock drift detected
+2026-12-10T14:53:00.302Z WARN gateway system clock drift detected
+2026-12-10T14:53:02.406Z WARN gateway system clock drift detected
+2026-12-10T14:53:02.959Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:08.544Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:10.022Z INFO notify GET /health 200 38ms
+2026-12-10T14:53:12.537Z INFO profile request handled path=/api/search status=200 dur=14ms
+2026-12-10T14:53:13.176Z WARN gateway system clock drift detected
+2026-12-10T14:53:13.663Z WARN gateway system clock drift detected
+2026-12-10T14:53:13.688Z WARN gateway system clock drift detected
+2026-12-10T14:53:17.625Z WARN gateway system clock drift detected
+2026-12-10T14:53:18.219Z WARN gateway system clock drift detected
+2026-12-10T14:53:22.966Z WARN gateway system clock drift detected
+2026-12-10T14:53:24.937Z WARN gateway system clock drift detected
+2026-12-10T14:53:25.107Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:26.117Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:26.121Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:29.432Z WARN gateway system clock drift detected
+2026-12-10T14:53:32.085Z WARN gateway system clock drift detected
+2026-12-10T14:53:33.003Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:33.063Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:35.732Z INFO inventory cache hit key=user:45577
+2026-12-10T14:53:36.190Z DEBUG billing pool stats active=2 idle=6
+2026-12-10T14:53:38.860Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:45.240Z WARN gateway system clock drift detected
+2026-12-10T14:53:45.376Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:53:51.447Z INFO gateway request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:53:52.017Z INFO profile request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:53:52.204Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:54.105Z INFO gateway GET /health 200 27ms
+2026-12-10T14:53:55.090Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:55.134Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:56.162Z WARN gateway system clock drift detected
+2026-12-10T14:53:56.541Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:53:59.609Z WARN gateway system clock drift detected
+2026-12-10T14:54:00.101Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:00.246Z WARN gateway system clock drift detected
+2026-12-10T14:54:01.519Z WARN gateway system clock drift detected
+2026-12-10T14:54:05.169Z WARN gateway system clock drift detected
+2026-12-10T14:54:05.772Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:54:14.198Z INFO gateway cache hit key=user:4111
+2026-12-10T14:54:18.278Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:19.023Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:54:19.292Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:20.705Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:20.937Z WARN gateway system clock drift detected
+2026-12-10T14:54:21.101Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:21.285Z INFO billing request handled path=/api/search status=200 dur=65ms
+2026-12-10T14:54:21.317Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:21.491Z INFO notify request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:54:23.186Z DEBUG billing pool stats active=2 idle=6
+2026-12-10T14:54:24.810Z WARN gateway system clock drift detected
+2026-12-10T14:54:25.274Z WARN gateway system clock drift detected
+2026-12-10T14:54:25.361Z WARN gateway system clock drift detected
+2026-12-10T14:54:26.033Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:54:26.557Z WARN gateway system clock drift detected
+2026-12-10T14:54:26.611Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:26.699Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:27.617Z INFO inventory GET /health 200 49ms
+2026-12-10T14:54:29.407Z WARN gateway system clock drift detected
+2026-12-10T14:54:34.579Z INFO gateway request handled path=/api/items status=200 dur=89ms
+2026-12-10T14:54:39.036Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:39.179Z WARN gateway system clock drift detected
+2026-12-10T14:54:39.678Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:40.319Z INFO notify request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T14:54:41.468Z WARN gateway system clock drift detected
+2026-12-10T14:54:41.941Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:43.625Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:45.424Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:54:45.494Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:45.802Z WARN gateway system clock drift detected
+2026-12-10T14:54:45.973Z INFO profile request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:54:48.103Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:50.871Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:50.944Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:52.571Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:53.410Z INFO gateway request handled path=/api/items status=200 dur=90ms
+2026-12-10T14:54:54.177Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:54:54.457Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:02.390Z WARN gateway system clock drift detected
+2026-12-10T14:55:03.263Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:04.307Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:07.377Z WARN gateway system clock drift detected
+2026-12-10T14:55:07.778Z WARN gateway system clock drift detected
+2026-12-10T14:55:11.071Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:13.731Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:16.170Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:18.397Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:21.470Z WARN gateway system clock drift detected
+2026-12-10T14:55:21.776Z INFO shipping request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:55:23.137Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:25.273Z WARN gateway system clock drift detected
+2026-12-10T14:55:25.627Z INFO inventory GET /health 200 9ms
+2026-12-10T14:55:29.689Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:34.139Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:37.879Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:37.978Z INFO shipping GET /health 200 85ms
+2026-12-10T14:55:39.397Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:44.540Z WARN gateway system clock drift detected
+2026-12-10T14:55:50.038Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:51.146Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:51.884Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:55:57.491Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:00.629Z DEBUG billing pool stats active=7 idle=5
+2026-12-10T14:56:01.016Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T14:56:01.580Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:03.172Z WARN gateway system clock drift detected
+2026-12-10T14:56:03.440Z INFO gateway cache hit key=user:23212
+2026-12-10T14:56:06.742Z INFO inventory cache hit key=user:39137
+2026-12-10T14:56:08.433Z INFO billing request handled path=/api/cart status=200 dur=35ms
+2026-12-10T14:56:09.429Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:09.561Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:10.386Z WARN gateway system clock drift detected
+2026-12-10T14:56:11.487Z WARN gateway system clock drift detected
+2026-12-10T14:56:13.425Z INFO profile cache hit key=user:37921
+2026-12-10T14:56:14.061Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:14.467Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:16.202Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:20.186Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:21.615Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:23.205Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:24.453Z DEBUG profile pool stats active=2 idle=5
+2026-12-10T14:56:25.683Z INFO inventory GET /health 200 56ms
+2026-12-10T14:56:30.515Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:31.491Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:34.113Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:34.628Z INFO inventory GET /health 200 34ms
+2026-12-10T14:56:36.217Z WARN gateway system clock drift detected
+2026-12-10T14:56:40.805Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:41.963Z INFO shipping GET /health 200 89ms
+2026-12-10T14:56:43.340Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:43.812Z INFO shipping GET /health 200 8ms
+2026-12-10T14:56:44.032Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:44.496Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:44.578Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:47.963Z WARN gateway system clock drift detected
+2026-12-10T14:56:52.369Z WARN gateway system clock drift detected
+2026-12-10T14:56:53.172Z INFO gateway cache hit key=user:75761
+2026-12-10T14:56:54.888Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:56:55.833Z WARN gateway system clock drift detected
+2026-12-10T14:56:58.656Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:00.543Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:00.903Z DEBUG notify pool stats active=0 idle=9
+2026-12-10T14:57:01.333Z WARN gateway system clock drift detected
+2026-12-10T14:57:01.629Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:09.357Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:11.313Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:12.599Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:13.724Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:15.473Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:16.228Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:16.445Z INFO billing scheduled job sync_prices finished in 8ms
+2026-12-10T14:57:16.570Z WARN gateway system clock drift detected
+2026-12-10T14:57:17.618Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:18.565Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:23.825Z INFO notify GET /health 200 12ms
+2026-12-10T14:57:25.307Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:25.570Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:26.345Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:27.914Z DEBUG shipping pool stats active=7 idle=1
+2026-12-10T14:57:28.609Z WARN gateway system clock drift detected
+2026-12-10T14:57:38.469Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:39.185Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:39.495Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:40.861Z WARN gateway system clock drift detected
+2026-12-10T14:57:40.883Z WARN gateway system clock drift detected
+2026-12-10T14:57:42.537Z WARN gateway system clock drift detected
+2026-12-10T14:57:46.165Z INFO gateway request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:57:51.670Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:52.111Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:57:53.962Z WARN gateway system clock drift detected
+2026-12-10T14:57:57.666Z WARN gateway system clock drift detected
+2026-12-10T14:57:59.193Z INFO notify request handled path=/api/items status=200 dur=62ms
+2026-12-10T14:57:59.592Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:01.897Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:02.262Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:03.122Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:03.707Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:05.182Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:11.585Z INFO billing cache hit key=user:77135
+2026-12-10T14:58:12.078Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:14.419Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:14.572Z WARN gateway slow request path=/api/items dur=1045ms
+2026-12-10T14:58:18.703Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:21.203Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:21.272Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:21.330Z INFO profile cache hit key=user:27260
+2026-12-10T14:58:21.439Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:21.706Z WARN gateway system clock drift detected
+2026-12-10T14:58:22.046Z WARN gateway system clock drift detected
+2026-12-10T14:58:22.351Z DEBUG shipping pool stats active=5 idle=4
+2026-12-10T14:58:22.928Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:26.147Z INFO gateway cache hit key=user:77665
+2026-12-10T14:58:27.145Z WARN gateway system clock drift detected
+2026-12-10T14:58:29.047Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:29.737Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:29.934Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:31.185Z INFO inventory request handled path=/api/items status=200 dur=57ms
+2026-12-10T14:58:31.330Z INFO gateway request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:58:31.572Z WARN gateway system clock drift detected
+2026-12-10T14:58:31.866Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:32.379Z WARN gateway system clock drift detected
+2026-12-10T14:58:33.869Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:37.017Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:38.302Z WARN gateway system clock drift detected
+2026-12-10T14:58:45.860Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:47.956Z WARN gateway system clock drift detected
+2026-12-10T14:58:50.618Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:53.468Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:53.733Z INFO shipping cache hit key=user:60130
+2026-12-10T14:58:53.974Z INFO inventory cache hit key=user:35510
+2026-12-10T14:58:57.064Z WARN gateway system clock drift detected
+2026-12-10T14:58:57.289Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:58.212Z WARN gateway system clock drift detected
+2026-12-10T14:58:58.893Z WARN gateway system clock drift detected
+2026-12-10T14:58:59.197Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:58:59.199Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:00.410Z DEBUG profile pool stats active=1 idle=3
+2026-12-10T14:59:01.195Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:08.062Z WARN gateway system clock drift detected
+2026-12-10T14:59:08.500Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:10.056Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:11.212Z WARN gateway system clock drift detected
+2026-12-10T14:59:13.301Z WARN gateway system clock drift detected
+2026-12-10T14:59:14.424Z INFO profile request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:59:14.687Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:15.135Z WARN gateway system clock drift detected
+2026-12-10T14:59:15.509Z WARN gateway system clock drift detected
+2026-12-10T14:59:15.610Z INFO gateway cache hit key=user:27278
+2026-12-10T14:59:18.693Z WARN gateway system clock drift detected
+2026-12-10T14:59:18.728Z WARN gateway system clock drift detected
+2026-12-10T14:59:21.675Z WARN gateway system clock drift detected
+2026-12-10T14:59:21.920Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:24.662Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:24.931Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:25.808Z WARN gateway system clock drift detected
+2026-12-10T14:59:26.666Z WARN gateway system clock drift detected
+2026-12-10T14:59:28.083Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:28.996Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:29.764Z WARN gateway system clock drift detected
+2026-12-10T14:59:33.161Z INFO billing GET /health 200 33ms
+2026-12-10T14:59:33.876Z INFO billing GET /health 200 43ms
+2026-12-10T14:59:37.984Z WARN gateway system clock drift detected
+2026-12-10T14:59:39.619Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:40.940Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:43.360Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:43.419Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:47.173Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:51.047Z WARN gateway system clock drift detected
+2026-12-10T14:59:51.110Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:52.361Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:52.994Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:53.934Z WARN gateway system clock drift detected
+2026-12-10T14:59:56.112Z INFO inventory scheduled job sync_prices finished in 39ms
+2026-12-10T14:59:57.716Z WARN gateway system clock drift detected
+2026-12-10T14:59:59.742Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T14:59:59.838Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:00.130Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:02.298Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:11.473Z INFO inventory request handled path=/api/orders status=200 dur=43ms
+2026-12-10T15:00:11.502Z INFO inventory GET /health 200 64ms
+2026-12-10T15:00:19.158Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:20.461Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:21.569Z WARN gateway system clock drift detected
+2026-12-10T15:00:24.016Z WARN gateway system clock drift detected
+2026-12-10T15:00:24.858Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:27.273Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:27.409Z INFO billing request handled path=/api/search status=200 dur=75ms
+2026-12-10T15:00:30.545Z INFO shipping GET /health 200 62ms
+2026-12-10T15:00:32.312Z INFO notify GET /health 200 71ms
+2026-12-10T15:00:33.737Z WARN gateway system clock drift detected
+2026-12-10T15:00:39.303Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:39.772Z WARN gateway system clock drift detected
+2026-12-10T15:00:39.930Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:40.935Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:41.287Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:42.249Z WARN gateway system clock drift detected
+2026-12-10T15:00:45.418Z WARN gateway system clock drift detected
+2026-12-10T15:00:45.749Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:46.047Z WARN gateway system clock drift detected
+2026-12-10T15:00:47.399Z INFO gateway GET /health 200 61ms
+2026-12-10T15:00:49.670Z DEBUG inventory pool stats active=2 idle=9
+2026-12-10T15:00:51.611Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:53.580Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:53.771Z INFO gateway request handled path=/api/session status=200 dur=87ms
+2026-12-10T15:00:53.982Z INFO notify request handled path=/api/session status=200 dur=24ms
+2026-12-10T15:00:58.267Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:00:58.301Z WARN gateway system clock drift detected
+2026-12-10T15:01:02.328Z WARN gateway system clock drift detected
+2026-12-10T15:01:02.465Z WARN profile slow request path=/api/prices dur=1380ms
+2026-12-10T15:01:03.648Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:04.918Z INFO shipping scheduled job sync_prices finished in 46ms
+2026-12-10T15:01:06.977Z DEBUG inventory pool stats active=2 idle=7
+2026-12-10T15:01:08.419Z DEBUG notify pool stats active=0 idle=8
+2026-12-10T15:01:10.674Z WARN gateway system clock drift detected
+2026-12-10T15:01:11.130Z WARN gateway system clock drift detected
+2026-12-10T15:01:12.989Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:13.723Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:14.173Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T15:01:17.159Z WARN gateway system clock drift detected
+2026-12-10T15:01:17.169Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:18.492Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:19.268Z INFO notify request handled path=/api/items status=200 dur=44ms
+2026-12-10T15:01:22.792Z WARN gateway system clock drift detected
+2026-12-10T15:01:23.835Z WARN gateway system clock drift detected
+2026-12-10T15:01:27.844Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:30.495Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:33.114Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:33.571Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:34.887Z WARN gateway system clock drift detected
+2026-12-10T15:01:35.540Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:35.838Z WARN gateway system clock drift detected
+2026-12-10T15:01:38.386Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:38.939Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:40.865Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:43.785Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:44.263Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:47.028Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:47.618Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:56.312Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:01:59.297Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:00.920Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:00.986Z WARN gateway system clock drift detected
+2026-12-10T15:02:01.383Z WARN gateway system clock drift detected
+2026-12-10T15:02:03.055Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:04.094Z INFO gateway request handled path=/api/orders status=200 dur=46ms
+2026-12-10T15:02:05.983Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:06.333Z WARN gateway system clock drift detected
+2026-12-10T15:02:08.896Z INFO profile request handled path=/api/items status=200 dur=28ms
+2026-12-10T15:02:09.636Z WARN gateway system clock drift detected
+2026-12-10T15:02:10.253Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:11.831Z WARN gateway system clock drift detected
+2026-12-10T15:02:11.970Z INFO notify cache hit key=user:48924
+2026-12-10T15:02:16.943Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:17.699Z WARN gateway system clock drift detected
+2026-12-10T15:02:21.901Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:02:22.258Z WARN gateway system clock drift detected
+2026-12-10T15:02:22.654Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:22.835Z INFO profile cache hit key=user:49509
+2026-12-10T15:02:23.101Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:23.436Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:23.458Z WARN gateway system clock drift detected
+2026-12-10T15:02:24.084Z WARN gateway system clock drift detected
+2026-12-10T15:02:24.395Z WARN gateway system clock drift detected
+2026-12-10T15:02:26.533Z WARN gateway system clock drift detected
+2026-12-10T15:02:26.955Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:30.137Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:31.933Z WARN gateway system clock drift detected
+2026-12-10T15:02:32.100Z INFO profile scheduled job sync_prices finished in 50ms
+2026-12-10T15:02:32.517Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:35.278Z WARN gateway system clock drift detected
+2026-12-10T15:02:35.600Z WARN gateway system clock drift detected
+2026-12-10T15:02:36.541Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:36.655Z WARN gateway system clock drift detected
+2026-12-10T15:02:36.766Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:37.277Z INFO notify GET /health 200 30ms
+2026-12-10T15:02:38.672Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:39.837Z INFO inventory request handled path=/api/orders status=200 dur=41ms
+2026-12-10T15:02:43.267Z WARN gateway system clock drift detected
+2026-12-10T15:02:44.456Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:45.902Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:47.413Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:48.469Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:02:49.405Z WARN gateway system clock drift detected
+2026-12-10T15:02:59.232Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:03.009Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:03.644Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:05.222Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:06.869Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:07.604Z INFO inventory scheduled job sync_prices finished in 28ms
+2026-12-10T15:03:08.357Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:12.571Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:13.829Z WARN gateway system clock drift detected
+2026-12-10T15:03:15.757Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:15.975Z WARN gateway system clock drift detected
+2026-12-10T15:03:19.318Z WARN gateway system clock drift detected
+2026-12-10T15:03:22.118Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:24.984Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:28.206Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:29.233Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:30.447Z WARN gateway system clock drift detected
+2026-12-10T15:03:33.091Z WARN gateway system clock drift detected
+2026-12-10T15:03:34.168Z INFO gateway request handled path=/api/prices status=200 dur=80ms
+2026-12-10T15:03:34.488Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:34.964Z WARN gateway system clock drift detected
+2026-12-10T15:03:37.366Z INFO inventory request handled path=/api/cart status=200 dur=20ms
+2026-12-10T15:03:39.585Z WARN gateway system clock drift detected
+2026-12-10T15:03:41.483Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:43.506Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:43.665Z WARN gateway system clock drift detected
+2026-12-10T15:03:50.927Z WARN gateway system clock drift detected
+2026-12-10T15:03:53.137Z INFO notify request handled path=/api/items status=200 dur=79ms
+2026-12-10T15:03:54.569Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:56.531Z WARN gateway system clock drift detected
+2026-12-10T15:03:58.858Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:03:59.071Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:03:59.828Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:01.256Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:05.295Z INFO profile GET /health 200 79ms
+2026-12-10T15:04:07.138Z INFO profile GET /health 200 7ms
+2026-12-10T15:04:07.869Z INFO gateway GET /health 200 70ms
+2026-12-10T15:04:08.727Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:10.269Z INFO profile request handled path=/api/search status=200 dur=50ms
+2026-12-10T15:04:10.568Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:12.107Z INFO inventory cache hit key=user:25097
+2026-12-10T15:04:15.151Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:20.188Z INFO billing GET /health 200 57ms
+2026-12-10T15:04:20.676Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:21.209Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:21.587Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:22.806Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:23.667Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:24.638Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:25.045Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:25.150Z INFO shipping request handled path=/api/items status=200 dur=68ms
+2026-12-10T15:04:25.459Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:27.519Z WARN gateway system clock drift detected
+2026-12-10T15:04:27.722Z WARN gateway system clock drift detected
+2026-12-10T15:04:28.279Z WARN gateway system clock drift detected
+2026-12-10T15:04:29.393Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:31.301Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:32.002Z WARN gateway system clock drift detected
+2026-12-10T15:04:32.946Z INFO profile request handled path=/api/search status=200 dur=28ms
+2026-12-10T15:04:33.272Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:37.797Z INFO inventory GET /health 200 87ms
+2026-12-10T15:04:38.860Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:38.888Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:40.141Z INFO billing cache hit key=user:15060
+2026-12-10T15:04:43.820Z INFO inventory GET /health 200 24ms
+2026-12-10T15:04:44.411Z INFO shipping request handled path=/api/orders status=200 dur=5ms
+2026-12-10T15:04:47.746Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:48.418Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:48.587Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:49.259Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:49.895Z WARN gateway system clock drift detected
+2026-12-10T15:04:50.949Z INFO billing GET /health 200 27ms
+2026-12-10T15:04:52.130Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:53.283Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:04:57.823Z WARN gateway system clock drift detected
+2026-12-10T15:04:57.947Z INFO profile GET /health 200 25ms
+2026-12-10T15:05:00.464Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:01.407Z DEBUG shipping pool stats active=5 idle=0
+2026-12-10T15:05:03.843Z INFO profile GET /health 200 55ms
+2026-12-10T15:05:04.301Z WARN profile slow request path=/api/prices dur=1594ms
+2026-12-10T15:05:07.642Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:08.481Z DEBUG billing pool stats active=2 idle=0
+2026-12-10T15:05:08.615Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:10.222Z INFO shipping request handled path=/api/items status=200 dur=8ms
+2026-12-10T15:05:14.702Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:14.803Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:16.840Z WARN profile slow request path=/api/items dur=1379ms
+2026-12-10T15:05:17.270Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:17.696Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:19.383Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:19.892Z WARN gateway system clock drift detected
+2026-12-10T15:05:21.598Z WARN gateway system clock drift detected
+2026-12-10T15:05:22.108Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:23.389Z WARN gateway system clock drift detected
+2026-12-10T15:05:23.892Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:24.124Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:25.546Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:25.899Z DEBUG shipping pool stats active=2 idle=3
+2026-12-10T15:05:28.122Z INFO inventory GET /health 200 55ms
+2026-12-10T15:05:31.165Z INFO billing GET /health 200 20ms
+2026-12-10T15:05:36.971Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:37.218Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:42.526Z INFO inventory request handled path=/api/prices status=200 dur=23ms
+2026-12-10T15:05:42.896Z WARN gateway system clock drift detected
+2026-12-10T15:05:44.918Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:50.208Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:50.333Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:50.565Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T15:05:52.696Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:56.233Z WARN gateway system clock drift detected
+2026-12-10T15:05:56.806Z WARN gateway system clock drift detected
+2026-12-10T15:05:59.102Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:05:59.222Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:00.002Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:00.737Z INFO shipping request handled path=/api/session status=200 dur=23ms
+2026-12-10T15:06:00.983Z INFO shipping GET /health 200 61ms
+2026-12-10T15:06:01.147Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:01.189Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:03.773Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:04.706Z INFO billing request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:06:05.797Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:05.997Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:09.458Z INFO profile GET /health 200 17ms
+2026-12-10T15:06:11.164Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:13.741Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T15:06:15.879Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:16.223Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:17.532Z WARN gateway system clock drift detected
+2026-12-10T15:06:17.695Z DEBUG billing pool stats active=8 idle=3
+2026-12-10T15:06:20.461Z WARN gateway system clock drift detected
+2026-12-10T15:06:21.077Z WARN gateway system clock drift detected
+2026-12-10T15:06:21.120Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T15:06:21.941Z INFO inventory GET /health 200 58ms
+2026-12-10T15:06:22.432Z INFO gateway request handled path=/api/orders status=200 dur=90ms
+2026-12-10T15:06:24.914Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:26.639Z WARN gateway system clock drift detected
+2026-12-10T15:06:29.737Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:29.817Z INFO notify cache hit key=user:65984
+2026-12-10T15:06:38.700Z INFO gateway request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:06:39.427Z INFO shipping cache hit key=user:92922
+2026-12-10T15:06:39.906Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:40.647Z WARN gateway system clock drift detected
+2026-12-10T15:06:43.611Z INFO notify request handled path=/api/session status=200 dur=50ms
+2026-12-10T15:06:46.490Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:46.586Z WARN gateway system clock drift detected
+2026-12-10T15:06:51.573Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:52.592Z INFO billing request handled path=/api/prices status=200 dur=42ms
+2026-12-10T15:06:52.593Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:53.630Z INFO billing GET /health 200 47ms
+2026-12-10T15:06:54.594Z INFO billing cache hit key=user:90995
+2026-12-10T15:06:56.570Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:06:58.491Z INFO gateway cache hit key=user:34473
+2026-12-10T15:07:01.037Z INFO billing request handled path=/api/session status=200 dur=20ms
+2026-12-10T15:07:04.912Z INFO billing request handled path=/api/items status=200 dur=30ms
+2026-12-10T15:07:08.103Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:08.758Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:09.557Z WARN gateway system clock drift detected
+2026-12-10T15:07:10.063Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:10.162Z INFO profile request handled path=/api/cart status=200 dur=79ms
+2026-12-10T15:07:11.788Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:11.996Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T15:07:12.287Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:07:13.256Z WARN gateway system clock drift detected
+2026-12-10T15:07:13.548Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:13.626Z INFO gateway scheduled job sync_prices finished in 19ms
+2026-12-10T15:07:16.040Z INFO notify scheduled job sync_prices finished in 59ms
+2026-12-10T15:07:17.098Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:17.387Z INFO billing request handled path=/api/prices status=200 dur=65ms
+2026-12-10T15:07:17.973Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:19.495Z INFO profile request handled path=/api/search status=200 dur=50ms
+2026-12-10T15:07:21.585Z WARN gateway system clock drift detected
+2026-12-10T15:07:21.935Z WARN gateway system clock drift detected
+2026-12-10T15:07:24.687Z INFO inventory request handled path=/api/prices status=200 dur=88ms
+2026-12-10T15:07:24.772Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:26.236Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:28.359Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:28.439Z WARN gateway system clock drift detected
+2026-12-10T15:07:28.624Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:30.064Z WARN gateway system clock drift detected
+2026-12-10T15:07:31.757Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:32.733Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:33.645Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:34.002Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:34.868Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:35.530Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:36.065Z WARN gateway system clock drift detected
+2026-12-10T15:07:36.357Z INFO notify cache hit key=user:65274
+2026-12-10T15:07:38.304Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:38.503Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:38.961Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:39.652Z INFO notify GET /health 200 39ms
+2026-12-10T15:07:40.131Z INFO notify cache hit key=user:56128
+2026-12-10T15:07:40.448Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:42.496Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:43.691Z INFO inventory cache hit key=user:88317
+2026-12-10T15:07:45.553Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:46.034Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:46.502Z WARN gateway system clock drift detected
+2026-12-10T15:07:46.622Z WARN gateway system clock drift detected
+2026-12-10T15:07:48.050Z WARN gateway system clock drift detected
+2026-12-10T15:07:50.695Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:51.247Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:07:51.818Z INFO profile request handled path=/api/prices status=200 dur=22ms
+2026-12-10T15:07:54.311Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:01.723Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:02.672Z INFO shipping request handled path=/api/cart status=200 dur=19ms
+2026-12-10T15:08:06.580Z WARN gateway system clock drift detected
+2026-12-10T15:08:07.451Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:07.605Z WARN gateway system clock drift detected
+2026-12-10T15:08:10.032Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T15:08:11.451Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:12.464Z WARN shipping slow request path=/api/prices dur=1321ms
+2026-12-10T15:08:12.972Z WARN gateway system clock drift detected
+2026-12-10T15:08:16.137Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:17.779Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:20.326Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:21.244Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:21.693Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:22.025Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:24.487Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:25.112Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T15:08:26.099Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:26.635Z WARN gateway system clock drift detected
+2026-12-10T15:08:27.355Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:27.624Z INFO shipping request handled path=/api/prices status=200 dur=47ms
+2026-12-10T15:08:29.945Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:30.718Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:33.625Z WARN inventory slow request path=/api/orders dur=1168ms
+2026-12-10T15:08:34.618Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:36.567Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:38.283Z WARN gateway system clock drift detected
+2026-12-10T15:08:38.754Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:38.932Z INFO profile GET /health 200 33ms
+2026-12-10T15:08:39.817Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:42.201Z WARN gateway system clock drift detected
+2026-12-10T15:08:44.161Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:44.441Z INFO shipping cache hit key=user:74773
+2026-12-10T15:08:45.233Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:45.337Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:45.812Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:45.949Z INFO gateway request handled path=/api/users/me status=200 dur=38ms
+2026-12-10T15:08:47.906Z WARN gateway system clock drift detected
+2026-12-10T15:08:48.669Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:49.351Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:51.111Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:54.159Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:54.556Z WARN gateway system clock drift detected
+2026-12-10T15:08:54.665Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:54.860Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:56.609Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:57.631Z INFO profile GET /health 200 90ms
+2026-12-10T15:08:58.881Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:08:59.903Z WARN gateway system clock drift detected
+2026-12-10T15:09:00.872Z WARN gateway system clock drift detected
+2026-12-10T15:09:01.181Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:03.149Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:04.121Z WARN gateway system clock drift detected
+2026-12-10T15:09:06.026Z WARN gateway system clock drift detected
+2026-12-10T15:09:06.447Z DEBUG notify pool stats active=5 idle=7
+2026-12-10T15:09:06.551Z WARN gateway system clock drift detected
+2026-12-10T15:09:07.941Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:10.179Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:10.561Z INFO shipping cache hit key=user:4022
+2026-12-10T15:09:11.601Z INFO billing GET /health 200 39ms
+2026-12-10T15:09:13.331Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:13.529Z WARN gateway system clock drift detected
+2026-12-10T15:09:14.440Z INFO shipping request handled path=/api/cart status=200 dur=80ms
+2026-12-10T15:09:16.746Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:17.156Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:18.062Z INFO gateway scheduled job sync_prices finished in 79ms
+2026-12-10T15:09:18.561Z INFO profile request handled path=/api/session status=200 dur=54ms
+2026-12-10T15:09:25.124Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:28.503Z WARN gateway system clock drift detected
+2026-12-10T15:09:29.209Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:29.308Z WARN gateway system clock drift detected
+2026-12-10T15:09:31.677Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:31.778Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:32.937Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:38.620Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:39.127Z WARN gateway system clock drift detected
+2026-12-10T15:09:42.420Z WARN gateway system clock drift detected
+2026-12-10T15:09:45.351Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:45.767Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:09:48.691Z WARN gateway system clock drift detected
+2026-12-10T15:09:52.034Z INFO shipping request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T15:09:52.545Z WARN gateway system clock drift detected
+2026-12-10T15:09:52.838Z WARN gateway system clock drift detected
+2026-12-10T15:09:59.310Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:01.548Z WARN gateway system clock drift detected
+2026-12-10T15:10:04.980Z INFO notify request handled path=/api/cart status=200 dur=79ms
+2026-12-10T15:10:07.778Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:10.518Z INFO billing request handled path=/api/cart status=200 dur=59ms
+2026-12-10T15:10:10.874Z WARN gateway system clock drift detected
+2026-12-10T15:10:14.692Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:14.736Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T15:10:15.075Z WARN gateway system clock drift detected
+2026-12-10T15:10:18.856Z INFO gateway request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T15:10:18.991Z WARN gateway system clock drift detected
+2026-12-10T15:10:20.150Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:10:21.351Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:22.092Z INFO gateway cache hit key=user:63034
+2026-12-10T15:10:24.153Z DEBUG shipping pool stats active=2 idle=1
+2026-12-10T15:10:24.977Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:25.501Z INFO gateway GET /health 200 83ms
+2026-12-10T15:10:26.186Z INFO inventory cache hit key=user:85833
+2026-12-10T15:10:27.551Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:29.759Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:30.879Z WARN gateway system clock drift detected
+2026-12-10T15:10:33.149Z WARN gateway system clock drift detected
+2026-12-10T15:10:33.715Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:34.573Z WARN gateway system clock drift detected
+2026-12-10T15:10:34.690Z WARN gateway system clock drift detected
+2026-12-10T15:10:35.008Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:36.285Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:37.039Z INFO shipping cache hit key=user:80854
+2026-12-10T15:10:37.322Z INFO shipping request handled path=/api/search status=200 dur=78ms
+2026-12-10T15:10:38.708Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:39.858Z INFO inventory worker heartbeat ok queue_depth=2
+2026-12-10T15:10:43.722Z INFO gateway GET /health 200 8ms
+2026-12-10T15:10:44.109Z INFO shipping cache hit key=user:31648
+2026-12-10T15:10:49.248Z WARN gateway system clock drift detected
+2026-12-10T15:10:50.411Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:51.007Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:52.456Z WARN gateway system clock drift detected
+2026-12-10T15:10:55.178Z INFO gateway GET /health 200 55ms
+2026-12-10T15:10:55.433Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:10:58.206Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:00.070Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T15:11:02.256Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:02.404Z DEBUG billing pool stats active=1 idle=3
+2026-12-10T15:11:02.641Z WARN gateway system clock drift detected
+2026-12-10T15:11:02.778Z INFO notify cache hit key=user:83903
+2026-12-10T15:11:10.965Z WARN gateway system clock drift detected
+2026-12-10T15:11:12.560Z WARN gateway slow request path=/api/prices dur=1540ms
+2026-12-10T15:11:13.648Z INFO gateway cache hit key=user:42281
+2026-12-10T15:11:17.506Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:18.174Z INFO profile GET /health 200 13ms
+2026-12-10T15:11:18.236Z WARN gateway system clock drift detected
+2026-12-10T15:11:19.948Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:21.064Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:22.698Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:22.931Z INFO inventory GET /health 200 44ms
+2026-12-10T15:11:23.379Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:23.441Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:24.931Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:26.391Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:28.064Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:30.767Z DEBUG billing pool stats active=2 idle=9
+2026-12-10T15:11:34.265Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:36.169Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:36.318Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:37.606Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:38.407Z INFO inventory request handled path=/api/session status=200 dur=45ms
+2026-12-10T15:11:38.651Z INFO shipping cache hit key=user:40118
+2026-12-10T15:11:39.410Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:44.562Z WARN profile slow request path=/api/users/me dur=1035ms
+2026-12-10T15:11:48.147Z WARN gateway system clock drift detected
+2026-12-10T15:11:54.076Z INFO shipping cache hit key=user:17102
+2026-12-10T15:11:57.323Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:58.749Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:59.015Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:59.792Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:11:59.995Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:00.000Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:01.280Z WARN gateway system clock drift detected
+2026-12-10T15:12:01.977Z WARN gateway system clock drift detected
+2026-12-10T15:12:04.431Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:05.015Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:07.989Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:08.954Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:09.118Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:11.427Z INFO profile cache hit key=user:36140
+2026-12-10T15:12:13.590Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:14.056Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:16.274Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:17.854Z INFO billing request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T15:12:18.654Z WARN gateway system clock drift detected
+2026-12-10T15:12:20.965Z DEBUG gateway pool stats active=6 idle=9
+2026-12-10T15:12:21.268Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:21.611Z WARN gateway system clock drift detected
+2026-12-10T15:12:21.865Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:25.368Z INFO profile cache hit key=user:35893
+2026-12-10T15:12:29.476Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:33.561Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:33.699Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:34.467Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:38.742Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:42.040Z WARN gateway system clock drift detected
+2026-12-10T15:12:46.390Z WARN notify slow request path=/api/prices dur=1245ms
+2026-12-10T15:12:46.534Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:46.862Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:48.725Z WARN gateway system clock drift detected
+2026-12-10T15:12:52.072Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:54.098Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:54.797Z INFO shipping scheduled job sync_prices finished in 65ms
+2026-12-10T15:12:57.139Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:12:57.197Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:00.404Z DEBUG profile pool stats active=0 idle=2
+2026-12-10T15:13:00.885Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:04.217Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:11.563Z WARN gateway system clock drift detected
+2026-12-10T15:13:13.283Z INFO shipping request handled path=/api/search status=200 dur=42ms
+2026-12-10T15:13:14.706Z INFO inventory request handled path=/api/cart status=200 dur=87ms
+2026-12-10T15:13:15.583Z INFO billing request handled path=/api/session status=200 dur=50ms
+2026-12-10T15:13:16.273Z INFO gateway cache hit key=user:54446
+2026-12-10T15:13:16.681Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:18.326Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:20.897Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:21.612Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:21.742Z INFO profile GET /health 200 6ms
+2026-12-10T15:13:24.665Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:25.436Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:26.799Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:31.460Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:34.058Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:37.525Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:39.092Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:41.275Z INFO profile scheduled job sync_prices finished in 23ms
+2026-12-10T15:13:41.305Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:41.600Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:41.608Z INFO notify GET /health 200 60ms
+2026-12-10T15:13:44.952Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:13:46.016Z INFO billing GET /health 200 23ms
+2026-12-10T15:13:47.601Z INFO profile request handled path=/api/users/me status=200 dur=83ms
+2026-12-10T15:13:50.754Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:51.338Z INFO gateway cache hit key=user:53076
+2026-12-10T15:13:52.656Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:56.536Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:13:57.906Z WARN gateway system clock drift detected
+2026-12-10T15:14:06.939Z INFO gateway scheduled job sync_prices finished in 11ms
+2026-12-10T15:14:06.951Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:09.646Z INFO billing request handled path=/api/users/me status=200 dur=37ms
+2026-12-10T15:14:09.696Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:14.649Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:15.735Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:17.676Z INFO billing request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T15:14:20.651Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:22.847Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:22.899Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:26.022Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:26.781Z INFO profile cache hit key=user:81767
+2026-12-10T15:14:27.597Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:28.426Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:34.641Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:39.294Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:40.023Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:47.503Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:53.750Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:14:54.006Z INFO notify request handled path=/api/search status=200 dur=80ms
+2026-12-10T15:14:54.803Z WARN gateway system clock drift detected
+2026-12-10T15:14:56.612Z WARN gateway system clock drift detected
+2026-12-10T15:14:56.898Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T15:14:59.023Z DEBUG gateway pool stats active=9 idle=3
+2026-12-10T15:14:59.613Z WARN gateway system clock drift detected
+2026-12-10T15:15:00.640Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:02.399Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:03.570Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:03.602Z WARN gateway system clock drift detected
+2026-12-10T15:15:03.661Z INFO shipping request handled path=/api/orders status=200 dur=16ms
+2026-12-10T15:15:05.861Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:08.216Z WARN gateway system clock drift detected
+2026-12-10T15:15:08.766Z INFO shipping GET /health 200 51ms
+2026-12-10T15:15:11.953Z WARN gateway system clock drift detected
+2026-12-10T15:15:15.472Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:17.747Z WARN gateway system clock drift detected
+2026-12-10T15:15:19.940Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:20.149Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:21.175Z WARN gateway system clock drift detected
+2026-12-10T15:15:21.471Z DEBUG profile pool stats active=2 idle=6
+2026-12-10T15:15:21.806Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:24.395Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:25.947Z INFO shipping GET /health 200 52ms
+2026-12-10T15:15:26.458Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:32.475Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:33.193Z WARN gateway system clock drift detected
+2026-12-10T15:15:34.685Z INFO profile request handled path=/api/users/me status=200 dur=49ms
+2026-12-10T15:15:38.734Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:43.619Z WARN gateway system clock drift detected
+2026-12-10T15:15:43.705Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:43.797Z INFO billing GET /health 200 33ms
+2026-12-10T15:15:43.924Z INFO notify GET /health 200 54ms
+2026-12-10T15:15:44.209Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:49.791Z WARN gateway system clock drift detected
+2026-12-10T15:15:51.699Z WARN gateway system clock drift detected
+2026-12-10T15:15:52.531Z INFO billing GET /health 200 90ms
+2026-12-10T15:15:55.103Z INFO shipping GET /health 200 30ms
+2026-12-10T15:15:59.739Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:15:59.972Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:00.213Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:00.847Z WARN gateway system clock drift detected
+2026-12-10T15:16:03.398Z DEBUG gateway pool stats active=0 idle=4
+2026-12-10T15:16:04.068Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:07.565Z WARN gateway system clock drift detected
+2026-12-10T15:16:08.296Z INFO billing request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:16:09.076Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:10.645Z INFO notify request handled path=/api/session status=200 dur=61ms
+2026-12-10T15:16:11.653Z WARN gateway system clock drift detected
+2026-12-10T15:16:12.716Z INFO billing GET /health 200 41ms
+2026-12-10T15:16:14.150Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:14.528Z WARN gateway system clock drift detected
+2026-12-10T15:16:15.759Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:16.480Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T15:16:18.902Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:19.578Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:19.887Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:19.889Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:22.183Z INFO gateway request handled path=/api/orders status=200 dur=6ms
+2026-12-10T15:16:22.840Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:24.598Z INFO shipping cache hit key=user:54487
+2026-12-10T15:16:30.039Z WARN gateway system clock drift detected
+2026-12-10T15:16:30.072Z INFO inventory request handled path=/api/orders status=200 dur=74ms
+2026-12-10T15:16:31.234Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:37.991Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:40.783Z INFO gateway cache hit key=user:21481
+2026-12-10T15:16:41.203Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:42.550Z INFO gateway cache hit key=user:15177
+2026-12-10T15:16:43.412Z WARN gateway system clock drift detected
+2026-12-10T15:16:47.177Z INFO billing GET /health 200 42ms
+2026-12-10T15:16:49.817Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:50.098Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:50.571Z INFO billing GET /health 200 5ms
+2026-12-10T15:16:52.119Z WARN gateway system clock drift detected
+2026-12-10T15:16:54.470Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:16:58.918Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:01.511Z INFO billing cache hit key=user:29203
+2026-12-10T15:17:03.094Z WARN gateway system clock drift detected
+2026-12-10T15:17:03.590Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:06.636Z INFO inventory GET /health 200 13ms
+2026-12-10T15:17:08.555Z WARN gateway system clock drift detected
+2026-12-10T15:17:08.733Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:08.812Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:09.278Z WARN gateway system clock drift detected
+2026-12-10T15:17:15.712Z WARN gateway system clock drift detected
+2026-12-10T15:17:17.638Z INFO gateway request handled path=/api/orders status=200 dur=79ms
+2026-12-10T15:17:24.916Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:25.398Z WARN gateway system clock drift detected
+2026-12-10T15:17:25.980Z INFO notify request handled path=/api/search status=200 dur=60ms
+2026-12-10T15:17:26.764Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:17:27.303Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:27.898Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:31.458Z WARN gateway system clock drift detected
+2026-12-10T15:17:31.549Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:34.835Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:38.005Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:41.480Z INFO notify GET /health 200 82ms
+2026-12-10T15:17:41.825Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:47.378Z WARN gateway system clock drift detected
+2026-12-10T15:17:47.908Z INFO notify GET /health 200 68ms
+2026-12-10T15:17:49.600Z INFO notify request handled path=/api/prices status=200 dur=53ms
+2026-12-10T15:17:50.175Z INFO gateway GET /health 200 14ms
+2026-12-10T15:17:50.526Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:51.676Z INFO notify cache hit key=user:90227
+2026-12-10T15:17:52.543Z INFO billing cache hit key=user:55021
+2026-12-10T15:17:52.608Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:52.744Z WARN gateway system clock drift detected
+2026-12-10T15:17:53.161Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:17:56.327Z WARN gateway system clock drift detected
+2026-12-10T15:17:59.798Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:00.118Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:01.438Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:02.217Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:03.380Z WARN gateway system clock drift detected
+2026-12-10T15:18:03.750Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:07.228Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:07.513Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:08.162Z WARN gateway system clock drift detected
+2026-12-10T15:18:09.027Z INFO notify request handled path=/api/session status=200 dur=74ms
+2026-12-10T15:18:11.771Z WARN gateway system clock drift detected
+2026-12-10T15:18:12.011Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:15.669Z INFO shipping request handled path=/api/session status=200 dur=54ms
+2026-12-10T15:18:18.571Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:19.701Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:19.886Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:21.168Z WARN gateway system clock drift detected
+2026-12-10T15:18:21.925Z WARN gateway system clock drift detected
+2026-12-10T15:18:22.875Z WARN gateway system clock drift detected
+2026-12-10T15:18:23.266Z WARN gateway system clock drift detected
+2026-12-10T15:18:23.659Z WARN gateway system clock drift detected
+2026-12-10T15:18:24.216Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:25.503Z INFO profile request handled path=/api/session status=200 dur=76ms
+2026-12-10T15:18:26.982Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:28.552Z INFO profile GET /health 200 7ms
+2026-12-10T15:18:30.188Z INFO inventory request handled path=/api/items status=200 dur=65ms
+2026-12-10T15:18:32.428Z WARN gateway system clock drift detected
+2026-12-10T15:18:33.979Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:35.613Z WARN gateway system clock drift detected
+2026-12-10T15:18:37.297Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:38.334Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:38.491Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:38.516Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:39.229Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:39.567Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:40.863Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:40.961Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:42.259Z DEBUG inventory pool stats active=5 idle=8
+2026-12-10T15:18:43.937Z INFO inventory cache hit key=user:22995
+2026-12-10T15:18:46.079Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:47.270Z WARN gateway system clock drift detected
+2026-12-10T15:18:47.329Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:48.147Z INFO profile GET /health 200 36ms
+2026-12-10T15:18:49.026Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:49.215Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:50.518Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:50.894Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:51.966Z INFO inventory GET /health 200 29ms
+2026-12-10T15:18:52.769Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:54.316Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:18:57.363Z WARN gateway system clock drift detected
+2026-12-10T15:19:01.475Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:02.673Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:19:03.019Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:07.876Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:08.990Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:09.061Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:10.960Z INFO inventory request handled path=/api/items status=200 dur=55ms
+2026-12-10T15:19:14.703Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:16.104Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:18.678Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:21.278Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:26.738Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:26.903Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:29.233Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:29.997Z WARN gateway slow request path=/api/items dur=1244ms
+2026-12-10T15:19:31.655Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:33.713Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:34.493Z WARN gateway system clock drift detected
+2026-12-10T15:19:35.084Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:38.137Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:38.712Z DEBUG shipping pool stats active=1 idle=0
+2026-12-10T15:19:39.672Z DEBUG inventory pool stats active=8 idle=8
+2026-12-10T15:19:41.359Z INFO billing GET /health 200 17ms
+2026-12-10T15:19:42.098Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:19:42.101Z WARN gateway system clock drift detected
+2026-12-10T15:19:44.815Z WARN gateway system clock drift detected
+2026-12-10T15:19:45.219Z INFO shipping request handled path=/api/users/me status=200 dur=77ms
+2026-12-10T15:19:46.151Z INFO profile request handled path=/api/cart status=200 dur=18ms
+2026-12-10T15:19:47.140Z INFO billing request handled path=/api/items status=200 dur=23ms
+2026-12-10T15:19:51.485Z DEBUG profile pool stats active=6 idle=7
+2026-12-10T15:19:58.835Z WARN gateway system clock drift detected
+2026-12-10T15:20:00.782Z INFO notify request handled path=/api/cart status=200 dur=21ms
+2026-12-10T15:20:00.852Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T15:20:01.630Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:01.925Z INFO inventory request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T15:20:13.744Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:14.352Z INFO shipping GET /health 200 18ms
+2026-12-10T15:20:16.256Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:23.744Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:25.731Z WARN gateway system clock drift detected
+2026-12-10T15:20:26.898Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:32.044Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:32.801Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:34.116Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:34.141Z INFO billing request handled path=/api/orders status=200 dur=55ms
+2026-12-10T15:20:34.820Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:34.864Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:35.452Z INFO inventory GET /health 200 30ms
+2026-12-10T15:20:35.693Z WARN gateway system clock drift detected
+2026-12-10T15:20:38.671Z WARN gateway system clock drift detected
+2026-12-10T15:20:42.177Z INFO shipping cache hit key=user:55337
+2026-12-10T15:20:43.586Z INFO gateway GET /health 200 46ms
+2026-12-10T15:20:44.158Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:45.026Z DEBUG gateway pool stats active=5 idle=6
+2026-12-10T15:20:45.928Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:47.023Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:51.706Z INFO billing request handled path=/api/cart status=200 dur=37ms
+2026-12-10T15:20:52.258Z INFO notify cache hit key=user:32125
+2026-12-10T15:20:53.754Z WARN gateway system clock drift detected
+2026-12-10T15:20:54.195Z WARN gateway system clock drift detected
+2026-12-10T15:20:55.797Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:20:56.685Z WARN gateway system clock drift detected
+2026-12-10T15:20:57.777Z WARN gateway system clock drift detected
+2026-12-10T15:20:59.767Z WARN gateway system clock drift detected
+2026-12-10T15:21:00.177Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:21:04.640Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:05.025Z INFO notify request handled path=/api/orders status=200 dur=87ms
+2026-12-10T15:21:05.605Z INFO inventory scheduled job sync_prices finished in 35ms
+2026-12-10T15:21:12.089Z WARN gateway system clock drift detected
+2026-12-10T15:21:12.305Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:13.490Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:14.567Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:15.597Z DEBUG shipping pool stats active=8 idle=7
+2026-12-10T15:21:16.861Z INFO profile request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T15:21:19.550Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:19.753Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:21.301Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:21.581Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:21.798Z INFO billing GET /health 200 14ms
+2026-12-10T15:21:22.447Z WARN gateway system clock drift detected
+2026-12-10T15:21:23.471Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T15:21:24.319Z WARN gateway system clock drift detected
+2026-12-10T15:21:26.317Z INFO notify GET /health 200 14ms
+2026-12-10T15:21:26.452Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:28.632Z INFO gateway GET /health 200 65ms
+2026-12-10T15:21:30.695Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:31.272Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:32.217Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:32.296Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:32.626Z WARN gateway system clock drift detected
+2026-12-10T15:21:34.460Z WARN gateway system clock drift detected
+2026-12-10T15:21:34.969Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:34.987Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:36.997Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:21:42.028Z WARN gateway system clock drift detected
+2026-12-10T15:21:45.668Z WARN gateway system clock drift detected
+2026-12-10T15:21:49.858Z WARN gateway system clock drift detected
+2026-12-10T15:22:02.580Z WARN gateway system clock drift detected
+2026-12-10T15:22:04.743Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:07.219Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:13.176Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:15.168Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:16.885Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:20.244Z WARN gateway system clock drift detected
+2026-12-10T15:22:22.122Z WARN gateway system clock drift detected
+2026-12-10T15:22:26.027Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:30.530Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:32.475Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:33.774Z DEBUG gateway pool stats active=4 idle=9
+2026-12-10T15:22:36.347Z WARN gateway system clock drift detected
+2026-12-10T15:22:36.451Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:36.875Z WARN gateway system clock drift detected
+2026-12-10T15:22:40.688Z WARN gateway system clock drift detected
+2026-12-10T15:22:41.199Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:43.372Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:22:46.366Z INFO notify request handled path=/api/items status=200 dur=76ms
+2026-12-10T15:22:47.671Z WARN gateway system clock drift detected
+2026-12-10T15:22:52.442Z INFO notify cache hit key=user:41319
+2026-12-10T15:22:53.931Z DEBUG billing pool stats active=5 idle=7
+2026-12-10T15:22:54.402Z INFO gateway request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T15:22:56.179Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:00.944Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:01.254Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:03.822Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:08.958Z DEBUG inventory pool stats active=8 idle=3
+2026-12-10T15:23:09.457Z WARN gateway system clock drift detected
+2026-12-10T15:23:12.409Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:12.548Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:14.333Z INFO notify GET /health 200 20ms
+2026-12-10T15:23:15.520Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:16.759Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:18.505Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:18.864Z INFO shipping cache hit key=user:4996
+2026-12-10T15:23:19.308Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:19.537Z WARN gateway system clock drift detected
+2026-12-10T15:23:20.994Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:21.461Z WARN gateway system clock drift detected
+2026-12-10T15:23:23.899Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:24.122Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:24.480Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:29.398Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:30.482Z WARN gateway system clock drift detected
+2026-12-10T15:23:30.637Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:34.348Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:35.147Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:42.512Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:44.441Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:44.826Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:45.267Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:45.936Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:47.455Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:47.535Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:53.353Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:23:56.920Z WARN gateway system clock drift detected
+2026-12-10T15:23:57.603Z INFO shipping request handled path=/api/session status=200 dur=75ms
+2026-12-10T15:23:57.739Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:01.574Z WARN gateway system clock drift detected
+2026-12-10T15:24:02.313Z INFO inventory GET /health 200 83ms
+2026-12-10T15:24:02.428Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:03.642Z INFO inventory request handled path=/api/session status=200 dur=50ms
+2026-12-10T15:24:03.830Z WARN gateway system clock drift detected
+2026-12-10T15:24:04.696Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:05.307Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:06.882Z INFO inventory request handled path=/api/cart status=200 dur=34ms
+2026-12-10T15:24:09.512Z WARN gateway system clock drift detected
+2026-12-10T15:24:09.769Z INFO inventory request handled path=/api/session status=200 dur=8ms
+2026-12-10T15:24:13.884Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:15.395Z WARN gateway system clock drift detected
+2026-12-10T15:24:16.437Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:16.657Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:17.459Z WARN gateway system clock drift detected
+2026-12-10T15:24:17.594Z INFO billing GET /health 200 22ms
+2026-12-10T15:24:19.278Z INFO notify cache hit key=user:13206
+2026-12-10T15:24:20.214Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:20.555Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:20.858Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:20.907Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:20.916Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:23.408Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:29.783Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:30.670Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:32.547Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:33.236Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:33.693Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:34.842Z WARN gateway system clock drift detected
+2026-12-10T15:24:35.004Z WARN gateway system clock drift detected
+2026-12-10T15:24:35.720Z INFO notify GET /health 200 47ms
+2026-12-10T15:24:35.959Z INFO gateway request handled path=/api/session status=200 dur=86ms
+2026-12-10T15:24:39.133Z WARN gateway system clock drift detected
+2026-12-10T15:24:40.952Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:41.991Z INFO profile GET /health 200 30ms
+2026-12-10T15:24:45.756Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:53.444Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:55.243Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:56.471Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:56.700Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:57.354Z WARN gateway system clock drift detected
+2026-12-10T15:24:57.532Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:58.236Z INFO profile request handled path=/api/prices status=200 dur=83ms
+2026-12-10T15:24:58.384Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:59.074Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:24:59.955Z INFO gateway request handled path=/api/orders status=200 dur=15ms
+2026-12-10T15:25:01.076Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:02.355Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:03.090Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:03.112Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:03.277Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:03.588Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:03.649Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:04.039Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:04.325Z WARN gateway system clock drift detected
+2026-12-10T15:25:07.801Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:09.732Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:10.247Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:10.646Z INFO billing request handled path=/api/session status=200 dur=49ms
+2026-12-10T15:25:14.762Z INFO profile request handled path=/api/orders status=200 dur=48ms
+2026-12-10T15:25:15.866Z WARN gateway system clock drift detected
+2026-12-10T15:25:16.147Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:18.687Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:25:19.283Z INFO inventory GET /health 200 43ms
+2026-12-10T15:25:21.228Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:23.308Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:26.665Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:28.769Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T15:25:32.007Z WARN gateway system clock drift detected
+2026-12-10T15:25:32.721Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:32.737Z DEBUG shipping pool stats active=9 idle=5
+2026-12-10T15:25:36.953Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:37.552Z WARN gateway system clock drift detected
+2026-12-10T15:25:38.858Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:41.116Z INFO profile request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:25:42.993Z INFO notify GET /health 200 51ms
+2026-12-10T15:25:43.416Z INFO inventory GET /health 200 50ms
+2026-12-10T15:25:43.602Z WARN gateway slow request path=/api/users/me dur=1043ms
+2026-12-10T15:25:46.241Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:46.856Z WARN gateway system clock drift detected
+2026-12-10T15:25:46.869Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:52.556Z WARN gateway system clock drift detected
+2026-12-10T15:25:53.594Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:54.972Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:25:56.195Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:56.831Z INFO shipping request handled path=/api/users/me status=200 dur=22ms
+2026-12-10T15:25:57.465Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:25:57.680Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:01.835Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:02.618Z WARN gateway system clock drift detected
+2026-12-10T15:26:04.829Z INFO billing GET /health 200 37ms
+2026-12-10T15:26:08.642Z WARN gateway system clock drift detected
+2026-12-10T15:26:08.750Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:12.916Z INFO shipping request handled path=/api/prices status=200 dur=48ms
+2026-12-10T15:26:14.717Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:16.126Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:19.727Z WARN gateway system clock drift detected
+2026-12-10T15:26:20.816Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:22.897Z WARN profile slow request path=/api/users/me dur=1366ms
+2026-12-10T15:26:23.455Z INFO inventory scheduled job sync_prices finished in 32ms
+2026-12-10T15:26:24.146Z WARN gateway system clock drift detected
+2026-12-10T15:26:25.041Z WARN gateway system clock drift detected
+2026-12-10T15:26:30.331Z INFO inventory request handled path=/api/prices status=200 dur=35ms
+2026-12-10T15:26:31.546Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:31.751Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:33.670Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:36.935Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:38.466Z INFO notify cache hit key=user:15605
+2026-12-10T15:26:41.947Z WARN gateway system clock drift detected
+2026-12-10T15:26:45.638Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:46.271Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:47.397Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T15:26:47.620Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:47.816Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:48.218Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:50.343Z WARN gateway system clock drift detected
+2026-12-10T15:26:52.597Z INFO profile request handled path=/api/session status=200 dur=87ms
+2026-12-10T15:26:53.460Z WARN gateway system clock drift detected
+2026-12-10T15:26:54.308Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:55.124Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:55.297Z WARN gateway system clock drift detected
+2026-12-10T15:26:56.822Z WARN gateway system clock drift detected
+2026-12-10T15:26:57.231Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:26:58.570Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:00.674Z DEBUG billing pool stats active=5 idle=0
+2026-12-10T15:27:03.139Z WARN gateway system clock drift detected
+2026-12-10T15:27:03.771Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:04.266Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:06.092Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T15:27:07.517Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:07.684Z WARN gateway system clock drift detected
+2026-12-10T15:27:08.034Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:08.329Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:08.820Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:10.541Z WARN gateway system clock drift detected
+2026-12-10T15:27:13.526Z INFO shipping request handled path=/api/orders status=200 dur=55ms
+2026-12-10T15:27:14.367Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:15.715Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:16.686Z INFO profile GET /health 200 39ms
+2026-12-10T15:27:17.978Z INFO inventory request handled path=/api/prices status=200 dur=80ms
+2026-12-10T15:27:18.845Z WARN gateway system clock drift detected
+2026-12-10T15:27:19.763Z INFO profile GET /health 200 59ms
+2026-12-10T15:27:23.135Z WARN gateway system clock drift detected
+2026-12-10T15:27:25.546Z WARN gateway system clock drift detected
+2026-12-10T15:27:25.622Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:27.224Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:30.711Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:31.105Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:35.095Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:37.107Z WARN gateway system clock drift detected
+2026-12-10T15:27:39.729Z INFO shipping cache hit key=user:37802
+2026-12-10T15:27:40.276Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:41.938Z WARN gateway system clock drift detected
+2026-12-10T15:27:42.859Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:44.518Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:48.810Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:49.530Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:49.769Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:50.085Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:54.329Z WARN gateway system clock drift detected
+2026-12-10T15:27:54.484Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:27:55.253Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:01.059Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:02.250Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:03.355Z WARN gateway system clock drift detected
+2026-12-10T15:28:04.468Z INFO inventory GET /health 200 43ms
+2026-12-10T15:28:05.005Z INFO notify request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T15:28:07.492Z DEBUG shipping pool stats active=5 idle=1
+2026-12-10T15:28:08.521Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:10.468Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:11.086Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:11.962Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:13.516Z DEBUG inventory pool stats active=9 idle=4
+2026-12-10T15:28:15.126Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:15.422Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:15.801Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:16.913Z WARN notify slow request path=/api/users/me dur=1290ms
+2026-12-10T15:28:17.229Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:17.293Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:17.782Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:21.467Z WARN gateway system clock drift detected
+2026-12-10T15:28:21.656Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:22.874Z WARN gateway system clock drift detected
+2026-12-10T15:28:25.655Z DEBUG profile pool stats active=8 idle=7
+2026-12-10T15:28:28.101Z WARN gateway system clock drift detected
+2026-12-10T15:28:28.904Z WARN gateway system clock drift detected
+2026-12-10T15:28:30.132Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:32.390Z WARN gateway system clock drift detected
+2026-12-10T15:28:36.184Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:36.294Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:38.448Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:46.467Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:51.054Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:56.785Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:28:58.980Z WARN gateway system clock drift detected
+2026-12-10T15:28:59.867Z INFO notify GET /health 200 68ms
+2026-12-10T15:29:00.344Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T15:29:00.347Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:01.560Z DEBUG billing pool stats active=0 idle=4
+2026-12-10T15:29:02.855Z INFO billing cache hit key=user:20459
+2026-12-10T15:29:04.914Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:05.886Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:07.241Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:07.960Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:08.069Z WARN gateway system clock drift detected
+2026-12-10T15:29:10.561Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:10.970Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:11.349Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:29:24.014Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:25.255Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:25.956Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:26.286Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:27.378Z WARN gateway system clock drift detected
+2026-12-10T15:29:27.989Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:28.085Z WARN gateway system clock drift detected
+2026-12-10T15:29:28.222Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:28.624Z WARN gateway system clock drift detected
+2026-12-10T15:29:31.177Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:32.146Z DEBUG profile pool stats active=4 idle=4
+2026-12-10T15:29:33.696Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:37.100Z WARN gateway system clock drift detected
+2026-12-10T15:29:37.418Z WARN gateway system clock drift detected
+2026-12-10T15:29:38.543Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:39.416Z WARN gateway system clock drift detected
+2026-12-10T15:29:39.719Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:41.098Z DEBUG inventory pool stats active=9 idle=1
+2026-12-10T15:29:41.310Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:41.929Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:45.666Z ERROR gateway token not yet valid (nbf), clock skew detected: 290s
+2026-12-10T15:29:51.144Z WARN gateway system clock drift detected
+2026-12-10T15:29:53.276Z WARN gateway system clock drift detected
+2026-12-10T15:29:55.659Z WARN gateway system clock drift detected
+2026-12-10T15:29:55.669Z WARN gateway system clock drift detected
+2026-12-10T15:29:59.325Z WARN gateway system clock drift detected
+2026-12-10T15:30:00.790Z WARN gateway system clock drift detected
+2026-12-10T15:30:01.482Z INFO profile scheduled job sync_prices finished in 36ms

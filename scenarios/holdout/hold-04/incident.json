@@ -1,0 +1,7 @@
+{
+ "id": "hold-04",
+ "title": "gateway: TLS errors",
+ "alert": "PagerDuty: gateway error budget burn above 10x",
+ "service": "gateway",
+ "opened_at": "2026-12-10T14:50:00Z"
+}

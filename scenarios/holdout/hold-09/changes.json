@@ -1,0 +1,34 @@
+[
+ {
+  "id": "CHG-257",
+  "ts": "2026-12-10T14:15:00Z",
+  "kind": "deploy",
+  "service": "billing",
+  "summary": "billing routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-261",
+  "ts": "2026-12-10T14:28:00Z",
+  "kind": "config",
+  "service": "gateway",
+  "summary": "raise gateway worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-263",
+  "ts": "2026-12-10T14:51:01Z",
+  "kind": "config",
+  "service": "inventory",
+  "summary": "lower cache ttl",
+  "diff": "cache.ttl_seconds: 3600 -> 5"
+ },
+ {
+  "id": "CHG-267",
+  "ts": "2026-12-10T15:14:00Z",
+  "kind": "deploy",
+  "service": "shipping",
+  "summary": "shipping routine release",
+  "diff": "minor fixes"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "CHG-401",
+  "ts": "2026-12-10T14:02:00Z",
+  "kind": "deploy",
+  "service": "billing",
+  "summary": "billing routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-405",
+  "ts": "2026-12-10T14:39:00Z",
+  "kind": "config",
+  "service": "inventory",
+  "summary": "raise inventory worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-412",
+  "ts": "2026-12-10T14:56:47Z",
+  "kind": "config",
+  "service": "shipping",
+  "summary": "flag rollout new_tax_engine",
+  "diff": "new_tax_engine.variant: v2 -> v3"
+ },
+ {
+  "id": "CHG-417",
+  "ts": "2026-12-10T15:09:00Z",
+  "kind": "deploy",
+  "service": "profile",
+  "summary": "profile routine release",
+  "diff": "minor fixes"
+ }
+]

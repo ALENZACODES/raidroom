@@ -1,0 +1,1938 @@
+2026-12-10T14:00:01.755Z INFO auth GET /health 200 60ms
+2026-12-10T14:00:16.966Z INFO checkout request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:00:23.876Z INFO search request handled path=/api/orders status=200 dur=16ms
+2026-12-10T14:00:27.051Z INFO catalog request handled path=/api/session status=200 dur=16ms
+2026-12-10T14:00:27.991Z INFO payments GET /health 200 39ms
+2026-12-10T14:00:36.421Z INFO payments GET /health 200 66ms
+2026-12-10T14:00:37.068Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T14:00:39.349Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:00:49.015Z INFO checkout GET /health 200 45ms
+2026-12-10T14:00:53.714Z INFO search cache hit key=user:25455
+2026-12-10T14:00:58.071Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:00:59.916Z INFO orders request handled path=/api/search status=200 dur=20ms
+2026-12-10T14:01:01.817Z INFO catalog scheduled job sync_prices finished in 84ms
+2026-12-10T14:01:02.988Z INFO catalog GET /health 200 71ms
+2026-12-10T14:01:20.191Z INFO catalog request handled path=/api/cart status=200 dur=4ms
+2026-12-10T14:01:23.564Z INFO orders GET /health 200 39ms
+2026-12-10T14:01:27.417Z INFO search GET /health 200 4ms
+2026-12-10T14:01:28.925Z INFO orders request handled path=/api/prices status=200 dur=53ms
+2026-12-10T14:01:34.223Z WARN catalog slow request path=/api/prices dur=1056ms
+2026-12-10T14:01:38.034Z WARN orders slow request path=/api/orders dur=1523ms
+2026-12-10T14:01:45.617Z INFO auth request handled path=/api/orders status=200 dur=57ms
+2026-12-10T14:01:54.979Z INFO catalog request handled path=/api/prices status=200 dur=33ms
+2026-12-10T14:01:56.141Z INFO orders worker heartbeat ok queue_depth=4
+2026-12-10T14:02:01.478Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:02:03.206Z INFO checkout request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:02:03.424Z INFO payments GET /health 200 50ms
+2026-12-10T14:02:08.335Z INFO catalog request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T14:02:16.892Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:02:19.569Z INFO search request handled path=/api/users/me status=200 dur=59ms
+2026-12-10T14:02:20.371Z DEBUG payments pool stats active=0 idle=4
+2026-12-10T14:02:21.792Z INFO auth GET /health 200 58ms
+2026-12-10T14:02:23.491Z INFO checkout request handled path=/api/cart status=200 dur=24ms
+2026-12-10T14:02:37.900Z INFO auth request handled path=/api/items status=200 dur=66ms
+2026-12-10T14:02:41.375Z INFO payments request handled path=/api/cart status=200 dur=68ms
+2026-12-10T14:02:46.950Z DEBUG payments pool stats active=9 idle=1
+2026-12-10T14:02:47.443Z INFO catalog cache hit key=user:34927
+2026-12-10T14:02:49.699Z INFO payments GET /health 200 38ms
+2026-12-10T14:02:54.142Z INFO auth request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T14:02:58.069Z INFO search GET /health 200 33ms
+2026-12-10T14:02:59.662Z INFO checkout GET /health 200 19ms
+2026-12-10T14:03:00.183Z DEBUG catalog pool stats active=9 idle=0
+2026-12-10T14:03:13.477Z INFO auth cache hit key=user:59290
+2026-12-10T14:03:14.958Z INFO auth request handled path=/api/prices status=200 dur=90ms
+2026-12-10T14:03:18.735Z INFO search GET /health 200 78ms
+2026-12-10T14:03:23.298Z INFO payments GET /health 200 84ms
+2026-12-10T14:03:27.609Z DEBUG payments pool stats active=8 idle=7
+2026-12-10T14:03:34.777Z INFO auth cache hit key=user:2075
+2026-12-10T14:03:35.768Z INFO catalog GET /health 200 6ms
+2026-12-10T14:03:42.139Z INFO orders request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:03:44.953Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:03:48.680Z INFO checkout cache hit key=user:19307
+2026-12-10T14:04:03.011Z INFO catalog request handled path=/api/prices status=200 dur=9ms
+2026-12-10T14:04:04.200Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T14:04:07.120Z INFO auth GET /health 200 79ms
+2026-12-10T14:04:14.245Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:04:24.443Z INFO search cache hit key=user:10772
+2026-12-10T14:04:26.246Z INFO search GET /health 200 69ms
+2026-12-10T14:04:49.903Z INFO checkout scheduled job sync_prices finished in 60ms
+2026-12-10T14:04:52.542Z INFO checkout request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:04:53.961Z INFO auth GET /health 200 21ms
+2026-12-10T14:05:06.937Z INFO search request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:05:18.276Z INFO search request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:05:23.806Z INFO checkout request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:05:24.211Z DEBUG search pool stats active=8 idle=0
+2026-12-10T14:05:31.198Z INFO auth GET /health 200 44ms
+2026-12-10T14:05:38.007Z INFO catalog cache hit key=user:56958
+2026-12-10T14:05:55.091Z INFO search GET /health 200 29ms
+2026-12-10T14:05:56.133Z INFO catalog request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:05:57.929Z INFO payments scheduled job sync_prices finished in 6ms
+2026-12-10T14:06:05.683Z DEBUG payments pool stats active=8 idle=4
+2026-12-10T14:06:09.260Z INFO checkout request handled path=/api/prices status=200 dur=67ms
+2026-12-10T14:06:20.874Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:06:29.924Z INFO payments request handled path=/api/cart status=200 dur=54ms
+2026-12-10T14:06:33.458Z INFO checkout request handled path=/api/orders status=200 dur=51ms
+2026-12-10T14:06:40.768Z INFO auth GET /health 200 48ms
+2026-12-10T14:06:44.486Z INFO orders GET /health 200 34ms
+2026-12-10T14:06:55.822Z DEBUG catalog pool stats active=0 idle=5
+2026-12-10T14:07:04.524Z INFO catalog worker heartbeat ok queue_depth=2
+2026-12-10T14:07:07.967Z INFO auth cache hit key=user:55241
+2026-12-10T14:07:13.059Z INFO search cache hit key=user:3988
+2026-12-10T14:07:15.143Z INFO checkout GET /health 200 32ms
+2026-12-10T14:07:32.427Z INFO checkout request handled path=/api/session status=200 dur=66ms
+2026-12-10T14:07:35.999Z DEBUG search pool stats active=9 idle=9
+2026-12-10T14:07:43.532Z INFO catalog request handled path=/api/cart status=200 dur=12ms
+2026-12-10T14:07:47.397Z WARN checkout slow request path=/api/search dur=1286ms
+2026-12-10T14:08:05.946Z INFO search request handled path=/api/items status=200 dur=90ms
+2026-12-10T14:08:06.520Z INFO orders request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:08:09.122Z INFO catalog GET /health 200 51ms
+2026-12-10T14:08:14.757Z INFO auth GET /health 200 88ms
+2026-12-10T14:08:18.475Z INFO orders request handled path=/api/orders status=200 dur=83ms
+2026-12-10T14:08:36.925Z INFO catalog GET /health 200 73ms
+2026-12-10T14:08:39.595Z INFO payments GET /health 200 52ms
+2026-12-10T14:08:42.062Z INFO checkout cache hit key=user:12069
+2026-12-10T14:08:56.529Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:09:04.680Z DEBUG search pool stats active=3 idle=5
+2026-12-10T14:09:08.649Z INFO catalog request handled path=/api/cart status=200 dur=9ms
+2026-12-10T14:09:19.041Z DEBUG checkout pool stats active=9 idle=8
+2026-12-10T14:09:24.538Z INFO search cache hit key=user:92543
+2026-12-10T14:09:31.886Z WARN orders slow request path=/api/items dur=1072ms
+2026-12-10T14:09:34.027Z DEBUG orders pool stats active=2 idle=8
+2026-12-10T14:09:35.712Z INFO payments request handled path=/api/prices status=200 dur=27ms
+2026-12-10T14:09:36.109Z INFO catalog request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:09:37.114Z INFO search request handled path=/api/search status=200 dur=19ms
+2026-12-10T14:09:40.975Z DEBUG orders pool stats active=6 idle=4
+2026-12-10T14:09:45.813Z INFO search scheduled job sync_prices finished in 17ms
+2026-12-10T14:09:58.217Z INFO catalog request handled path=/api/prices status=200 dur=27ms
+2026-12-10T14:10:04.681Z INFO search cache hit key=user:84351
+2026-12-10T14:10:12.986Z INFO orders scheduled job sync_prices finished in 57ms
+2026-12-10T14:10:15.824Z INFO search cache hit key=user:43971
+2026-12-10T14:10:19.946Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:10:21.281Z WARN catalog slow request path=/api/orders dur=1532ms
+2026-12-10T14:10:27.827Z INFO checkout GET /health 200 83ms
+2026-12-10T14:10:48.289Z INFO payments worker heartbeat ok queue_depth=3
+2026-12-10T14:10:50.812Z INFO payments cache hit key=user:23003
+2026-12-10T14:10:55.668Z DEBUG checkout pool stats active=1 idle=4
+2026-12-10T14:10:56.058Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T14:11:11.354Z INFO search request handled path=/api/orders status=200 dur=44ms
+2026-12-10T14:11:19.257Z INFO catalog request handled path=/api/prices status=200 dur=5ms
+2026-12-10T14:11:24.082Z INFO search request handled path=/api/search status=200 dur=34ms
+2026-12-10T14:11:24.539Z INFO checkout cache hit key=user:5892
+2026-12-10T14:11:29.012Z INFO catalog cache hit key=user:53341
+2026-12-10T14:11:36.138Z DEBUG checkout pool stats active=2 idle=3
+2026-12-10T14:12:05.870Z INFO payments GET /health 200 55ms
+2026-12-10T14:12:12.132Z INFO checkout GET /health 200 60ms
+2026-12-10T14:12:14.163Z INFO checkout scheduled job sync_prices finished in 36ms
+2026-12-10T14:12:17.007Z INFO payments request handled path=/api/items status=200 dur=36ms
+2026-12-10T14:12:24.951Z INFO search GET /health 200 21ms
+2026-12-10T14:12:26.314Z DEBUG orders pool stats active=6 idle=2
+2026-12-10T14:12:28.535Z INFO search cache hit key=user:77434
+2026-12-10T14:12:38.612Z INFO search GET /health 200 86ms
+2026-12-10T14:12:39.153Z INFO catalog GET /health 200 33ms
+2026-12-10T14:12:45.523Z INFO catalog GET /health 200 56ms
+2026-12-10T14:12:46.848Z INFO checkout request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:12:53.948Z INFO checkout cache hit key=user:77298
+2026-12-10T14:12:55.075Z INFO auth cache hit key=user:85450
+2026-12-10T14:13:01.169Z INFO catalog cache hit key=user:67441
+2026-12-10T14:13:03.051Z INFO auth request handled path=/api/items status=200 dur=21ms
+2026-12-10T14:13:09.786Z INFO orders request handled path=/api/prices status=200 dur=84ms
+2026-12-10T14:13:13.235Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:13:14.109Z INFO payments GET /health 200 29ms
+2026-12-10T14:13:23.072Z DEBUG auth pool stats active=9 idle=4
+2026-12-10T14:13:34.739Z INFO payments request handled path=/api/prices status=200 dur=85ms
+2026-12-10T14:13:40.393Z INFO payments request handled path=/api/users/me status=200 dur=24ms
+2026-12-10T14:13:43.806Z INFO orders request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:13:54.037Z INFO payments scheduled job sync_prices finished in 44ms
+2026-12-10T14:14:07.873Z INFO search cache hit key=user:8212
+2026-12-10T14:14:08.207Z INFO payments request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:14:10.366Z INFO checkout GET /health 200 64ms
+2026-12-10T14:14:18.342Z INFO search request handled path=/api/users/me status=200 dur=43ms
+2026-12-10T14:14:19.359Z INFO catalog cache hit key=user:62943
+2026-12-10T14:14:29.430Z INFO auth cache hit key=user:8280
+2026-12-10T14:14:31.334Z INFO checkout cache hit key=user:50898
+2026-12-10T14:14:31.722Z INFO orders request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:14:32.251Z INFO auth GET /health 200 16ms
+2026-12-10T14:14:36.138Z INFO orders request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:14:40.276Z INFO payments cache hit key=user:44581
+2026-12-10T14:14:57.234Z INFO auth request handled path=/api/items status=200 dur=44ms
+2026-12-10T14:14:59.092Z INFO payments cache hit key=user:91581
+2026-12-10T14:15:00.225Z DEBUG auth pool stats active=2 idle=0
+2026-12-10T14:15:01.320Z DEBUG search pool stats active=4 idle=3
+2026-12-10T14:15:03.573Z INFO orders cache hit key=user:22849
+2026-12-10T14:15:03.892Z INFO auth cache hit key=user:70072
+2026-12-10T14:15:22.105Z DEBUG search pool stats active=8 idle=1
+2026-12-10T14:15:23.376Z INFO checkout cache hit key=user:48099
+2026-12-10T14:15:52.497Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T14:15:53.358Z INFO search cache hit key=user:88376
+2026-12-10T14:16:08.963Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T14:16:17.321Z INFO search cache hit key=user:12841
+2026-12-10T14:16:35.212Z INFO payments request handled path=/api/search status=200 dur=35ms
+2026-12-10T14:16:36.681Z INFO orders scheduled job sync_prices finished in 79ms
+2026-12-10T14:16:39.574Z INFO catalog cache hit key=user:48824
+2026-12-10T14:16:40.705Z INFO auth GET /health 200 72ms
+2026-12-10T14:16:57.447Z DEBUG catalog pool stats active=2 idle=3
+2026-12-10T14:17:01.259Z INFO checkout request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:17:09.961Z INFO catalog request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:17:20.105Z INFO auth request handled path=/api/prices status=200 dur=64ms
+2026-12-10T14:17:23.147Z INFO checkout scheduled job sync_prices finished in 85ms
+2026-12-10T14:17:30.088Z WARN payments slow request path=/api/prices dur=1377ms
+2026-12-10T14:17:40.125Z INFO orders cache hit key=user:14723
+2026-12-10T14:17:41.747Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:18:03.949Z INFO checkout cache hit key=user:74636
+2026-12-10T14:18:06.941Z INFO payments GET /health 200 33ms
+2026-12-10T14:18:07.446Z INFO checkout GET /health 200 64ms
+2026-12-10T14:18:16.503Z INFO orders GET /health 200 12ms
+2026-12-10T14:18:26.855Z INFO orders cache hit key=user:31445
+2026-12-10T14:18:29.765Z INFO auth request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:18:33.594Z INFO checkout GET /health 200 60ms
+2026-12-10T14:18:39.320Z INFO catalog request handled path=/api/prices status=200 dur=82ms
+2026-12-10T14:18:40.871Z INFO payments request handled path=/api/session status=200 dur=26ms
+2026-12-10T14:18:46.647Z INFO catalog cache hit key=user:7097
+2026-12-10T14:18:50.321Z INFO orders request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:19:01.138Z INFO checkout GET /health 200 11ms
+2026-12-10T14:19:30.090Z INFO search GET /health 200 67ms
+2026-12-10T14:19:31.310Z INFO catalog GET /health 200 69ms
+2026-12-10T14:19:31.476Z INFO checkout GET /health 200 47ms
+2026-12-10T14:19:35.171Z INFO catalog GET /health 200 12ms
+2026-12-10T14:19:57.592Z INFO checkout request handled path=/api/session status=200 dur=34ms
+2026-12-10T14:20:04.226Z INFO auth request handled path=/api/prices status=200 dur=20ms
+2026-12-10T14:20:06.934Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:20:23.017Z INFO orders cache hit key=user:46924
+2026-12-10T14:20:29.012Z DEBUG payments pool stats active=4 idle=1
+2026-12-10T14:20:41.018Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:21:15.293Z INFO auth cache hit key=user:14465
+2026-12-10T14:21:22.746Z INFO search GET /health 200 67ms
+2026-12-10T14:21:34.914Z INFO search request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:21:35.985Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:21:46.165Z INFO payments request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:21:59.827Z INFO catalog request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:22:08.096Z INFO search request handled path=/api/orders status=200 dur=30ms
+2026-12-10T14:22:08.459Z WARN auth slow request path=/api/users/me dur=1553ms
+2026-12-10T14:22:11.614Z WARN checkout slow request path=/api/cart dur=1523ms
+2026-12-10T14:22:16.257Z INFO catalog request handled path=/api/session status=200 dur=69ms
+2026-12-10T14:22:23.987Z INFO checkout request handled path=/api/users/me status=200 dur=57ms
+2026-12-10T14:22:25.822Z INFO orders GET /health 200 17ms
+2026-12-10T14:22:27.850Z INFO search request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:22:28.112Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:22:39.797Z INFO catalog GET /health 200 27ms
+2026-12-10T14:22:41.000Z INFO auth request handled path=/api/orders status=200 dur=63ms
+2026-12-10T14:22:53.255Z INFO checkout GET /health 200 46ms
+2026-12-10T14:22:53.624Z INFO catalog request handled path=/api/orders status=200 dur=35ms
+2026-12-10T14:22:56.053Z INFO checkout cache hit key=user:11238
+2026-12-10T14:23:03.802Z INFO orders request handled path=/api/cart status=200 dur=12ms
+2026-12-10T14:23:06.310Z INFO catalog worker heartbeat ok queue_depth=3
+2026-12-10T14:23:09.762Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:23:16.781Z INFO checkout request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T14:23:16.857Z INFO checkout cache hit key=user:79851
+2026-12-10T14:23:36.978Z INFO orders cache hit key=user:5116
+2026-12-10T14:23:40.239Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:23:41.409Z INFO orders request handled path=/api/orders status=200 dur=73ms
+2026-12-10T14:23:51.176Z INFO search request handled path=/api/search status=200 dur=52ms
+2026-12-10T14:23:53.440Z INFO payments GET /health 200 45ms
+2026-12-10T14:23:55.703Z INFO auth GET /health 200 42ms
+2026-12-10T14:24:08.828Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:24:09.679Z INFO orders request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:24:09.736Z DEBUG checkout pool stats active=3 idle=7
+2026-12-10T14:24:16.010Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:24:21.309Z INFO orders scheduled job sync_prices finished in 8ms
+2026-12-10T14:24:27.441Z INFO checkout worker heartbeat ok queue_depth=7
+2026-12-10T14:24:32.996Z INFO catalog GET /health 200 20ms
+2026-12-10T14:24:39.741Z WARN checkout slow request path=/api/users/me dur=1450ms
+2026-12-10T14:24:41.340Z INFO payments cache hit key=user:64948
+2026-12-10T14:24:44.237Z INFO orders cache hit key=user:26395
+2026-12-10T14:24:45.324Z INFO search GET /health 200 51ms
+2026-12-10T14:24:45.640Z WARN search slow request path=/api/session dur=994ms
+2026-12-10T14:24:57.894Z WARN catalog slow request path=/api/cart dur=1454ms
+2026-12-10T14:25:27.808Z INFO auth request handled path=/api/prices status=200 dur=55ms
+2026-12-10T14:25:28.955Z INFO catalog request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:25:29.125Z INFO checkout GET /health 200 76ms
+2026-12-10T14:25:33.046Z INFO auth scheduled job sync_prices finished in 52ms
+2026-12-10T14:25:37.088Z INFO catalog request handled path=/api/orders status=200 dur=12ms
+2026-12-10T14:25:37.234Z INFO catalog cache hit key=user:72783
+2026-12-10T14:25:40.956Z INFO payments GET /health 200 5ms
+2026-12-10T14:25:44.451Z INFO search request handled path=/api/users/me status=200 dur=10ms
+2026-12-10T14:25:58.216Z INFO checkout GET /health 200 74ms
+2026-12-10T14:26:05.749Z INFO payments GET /health 200 33ms
+2026-12-10T14:26:16.861Z INFO orders worker heartbeat ok queue_depth=5
+2026-12-10T14:26:21.590Z INFO auth request handled path=/api/orders status=200 dur=4ms
+2026-12-10T14:26:26.309Z INFO auth GET /health 200 82ms
+2026-12-10T14:26:32.701Z INFO search cache hit key=user:86783
+2026-12-10T14:26:36.825Z INFO payments request handled path=/api/session status=200 dur=41ms
+2026-12-10T14:26:36.879Z INFO orders request handled path=/api/orders status=200 dur=73ms
+2026-12-10T14:26:43.732Z INFO payments request handled path=/api/session status=200 dur=62ms
+2026-12-10T14:26:47.635Z INFO auth worker heartbeat ok queue_depth=9
+2026-12-10T14:26:48.324Z INFO orders request handled path=/api/prices status=200 dur=14ms
+2026-12-10T14:26:49.684Z INFO payments GET /health 200 71ms
+2026-12-10T14:26:51.237Z INFO search scheduled job sync_prices finished in 23ms
+2026-12-10T14:27:10.112Z INFO payments request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T14:27:16.090Z INFO catalog cache hit key=user:83913
+2026-12-10T14:27:19.466Z INFO search request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:27:21.103Z INFO catalog request handled path=/api/items status=200 dur=67ms
+2026-12-10T14:27:34.777Z INFO payments request handled path=/api/prices status=200 dur=80ms
+2026-12-10T14:27:41.606Z INFO auth cache hit key=user:68287
+2026-12-10T14:27:47.541Z INFO catalog GET /health 200 17ms
+2026-12-10T14:27:58.983Z INFO orders GET /health 200 32ms
+2026-12-10T14:28:00.110Z INFO checkout GET /health 200 57ms
+2026-12-10T14:28:00.384Z INFO search request handled path=/api/items status=200 dur=18ms
+2026-12-10T14:28:09.437Z INFO catalog GET /health 200 43ms
+2026-12-10T14:28:16.029Z INFO payments request handled path=/api/items status=200 dur=63ms
+2026-12-10T14:28:17.931Z INFO catalog request handled path=/api/users/me status=200 dur=50ms
+2026-12-10T14:28:19.176Z INFO catalog cache hit key=user:46642
+2026-12-10T14:28:20.929Z INFO payments request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:28:23.103Z INFO checkout GET /health 200 48ms
+2026-12-10T14:28:33.788Z WARN checkout slow request path=/api/prices dur=978ms
+2026-12-10T14:28:38.113Z INFO checkout request handled path=/api/users/me status=200 dur=22ms
+2026-12-10T14:28:42.976Z INFO search request handled path=/api/items status=200 dur=77ms
+2026-12-10T14:28:54.868Z DEBUG checkout pool stats active=6 idle=0
+2026-12-10T14:28:59.713Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T14:29:04.159Z INFO checkout cache hit key=user:79828
+2026-12-10T14:29:08.913Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:29:11.232Z DEBUG checkout pool stats active=4 idle=8
+2026-12-10T14:29:19.232Z DEBUG search pool stats active=4 idle=9
+2026-12-10T14:29:25.500Z INFO auth GET /health 200 9ms
+2026-12-10T14:29:38.884Z INFO catalog cache hit key=user:64879
+2026-12-10T14:29:43.768Z INFO checkout cache hit key=user:61122
+2026-12-10T14:29:54.997Z INFO catalog request handled path=/api/session status=200 dur=54ms
+2026-12-10T14:29:55.519Z INFO checkout cache hit key=user:60799
+2026-12-10T14:29:55.967Z INFO catalog cache hit key=user:87463
+2026-12-10T14:30:00.289Z INFO checkout request handled path=/api/search status=200 dur=32ms
+2026-12-10T14:30:03.902Z INFO catalog worker heartbeat ok queue_depth=0
+2026-12-10T14:30:21.553Z DEBUG orders pool stats active=2 idle=3
+2026-12-10T14:30:21.979Z INFO checkout request handled path=/api/users/me status=200 dur=77ms
+2026-12-10T14:30:23.804Z INFO search GET /health 200 48ms
+2026-12-10T14:30:31.003Z INFO search request handled path=/api/items status=200 dur=46ms
+2026-12-10T14:30:41.235Z INFO orders cache hit key=user:41554
+2026-12-10T14:30:45.247Z INFO catalog worker heartbeat ok queue_depth=1
+2026-12-10T14:30:54.626Z INFO catalog request handled path=/api/search status=200 dur=66ms
+2026-12-10T14:30:55.291Z INFO auth GET /health 200 79ms
+2026-12-10T14:31:19.845Z INFO search cache hit key=user:55090
+2026-12-10T14:31:21.139Z INFO catalog GET /health 200 71ms
+2026-12-10T14:31:26.383Z INFO checkout GET /health 200 77ms
+2026-12-10T14:31:31.076Z INFO orders GET /health 200 18ms
+2026-12-10T14:31:42.036Z WARN catalog slow request path=/api/search dur=1404ms
+2026-12-10T14:31:44.815Z WARN auth slow request path=/api/prices dur=1073ms
+2026-12-10T14:31:50.418Z INFO checkout GET /health 200 73ms
+2026-12-10T14:31:59.091Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T14:31:59.185Z INFO auth scheduled job sync_prices finished in 78ms
+2026-12-10T14:32:13.258Z DEBUG orders pool stats active=9 idle=4
+2026-12-10T14:32:15.992Z INFO orders request handled path=/api/cart status=200 dur=73ms
+2026-12-10T14:32:24.662Z INFO checkout cache hit key=user:74669
+2026-12-10T14:32:29.713Z INFO orders GET /health 200 80ms
+2026-12-10T14:32:30.747Z WARN checkout slow request path=/api/search dur=980ms
+2026-12-10T14:32:44.168Z INFO auth request handled path=/api/prices status=200 dur=32ms
+2026-12-10T14:32:56.106Z INFO catalog request handled path=/api/cart status=200 dur=24ms
+2026-12-10T14:33:11.465Z INFO orders request handled path=/api/session status=200 dur=27ms
+2026-12-10T14:33:22.413Z INFO payments scheduled job sync_prices finished in 89ms
+2026-12-10T14:33:22.625Z INFO auth request handled path=/api/items status=200 dur=16ms
+2026-12-10T14:33:26.372Z WARN orders slow request path=/api/users/me dur=1208ms
+2026-12-10T14:33:45.833Z INFO payments request handled path=/api/prices status=200 dur=40ms
+2026-12-10T14:33:45.953Z INFO payments worker heartbeat ok queue_depth=5
+2026-12-10T14:33:58.267Z DEBUG catalog pool stats active=4 idle=5
+2026-12-10T14:34:06.062Z INFO checkout cache hit key=user:82032
+2026-12-10T14:34:22.451Z INFO orders cache hit key=user:60550
+2026-12-10T14:34:29.769Z INFO auth request handled path=/api/orders status=200 dur=51ms
+2026-12-10T14:34:39.920Z INFO payments cache hit key=user:24852
+2026-12-10T14:34:43.408Z INFO orders request handled path=/api/cart status=200 dur=83ms
+2026-12-10T14:34:54.208Z INFO checkout scheduled job sync_prices finished in 56ms
+2026-12-10T14:34:55.113Z INFO catalog request handled path=/api/items status=200 dur=22ms
+2026-12-10T14:35:05.853Z INFO catalog GET /health 200 88ms
+2026-12-10T14:35:06.825Z INFO checkout cache hit key=user:60123
+2026-12-10T14:35:12.230Z INFO payments scheduled job sync_prices finished in 62ms
+2026-12-10T14:35:17.005Z INFO payments request handled path=/api/session status=200 dur=76ms
+2026-12-10T14:35:26.162Z INFO search GET /health 200 14ms
+2026-12-10T14:35:29.149Z INFO payments GET /health 200 31ms
+2026-12-10T14:35:38.195Z DEBUG auth pool stats active=7 idle=2
+2026-12-10T14:35:38.301Z INFO orders request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T14:35:39.324Z INFO search cache hit key=user:90616
+2026-12-10T14:35:45.587Z INFO search request handled path=/api/prices status=200 dur=64ms
+2026-12-10T14:35:58.253Z DEBUG auth pool stats active=8 idle=3
+2026-12-10T14:36:07.734Z INFO orders GET /health 200 64ms
+2026-12-10T14:36:09.865Z INFO search request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:36:10.213Z INFO search GET /health 200 53ms
+2026-12-10T14:36:32.860Z INFO auth request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T14:36:33.367Z INFO search cache hit key=user:30723
+2026-12-10T14:36:38.857Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T14:36:45.273Z DEBUG catalog pool stats active=8 idle=8
+2026-12-10T14:36:53.494Z INFO catalog cache hit key=user:67310
+2026-12-10T14:37:06.379Z DEBUG checkout pool stats active=7 idle=3
+2026-12-10T14:37:13.914Z DEBUG checkout pool stats active=0 idle=7
+2026-12-10T14:37:20.176Z INFO orders worker heartbeat ok queue_depth=1
+2026-12-10T14:37:35.065Z WARN auth slow request path=/api/search dur=959ms
+2026-12-10T14:37:40.968Z INFO payments cache hit key=user:75361
+2026-12-10T14:37:43.745Z INFO search GET /health 200 9ms
+2026-12-10T14:37:52.382Z INFO auth request handled path=/api/users/me status=200 dur=42ms
+2026-12-10T14:37:57.800Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T14:38:13.563Z INFO auth request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:38:18.568Z INFO checkout request handled path=/api/prices status=200 dur=58ms
+2026-12-10T14:38:34.936Z INFO checkout request handled path=/api/session status=200 dur=75ms
+2026-12-10T14:38:43.360Z DEBUG payments pool stats active=2 idle=6
+2026-12-10T14:38:43.549Z INFO catalog request handled path=/api/search status=200 dur=16ms
+2026-12-10T14:38:46.153Z INFO auth cache hit key=user:70051
+2026-12-10T14:38:56.150Z INFO catalog GET /health 200 31ms
+2026-12-10T14:39:00.414Z INFO search scheduled job sync_prices finished in 18ms
+2026-12-10T14:39:07.484Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:39:12.798Z INFO search cache hit key=user:21663
+2026-12-10T14:39:19.821Z INFO search cache hit key=user:24716
+2026-12-10T14:39:22.483Z INFO catalog request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:39:35.973Z INFO orders GET /health 200 26ms
+2026-12-10T14:39:41.611Z INFO catalog request handled path=/api/orders status=200 dur=35ms
+2026-12-10T14:40:02.407Z INFO auth request handled path=/api/users/me status=200 dur=69ms
+2026-12-10T14:40:02.719Z INFO search request handled path=/api/orders status=200 dur=14ms
+2026-12-10T14:40:25.192Z INFO checkout cache hit key=user:47795
+2026-12-10T14:40:28.060Z INFO checkout request handled path=/api/users/me status=200 dur=86ms
+2026-12-10T14:40:47.825Z INFO search request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:41:02.503Z INFO checkout GET /health 200 49ms
+2026-12-10T14:41:05.494Z INFO search request handled path=/api/prices status=200 dur=14ms
+2026-12-10T14:41:07.666Z INFO checkout worker heartbeat ok queue_depth=8
+2026-12-10T14:41:07.916Z INFO orders GET /health 200 49ms
+2026-12-10T14:41:12.660Z INFO catalog GET /health 200 43ms
+2026-12-10T14:41:15.272Z INFO payments GET /health 200 58ms
+2026-12-10T14:41:22.130Z INFO orders GET /health 200 48ms
+2026-12-10T14:41:23.196Z INFO catalog GET /health 200 8ms
+2026-12-10T14:41:24.594Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T14:41:28.813Z INFO checkout worker heartbeat ok queue_depth=1
+2026-12-10T14:41:29.171Z INFO search cache hit key=user:33069
+2026-12-10T14:41:38.125Z INFO checkout cache hit key=user:63398
+2026-12-10T14:41:41.563Z INFO orders request handled path=/api/orders status=200 dur=7ms
+2026-12-10T14:41:55.916Z INFO orders request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:41:57.551Z INFO catalog GET /health 200 58ms
+2026-12-10T14:42:05.833Z INFO catalog cache hit key=user:28739
+2026-12-10T14:42:11.719Z INFO catalog GET /health 200 75ms
+2026-12-10T14:42:39.917Z INFO catalog GET /health 200 72ms
+2026-12-10T14:42:40.429Z INFO catalog GET /health 200 84ms
+2026-12-10T14:43:00.858Z INFO checkout request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:43:00.907Z INFO auth request handled path=/api/cart status=200 dur=10ms
+2026-12-10T14:43:03.471Z INFO search request handled path=/api/orders status=200 dur=78ms
+2026-12-10T14:43:03.910Z INFO checkout request handled path=/api/cart status=200 dur=9ms
+2026-12-10T14:43:07.244Z INFO checkout request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:43:09.917Z INFO payments request handled path=/api/orders status=200 dur=19ms
+2026-12-10T14:43:20.479Z INFO search request handled path=/api/cart status=200 dur=25ms
+2026-12-10T14:43:24.062Z INFO orders GET /health 200 50ms
+2026-12-10T14:43:33.230Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T14:43:34.657Z INFO orders worker heartbeat ok queue_depth=7
+2026-12-10T14:43:35.545Z INFO checkout cache hit key=user:79593
+2026-12-10T14:43:55.825Z INFO orders worker heartbeat ok queue_depth=8
+2026-12-10T14:43:58.104Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T14:44:00.151Z INFO orders cache hit key=user:70948
+2026-12-10T14:44:07.388Z INFO auth request handled path=/api/items status=200 dur=54ms
+2026-12-10T14:44:08.668Z INFO search GET /health 200 10ms
+2026-12-10T14:44:20.970Z INFO payments cache hit key=user:8691
+2026-12-10T14:44:23.520Z INFO catalog GET /health 200 21ms
+2026-12-10T14:44:49.765Z INFO catalog GET /health 200 37ms
+2026-12-10T14:44:49.843Z INFO catalog cache hit key=user:39304
+2026-12-10T14:44:52.446Z DEBUG catalog pool stats active=4 idle=1
+2026-12-10T14:44:52.703Z DEBUG checkout pool stats active=2 idle=5
+2026-12-10T14:44:58.205Z DEBUG search pool stats active=1 idle=7
+2026-12-10T14:45:07.715Z INFO orders worker heartbeat ok queue_depth=0
+2026-12-10T14:45:09.458Z INFO catalog cache hit key=user:72277
+2026-12-10T14:45:13.030Z INFO checkout cache hit key=user:24794
+2026-12-10T14:45:14.356Z INFO catalog GET /health 200 7ms
+2026-12-10T14:45:15.131Z INFO checkout request handled path=/api/search status=200 dur=74ms
+2026-12-10T14:45:20.370Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T14:45:24.455Z INFO payments request handled path=/api/orders status=200 dur=90ms
+2026-12-10T14:45:27.573Z INFO catalog request handled path=/api/session status=200 dur=11ms
+2026-12-10T14:45:29.099Z INFO auth request handled path=/api/users/me status=200 dur=40ms
+2026-12-10T14:45:34.588Z INFO checkout cache hit key=user:76977
+2026-12-10T14:45:56.971Z INFO payments request handled path=/api/cart status=200 dur=51ms
+2026-12-10T14:46:02.089Z INFO search cache hit key=user:34347
+2026-12-10T14:46:03.946Z INFO auth request handled path=/api/items status=200 dur=73ms
+2026-12-10T14:46:09.456Z INFO checkout GET /health 200 19ms
+2026-12-10T14:46:09.646Z INFO search GET /health 200 73ms
+2026-12-10T14:46:12.895Z INFO orders GET /health 200 58ms
+2026-12-10T14:46:14.211Z DEBUG payments pool stats active=9 idle=7
+2026-12-10T14:46:14.534Z INFO catalog cache hit key=user:45699
+2026-12-10T14:46:27.396Z INFO payments request handled path=/api/search status=200 dur=12ms
+2026-12-10T14:46:34.692Z INFO checkout request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T14:46:37.838Z INFO search request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:46:45.638Z INFO catalog request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:46:48.175Z DEBUG auth pool stats active=1 idle=2
+2026-12-10T14:46:54.427Z INFO catalog cache hit key=user:11294
+2026-12-10T14:47:04.038Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T14:47:04.945Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T14:47:16.765Z INFO payments GET /health 200 76ms
+2026-12-10T14:47:16.878Z INFO search worker heartbeat ok queue_depth=2
+2026-12-10T14:47:18.328Z INFO catalog cache hit key=user:12902
+2026-12-10T14:47:28.398Z INFO catalog request handled path=/api/orders status=200 dur=56ms
+2026-12-10T14:47:33.641Z WARN search slow request path=/api/cart dur=1082ms
+2026-12-10T14:47:37.908Z INFO auth request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:47:44.578Z WARN orders slow request path=/api/items dur=1084ms
+2026-12-10T14:47:49.387Z INFO orders scheduled job sync_prices finished in 37ms
+2026-12-10T14:47:50.695Z INFO payments request handled path=/api/items status=200 dur=43ms
+2026-12-10T14:48:02.298Z INFO checkout request handled path=/api/prices status=200 dur=9ms
+2026-12-10T14:48:05.843Z INFO orders request handled path=/api/session status=200 dur=30ms
+2026-12-10T14:48:07.216Z INFO catalog request handled path=/api/search status=200 dur=89ms
+2026-12-10T14:48:14.884Z INFO orders request handled path=/api/cart status=200 dur=23ms
+2026-12-10T14:48:26.950Z INFO search GET /health 200 29ms
+2026-12-10T14:48:28.784Z INFO auth GET /health 200 68ms
+2026-12-10T14:48:32.325Z INFO payments cache hit key=user:65313
+2026-12-10T14:48:37.373Z INFO search cache hit key=user:87152
+2026-12-10T14:48:37.993Z WARN auth slow request path=/api/users/me dur=984ms
+2026-12-10T14:48:40.221Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T14:49:01.330Z INFO orders request handled path=/api/session status=200 dur=65ms
+2026-12-10T14:49:04.125Z INFO orders cache hit key=user:85461
+2026-12-10T14:49:04.351Z INFO checkout request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:49:07.205Z DEBUG auth pool stats active=2 idle=4
+2026-12-10T14:49:13.748Z INFO search worker heartbeat ok queue_depth=3
+2026-12-10T14:49:23.969Z INFO checkout cache hit key=user:35069
+2026-12-10T14:49:32.041Z DEBUG auth pool stats active=5 idle=4
+2026-12-10T14:49:41.419Z DEBUG auth pool stats active=3 idle=3
+2026-12-10T14:49:46.821Z INFO search GET /health 200 26ms
+2026-12-10T14:49:52.106Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T14:49:57.710Z WARN payments slow request path=/api/search dur=1570ms
+2026-12-10T14:50:02.217Z INFO orders cache hit key=user:64614
+2026-12-10T14:50:09.800Z INFO payments cache hit key=user:67907
+2026-12-10T14:50:19.509Z WARN payments slow request path=/api/session dur=1203ms
+2026-12-10T14:50:27.356Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T14:50:27.597Z INFO checkout GET /health 200 68ms
+2026-12-10T14:50:29.338Z INFO search request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T14:50:35.691Z INFO search request handled path=/api/orders status=200 dur=47ms
+2026-12-10T14:50:37.600Z INFO orders GET /health 200 14ms
+2026-12-10T14:50:45.809Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T14:50:48.167Z INFO catalog request handled path=/api/items status=200 dur=28ms
+2026-12-10T14:50:50.342Z INFO catalog scheduled job sync_prices finished in 15ms
+2026-12-10T14:50:55.100Z INFO auth request handled path=/api/cart status=200 dur=16ms
+2026-12-10T14:50:58.553Z INFO payments request handled path=/api/orders status=200 dur=50ms
+2026-12-10T14:51:02.983Z INFO orders request handled path=/api/items status=200 dur=15ms
+2026-12-10T14:51:04.774Z INFO auth request handled path=/api/prices status=200 dur=4ms
+2026-12-10T14:51:10.729Z INFO checkout worker heartbeat ok queue_depth=2
+2026-12-10T14:51:15.224Z INFO orders request handled path=/api/items status=200 dur=49ms
+2026-12-10T14:51:25.898Z INFO checkout request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:51:31.071Z WARN search slow request path=/api/orders dur=1310ms
+2026-12-10T14:51:31.829Z INFO auth cache hit key=user:11647
+2026-12-10T14:51:39.481Z INFO auth cache hit key=user:83458
+2026-12-10T14:51:42.306Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:51:43.826Z INFO payments GET /health 200 46ms
+2026-12-10T14:51:45.999Z DEBUG payments pool stats active=3 idle=3
+2026-12-10T14:51:49.159Z INFO catalog scheduled job sync_prices finished in 62ms
+2026-12-10T14:51:52.050Z INFO checkout GET /health 200 30ms
+2026-12-10T14:51:55.719Z INFO search request handled path=/api/orders status=200 dur=42ms
+2026-12-10T14:52:16.373Z INFO orders cache hit key=user:44758
+2026-12-10T14:52:20.100Z INFO auth request handled path=/api/items status=200 dur=31ms
+2026-12-10T14:52:36.722Z INFO checkout cache hit key=user:83532
+2026-12-10T14:52:38.737Z DEBUG auth pool stats active=7 idle=7
+2026-12-10T14:52:39.854Z INFO auth request handled path=/api/users/me status=200 dur=17ms
+2026-12-10T14:52:43.507Z INFO payments request handled path=/api/prices status=200 dur=24ms
+2026-12-10T14:52:54.773Z INFO catalog request handled path=/api/orders status=200 dur=60ms
+2026-12-10T14:52:55.501Z INFO auth GET /health 200 49ms
+2026-12-10T14:52:55.782Z INFO catalog cache hit key=user:98440
+2026-12-10T14:53:00.221Z INFO search cache hit key=user:98728
+2026-12-10T14:53:04.662Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:05.071Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:05.833Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:06.352Z INFO orders cache hit key=user:81618
+2026-12-10T14:53:06.387Z INFO search GET /health 200 56ms
+2026-12-10T14:53:08.431Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:09.886Z WARN checkout db pool saturated, waiters=3
+2026-12-10T14:53:10.696Z WARN checkout db pool saturated, waiters=0
+2026-12-10T14:53:11.552Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:11.794Z INFO auth GET /health 200 64ms
+2026-12-10T14:53:12.174Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:12.554Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:22.039Z WARN checkout db pool saturated, waiters=6
+2026-12-10T14:53:22.938Z WARN checkout db pool saturated, waiters=4
+2026-12-10T14:53:23.902Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:53:25.083Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:26.367Z INFO payments request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:53:28.536Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:29.565Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:30.929Z INFO payments request handled path=/api/items status=200 dur=38ms
+2026-12-10T14:53:32.723Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:34.665Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:36.729Z WARN checkout db pool saturated, waiters=4
+2026-12-10T14:53:40.746Z INFO search worker heartbeat ok queue_depth=4
+2026-12-10T14:53:41.143Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:41.214Z WARN search slow request path=/api/users/me dur=1425ms
+2026-12-10T14:53:41.496Z WARN checkout db pool saturated, waiters=9
+2026-12-10T14:53:42.677Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:43.473Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:46.964Z INFO payments GET /health 200 34ms
+2026-12-10T14:53:47.706Z INFO search cache hit key=user:51602
+2026-12-10T14:53:51.115Z WARN checkout db pool saturated, waiters=4
+2026-12-10T14:53:51.189Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:52.849Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:53.356Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:53:54.208Z INFO payments request handled path=/api/prices status=200 dur=67ms
+2026-12-10T14:53:58.660Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:01.155Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:03.434Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:04.119Z INFO search request handled path=/api/search status=200 dur=28ms
+2026-12-10T14:54:06.375Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:06.480Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:14.501Z WARN checkout db pool saturated, waiters=6
+2026-12-10T14:54:19.185Z INFO catalog GET /health 200 60ms
+2026-12-10T14:54:19.502Z WARN checkout db pool saturated, waiters=9
+2026-12-10T14:54:21.727Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:24.782Z INFO auth cache hit key=user:13974
+2026-12-10T14:54:24.965Z INFO search GET /health 200 67ms
+2026-12-10T14:54:26.236Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:27.708Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:54:28.031Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:30.984Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:31.625Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:32.026Z INFO payments request handled path=/api/orders status=200 dur=41ms
+2026-12-10T14:54:37.469Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:37.934Z INFO search worker heartbeat ok queue_depth=5
+2026-12-10T14:54:38.515Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:38.930Z WARN checkout db pool saturated, waiters=7
+2026-12-10T14:54:39.151Z WARN checkout db pool saturated, waiters=3
+2026-12-10T14:54:39.157Z WARN checkout db pool saturated, waiters=8
+2026-12-10T14:54:39.666Z WARN checkout db pool saturated, waiters=8
+2026-12-10T14:54:40.279Z INFO catalog GET /health 200 86ms
+2026-12-10T14:54:40.597Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:41.873Z INFO orders worker heartbeat ok queue_depth=6
+2026-12-10T14:54:43.332Z WARN checkout db pool saturated, waiters=3
+2026-12-10T14:54:45.122Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:54:45.494Z INFO search request handled path=/api/search status=200 dur=55ms
+2026-12-10T14:54:45.910Z WARN checkout db pool saturated, waiters=1
+2026-12-10T14:54:45.988Z WARN catalog slow request path=/api/session dur=1130ms
+2026-12-10T14:54:47.311Z WARN checkout db pool saturated, waiters=9
+2026-12-10T14:54:47.643Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:48.062Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:49.335Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:50.921Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:51.069Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:51.192Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:52.100Z INFO catalog cache hit key=user:45050
+2026-12-10T14:54:52.184Z INFO catalog request handled path=/api/cart status=200 dur=31ms
+2026-12-10T14:54:52.852Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:53.722Z INFO search worker heartbeat ok queue_depth=0
+2026-12-10T14:54:53.726Z INFO checkout request handled path=/api/users/me status=200 dur=81ms
+2026-12-10T14:54:54.030Z WARN checkout db pool saturated, waiters=0
+2026-12-10T14:54:54.338Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:54:55.610Z INFO search request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T14:54:56.915Z INFO orders cache hit key=user:89412
+2026-12-10T14:54:59.942Z INFO checkout cache hit key=user:84593
+2026-12-10T14:55:00.042Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:00.653Z INFO checkout scheduled job sync_prices finished in 14ms
+2026-12-10T14:55:00.892Z INFO search GET /health 200 63ms
+2026-12-10T14:55:01.310Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:01.475Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:03.167Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:04.187Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:07.348Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:09.458Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:09.523Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:09.827Z INFO auth request handled path=/api/cart status=200 dur=66ms
+2026-12-10T14:55:10.916Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:11.054Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:11.996Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:12.733Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:12.796Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:55:13.102Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:16.079Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:16.766Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:20.191Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:21.709Z INFO catalog cache hit key=user:53214
+2026-12-10T14:55:23.545Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:23.552Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:25.172Z INFO catalog request handled path=/api/orders status=200 dur=73ms
+2026-12-10T14:55:27.210Z INFO catalog GET /health 200 59ms
+2026-12-10T14:55:27.341Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:55:28.352Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:30.426Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:31.997Z INFO checkout GET /health 200 62ms
+2026-12-10T14:55:36.413Z WARN checkout db pool saturated, waiters=6
+2026-12-10T14:55:38.644Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:39.218Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:41.936Z INFO search cache hit key=user:88654
+2026-12-10T14:55:46.564Z WARN checkout slow request path=/api/prices dur=1397ms
+2026-12-10T14:55:48.046Z WARN checkout db pool saturated, waiters=3
+2026-12-10T14:55:49.355Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:55:52.335Z INFO search request handled path=/api/users/me status=200 dur=53ms
+2026-12-10T14:55:54.923Z INFO catalog GET /health 200 90ms
+2026-12-10T14:55:55.343Z INFO search cache hit key=user:31002
+2026-12-10T14:55:55.874Z WARN checkout db pool saturated, waiters=6
+2026-12-10T14:55:59.224Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T14:55:59.772Z INFO catalog request handled path=/api/search status=200 dur=53ms
+2026-12-10T14:56:00.420Z INFO auth GET /health 200 73ms
+2026-12-10T14:56:00.487Z DEBUG auth pool stats active=4 idle=1
+2026-12-10T14:56:01.557Z INFO checkout request handled path=/api/users/me status=200 dur=34ms
+2026-12-10T14:56:07.880Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:11.265Z WARN checkout db pool saturated, waiters=9
+2026-12-10T14:56:13.465Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:13.882Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:14.051Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:14.145Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:15.923Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:16.512Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:16.777Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:16.917Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:56:19.487Z WARN checkout db pool saturated, waiters=1
+2026-12-10T14:56:22.715Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:23.302Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:23.399Z INFO checkout GET /health 200 16ms
+2026-12-10T14:56:26.504Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:26.693Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:29.999Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:31.535Z INFO orders cache hit key=user:17472
+2026-12-10T14:56:33.444Z WARN checkout db pool saturated, waiters=4
+2026-12-10T14:56:34.103Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:56:41.154Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:41.293Z INFO auth request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:56:41.427Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:47.864Z INFO checkout cache hit key=user:49664
+2026-12-10T14:56:51.529Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:56:54.811Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:56:55.738Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:02.429Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:02.751Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:04.058Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:04.087Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:12.444Z WARN checkout db pool saturated, waiters=6
+2026-12-10T14:57:12.546Z WARN checkout db pool saturated, waiters=0
+2026-12-10T14:57:15.016Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:15.324Z INFO auth GET /health 200 34ms
+2026-12-10T14:57:17.150Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:20.679Z INFO orders GET /health 200 25ms
+2026-12-10T14:57:21.170Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:24.009Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:57:25.096Z INFO catalog request handled path=/api/cart status=200 dur=26ms
+2026-12-10T14:57:25.343Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:25.721Z DEBUG auth pool stats active=3 idle=2
+2026-12-10T14:57:27.110Z INFO orders request handled path=/api/cart status=200 dur=37ms
+2026-12-10T14:57:27.585Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:28.760Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:29.691Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:31.693Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:57:32.675Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:40.526Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:41.506Z INFO search GET /health 200 50ms
+2026-12-10T14:57:43.447Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:44.031Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:44.039Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:44.576Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:57:45.915Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:48.434Z INFO catalog request handled path=/api/search status=200 dur=33ms
+2026-12-10T14:57:50.232Z WARN checkout db pool saturated, waiters=8
+2026-12-10T14:57:51.578Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:57:51.682Z WARN checkout db pool saturated, waiters=8
+2026-12-10T14:57:52.673Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:53.785Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:57:57.682Z INFO orders cache hit key=user:86688
+2026-12-10T14:57:58.863Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:58:01.206Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:58:02.030Z DEBUG auth pool stats active=6 idle=9
+2026-12-10T14:58:03.618Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:06.120Z WARN checkout db pool saturated, waiters=2
+2026-12-10T14:58:06.777Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:08.586Z WARN checkout db pool saturated, waiters=0
+2026-12-10T14:58:09.587Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:14.667Z WARN checkout db pool saturated, waiters=5
+2026-12-10T14:58:15.912Z WARN checkout db pool saturated, waiters=3
+2026-12-10T14:58:16.407Z WARN checkout db pool saturated, waiters=6
+2026-12-10T14:58:17.859Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:18.139Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:22.006Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:23.976Z WARN auth slow request path=/api/prices dur=1232ms
+2026-12-10T14:58:26.403Z INFO orders worker heartbeat ok queue_depth=4
+2026-12-10T14:58:29.616Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:30.566Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:30.698Z INFO catalog request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T14:58:30.935Z WARN checkout db pool saturated, waiters=4
+2026-12-10T14:58:32.369Z INFO checkout GET /health 200 50ms
+2026-12-10T14:58:32.821Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:32.884Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:33.561Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:33.567Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:35.550Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:36.183Z WARN checkout db pool saturated, waiters=9
+2026-12-10T14:58:36.522Z WARN checkout db pool saturated, waiters=7
+2026-12-10T14:58:38.447Z WARN checkout db pool saturated, waiters=0
+2026-12-10T14:58:39.309Z WARN checkout db pool saturated, waiters=3
+2026-12-10T14:58:44.522Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:47.756Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:50.010Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:55.165Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:58:57.613Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:05.020Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T14:59:06.567Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:06.966Z INFO catalog cache hit key=user:94931
+2026-12-10T14:59:08.195Z INFO search cache hit key=user:77424
+2026-12-10T14:59:08.414Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:10.604Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:11.095Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:11.864Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:16.014Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:18.510Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:18.920Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:19.499Z INFO search request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T14:59:20.899Z INFO catalog worker heartbeat ok queue_depth=7
+2026-12-10T14:59:24.250Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:26.726Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:26.986Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:28.477Z INFO payments cache hit key=user:68278
+2026-12-10T14:59:30.477Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:36.189Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:37.378Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:37.992Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:38.146Z WARN checkout db pool saturated, waiters=9
+2026-12-10T14:59:38.582Z DEBUG orders pool stats active=5 idle=6
+2026-12-10T14:59:39.551Z WARN checkout db pool saturated, waiters=8
+2026-12-10T14:59:42.040Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:44.244Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:45.084Z INFO orders GET /health 200 23ms
+2026-12-10T14:59:50.725Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:52.221Z INFO orders request handled path=/api/session status=200 dur=18ms
+2026-12-10T14:59:52.545Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:54.522Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:56.746Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T14:59:59.211Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:00.269Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:01.995Z INFO search request handled path=/api/orders status=200 dur=30ms
+2026-12-10T15:00:03.075Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:05.384Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:00:06.908Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:07.095Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:00:07.307Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:08.414Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:00:10.300Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:00:12.236Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:14.829Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:15.893Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:00:16.251Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:00:20.919Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:24.205Z INFO orders request handled path=/api/session status=200 dur=58ms
+2026-12-10T15:00:25.270Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:25.537Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:00:25.748Z INFO catalog request handled path=/api/session status=200 dur=82ms
+2026-12-10T15:00:28.250Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:31.856Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:00:32.589Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:36.358Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:37.032Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:38.148Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:38.164Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:44.230Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:00:47.363Z INFO auth worker heartbeat ok queue_depth=2
+2026-12-10T15:00:47.544Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:00:50.635Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:51.947Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:53.750Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:54.045Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:00:54.083Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:00:54.877Z INFO catalog request handled path=/api/cart status=200 dur=33ms
+2026-12-10T15:00:57.096Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:00.119Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:00.686Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:00.966Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:04.335Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:01:05.068Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:01:08.400Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:09.206Z INFO checkout request handled path=/api/search status=200 dur=12ms
+2026-12-10T15:01:09.558Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:09.568Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:11.861Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:12.390Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:13.241Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:15.622Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:15.673Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:16.286Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:16.888Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:18.154Z INFO checkout request handled path=/api/cart status=200 dur=20ms
+2026-12-10T15:01:18.727Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:01:19.553Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:20.208Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:20.545Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:01:21.142Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:01:23.575Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:01:23.624Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:24.980Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:25.083Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:25.274Z INFO payments GET /health 200 80ms
+2026-12-10T15:01:25.760Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:01:26.017Z INFO payments GET /health 200 56ms
+2026-12-10T15:01:26.541Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:01:27.199Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:01:28.464Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:31.909Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:01:31.979Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:32.692Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:35.474Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:39.630Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:42.250Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:43.681Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:01:44.869Z INFO search request handled path=/api/items status=200 dur=15ms
+2026-12-10T15:01:46.926Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:01:48.372Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:50.077Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:01:50.260Z INFO payments GET /health 200 62ms
+2026-12-10T15:01:51.566Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:01:54.642Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:54.730Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:54.760Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:01:56.041Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:01.065Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:02.623Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:02:06.227Z INFO auth cache hit key=user:8699
+2026-12-10T15:02:06.913Z INFO catalog request handled path=/api/cart status=200 dur=74ms
+2026-12-10T15:02:10.202Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:02:11.087Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:12.143Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:02:13.612Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:14.417Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:02:17.123Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:21.852Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:22.388Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:22.757Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:24.550Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:02:25.843Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:27.047Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:29.189Z INFO checkout request handled path=/api/orders status=200 dur=47ms
+2026-12-10T15:02:29.285Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:29.982Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:30.274Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:02:30.835Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:32.879Z INFO payments GET /health 200 48ms
+2026-12-10T15:02:32.999Z INFO catalog GET /health 200 87ms
+2026-12-10T15:02:33.845Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:36.919Z INFO auth request handled path=/api/session status=200 dur=17ms
+2026-12-10T15:02:38.086Z INFO catalog cache hit key=user:19790
+2026-12-10T15:02:38.524Z INFO payments cache hit key=user:31257
+2026-12-10T15:02:39.057Z WARN orders slow request path=/api/search dur=993ms
+2026-12-10T15:02:39.210Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:40.222Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:42.704Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:43.306Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:43.375Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:44.683Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:02:45.334Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:45.597Z INFO search request handled path=/api/orders status=200 dur=25ms
+2026-12-10T15:02:45.602Z INFO payments request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T15:02:52.591Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:52.628Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:54.152Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:02:54.573Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T15:02:57.400Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:02:58.642Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:00.596Z INFO orders worker heartbeat ok queue_depth=9
+2026-12-10T15:03:06.166Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:06.563Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:03:10.033Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:11.224Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:16.650Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:19.403Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:20.489Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:23.323Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:23.994Z INFO payments request handled path=/api/session status=200 dur=59ms
+2026-12-10T15:03:27.764Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:28.249Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:28.643Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:31.239Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:33.523Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:03:34.483Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:36.248Z INFO payments GET /health 200 11ms
+2026-12-10T15:03:37.339Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:38.987Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:39.878Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:03:39.964Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:40.883Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:03:41.071Z INFO search request handled path=/api/orders status=200 dur=70ms
+2026-12-10T15:03:41.599Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:42.024Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:42.368Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:42.855Z INFO orders request handled path=/api/orders status=200 dur=53ms
+2026-12-10T15:03:43.135Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:45.044Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:03:47.450Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:48.045Z INFO auth GET /health 200 22ms
+2026-12-10T15:03:49.409Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:50.008Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:52.256Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:58.619Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:03:59.077Z INFO payments request handled path=/api/items status=200 dur=12ms
+2026-12-10T15:04:01.092Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:04:01.136Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:02.723Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:03.994Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:04:04.375Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:05.666Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:04:09.680Z WARN checkout slow request path=/api/cart dur=1183ms
+2026-12-10T15:04:10.756Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:11.046Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:04:11.744Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:04:13.366Z INFO orders request handled path=/api/orders status=200 dur=64ms
+2026-12-10T15:04:14.840Z WARN auth slow request path=/api/prices dur=990ms
+2026-12-10T15:04:16.752Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:17.350Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:04:18.518Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:18.552Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:20.635Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:21.203Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:04:22.006Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:23.847Z INFO search cache hit key=user:10511
+2026-12-10T15:04:24.333Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:04:25.559Z INFO search request handled path=/api/cart status=200 dur=76ms
+2026-12-10T15:04:28.966Z INFO catalog request handled path=/api/items status=200 dur=6ms
+2026-12-10T15:04:30.504Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:04:32.603Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:33.979Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:34.734Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:35.253Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:37.759Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:04:38.534Z INFO catalog request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T15:04:40.515Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:43.577Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:44.145Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:47.140Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:47.959Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:04:49.074Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:04:52.957Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T15:04:53.238Z INFO orders GET /health 200 36ms
+2026-12-10T15:04:58.629Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:02.709Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:02.944Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:06.688Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:05:09.382Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:05:10.107Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:10.588Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:05:11.832Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:14.491Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:15.380Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:20.584Z INFO checkout request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:05:22.026Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:22.563Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:22.592Z INFO search GET /health 200 22ms
+2026-12-10T15:05:22.764Z INFO orders request handled path=/api/search status=200 dur=52ms
+2026-12-10T15:05:23.689Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:28.518Z INFO auth cache hit key=user:41011
+2026-12-10T15:05:32.411Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:32.502Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:34.871Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:05:46.188Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:46.366Z INFO search cache hit key=user:80947
+2026-12-10T15:05:46.652Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:05:48.188Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:05:48.625Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:48.898Z INFO orders cache hit key=user:67492
+2026-12-10T15:05:49.074Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:49.697Z INFO orders cache hit key=user:1559
+2026-12-10T15:05:52.681Z INFO search GET /health 200 88ms
+2026-12-10T15:05:53.942Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:56.002Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:05:59.706Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:06:00.067Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:00.580Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:02.273Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:02.357Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:06:05.107Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:05.832Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:06.546Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:07.602Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:06:07.916Z INFO catalog GET /health 200 70ms
+2026-12-10T15:06:11.102Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:06:19.024Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:06:22.227Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:23.030Z INFO checkout request handled path=/api/prices status=200 dur=51ms
+2026-12-10T15:06:24.013Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:06:24.151Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:26.495Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T15:06:36.252Z INFO search request handled path=/api/items status=200 dur=88ms
+2026-12-10T15:06:36.379Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:39.083Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:06:39.608Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:39.996Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:40.623Z INFO auth request handled path=/api/orders status=200 dur=59ms
+2026-12-10T15:06:41.179Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:41.971Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:42.715Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:46.916Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:47.470Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:50.482Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:06:55.683Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:06:55.947Z INFO auth GET /health 200 79ms
+2026-12-10T15:06:59.263Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:06:59.374Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:00.443Z INFO checkout request handled path=/api/prices status=200 dur=90ms
+2026-12-10T15:07:02.999Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:07:03.953Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:06.079Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:07.946Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:08.019Z INFO catalog request handled path=/api/orders status=200 dur=69ms
+2026-12-10T15:07:08.955Z INFO payments worker heartbeat ok queue_depth=1
+2026-12-10T15:07:09.826Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:09.874Z INFO payments cache hit key=user:46868
+2026-12-10T15:07:10.157Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:10.553Z INFO orders cache hit key=user:58057
+2026-12-10T15:07:11.028Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:11.414Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:12.678Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:13.456Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:19.439Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:20.383Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:21.594Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:23.161Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:07:23.499Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:27.655Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:30.733Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:07:36.738Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:07:37.195Z INFO checkout GET /health 200 64ms
+2026-12-10T15:07:39.825Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:44.703Z INFO payments GET /health 200 27ms
+2026-12-10T15:07:46.713Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:07:47.379Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:07:48.220Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:07:49.238Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:07:52.084Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:52.310Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:07:56.562Z INFO search request handled path=/api/orders status=200 dur=11ms
+2026-12-10T15:07:56.885Z INFO auth request handled path=/api/search status=200 dur=75ms
+2026-12-10T15:07:58.635Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:08:00.919Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:01.146Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:01.559Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:08:02.485Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:03.246Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:03.726Z DEBUG checkout pool stats active=7 idle=1
+2026-12-10T15:08:03.882Z INFO checkout request handled path=/api/search status=200 dur=69ms
+2026-12-10T15:08:03.919Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:09.675Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:11.377Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:11.824Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:08:13.172Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:13.351Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:16.830Z INFO auth cache hit key=user:33890
+2026-12-10T15:08:17.161Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:08:17.438Z INFO orders request handled path=/api/cart status=200 dur=15ms
+2026-12-10T15:08:18.416Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:20.499Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:23.654Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:24.004Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:28.146Z WARN search slow request path=/api/cart dur=1202ms
+2026-12-10T15:08:29.351Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:30.479Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:30.535Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:31.091Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:32.699Z INFO checkout GET /health 200 44ms
+2026-12-10T15:08:35.716Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:39.331Z INFO catalog request handled path=/api/search status=200 dur=10ms
+2026-12-10T15:08:39.758Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:08:42.624Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:46.461Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:49.874Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:50.213Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:08:52.311Z INFO checkout request handled path=/api/orders status=200 dur=90ms
+2026-12-10T15:08:52.335Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:52.894Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:53.513Z DEBUG payments pool stats active=8 idle=2
+2026-12-10T15:08:56.821Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:08:57.097Z INFO payments worker heartbeat ok queue_depth=9
+2026-12-10T15:08:57.742Z INFO search cache hit key=user:31876
+2026-12-10T15:08:58.894Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:00.217Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:09:01.747Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:03.460Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:09:03.511Z INFO checkout request handled path=/api/cart status=200 dur=66ms
+2026-12-10T15:09:05.164Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:07.873Z INFO search GET /health 200 68ms
+2026-12-10T15:09:08.992Z WARN payments slow request path=/api/session dur=1564ms
+2026-12-10T15:09:09.770Z INFO payments scheduled job sync_prices finished in 42ms
+2026-12-10T15:09:16.822Z INFO auth worker heartbeat ok queue_depth=8
+2026-12-10T15:09:17.263Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:19.456Z INFO catalog request handled path=/api/orders status=200 dur=89ms
+2026-12-10T15:09:20.431Z INFO checkout request handled path=/api/session status=200 dur=12ms
+2026-12-10T15:09:20.771Z INFO catalog GET /health 200 62ms
+2026-12-10T15:09:21.206Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:26.084Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:09:28.046Z INFO checkout cache hit key=user:71496
+2026-12-10T15:09:28.154Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:28.648Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:29.292Z WARN auth slow request path=/api/orders dur=1526ms
+2026-12-10T15:09:29.752Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:33.295Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:09:33.297Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:33.874Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:34.184Z WARN payments slow request path=/api/orders dur=1070ms
+2026-12-10T15:09:35.726Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:09:37.082Z INFO auth scheduled job sync_prices finished in 59ms
+2026-12-10T15:09:39.610Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:44.729Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:45.256Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:45.712Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:46.569Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:48.975Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:49.083Z INFO orders GET /health 200 43ms
+2026-12-10T15:09:49.386Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:49.939Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:52.255Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:54.416Z INFO search cache hit key=user:86947
+2026-12-10T15:09:54.732Z INFO orders GET /health 200 13ms
+2026-12-10T15:09:57.928Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:09:59.605Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:05.169Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:05.427Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:05.867Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:07.847Z INFO search request handled path=/api/search status=200 dur=77ms
+2026-12-10T15:10:09.380Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:10.260Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:12.447Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:13.808Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:13.856Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:14.573Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:10:17.437Z INFO auth request handled path=/api/search status=200 dur=15ms
+2026-12-10T15:10:19.917Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:21.405Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:25.577Z DEBUG payments pool stats active=9 idle=5
+2026-12-10T15:10:27.235Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:10:28.178Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:10:35.322Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:10:38.239Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:10:41.511Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:10:44.622Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:44.684Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:45.222Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:46.328Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:10:46.930Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:47.728Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:10:50.518Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:51.440Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:51.859Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:55.833Z INFO search scheduled job sync_prices finished in 88ms
+2026-12-10T15:10:56.507Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:57.706Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:10:58.663Z INFO auth worker heartbeat ok queue_depth=4
+2026-12-10T15:10:58.779Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:00.691Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:11:00.877Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:02.320Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:03.224Z INFO auth GET /health 200 27ms
+2026-12-10T15:11:03.330Z INFO auth scheduled job sync_prices finished in 36ms
+2026-12-10T15:11:04.188Z DEBUG auth pool stats active=6 idle=0
+2026-12-10T15:11:04.355Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:07.248Z INFO payments request handled path=/api/session status=200 dur=5ms
+2026-12-10T15:11:07.391Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:07.508Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:08.324Z INFO payments GET /health 200 12ms
+2026-12-10T15:11:10.770Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:11:23.823Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:24.380Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:24.438Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:24.815Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:28.018Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:11:28.646Z INFO catalog cache hit key=user:40079
+2026-12-10T15:11:29.590Z DEBUG catalog pool stats active=0 idle=5
+2026-12-10T15:11:31.781Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:33.775Z INFO search request handled path=/api/cart status=200 dur=6ms
+2026-12-10T15:11:38.129Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:39.733Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T15:11:42.179Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:43.380Z INFO search request handled path=/api/cart status=200 dur=87ms
+2026-12-10T15:11:44.351Z INFO checkout request handled path=/api/users/me status=200 dur=49ms
+2026-12-10T15:11:45.303Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:11:45.840Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:46.294Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:47.647Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:47.920Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:11:48.306Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:51.868Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:53.065Z INFO auth cache hit key=user:82325
+2026-12-10T15:11:55.470Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:55.935Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:11:56.858Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:57.719Z INFO checkout GET /health 200 37ms
+2026-12-10T15:11:58.322Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:11:58.383Z INFO orders cache hit key=user:82778
+2026-12-10T15:11:59.574Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T15:12:00.487Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:00.749Z INFO payments GET /health 200 64ms
+2026-12-10T15:12:02.391Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:12:02.884Z INFO orders GET /health 200 90ms
+2026-12-10T15:12:04.457Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:12:06.282Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:07.622Z INFO payments request handled path=/api/session status=200 dur=29ms
+2026-12-10T15:12:09.553Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:10.999Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:11.198Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:11.993Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:12.040Z INFO auth request handled path=/api/session status=200 dur=17ms
+2026-12-10T15:12:12.590Z DEBUG auth pool stats active=8 idle=6
+2026-12-10T15:12:13.123Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:14.220Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:14.659Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:15.260Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:15.406Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:12:20.721Z INFO catalog worker heartbeat ok queue_depth=9
+2026-12-10T15:12:22.317Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:24.146Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:25.428Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:25.453Z INFO orders GET /health 200 76ms
+2026-12-10T15:12:26.174Z INFO orders cache hit key=user:37544
+2026-12-10T15:12:29.096Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:12:31.116Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:12:31.183Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:32.893Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:33.965Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:12:34.530Z INFO payments scheduled job sync_prices finished in 72ms
+2026-12-10T15:12:34.700Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T15:12:35.405Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:36.280Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:12:36.550Z INFO auth cache hit key=user:88194
+2026-12-10T15:12:41.019Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:41.984Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:42.777Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:44.403Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:44.437Z INFO checkout GET /health 200 74ms
+2026-12-10T15:12:44.757Z INFO auth request handled path=/api/prices status=200 dur=22ms
+2026-12-10T15:12:47.797Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:49.488Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:12:52.476Z INFO payments GET /health 200 52ms
+2026-12-10T15:12:53.699Z INFO catalog cache hit key=user:96070
+2026-12-10T15:12:54.151Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:12:54.712Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:12:54.852Z INFO orders request handled path=/api/search status=200 dur=11ms
+2026-12-10T15:12:57.329Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:01.677Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:04.435Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:04.922Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:05.035Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T15:13:05.043Z INFO checkout request handled path=/api/session status=200 dur=87ms
+2026-12-10T15:13:07.145Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:10.031Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:12.457Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:14.061Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:15.853Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:16.461Z INFO checkout cache hit key=user:61829
+2026-12-10T15:13:21.411Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:23.597Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:23.631Z DEBUG payments pool stats active=7 idle=1
+2026-12-10T15:13:23.876Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:28.627Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:30.473Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:31.715Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:33.554Z INFO search request handled path=/api/cart status=200 dur=34ms
+2026-12-10T15:13:34.670Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:13:35.226Z INFO payments worker heartbeat ok queue_depth=8
+2026-12-10T15:13:35.536Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:36.219Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:36.478Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:37.792Z DEBUG catalog pool stats active=6 idle=4
+2026-12-10T15:13:38.096Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:38.390Z INFO catalog request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:13:39.001Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:40.999Z INFO orders GET /health 200 53ms
+2026-12-10T15:13:41.651Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:42.123Z INFO search worker heartbeat ok queue_depth=6
+2026-12-10T15:13:42.261Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:43.079Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:44.505Z INFO orders GET /health 200 62ms
+2026-12-10T15:13:48.826Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:49.035Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:13:49.071Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:50.206Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:13:51.577Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:53.218Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:54.765Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:13:55.956Z INFO payments GET /health 200 9ms
+2026-12-10T15:13:56.191Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:13:59.205Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:14:01.227Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:14:02.423Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:04.017Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:14:04.360Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:04.552Z INFO orders cache hit key=user:7008
+2026-12-10T15:14:06.016Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:08.595Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:09.190Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:12.740Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:14.383Z INFO auth GET /health 200 64ms
+2026-12-10T15:14:16.293Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:17.392Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:18.767Z INFO payments GET /health 200 53ms
+2026-12-10T15:14:20.769Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:21.783Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:26.255Z INFO catalog cache hit key=user:84766
+2026-12-10T15:14:26.810Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:28.602Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:30.976Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:14:31.761Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:31.811Z INFO auth request handled path=/api/search status=200 dur=19ms
+2026-12-10T15:14:32.204Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:32.639Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:14:34.911Z DEBUG auth pool stats active=5 idle=8
+2026-12-10T15:14:36.402Z INFO search request handled path=/api/session status=200 dur=6ms
+2026-12-10T15:14:37.987Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:14:40.794Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:45.922Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:14:46.768Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:14:47.749Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:48.781Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:50.948Z INFO checkout worker heartbeat ok queue_depth=6
+2026-12-10T15:14:51.998Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:54.451Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:54.799Z INFO auth request handled path=/api/orders status=200 dur=53ms
+2026-12-10T15:14:54.903Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:14:55.741Z WARN catalog slow request path=/api/prices dur=1218ms
+2026-12-10T15:14:56.807Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:57.813Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:14:59.531Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:02.153Z INFO auth request handled path=/api/session status=200 dur=79ms
+2026-12-10T15:15:02.428Z INFO payments GET /health 200 50ms
+2026-12-10T15:15:04.162Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:05.952Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:07.347Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:08.637Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:09.514Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:11.188Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:18.411Z INFO checkout worker heartbeat ok queue_depth=0
+2026-12-10T15:15:20.728Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:21.839Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:15:22.287Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:22.840Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:22.930Z INFO orders cache hit key=user:55824
+2026-12-10T15:15:23.572Z WARN catalog slow request path=/api/items dur=1435ms
+2026-12-10T15:15:25.233Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:27.589Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:30.176Z INFO checkout GET /health 200 52ms
+2026-12-10T15:15:30.831Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:31.688Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:37.359Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:38.463Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:39.303Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:41.550Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:15:47.596Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:48.210Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:52.717Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:15:56.003Z INFO auth worker heartbeat ok queue_depth=3
+2026-12-10T15:15:58.269Z INFO search request handled path=/api/search status=200 dur=55ms
+2026-12-10T15:15:58.328Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:16:00.370Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:01.645Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:16:07.050Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:08.285Z INFO auth cache hit key=user:52692
+2026-12-10T15:16:09.205Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:16:14.201Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:15.978Z INFO auth request handled path=/api/session status=200 dur=56ms
+2026-12-10T15:16:18.950Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:16:20.710Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:20.734Z INFO orders request handled path=/api/search status=200 dur=81ms
+2026-12-10T15:16:25.030Z INFO checkout request handled path=/api/cart status=200 dur=60ms
+2026-12-10T15:16:25.530Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:26.410Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:28.448Z INFO orders cache hit key=user:62343
+2026-12-10T15:16:29.280Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:29.421Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:16:31.583Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:16:34.268Z INFO orders GET /health 200 34ms
+2026-12-10T15:16:35.387Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:37.560Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:38.571Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:39.509Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:39.735Z DEBUG search pool stats active=8 idle=5
+2026-12-10T15:16:41.013Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:16:43.401Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:16:45.257Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:46.496Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:47.659Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:49.319Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:50.331Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:55.011Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:16:55.305Z INFO catalog request handled path=/api/session status=200 dur=90ms
+2026-12-10T15:16:57.430Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:16:58.638Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:16:59.727Z INFO checkout request handled path=/api/prices status=200 dur=58ms
+2026-12-10T15:17:00.768Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:05.391Z INFO auth request handled path=/api/cart status=200 dur=40ms
+2026-12-10T15:17:07.699Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:09.349Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:09.354Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:17:11.090Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:17:11.423Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:13.378Z INFO payments cache hit key=user:66749
+2026-12-10T15:17:13.736Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:17.212Z INFO catalog request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:17:18.550Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:18.887Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:20.701Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:17:24.805Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:25.641Z INFO auth request handled path=/api/session status=200 dur=20ms
+2026-12-10T15:17:26.801Z INFO auth request handled path=/api/orders status=200 dur=54ms
+2026-12-10T15:17:27.522Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:29.776Z WARN catalog slow request path=/api/search dur=1135ms
+2026-12-10T15:17:30.407Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:31.388Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:33.951Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:36.126Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:38.548Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:40.885Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:17:41.856Z INFO catalog cache hit key=user:38366
+2026-12-10T15:17:43.029Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:17:44.597Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:44.734Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:46.635Z INFO payments request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T15:17:49.111Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:17:56.979Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:17:57.003Z INFO payments request handled path=/api/items status=200 dur=25ms
+2026-12-10T15:17:57.209Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:17:57.215Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:17:59.837Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:00.636Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:01.768Z INFO payments worker heartbeat ok queue_depth=6
+2026-12-10T15:18:01.942Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:10.123Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:10.467Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:11.137Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:18:13.940Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:14.435Z DEBUG payments pool stats active=3 idle=4
+2026-12-10T15:18:16.241Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:18:17.907Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:18:20.126Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:18:20.569Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:21.930Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:22.547Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:25.409Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:18:25.564Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:18:26.326Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:28.549Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:18:29.632Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:30.246Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:31.689Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:32.595Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:18:34.411Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:18:36.537Z INFO payments cache hit key=user:30599
+2026-12-10T15:18:36.988Z INFO search request handled path=/api/session status=200 dur=65ms
+2026-12-10T15:18:37.158Z INFO search cache hit key=user:97932
+2026-12-10T15:18:37.218Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:18:38.895Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:40.440Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:45.719Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:50.447Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:50.699Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:53.044Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:53.792Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:57.941Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:18:59.988Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:19:00.272Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:19:04.011Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:09.673Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:09.809Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:11.946Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:12.728Z INFO orders request handled path=/api/items status=200 dur=83ms
+2026-12-10T15:19:14.744Z INFO auth cache hit key=user:50140
+2026-12-10T15:19:15.486Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:19:15.854Z INFO checkout GET /health 200 65ms
+2026-12-10T15:19:17.128Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:19:20.148Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:21.155Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:23.384Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:19:25.018Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:26.931Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:26.987Z INFO orders request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:19:31.545Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:19:31.817Z INFO auth worker heartbeat ok queue_depth=1
+2026-12-10T15:19:32.470Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:19:32.727Z INFO orders GET /health 200 29ms
+2026-12-10T15:19:33.528Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:34.161Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:34.962Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:36.567Z INFO catalog cache hit key=user:57540
+2026-12-10T15:19:37.338Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:19:40.167Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:19:42.569Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:42.644Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:43.425Z INFO checkout request handled path=/api/items status=200 dur=44ms
+2026-12-10T15:19:43.879Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:19:48.048Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:51.022Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:51.924Z INFO orders cache hit key=user:48130
+2026-12-10T15:19:52.595Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:19:52.626Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:19:53.017Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:53.668Z INFO payments cache hit key=user:50621
+2026-12-10T15:19:53.849Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:19:56.400Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:19:58.106Z INFO auth request handled path=/api/cart status=200 dur=8ms
+2026-12-10T15:20:01.920Z DEBUG payments pool stats active=8 idle=5
+2026-12-10T15:20:03.768Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:20:06.008Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:13.527Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:16.197Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:17.907Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:22.958Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:25.566Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:20:26.478Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:29.596Z INFO checkout GET /health 200 17ms
+2026-12-10T15:20:30.792Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:33.588Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:36.163Z DEBUG payments pool stats active=4 idle=5
+2026-12-10T15:20:39.775Z INFO search worker heartbeat ok queue_depth=9
+2026-12-10T15:20:43.021Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:43.518Z INFO checkout GET /health 200 77ms
+2026-12-10T15:20:43.934Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:44.182Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:49.081Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:20:49.295Z INFO search cache hit key=user:14487
+2026-12-10T15:20:49.656Z INFO checkout request handled path=/api/search status=200 dur=5ms
+2026-12-10T15:20:52.049Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:20:52.083Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:52.293Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:53.377Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:20:56.962Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:20:57.357Z INFO payments worker heartbeat ok queue_depth=0
+2026-12-10T15:20:57.521Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:20:58.699Z INFO checkout GET /health 200 15ms
+2026-12-10T15:21:02.832Z INFO payments request handled path=/api/cart status=200 dur=74ms
+2026-12-10T15:21:03.736Z INFO auth GET /health 200 79ms
+2026-12-10T15:21:04.336Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:04.518Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:04.642Z INFO payments cache hit key=user:87370
+2026-12-10T15:21:07.410Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:21:15.468Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:16.003Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:16.732Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:21:17.430Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:21:19.474Z INFO catalog cache hit key=user:83350
+2026-12-10T15:21:24.143Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:21:24.224Z INFO search GET /health 200 18ms
+2026-12-10T15:21:27.699Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:29.611Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:37.636Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:38.925Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:39.835Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:41.858Z INFO catalog GET /health 200 61ms
+2026-12-10T15:21:42.262Z INFO checkout cache hit key=user:67982
+2026-12-10T15:21:42.695Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:42.859Z INFO payments worker heartbeat ok queue_depth=2
+2026-12-10T15:21:43.956Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:45.349Z INFO auth request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T15:21:46.001Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:21:47.193Z INFO catalog request handled path=/api/orders status=200 dur=9ms
+2026-12-10T15:21:48.314Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:49.772Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:50.300Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:50.952Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:51.157Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:53.380Z INFO search GET /health 200 38ms
+2026-12-10T15:21:53.630Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:54.234Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:55.257Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:21:57.405Z INFO search worker heartbeat ok queue_depth=7
+2026-12-10T15:22:00.613Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:00.842Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:01.999Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:02.016Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:02.047Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:04.463Z INFO catalog worker heartbeat ok queue_depth=8
+2026-12-10T15:22:08.392Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:08.708Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:22:09.667Z INFO orders GET /health 200 36ms
+2026-12-10T15:22:10.419Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:12.805Z INFO checkout request handled path=/api/search status=200 dur=5ms
+2026-12-10T15:22:13.103Z INFO payments GET /health 200 53ms
+2026-12-10T15:22:13.665Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:15.896Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:16.746Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:22:19.499Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:22.759Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:23.732Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:25.453Z INFO payments GET /health 200 8ms
+2026-12-10T15:22:25.511Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:29.989Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:22:30.424Z INFO catalog request handled path=/api/items status=200 dur=64ms
+2026-12-10T15:22:30.822Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:22:31.400Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:22:31.636Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:34.228Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:22:35.315Z INFO search scheduled job sync_prices finished in 60ms
+2026-12-10T15:22:36.779Z INFO auth GET /health 200 52ms
+2026-12-10T15:22:37.591Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:22:38.386Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:22:42.462Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:42.827Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:44.096Z INFO orders request handled path=/api/orders status=200 dur=78ms
+2026-12-10T15:22:44.655Z INFO catalog request handled path=/api/session status=200 dur=28ms
+2026-12-10T15:22:45.428Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:22:47.218Z INFO catalog request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T15:22:47.316Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:22:48.676Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:50.281Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:51.225Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:52.468Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:52.508Z INFO search GET /health 200 60ms
+2026-12-10T15:22:52.579Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:22:53.743Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:22:55.537Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:00.579Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:01.480Z INFO payments GET /health 200 44ms
+2026-12-10T15:23:01.728Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:23:04.834Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:23:06.705Z INFO catalog request handled path=/api/session status=200 dur=81ms
+2026-12-10T15:23:07.025Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:09.920Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:23:13.364Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:14.069Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:23:16.080Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:18.760Z INFO orders GET /health 200 17ms
+2026-12-10T15:23:21.499Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:23:24.631Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:26.283Z INFO auth worker heartbeat ok queue_depth=0
+2026-12-10T15:23:28.316Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:29.655Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:30.832Z INFO payments request handled path=/api/cart status=200 dur=40ms
+2026-12-10T15:23:39.187Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:40.169Z INFO checkout worker heartbeat ok queue_depth=3
+2026-12-10T15:23:40.568Z INFO checkout GET /health 200 69ms
+2026-12-10T15:23:42.945Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:47.579Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:48.574Z DEBUG catalog pool stats active=3 idle=6
+2026-12-10T15:23:51.706Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:52.138Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:23:53.471Z INFO catalog scheduled job sync_prices finished in 57ms
+2026-12-10T15:23:54.155Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:23:54.169Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:54.747Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:56.093Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:23:57.086Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:58.410Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:23:58.547Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:23:59.960Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:03.370Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:06.710Z WARN catalog slow request path=/api/session dur=1557ms
+2026-12-10T15:24:07.027Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:07.352Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:08.452Z INFO auth cache hit key=user:78301
+2026-12-10T15:24:09.214Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:24:10.162Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T15:24:12.072Z INFO auth cache hit key=user:91414
+2026-12-10T15:24:18.006Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:24:19.806Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:23.826Z INFO checkout worker heartbeat ok queue_depth=5
+2026-12-10T15:24:24.139Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:24.302Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:24.370Z INFO auth GET /health 200 69ms
+2026-12-10T15:24:24.512Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:26.767Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:24:27.065Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:24:27.395Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:24:28.518Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:29.748Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:24:30.764Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:31.395Z INFO search scheduled job sync_prices finished in 34ms
+2026-12-10T15:24:31.626Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:33.325Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:24:34.754Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:38.138Z INFO search GET /health 200 19ms
+2026-12-10T15:24:39.970Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:41.605Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:24:48.550Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:24:51.759Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:24:53.756Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:24:54.613Z INFO search request handled path=/api/cart status=200 dur=28ms
+2026-12-10T15:24:54.885Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:57.026Z INFO checkout request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T15:24:57.520Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:58.032Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:58.329Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:24:59.315Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:02.640Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:04.824Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:10.523Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:25:11.931Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:25:12.414Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:14.567Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:17.748Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:18.370Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:19.893Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:23.213Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:27.714Z INFO search request handled path=/api/prices status=200 dur=54ms
+2026-12-10T15:25:31.334Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:31.865Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:25:32.094Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:33.800Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:37.061Z INFO orders request handled path=/api/orders status=200 dur=64ms
+2026-12-10T15:25:38.538Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:42.484Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:43.029Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:44.766Z INFO orders request handled path=/api/items status=200 dur=17ms
+2026-12-10T15:25:44.955Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:46.907Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:49.622Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T15:25:49.665Z INFO auth request handled path=/api/session status=200 dur=40ms
+2026-12-10T15:25:49.718Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:25:54.387Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:54.897Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:25:55.096Z INFO search worker heartbeat ok queue_depth=1
+2026-12-10T15:25:55.749Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:25:56.828Z INFO checkout request handled path=/api/session status=200 dur=49ms
+2026-12-10T15:25:59.508Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:25:59.915Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:26:00.717Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:01.485Z DEBUG orders pool stats active=0 idle=3
+2026-12-10T15:26:02.659Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:26:05.480Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:26:05.532Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:26:07.939Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:08.474Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:12.470Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:15.438Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:17.689Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:26:18.664Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:18.720Z WARN payments slow request path=/api/users/me dur=1582ms
+2026-12-10T15:26:18.736Z INFO catalog worker heartbeat ok queue_depth=4
+2026-12-10T15:26:18.753Z INFO orders request handled path=/api/cart status=200 dur=8ms
+2026-12-10T15:26:19.195Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:26:19.876Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:26:22.678Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:23.133Z WARN payments slow request path=/api/session dur=1470ms
+2026-12-10T15:26:24.945Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:26.406Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:26.746Z INFO payments cache hit key=user:38927
+2026-12-10T15:26:28.246Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:26:28.372Z INFO payments scheduled job sync_prices finished in 50ms
+2026-12-10T15:26:32.193Z INFO checkout cache hit key=user:86154
+2026-12-10T15:26:32.477Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:26:34.235Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:34.626Z INFO payments GET /health 200 56ms
+2026-12-10T15:26:35.432Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:26:35.569Z INFO catalog GET /health 200 11ms
+2026-12-10T15:26:35.880Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:37.217Z INFO payments request handled path=/api/orders status=200 dur=10ms
+2026-12-10T15:26:38.332Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:26:38.356Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:38.968Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:41.506Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:42.557Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:26:45.093Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:26:46.072Z INFO search request handled path=/api/prices status=200 dur=47ms
+2026-12-10T15:26:46.520Z INFO auth request handled path=/api/search status=200 dur=62ms
+2026-12-10T15:26:47.653Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:47.824Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:26:50.791Z INFO orders GET /health 200 83ms
+2026-12-10T15:26:50.821Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:26:52.492Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:26:55.448Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:26:56.276Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:26:58.195Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:26:59.792Z INFO payments worker heartbeat ok queue_depth=7
+2026-12-10T15:26:59.814Z INFO catalog request handled path=/api/prices status=200 dur=61ms
+2026-12-10T15:27:04.607Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:04.660Z INFO catalog GET /health 200 29ms
+2026-12-10T15:27:05.969Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:27:06.274Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:27:08.269Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:27:08.478Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:27:09.337Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:10.331Z INFO auth cache hit key=user:24444
+2026-12-10T15:27:14.050Z INFO search GET /health 200 4ms
+2026-12-10T15:27:14.910Z WARN checkout db pool saturated, waiters=8
+2026-12-10T15:27:15.599Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:16.920Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:17.363Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:27:17.671Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:19.450Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:27:21.286Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:22.082Z WARN payments slow request path=/api/session dur=1370ms
+2026-12-10T15:27:23.668Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:23.811Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:24.605Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:25.463Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:25.794Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:25.821Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:25.962Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:27.697Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:27:29.960Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:32.280Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:36.241Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:39.702Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:39.714Z DEBUG catalog pool stats active=7 idle=9
+2026-12-10T15:27:41.600Z INFO search cache hit key=user:95701
+2026-12-10T15:27:41.708Z INFO orders GET /health 200 62ms
+2026-12-10T15:27:42.249Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:42.270Z DEBUG checkout pool stats active=7 idle=4
+2026-12-10T15:27:42.896Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:43.115Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:27:47.293Z WARN checkout db pool saturated, waiters=6
+2026-12-10T15:27:51.434Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:51.447Z INFO checkout request handled path=/api/orders status=200 dur=7ms
+2026-12-10T15:27:53.682Z INFO search worker heartbeat ok queue_depth=8
+2026-12-10T15:27:55.315Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:55.699Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:27:57.560Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:27:58.849Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:00.383Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:02.110Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:28:05.520Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:28:07.893Z WARN search slow request path=/api/prices dur=1342ms
+2026-12-10T15:28:08.071Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:08.974Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:28:10.064Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:11.562Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:12.141Z INFO payments cache hit key=user:60952
+2026-12-10T15:28:12.320Z INFO payments scheduled job sync_prices finished in 20ms
+2026-12-10T15:28:12.442Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:14.922Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:15.936Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:16.802Z INFO orders cache hit key=user:79450
+2026-12-10T15:28:17.277Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:17.277Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:17.481Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:22.448Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:22.820Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:28:25.422Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:26.021Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:26.740Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:27.017Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:28:28.326Z INFO orders worker heartbeat ok queue_depth=3
+2026-12-10T15:28:28.700Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:28:30.766Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:32.312Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:32.834Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:33.555Z WARN checkout db pool saturated, waiters=2
+2026-12-10T15:28:33.989Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:35.142Z INFO orders cache hit key=user:77041
+2026-12-10T15:28:36.736Z WARN checkout db pool saturated, waiters=1
+2026-12-10T15:28:37.971Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:39.151Z INFO auth worker heartbeat ok queue_depth=7
+2026-12-10T15:28:43.284Z INFO auth scheduled job sync_prices finished in 80ms
+2026-12-10T15:28:43.379Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:46.972Z INFO checkout worker heartbeat ok queue_depth=4
+2026-12-10T15:28:48.313Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:48.374Z INFO catalog GET /health 200 37ms
+2026-12-10T15:28:50.917Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:51.890Z INFO catalog request handled path=/api/users/me status=200 dur=45ms
+2026-12-10T15:28:52.306Z WARN checkout db pool saturated, waiters=5
+2026-12-10T15:28:52.358Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:52.990Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:54.068Z INFO checkout request handled path=/api/orders status=200 dur=7ms
+2026-12-10T15:28:54.928Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:28:55.989Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:28:56.046Z INFO orders GET /health 200 12ms
+2026-12-10T15:28:58.538Z INFO checkout GET /health 200 7ms
+2026-12-10T15:28:59.051Z INFO payments GET /health 200 70ms
+2026-12-10T15:28:59.055Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:29:01.753Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:03.010Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:03.531Z INFO orders request handled path=/api/items status=200 dur=84ms
+2026-12-10T15:29:04.273Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:07.533Z INFO checkout cache hit key=user:37573
+2026-12-10T15:29:07.789Z INFO orders worker heartbeat ok queue_depth=4
+2026-12-10T15:29:09.068Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:10.477Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:10.779Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:10.787Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:11.372Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:29:13.327Z INFO search request handled path=/api/prices status=200 dur=46ms
+2026-12-10T15:29:15.500Z INFO checkout GET /health 200 84ms
+2026-12-10T15:29:16.729Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:18.797Z WARN checkout db pool saturated, waiters=7
+2026-12-10T15:29:25.715Z DEBUG auth pool stats active=2 idle=2
+2026-12-10T15:29:26.402Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:29:29.042Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:29.058Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:30.355Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:32.631Z WARN checkout db pool saturated, waiters=4
+2026-12-10T15:29:37.071Z INFO catalog request handled path=/api/items status=200 dur=68ms
+2026-12-10T15:29:37.261Z INFO auth request handled path=/api/orders status=200 dur=20ms
+2026-12-10T15:29:38.856Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:41.443Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:43.066Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:43.810Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:46.660Z INFO search cache hit key=user:26715
+2026-12-10T15:29:47.773Z WARN checkout db pool saturated, waiters=9
+2026-12-10T15:29:47.966Z INFO auth request handled path=/api/prices status=200 dur=33ms
+2026-12-10T15:29:51.173Z WARN checkout db pool saturated, waiters=0
+2026-12-10T15:29:52.211Z WARN checkout db pool saturated, waiters=3
+2026-12-10T15:29:58.615Z INFO auth request handled path=/api/users/me status=200 dur=51ms
+2026-12-10T15:29:59.007Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:59.460Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:29:59.831Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:30:02.590Z ERROR checkout timeout acquiring connection from pool after 30000ms (active=10, max=10)
+2026-12-10T15:30:07.821Z INFO catalog cache hit key=user:11019

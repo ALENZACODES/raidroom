@@ -1,0 +1,1669 @@
+2026-12-10T14:00:28.384Z INFO profile cache hit key=user:23727
+2026-12-10T14:00:30.515Z INFO notify cache hit key=user:21706
+2026-12-10T14:00:30.624Z INFO profile cache hit key=user:44679
+2026-12-10T14:00:33.130Z DEBUG inventory pool stats active=0 idle=9
+2026-12-10T14:00:58.723Z INFO shipping cache hit key=user:9392
+2026-12-10T14:00:59.897Z INFO inventory request handled path=/api/session status=200 dur=74ms
+2026-12-10T14:01:00.762Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:01:01.844Z INFO profile cache hit key=user:57489
+2026-12-10T14:01:08.114Z INFO profile request handled path=/api/search status=200 dur=4ms
+2026-12-10T14:01:09.260Z INFO shipping request handled path=/api/orders status=200 dur=88ms
+2026-12-10T14:01:12.059Z INFO profile GET /health 200 72ms
+2026-12-10T14:01:15.351Z INFO inventory GET /health 200 60ms
+2026-12-10T14:01:17.294Z INFO gateway cache hit key=user:90041
+2026-12-10T14:01:22.198Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:01:24.912Z INFO inventory request handled path=/api/items status=200 dur=37ms
+2026-12-10T14:01:26.212Z INFO inventory request handled path=/api/items status=200 dur=46ms
+2026-12-10T14:01:37.581Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:01:42.820Z DEBUG notify pool stats active=8 idle=1
+2026-12-10T14:01:45.968Z WARN billing slow request path=/api/orders dur=1211ms
+2026-12-10T14:01:49.586Z INFO shipping request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:01:51.379Z INFO inventory scheduled job sync_prices finished in 8ms
+2026-12-10T14:01:55.310Z WARN gateway slow request path=/api/orders dur=1298ms
+2026-12-10T14:02:00.170Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:02:01.221Z DEBUG gateway pool stats active=8 idle=9
+2026-12-10T14:02:06.030Z INFO inventory request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:02:10.466Z INFO gateway cache hit key=user:9266
+2026-12-10T14:02:12.153Z INFO profile cache hit key=user:49182
+2026-12-10T14:02:21.242Z INFO notify request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T14:02:47.073Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:02:51.050Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:02:53.179Z INFO notify cache hit key=user:96884
+2026-12-10T14:02:57.320Z INFO billing request handled path=/api/orders status=200 dur=69ms
+2026-12-10T14:02:57.851Z INFO profile cache hit key=user:15296
+2026-12-10T14:03:03.517Z INFO profile request handled path=/api/search status=200 dur=27ms
+2026-12-10T14:03:05.578Z INFO gateway GET /health 200 37ms
+2026-12-10T14:03:15.116Z INFO gateway request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:03:17.984Z INFO inventory cache hit key=user:92381
+2026-12-10T14:03:20.147Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:03:21.191Z INFO billing scheduled job sync_prices finished in 68ms
+2026-12-10T14:03:22.308Z DEBUG gateway pool stats active=7 idle=4
+2026-12-10T14:03:40.952Z INFO billing request handled path=/api/prices status=200 dur=46ms
+2026-12-10T14:03:45.565Z INFO billing request handled path=/api/items status=200 dur=71ms
+2026-12-10T14:03:55.197Z INFO billing GET /health 200 80ms
+2026-12-10T14:04:05.130Z INFO notify request handled path=/api/users/me status=200 dur=75ms
+2026-12-10T14:04:06.761Z INFO profile request handled path=/api/users/me status=200 dur=35ms
+2026-12-10T14:04:07.345Z WARN shipping slow request path=/api/users/me dur=1042ms
+2026-12-10T14:04:15.489Z INFO profile request handled path=/api/orders status=200 dur=64ms
+2026-12-10T14:04:27.615Z INFO billing cache hit key=user:64041
+2026-12-10T14:04:27.691Z INFO shipping scheduled job sync_prices finished in 24ms
+2026-12-10T14:04:28.000Z INFO shipping cache hit key=user:53737
+2026-12-10T14:04:31.694Z INFO profile GET /health 200 15ms
+2026-12-10T14:04:38.106Z INFO billing request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:04:46.677Z INFO gateway scheduled job sync_prices finished in 29ms
+2026-12-10T14:04:46.702Z INFO shipping cache hit key=user:91322
+2026-12-10T14:05:02.785Z INFO notify cache hit key=user:56386
+2026-12-10T14:05:05.219Z INFO inventory request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:05:07.438Z INFO notify GET /health 200 76ms
+2026-12-10T14:05:13.162Z INFO gateway cache hit key=user:95980
+2026-12-10T14:05:14.699Z INFO shipping GET /health 200 26ms
+2026-12-10T14:05:18.017Z INFO billing request handled path=/api/prices status=200 dur=41ms
+2026-12-10T14:05:20.076Z DEBUG profile pool stats active=3 idle=3
+2026-12-10T14:05:22.426Z INFO inventory GET /health 200 16ms
+2026-12-10T14:05:23.521Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:05:30.907Z INFO notify GET /health 200 33ms
+2026-12-10T14:05:35.962Z INFO inventory GET /health 200 83ms
+2026-12-10T14:05:54.219Z INFO inventory request handled path=/api/session status=200 dur=32ms
+2026-12-10T14:06:00.817Z DEBUG gateway pool stats active=8 idle=1
+2026-12-10T14:06:07.749Z INFO inventory scheduled job sync_prices finished in 37ms
+2026-12-10T14:06:08.037Z INFO gateway request handled path=/api/prices status=200 dur=38ms
+2026-12-10T14:06:12.676Z INFO notify request handled path=/api/users/me status=200 dur=56ms
+2026-12-10T14:06:13.607Z INFO billing request handled path=/api/items status=200 dur=75ms
+2026-12-10T14:06:14.583Z INFO inventory cache hit key=user:99268
+2026-12-10T14:06:28.240Z INFO gateway cache hit key=user:65035
+2026-12-10T14:06:30.514Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:06:33.153Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:06:33.422Z INFO notify cache hit key=user:78342
+2026-12-10T14:06:35.114Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:06:41.074Z WARN billing slow request path=/api/orders dur=1578ms
+2026-12-10T14:06:41.365Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:06:42.634Z INFO profile cache hit key=user:99942
+2026-12-10T14:06:43.394Z INFO profile cache hit key=user:73000
+2026-12-10T14:06:47.589Z INFO inventory request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:06:47.860Z INFO profile request handled path=/api/users/me status=200 dur=55ms
+2026-12-10T14:06:48.045Z INFO profile cache hit key=user:74778
+2026-12-10T14:06:56.810Z INFO notify request handled path=/api/prices status=200 dur=5ms
+2026-12-10T14:06:57.864Z INFO inventory request handled path=/api/session status=200 dur=89ms
+2026-12-10T14:07:04.221Z DEBUG gateway pool stats active=9 idle=4
+2026-12-10T14:07:10.904Z INFO profile GET /health 200 71ms
+2026-12-10T14:07:17.311Z INFO profile cache hit key=user:91020
+2026-12-10T14:07:17.496Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:07:20.428Z INFO inventory request handled path=/api/session status=200 dur=9ms
+2026-12-10T14:07:21.933Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T14:07:33.283Z INFO billing cache hit key=user:25389
+2026-12-10T14:07:44.782Z INFO billing request handled path=/api/prices status=200 dur=72ms
+2026-12-10T14:07:47.163Z INFO inventory cache hit key=user:66792
+2026-12-10T14:08:04.126Z INFO inventory request handled path=/api/orders status=200 dur=61ms
+2026-12-10T14:08:04.854Z INFO profile request handled path=/api/search status=200 dur=35ms
+2026-12-10T14:08:12.481Z INFO inventory GET /health 200 68ms
+2026-12-10T14:08:20.343Z INFO notify GET /health 200 63ms
+2026-12-10T14:08:30.993Z INFO shipping cache hit key=user:82221
+2026-12-10T14:09:04.740Z WARN profile slow request path=/api/items dur=1543ms
+2026-12-10T14:09:13.932Z DEBUG gateway pool stats active=2 idle=6
+2026-12-10T14:09:19.564Z INFO notify GET /health 200 87ms
+2026-12-10T14:09:20.322Z INFO shipping request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:09:23.268Z DEBUG notify pool stats active=0 idle=2
+2026-12-10T14:09:23.725Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:09:27.099Z INFO shipping cache hit key=user:50313
+2026-12-10T14:09:40.283Z DEBUG shipping pool stats active=6 idle=1
+2026-12-10T14:10:01.416Z DEBUG inventory pool stats active=3 idle=2
+2026-12-10T14:10:01.711Z INFO billing request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:10:22.697Z INFO profile request handled path=/api/search status=200 dur=29ms
+2026-12-10T14:10:27.077Z INFO notify request handled path=/api/items status=200 dur=84ms
+2026-12-10T14:10:36.204Z INFO shipping request handled path=/api/session status=200 dur=58ms
+2026-12-10T14:10:50.712Z INFO inventory request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:11:13.239Z INFO shipping request handled path=/api/cart status=200 dur=77ms
+2026-12-10T14:11:15.244Z INFO shipping GET /health 200 63ms
+2026-12-10T14:11:17.015Z INFO billing cache hit key=user:59366
+2026-12-10T14:11:18.142Z INFO inventory request handled path=/api/search status=200 dur=59ms
+2026-12-10T14:11:25.477Z INFO inventory GET /health 200 36ms
+2026-12-10T14:11:42.869Z INFO billing request handled path=/api/cart status=200 dur=42ms
+2026-12-10T14:11:47.796Z INFO inventory GET /health 200 23ms
+2026-12-10T14:11:51.501Z INFO gateway GET /health 200 66ms
+2026-12-10T14:11:54.318Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:11:59.251Z INFO gateway GET /health 200 20ms
+2026-12-10T14:12:06.868Z INFO profile request handled path=/api/prices status=200 dur=83ms
+2026-12-10T14:12:20.585Z INFO profile GET /health 200 22ms
+2026-12-10T14:12:24.094Z INFO gateway request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:12:26.077Z INFO inventory request handled path=/api/orders status=200 dur=76ms
+2026-12-10T14:12:26.587Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:12:29.493Z INFO shipping request handled path=/api/search status=200 dur=58ms
+2026-12-10T14:12:31.936Z INFO profile request handled path=/api/search status=200 dur=30ms
+2026-12-10T14:12:35.661Z DEBUG gateway pool stats active=9 idle=3
+2026-12-10T14:12:37.482Z INFO inventory cache hit key=user:10272
+2026-12-10T14:12:56.479Z INFO inventory GET /health 200 42ms
+2026-12-10T14:13:12.190Z INFO notify request handled path=/api/search status=200 dur=19ms
+2026-12-10T14:13:26.936Z INFO profile request handled path=/api/session status=200 dur=80ms
+2026-12-10T14:13:29.513Z INFO shipping scheduled job sync_prices finished in 34ms
+2026-12-10T14:13:34.953Z DEBUG billing pool stats active=8 idle=6
+2026-12-10T14:13:43.906Z INFO notify request handled path=/api/session status=200 dur=49ms
+2026-12-10T14:14:01.595Z INFO shipping GET /health 200 69ms
+2026-12-10T14:14:27.579Z INFO inventory GET /health 200 15ms
+2026-12-10T14:14:34.194Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:14:48.470Z INFO notify cache hit key=user:55913
+2026-12-10T14:14:54.304Z INFO shipping request handled path=/api/orders status=200 dur=7ms
+2026-12-10T14:14:57.057Z INFO billing cache hit key=user:2489
+2026-12-10T14:15:12.247Z INFO gateway GET /health 200 87ms
+2026-12-10T14:15:14.094Z INFO notify cache hit key=user:69025
+2026-12-10T14:15:18.734Z INFO notify cache hit key=user:89727
+2026-12-10T14:15:19.265Z INFO inventory request handled path=/api/items status=200 dur=36ms
+2026-12-10T14:15:24.543Z INFO profile GET /health 200 27ms
+2026-12-10T14:15:25.108Z INFO inventory request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:15:26.044Z DEBUG notify pool stats active=4 idle=7
+2026-12-10T14:15:29.303Z INFO notify cache hit key=user:6487
+2026-12-10T14:15:39.146Z INFO inventory GET /health 200 28ms
+2026-12-10T14:15:40.484Z INFO profile request handled path=/api/session status=200 dur=27ms
+2026-12-10T14:15:40.764Z INFO notify request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:15:44.566Z INFO notify request handled path=/api/items status=200 dur=24ms
+2026-12-10T14:15:48.663Z WARN profile slow request path=/api/items dur=952ms
+2026-12-10T14:15:59.158Z INFO gateway worker heartbeat ok queue_depth=1
+2026-12-10T14:16:11.450Z WARN notify slow request path=/api/session dur=1140ms
+2026-12-10T14:16:25.736Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:16:27.344Z WARN notify slow request path=/api/users/me dur=1190ms
+2026-12-10T14:16:30.033Z INFO billing request handled path=/api/cart status=200 dur=28ms
+2026-12-10T14:16:38.063Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:16:38.561Z INFO notify GET /health 200 30ms
+2026-12-10T14:16:45.167Z INFO billing request handled path=/api/items status=200 dur=13ms
+2026-12-10T14:16:46.506Z INFO notify request handled path=/api/cart status=200 dur=50ms
+2026-12-10T14:16:46.706Z INFO notify cache hit key=user:44580
+2026-12-10T14:16:50.301Z INFO inventory request handled path=/api/cart status=200 dur=90ms
+2026-12-10T14:16:55.951Z WARN shipping slow request path=/api/search dur=1454ms
+2026-12-10T14:16:56.420Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:17:10.390Z INFO inventory cache hit key=user:38107
+2026-12-10T14:17:24.083Z INFO notify GET /health 200 27ms
+2026-12-10T14:17:24.810Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:17:29.479Z INFO gateway GET /health 200 72ms
+2026-12-10T14:17:35.030Z INFO billing scheduled job sync_prices finished in 8ms
+2026-12-10T14:17:36.689Z DEBUG billing pool stats active=8 idle=9
+2026-12-10T14:17:38.445Z INFO gateway request handled path=/api/items status=200 dur=12ms
+2026-12-10T14:17:41.447Z DEBUG gateway pool stats active=7 idle=0
+2026-12-10T14:17:54.068Z WARN billing slow request path=/api/prices dur=1158ms
+2026-12-10T14:17:56.392Z INFO gateway cache hit key=user:19192
+2026-12-10T14:18:00.283Z DEBUG notify pool stats active=1 idle=5
+2026-12-10T14:18:01.378Z DEBUG profile pool stats active=8 idle=2
+2026-12-10T14:18:03.009Z INFO inventory request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:18:03.027Z INFO shipping request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T14:18:04.750Z INFO notify cache hit key=user:20690
+2026-12-10T14:18:13.818Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T14:18:20.610Z INFO gateway request handled path=/api/users/me status=200 dur=7ms
+2026-12-10T14:18:21.516Z INFO profile request handled path=/api/items status=200 dur=34ms
+2026-12-10T14:18:21.807Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:18:22.340Z INFO inventory cache hit key=user:41382
+2026-12-10T14:18:23.184Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:18:29.447Z INFO notify request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T14:18:38.458Z INFO inventory scheduled job sync_prices finished in 83ms
+2026-12-10T14:18:41.421Z INFO shipping scheduled job sync_prices finished in 31ms
+2026-12-10T14:18:41.553Z INFO notify request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:18:42.901Z INFO profile GET /health 200 42ms
+2026-12-10T14:18:43.461Z INFO inventory request handled path=/api/cart status=200 dur=68ms
+2026-12-10T14:19:04.541Z INFO inventory request handled path=/api/search status=200 dur=69ms
+2026-12-10T14:19:06.675Z INFO notify GET /health 200 38ms
+2026-12-10T14:19:17.805Z DEBUG inventory pool stats active=8 idle=0
+2026-12-10T14:19:18.256Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:19:56.251Z INFO gateway request handled path=/api/orders status=200 dur=44ms
+2026-12-10T14:19:58.030Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T14:19:58.946Z INFO gateway cache hit key=user:33595
+2026-12-10T14:19:59.980Z INFO inventory GET /health 200 52ms
+2026-12-10T14:20:00.320Z INFO shipping request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:20:14.197Z INFO notify cache hit key=user:89542
+2026-12-10T14:20:21.519Z INFO inventory request handled path=/api/orders status=200 dur=48ms
+2026-12-10T14:20:24.578Z INFO profile request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:20:24.702Z INFO shipping scheduled job sync_prices finished in 34ms
+2026-12-10T14:20:27.089Z INFO billing request handled path=/api/cart status=200 dur=82ms
+2026-12-10T14:20:59.854Z INFO shipping GET /health 200 54ms
+2026-12-10T14:21:00.476Z INFO profile request handled path=/api/cart status=200 dur=24ms
+2026-12-10T14:21:01.412Z INFO notify GET /health 200 9ms
+2026-12-10T14:21:02.460Z INFO profile GET /health 200 23ms
+2026-12-10T14:21:04.542Z INFO profile scheduled job sync_prices finished in 76ms
+2026-12-10T14:21:08.856Z INFO profile request handled path=/api/users/me status=200 dur=16ms
+2026-12-10T14:21:17.409Z INFO gateway GET /health 200 75ms
+2026-12-10T14:21:26.844Z INFO shipping cache hit key=user:93281
+2026-12-10T14:21:44.894Z INFO gateway GET /health 200 49ms
+2026-12-10T14:21:49.338Z DEBUG gateway pool stats active=3 idle=7
+2026-12-10T14:22:04.690Z INFO inventory request handled path=/api/orders status=200 dur=22ms
+2026-12-10T14:22:08.717Z WARN inventory slow request path=/api/orders dur=1343ms
+2026-12-10T14:22:16.717Z INFO billing request handled path=/api/users/me status=200 dur=18ms
+2026-12-10T14:22:23.586Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:22:29.724Z INFO billing request handled path=/api/search status=200 dur=90ms
+2026-12-10T14:22:42.669Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:22:48.941Z INFO billing request handled path=/api/prices status=200 dur=65ms
+2026-12-10T14:22:50.175Z INFO billing worker heartbeat ok queue_depth=9
+2026-12-10T14:22:51.077Z INFO inventory request handled path=/api/session status=200 dur=23ms
+2026-12-10T14:22:52.151Z INFO gateway request handled path=/api/items status=200 dur=26ms
+2026-12-10T14:22:53.724Z INFO billing request handled path=/api/session status=200 dur=23ms
+2026-12-10T14:23:02.136Z INFO profile request handled path=/api/search status=200 dur=10ms
+2026-12-10T14:23:22.033Z INFO shipping request handled path=/api/search status=200 dur=84ms
+2026-12-10T14:23:22.621Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:23:24.737Z INFO notify request handled path=/api/items status=200 dur=31ms
+2026-12-10T14:23:28.493Z INFO inventory request handled path=/api/session status=200 dur=61ms
+2026-12-10T14:23:30.514Z INFO profile request handled path=/api/prices status=200 dur=71ms
+2026-12-10T14:23:51.342Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T14:24:01.186Z INFO shipping cache hit key=user:47776
+2026-12-10T14:24:01.387Z INFO shipping cache hit key=user:3133
+2026-12-10T14:24:15.946Z INFO gateway GET /health 200 68ms
+2026-12-10T14:24:16.700Z INFO shipping request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T14:24:17.455Z INFO notify scheduled job sync_prices finished in 4ms
+2026-12-10T14:24:22.263Z INFO shipping request handled path=/api/search status=200 dur=13ms
+2026-12-10T14:24:22.766Z INFO inventory cache hit key=user:83222
+2026-12-10T14:24:33.576Z INFO notify GET /health 200 37ms
+2026-12-10T14:24:53.086Z INFO profile request handled path=/api/session status=200 dur=8ms
+2026-12-10T14:25:04.880Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:25:23.065Z WARN billing slow request path=/api/cart dur=1578ms
+2026-12-10T14:25:36.781Z INFO gateway request handled path=/api/cart status=200 dur=13ms
+2026-12-10T14:25:40.261Z INFO billing request handled path=/api/items status=200 dur=35ms
+2026-12-10T14:25:40.727Z INFO gateway scheduled job sync_prices finished in 47ms
+2026-12-10T14:25:43.926Z INFO profile request handled path=/api/prices status=200 dur=70ms
+2026-12-10T14:26:13.437Z INFO billing GET /health 200 31ms
+2026-12-10T14:26:15.700Z INFO profile GET /health 200 5ms
+2026-12-10T14:26:24.681Z INFO gateway GET /health 200 44ms
+2026-12-10T14:26:28.080Z INFO notify cache hit key=user:59342
+2026-12-10T14:26:28.869Z INFO inventory cache hit key=user:51430
+2026-12-10T14:26:41.341Z INFO shipping request handled path=/api/orders status=200 dur=44ms
+2026-12-10T14:26:48.354Z INFO notify cache hit key=user:90573
+2026-12-10T14:26:49.336Z INFO profile GET /health 200 65ms
+2026-12-10T14:26:54.398Z INFO gateway GET /health 200 54ms
+2026-12-10T14:26:54.840Z INFO shipping request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:26:56.294Z INFO gateway GET /health 200 75ms
+2026-12-10T14:27:00.420Z DEBUG shipping pool stats active=5 idle=9
+2026-12-10T14:27:04.311Z INFO profile cache hit key=user:25675
+2026-12-10T14:27:47.423Z INFO notify request handled path=/api/orders status=200 dur=49ms
+2026-12-10T14:27:55.881Z DEBUG gateway pool stats active=6 idle=6
+2026-12-10T14:28:03.872Z WARN billing slow request path=/api/items dur=967ms
+2026-12-10T14:28:11.803Z INFO notify cache hit key=user:45055
+2026-12-10T14:28:17.539Z DEBUG billing pool stats active=4 idle=1
+2026-12-10T14:28:21.915Z INFO billing GET /health 200 40ms
+2026-12-10T14:28:25.374Z INFO shipping request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:28:29.213Z INFO notify cache hit key=user:53231
+2026-12-10T14:28:40.242Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:28:40.643Z INFO gateway cache hit key=user:24829
+2026-12-10T14:28:42.441Z INFO shipping GET /health 200 7ms
+2026-12-10T14:28:49.877Z INFO shipping cache hit key=user:11895
+2026-12-10T14:28:50.424Z WARN billing slow request path=/api/items dur=1418ms
+2026-12-10T14:28:51.862Z INFO notify request handled path=/api/cart status=200 dur=71ms
+2026-12-10T14:28:54.061Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:29:03.181Z DEBUG billing pool stats active=3 idle=9
+2026-12-10T14:29:10.751Z INFO profile GET /health 200 48ms
+2026-12-10T14:29:12.216Z INFO gateway request handled path=/api/users/me status=200 dur=36ms
+2026-12-10T14:29:20.753Z DEBUG profile pool stats active=0 idle=9
+2026-12-10T14:29:26.633Z INFO shipping request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:29:33.477Z INFO gateway request handled path=/api/prices status=200 dur=67ms
+2026-12-10T14:29:35.869Z INFO notify request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:29:39.315Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:29:47.408Z INFO notify request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:29:55.626Z INFO profile request handled path=/api/cart status=200 dur=5ms
+2026-12-10T14:29:59.463Z INFO profile request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:30:00.756Z INFO gateway GET /health 200 43ms
+2026-12-10T14:30:04.088Z INFO gateway request handled path=/api/search status=200 dur=24ms
+2026-12-10T14:30:05.529Z INFO inventory request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T14:30:12.337Z INFO profile GET /health 200 62ms
+2026-12-10T14:30:31.517Z INFO profile request handled path=/api/session status=200 dur=73ms
+2026-12-10T14:30:31.542Z INFO inventory request handled path=/api/orders status=200 dur=23ms
+2026-12-10T14:30:42.202Z INFO gateway request handled path=/api/search status=200 dur=84ms
+2026-12-10T14:30:52.280Z INFO notify request handled path=/api/items status=200 dur=49ms
+2026-12-10T14:31:02.252Z INFO gateway request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:31:13.409Z INFO billing cache hit key=user:51339
+2026-12-10T14:31:18.080Z INFO gateway cache hit key=user:73199
+2026-12-10T14:31:19.527Z INFO billing request handled path=/api/search status=200 dur=57ms
+2026-12-10T14:31:20.802Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:31:46.734Z DEBUG notify pool stats active=6 idle=1
+2026-12-10T14:31:50.542Z INFO profile GET /health 200 56ms
+2026-12-10T14:31:54.119Z INFO billing request handled path=/api/items status=200 dur=62ms
+2026-12-10T14:31:55.363Z INFO notify request handled path=/api/orders status=200 dur=63ms
+2026-12-10T14:32:00.229Z INFO inventory GET /health 200 18ms
+2026-12-10T14:32:03.653Z INFO notify GET /health 200 19ms
+2026-12-10T14:32:17.986Z INFO shipping GET /health 200 21ms
+2026-12-10T14:32:19.764Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:32:21.459Z INFO notify request handled path=/api/orders status=200 dur=9ms
+2026-12-10T14:32:26.633Z INFO gateway scheduled job sync_prices finished in 90ms
+2026-12-10T14:32:27.398Z INFO notify scheduled job sync_prices finished in 33ms
+2026-12-10T14:32:38.129Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:32:40.078Z INFO shipping GET /health 200 83ms
+2026-12-10T14:32:43.084Z INFO notify request handled path=/api/items status=200 dur=85ms
+2026-12-10T14:32:47.313Z INFO inventory request handled path=/api/session status=200 dur=55ms
+2026-12-10T14:33:02.839Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:33:09.627Z INFO shipping GET /health 200 22ms
+2026-12-10T14:33:09.797Z INFO gateway GET /health 200 74ms
+2026-12-10T14:33:12.068Z INFO notify cache hit key=user:19983
+2026-12-10T14:33:12.356Z INFO billing request handled path=/api/cart status=200 dur=90ms
+2026-12-10T14:33:45.034Z INFO shipping cache hit key=user:14999
+2026-12-10T14:33:53.496Z INFO shipping cache hit key=user:75722
+2026-12-10T14:33:59.716Z INFO profile cache hit key=user:66199
+2026-12-10T14:34:12.168Z INFO billing GET /health 200 45ms
+2026-12-10T14:34:25.385Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:34:35.633Z INFO billing cache hit key=user:99500
+2026-12-10T14:34:39.092Z INFO profile request handled path=/api/users/me status=200 dur=57ms
+2026-12-10T14:34:45.228Z INFO shipping request handled path=/api/orders status=200 dur=29ms
+2026-12-10T14:34:48.451Z INFO notify GET /health 200 54ms
+2026-12-10T14:34:50.586Z INFO billing scheduled job sync_prices finished in 11ms
+2026-12-10T14:34:51.883Z INFO profile request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:35:12.393Z INFO notify cache hit key=user:8775
+2026-12-10T14:35:12.564Z INFO profile request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:35:14.899Z INFO shipping cache hit key=user:56586
+2026-12-10T14:35:16.547Z INFO notify request handled path=/api/cart status=200 dur=83ms
+2026-12-10T14:35:21.472Z INFO notify cache hit key=user:49264
+2026-12-10T14:35:24.654Z INFO gateway cache hit key=user:54982
+2026-12-10T14:35:42.729Z INFO profile cache hit key=user:19864
+2026-12-10T14:36:18.425Z INFO inventory GET /health 200 26ms
+2026-12-10T14:36:25.139Z INFO shipping GET /health 200 17ms
+2026-12-10T14:36:35.845Z INFO profile GET /health 200 90ms
+2026-12-10T14:36:37.833Z INFO gateway cache hit key=user:27901
+2026-12-10T14:36:43.891Z INFO profile cache hit key=user:1276
+2026-12-10T14:36:46.934Z INFO inventory request handled path=/api/prices status=200 dur=31ms
+2026-12-10T14:36:51.365Z INFO inventory GET /health 200 72ms
+2026-12-10T14:36:55.642Z INFO notify cache hit key=user:23993
+2026-12-10T14:37:02.231Z INFO billing cache hit key=user:60512
+2026-12-10T14:37:13.400Z INFO notify request handled path=/api/users/me status=200 dur=29ms
+2026-12-10T14:37:14.024Z INFO billing cache hit key=user:10963
+2026-12-10T14:37:24.688Z INFO profile GET /health 200 72ms
+2026-12-10T14:37:28.348Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:37:40.071Z INFO billing scheduled job sync_prices finished in 86ms
+2026-12-10T14:37:49.003Z INFO inventory request handled path=/api/cart status=200 dur=14ms
+2026-12-10T14:37:55.397Z INFO billing GET /health 200 19ms
+2026-12-10T14:38:01.265Z INFO billing cache hit key=user:75600
+2026-12-10T14:38:17.074Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:38:23.449Z INFO shipping cache hit key=user:47280
+2026-12-10T14:38:43.145Z INFO shipping GET /health 200 30ms
+2026-12-10T14:38:55.777Z INFO billing cache hit key=user:45100
+2026-12-10T14:39:24.827Z INFO notify cache hit key=user:17202
+2026-12-10T14:39:26.308Z INFO shipping scheduled job sync_prices finished in 68ms
+2026-12-10T14:39:30.293Z INFO shipping cache hit key=user:48070
+2026-12-10T14:39:32.859Z DEBUG billing pool stats active=7 idle=6
+2026-12-10T14:39:34.631Z INFO profile cache hit key=user:12689
+2026-12-10T14:39:36.147Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:39:39.936Z INFO billing request handled path=/api/prices status=200 dur=68ms
+2026-12-10T14:39:54.757Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:40:04.924Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T14:40:07.844Z INFO inventory scheduled job sync_prices finished in 75ms
+2026-12-10T14:40:18.990Z INFO billing cache hit key=user:1087
+2026-12-10T14:40:19.838Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:40:23.278Z INFO gateway request handled path=/api/users/me status=200 dur=88ms
+2026-12-10T14:40:23.514Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:40:29.185Z INFO notify request handled path=/api/prices status=200 dur=79ms
+2026-12-10T14:40:31.316Z INFO inventory GET /health 200 14ms
+2026-12-10T14:40:44.338Z INFO inventory request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:40:44.522Z INFO profile GET /health 200 15ms
+2026-12-10T14:40:47.622Z INFO inventory request handled path=/api/cart status=200 dur=63ms
+2026-12-10T14:40:57.039Z INFO inventory request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:40:58.644Z INFO gateway request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:40:59.614Z DEBUG shipping pool stats active=3 idle=0
+2026-12-10T14:41:05.209Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:41:32.743Z INFO gateway GET /health 200 51ms
+2026-12-10T14:41:48.354Z INFO gateway GET /health 200 60ms
+2026-12-10T14:41:48.524Z INFO gateway request handled path=/api/cart status=200 dur=52ms
+2026-12-10T14:41:54.207Z INFO profile cache hit key=user:75975
+2026-12-10T14:42:01.593Z INFO profile GET /health 200 30ms
+2026-12-10T14:42:01.732Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T14:42:02.302Z INFO gateway request handled path=/api/search status=200 dur=18ms
+2026-12-10T14:42:05.925Z INFO gateway GET /health 200 36ms
+2026-12-10T14:42:07.118Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:42:18.508Z INFO billing request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:42:19.331Z INFO shipping request handled path=/api/cart status=200 dur=7ms
+2026-12-10T14:42:34.947Z DEBUG gateway pool stats active=8 idle=3
+2026-12-10T14:42:46.471Z INFO shipping GET /health 200 77ms
+2026-12-10T14:42:54.800Z INFO inventory request handled path=/api/prices status=200 dur=50ms
+2026-12-10T14:42:56.536Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:43:08.386Z INFO billing cache hit key=user:7367
+2026-12-10T14:43:16.059Z INFO shipping cache hit key=user:45583
+2026-12-10T14:43:24.030Z INFO billing cache hit key=user:88044
+2026-12-10T14:43:25.182Z WARN profile slow request path=/api/prices dur=1238ms
+2026-12-10T14:43:30.887Z INFO gateway request handled path=/api/items status=200 dur=35ms
+2026-12-10T14:43:33.642Z INFO billing GET /health 200 61ms
+2026-12-10T14:43:41.502Z DEBUG shipping pool stats active=9 idle=5
+2026-12-10T14:43:52.461Z INFO inventory GET /health 200 24ms
+2026-12-10T14:44:00.070Z WARN shipping slow request path=/api/prices dur=956ms
+2026-12-10T14:44:00.275Z INFO billing GET /health 200 39ms
+2026-12-10T14:44:05.215Z INFO shipping request handled path=/api/items status=200 dur=15ms
+2026-12-10T14:44:16.697Z INFO inventory GET /health 200 87ms
+2026-12-10T14:44:21.672Z INFO inventory cache hit key=user:88204
+2026-12-10T14:44:24.172Z DEBUG inventory pool stats active=3 idle=3
+2026-12-10T14:44:29.038Z INFO gateway scheduled job sync_prices finished in 32ms
+2026-12-10T14:44:31.589Z DEBUG shipping pool stats active=9 idle=3
+2026-12-10T14:44:31.976Z INFO notify request handled path=/api/search status=200 dur=85ms
+2026-12-10T14:44:32.915Z INFO notify cache hit key=user:53801
+2026-12-10T14:44:35.151Z INFO shipping request handled path=/api/cart status=200 dur=79ms
+2026-12-10T14:44:39.139Z INFO inventory scheduled job sync_prices finished in 25ms
+2026-12-10T14:44:48.467Z INFO notify GET /health 200 21ms
+2026-12-10T14:44:57.800Z DEBUG billing pool stats active=5 idle=5
+2026-12-10T14:45:09.908Z INFO shipping GET /health 200 60ms
+2026-12-10T14:45:14.883Z DEBUG notify pool stats active=2 idle=9
+2026-12-10T14:45:16.269Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:45:18.530Z INFO notify GET /health 200 14ms
+2026-12-10T14:45:32.312Z INFO inventory scheduled job sync_prices finished in 22ms
+2026-12-10T14:45:42.753Z INFO shipping request handled path=/api/items status=200 dur=36ms
+2026-12-10T14:45:44.465Z INFO billing request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:45:53.300Z INFO gateway GET /health 200 30ms
+2026-12-10T14:46:00.733Z INFO inventory request handled path=/api/users/me status=200 dur=76ms
+2026-12-10T14:46:02.424Z INFO shipping cache hit key=user:81502
+2026-12-10T14:46:13.882Z INFO shipping cache hit key=user:27372
+2026-12-10T14:46:16.506Z INFO gateway cache hit key=user:40123
+2026-12-10T14:46:25.535Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T14:46:31.104Z INFO billing scheduled job sync_prices finished in 35ms
+2026-12-10T14:46:43.928Z INFO notify request handled path=/api/users/me status=200 dur=13ms
+2026-12-10T14:46:55.395Z DEBUG profile pool stats active=9 idle=6
+2026-12-10T14:47:02.045Z INFO inventory GET /health 200 58ms
+2026-12-10T14:47:03.958Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:47:20.159Z DEBUG profile pool stats active=1 idle=9
+2026-12-10T14:47:41.323Z INFO profile request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:47:57.721Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:48:05.303Z DEBUG gateway pool stats active=1 idle=4
+2026-12-10T14:48:10.387Z INFO inventory request handled path=/api/orders status=200 dur=28ms
+2026-12-10T14:48:10.963Z INFO inventory cache hit key=user:93763
+2026-12-10T14:48:11.458Z INFO profile request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:48:13.132Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T14:48:25.035Z WARN notify slow request path=/api/session dur=963ms
+2026-12-10T14:48:25.460Z INFO billing request handled path=/api/items status=200 dur=60ms
+2026-12-10T14:48:35.397Z INFO shipping cache hit key=user:3844
+2026-12-10T14:48:46.910Z INFO gateway cache hit key=user:3390
+2026-12-10T14:48:57.179Z INFO inventory GET /health 200 34ms
+2026-12-10T14:49:01.928Z INFO billing request handled path=/api/session status=200 dur=14ms
+2026-12-10T14:49:05.950Z INFO gateway request handled path=/api/cart status=200 dur=48ms
+2026-12-10T14:49:08.732Z INFO inventory request handled path=/api/prices status=200 dur=83ms
+2026-12-10T14:49:18.028Z WARN profile slow request path=/api/search dur=935ms
+2026-12-10T14:49:25.269Z INFO profile GET /health 200 27ms
+2026-12-10T14:49:27.447Z INFO inventory GET /health 200 90ms
+2026-12-10T14:49:30.944Z INFO billing GET /health 200 88ms
+2026-12-10T14:49:32.887Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:49:34.277Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:49:41.090Z INFO gateway request handled path=/api/items status=200 dur=29ms
+2026-12-10T14:49:53.104Z INFO shipping GET /health 200 33ms
+2026-12-10T14:50:02.926Z INFO inventory GET /health 200 9ms
+2026-12-10T14:50:06.428Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:50:08.711Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T14:50:16.058Z DEBUG shipping pool stats active=2 idle=0
+2026-12-10T14:50:16.131Z INFO inventory request handled path=/api/cart status=200 dur=19ms
+2026-12-10T14:50:17.938Z INFO billing request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T14:50:18.515Z DEBUG inventory pool stats active=5 idle=4
+2026-12-10T14:50:39.293Z INFO notify GET /health 200 5ms
+2026-12-10T14:50:57.326Z INFO gateway request handled path=/api/search status=200 dur=70ms
+2026-12-10T14:51:05.945Z DEBUG shipping pool stats active=3 idle=1
+2026-12-10T14:51:07.287Z INFO billing request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:51:18.420Z INFO profile GET /health 200 50ms
+2026-12-10T14:51:21.778Z INFO profile request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T14:51:22.666Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:51:27.907Z INFO shipping cache hit key=user:85988
+2026-12-10T14:51:31.406Z INFO inventory GET /health 200 71ms
+2026-12-10T14:51:35.321Z INFO notify cache hit key=user:34427
+2026-12-10T14:51:48.178Z INFO gateway request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:51:49.115Z INFO inventory GET /health 200 8ms
+2026-12-10T14:51:50.622Z INFO billing cache hit key=user:31210
+2026-12-10T14:51:54.898Z INFO inventory cache hit key=user:42979
+2026-12-10T14:51:55.074Z INFO inventory request handled path=/api/session status=200 dur=85ms
+2026-12-10T14:51:58.984Z INFO notify cache hit key=user:22598
+2026-12-10T14:52:00.686Z DEBUG profile pool stats active=7 idle=1
+2026-12-10T14:52:02.536Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T14:52:02.983Z INFO shipping request handled path=/api/prices status=200 dur=17ms
+2026-12-10T14:52:11.313Z INFO billing request handled path=/api/orders status=200 dur=13ms
+2026-12-10T14:52:16.011Z DEBUG shipping pool stats active=3 idle=0
+2026-12-10T14:52:27.269Z INFO inventory request handled path=/api/prices status=200 dur=62ms
+2026-12-10T14:52:33.676Z INFO profile GET /health 200 36ms
+2026-12-10T14:52:34.090Z DEBUG shipping pool stats active=6 idle=3
+2026-12-10T14:52:38.044Z INFO inventory request handled path=/api/search status=200 dur=37ms
+2026-12-10T14:52:42.563Z INFO inventory GET /health 200 17ms
+2026-12-10T14:52:44.663Z INFO notify cache hit key=user:97433
+2026-12-10T14:52:49.584Z INFO notify GET /health 200 41ms
+2026-12-10T14:52:54.624Z INFO notify GET /health 200 57ms
+2026-12-10T14:52:56.698Z INFO notify GET /health 200 32ms
+2026-12-10T14:52:58.247Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:53:00.873Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T14:53:16.432Z INFO profile GET /health 200 29ms
+2026-12-10T14:53:20.108Z INFO profile cache hit key=user:60554
+2026-12-10T14:53:25.029Z DEBUG shipping pool stats active=1 idle=5
+2026-12-10T14:53:26.727Z INFO notify cache hit key=user:39950
+2026-12-10T14:53:28.883Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:53:30.350Z INFO shipping GET /health 200 67ms
+2026-12-10T14:53:47.632Z INFO billing GET /health 200 85ms
+2026-12-10T14:53:57.769Z INFO gateway cache hit key=user:5608
+2026-12-10T14:54:01.641Z INFO notify request handled path=/api/prices status=200 dur=73ms
+2026-12-10T14:54:08.199Z INFO inventory GET /health 200 35ms
+2026-12-10T14:54:16.484Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:54:25.268Z INFO billing request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T14:54:30.517Z DEBUG inventory pool stats active=1 idle=5
+2026-12-10T14:54:34.146Z INFO notify cache hit key=user:73362
+2026-12-10T14:54:45.362Z INFO inventory GET /health 200 29ms
+2026-12-10T14:54:54.431Z INFO gateway cache hit key=user:28867
+2026-12-10T14:54:56.290Z WARN billing slow request path=/api/items dur=1396ms
+2026-12-10T14:55:09.378Z INFO inventory scheduled job sync_prices finished in 81ms
+2026-12-10T14:55:15.017Z DEBUG gateway pool stats active=4 idle=5
+2026-12-10T14:55:16.368Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:55:21.248Z INFO inventory request handled path=/api/session status=200 dur=63ms
+2026-12-10T14:55:23.279Z WARN shipping slow request path=/api/session dur=1589ms
+2026-12-10T14:55:27.915Z INFO billing request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:55:35.609Z INFO gateway request handled path=/api/orders status=200 dur=30ms
+2026-12-10T14:55:42.557Z INFO inventory request handled path=/api/search status=200 dur=81ms
+2026-12-10T14:55:47.672Z INFO profile cache hit key=user:38379
+2026-12-10T14:56:02.980Z DEBUG inventory pool stats active=3 idle=7
+2026-12-10T14:56:18.985Z INFO billing GET /health 200 64ms
+2026-12-10T14:56:20.340Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:56:30.081Z INFO inventory request handled path=/api/orders status=200 dur=20ms
+2026-12-10T14:56:35.305Z INFO profile GET /health 200 16ms
+2026-12-10T14:56:36.478Z INFO inventory request handled path=/api/cart status=200 dur=61ms
+2026-12-10T14:56:38.054Z INFO shipping GET /health 200 79ms
+2026-12-10T14:56:44.660Z INFO profile cache hit key=user:23051
+2026-12-10T14:56:54.234Z INFO billing request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:56:54.567Z INFO shipping request handled path=/api/orders status=200 dur=28ms
+2026-12-10T14:56:56.392Z WARN gateway slow request path=/api/items dur=1325ms
+2026-12-10T14:56:56.768Z INFO gateway request handled path=/api/session status=200 dur=68ms
+2026-12-10T14:56:57.306Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:57:02.657Z INFO inventory request handled path=/api/orders status=200 dur=41ms
+2026-12-10T14:57:20.362Z INFO shipping GET /health 200 65ms
+2026-12-10T14:57:33.263Z INFO shipping request handled path=/api/orders status=200 dur=70ms
+2026-12-10T14:57:37.275Z INFO inventory GET /health 200 90ms
+2026-12-10T14:57:39.998Z INFO billing cache hit key=user:83231
+2026-12-10T14:57:50.274Z INFO gateway GET /health 200 71ms
+2026-12-10T14:57:54.756Z DEBUG billing pool stats active=4 idle=1
+2026-12-10T14:57:57.026Z INFO billing GET /health 200 13ms
+2026-12-10T14:58:01.784Z INFO shipping cache hit key=user:90811
+2026-12-10T14:58:02.439Z INFO profile cache hit key=user:12463
+2026-12-10T14:58:17.601Z INFO notify scheduled job sync_prices finished in 85ms
+2026-12-10T14:58:21.734Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:58:37.209Z INFO inventory GET /health 200 72ms
+2026-12-10T14:58:37.379Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T14:58:51.377Z DEBUG billing pool stats active=8 idle=7
+2026-12-10T14:58:51.996Z INFO shipping cache hit key=user:26472
+2026-12-10T14:58:52.820Z INFO notify scheduled job sync_prices finished in 69ms
+2026-12-10T14:58:54.425Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:58:58.592Z INFO gateway GET /health 200 42ms
+2026-12-10T14:59:00.007Z INFO inventory cache hit key=user:2713
+2026-12-10T14:59:03.372Z INFO shipping GET /health 200 11ms
+2026-12-10T14:59:06.839Z INFO billing GET /health 200 80ms
+2026-12-10T14:59:10.070Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:59:14.428Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:59:21.499Z INFO profile scheduled job sync_prices finished in 66ms
+2026-12-10T14:59:24.441Z INFO gateway request handled path=/api/orders status=200 dur=62ms
+2026-12-10T14:59:33.826Z INFO profile request handled path=/api/search status=200 dur=90ms
+2026-12-10T14:59:44.266Z INFO profile GET /health 200 21ms
+2026-12-10T14:59:46.769Z INFO profile request handled path=/api/session status=200 dur=19ms
+2026-12-10T14:59:55.650Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:59:59.761Z INFO shipping request handled path=/api/cart status=200 dur=86ms
+2026-12-10T15:00:05.772Z INFO gateway request handled path=/api/cart status=200 dur=31ms
+2026-12-10T15:00:12.132Z INFO billing request handled path=/api/search status=200 dur=44ms
+2026-12-10T15:00:12.329Z DEBUG inventory pool stats active=2 idle=5
+2026-12-10T15:00:19.125Z INFO billing request handled path=/api/search status=200 dur=88ms
+2026-12-10T15:00:29.796Z INFO shipping request handled path=/api/items status=200 dur=57ms
+2026-12-10T15:00:37.297Z INFO gateway GET /health 200 32ms
+2026-12-10T15:00:38.065Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:00:38.423Z DEBUG inventory pool stats active=3 idle=4
+2026-12-10T15:00:38.781Z INFO billing cache hit key=user:8998
+2026-12-10T15:00:47.419Z INFO inventory request handled path=/api/session status=200 dur=73ms
+2026-12-10T15:00:52.667Z INFO shipping cache hit key=user:37033
+2026-12-10T15:00:57.063Z INFO billing GET /health 200 83ms
+2026-12-10T15:01:04.126Z INFO inventory GET /health 200 14ms
+2026-12-10T15:01:04.690Z INFO inventory request handled path=/api/items status=200 dur=13ms
+2026-12-10T15:01:06.214Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:01:17.403Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T15:01:23.734Z INFO gateway request handled path=/api/users/me status=200 dur=62ms
+2026-12-10T15:01:25.756Z INFO inventory request handled path=/api/cart status=200 dur=54ms
+2026-12-10T15:01:28.749Z INFO billing GET /health 200 6ms
+2026-12-10T15:01:29.332Z INFO shipping GET /health 200 29ms
+2026-12-10T15:01:29.903Z DEBUG shipping pool stats active=7 idle=9
+2026-12-10T15:01:34.714Z DEBUG notify pool stats active=3 idle=1
+2026-12-10T15:01:47.073Z INFO billing request handled path=/api/orders status=200 dur=59ms
+2026-12-10T15:01:50.300Z INFO billing cache hit key=user:57153
+2026-12-10T15:01:51.488Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:01:55.993Z INFO gateway request handled path=/api/orders status=200 dur=46ms
+2026-12-10T15:01:59.874Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:02:02.798Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66815'
+2026-12-10T15:02:03.034Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80697'
+2026-12-10T15:02:04.430Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:04.748Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71874'
+2026-12-10T15:02:05.579Z INFO notify cache hit key=user:9446
+2026-12-10T15:02:06.018Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-70260'
+2026-12-10T15:02:06.718Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67641'
+2026-12-10T15:02:06.768Z INFO notify cache hit key=user:79882
+2026-12-10T15:02:10.507Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84596'
+2026-12-10T15:02:11.930Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-54055'
+2026-12-10T15:02:13.639Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-94541'
+2026-12-10T15:02:15.324Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:16.727Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26408'
+2026-12-10T15:02:19.895Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23663'
+2026-12-10T15:02:20.678Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:21.550Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-54352'
+2026-12-10T15:02:21.770Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23455'
+2026-12-10T15:02:22.150Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-61433'
+2026-12-10T15:02:23.497Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26792'
+2026-12-10T15:02:24.129Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-1564'
+2026-12-10T15:02:24.344Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-89910'
+2026-12-10T15:02:24.880Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:25.854Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:25.972Z INFO profile request handled path=/api/session status=200 dur=72ms
+2026-12-10T15:02:29.184Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:32.548Z WARN gateway slow request path=/api/orders dur=970ms
+2026-12-10T15:02:33.670Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-42173'
+2026-12-10T15:02:34.987Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-93254'
+2026-12-10T15:02:38.636Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:39.779Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T15:02:44.419Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:45.260Z INFO profile cache hit key=user:73271
+2026-12-10T15:02:45.588Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53714'
+2026-12-10T15:02:46.729Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30677'
+2026-12-10T15:02:49.298Z INFO billing request handled path=/api/cart status=200 dur=50ms
+2026-12-10T15:02:49.759Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:02:54.744Z INFO billing request handled path=/api/search status=200 dur=85ms
+2026-12-10T15:02:56.827Z INFO billing cache hit key=user:94410
+2026-12-10T15:02:58.638Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T15:02:59.215Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T15:03:00.146Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:00.448Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-5805'
+2026-12-10T15:03:00.751Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-58715'
+2026-12-10T15:03:03.639Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:04.780Z INFO inventory request handled path=/api/cart status=200 dur=65ms
+2026-12-10T15:03:04.977Z INFO inventory GET /health 200 25ms
+2026-12-10T15:03:07.393Z INFO gateway request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T15:03:08.241Z INFO shipping cache hit key=user:4693
+2026-12-10T15:03:08.986Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26503'
+2026-12-10T15:03:09.246Z INFO notify GET /health 200 86ms
+2026-12-10T15:03:15.066Z INFO profile cache hit key=user:90306
+2026-12-10T15:03:15.469Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:18.018Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:18.943Z INFO billing request handled path=/api/users/me status=200 dur=64ms
+2026-12-10T15:03:21.110Z DEBUG billing pool stats active=8 idle=7
+2026-12-10T15:03:21.513Z INFO gateway GET /health 200 50ms
+2026-12-10T15:03:22.404Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:22.493Z INFO gateway request handled path=/api/orders status=200 dur=36ms
+2026-12-10T15:03:23.422Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-32024'
+2026-12-10T15:03:24.291Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:27.662Z INFO profile GET /health 200 57ms
+2026-12-10T15:03:32.787Z INFO billing cache hit key=user:40673
+2026-12-10T15:03:33.332Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:35.153Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12415'
+2026-12-10T15:03:39.433Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-85979'
+2026-12-10T15:03:39.803Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80271'
+2026-12-10T15:03:40.811Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66996'
+2026-12-10T15:03:41.468Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-79423'
+2026-12-10T15:03:42.514Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86035'
+2026-12-10T15:03:43.023Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:43.589Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-69648'
+2026-12-10T15:03:43.689Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-10006'
+2026-12-10T15:03:43.780Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:44.305Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:45.473Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-6289'
+2026-12-10T15:03:46.717Z INFO inventory request handled path=/api/search status=200 dur=84ms
+2026-12-10T15:03:47.057Z INFO notify cache hit key=user:41596
+2026-12-10T15:03:51.866Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15278'
+2026-12-10T15:03:53.365Z INFO notify cache hit key=user:10197
+2026-12-10T15:03:54.506Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:55.165Z INFO shipping request handled path=/api/cart status=200 dur=43ms
+2026-12-10T15:03:55.303Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:03:56.503Z INFO notify GET /health 200 68ms
+2026-12-10T15:04:00.042Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48253'
+2026-12-10T15:04:00.062Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:00.261Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T15:04:00.996Z INFO profile GET /health 200 67ms
+2026-12-10T15:04:02.706Z INFO profile cache hit key=user:1897
+2026-12-10T15:04:03.111Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-72412'
+2026-12-10T15:04:04.197Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:04:06.656Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:09.482Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-93561'
+2026-12-10T15:04:10.505Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-2345'
+2026-12-10T15:04:10.586Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-2142'
+2026-12-10T15:04:11.004Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27904'
+2026-12-10T15:04:12.850Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-10185'
+2026-12-10T15:04:14.552Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47068'
+2026-12-10T15:04:16.257Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-83003'
+2026-12-10T15:04:16.509Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T15:04:17.220Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-1486'
+2026-12-10T15:04:19.434Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-88452'
+2026-12-10T15:04:20.436Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-64171'
+2026-12-10T15:04:21.128Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35043'
+2026-12-10T15:04:21.933Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:25.494Z DEBUG billing pool stats active=1 idle=2
+2026-12-10T15:04:26.209Z INFO gateway request handled path=/api/search status=200 dur=71ms
+2026-12-10T15:04:27.272Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-5501'
+2026-12-10T15:04:28.741Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-44907'
+2026-12-10T15:04:28.928Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-83171'
+2026-12-10T15:04:29.736Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-2211'
+2026-12-10T15:04:30.221Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35877'
+2026-12-10T15:04:34.813Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:35.409Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:36.094Z DEBUG inventory pool stats active=2 idle=6
+2026-12-10T15:04:38.631Z INFO shipping GET /health 200 78ms
+2026-12-10T15:04:44.387Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49229'
+2026-12-10T15:04:46.339Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:47.268Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71673'
+2026-12-10T15:04:50.796Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:53.835Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-76383'
+2026-12-10T15:04:54.305Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:56.437Z INFO gateway request handled path=/api/orders status=200 dur=83ms
+2026-12-10T15:04:57.171Z INFO notify request handled path=/api/prices status=200 dur=85ms
+2026-12-10T15:04:57.872Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-25739'
+2026-12-10T15:04:58.444Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47584'
+2026-12-10T15:04:58.471Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:04:59.598Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:04.545Z INFO notify cache hit key=user:73271
+2026-12-10T15:05:05.039Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29165'
+2026-12-10T15:05:05.061Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67439'
+2026-12-10T15:05:05.298Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:07.586Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:08.232Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-70005'
+2026-12-10T15:05:10.919Z INFO gateway request handled path=/api/items status=200 dur=84ms
+2026-12-10T15:05:12.055Z INFO profile GET /health 200 84ms
+2026-12-10T15:05:12.751Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-38169'
+2026-12-10T15:05:13.234Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27157'
+2026-12-10T15:05:13.359Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:15.937Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86780'
+2026-12-10T15:05:16.774Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43503'
+2026-12-10T15:05:18.731Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-79068'
+2026-12-10T15:05:18.871Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-73923'
+2026-12-10T15:05:22.530Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T15:05:25.469Z INFO profile request handled path=/api/session status=200 dur=52ms
+2026-12-10T15:05:26.051Z INFO profile cache hit key=user:6876
+2026-12-10T15:05:26.271Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49614'
+2026-12-10T15:05:26.516Z INFO inventory request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T15:05:27.140Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-14268'
+2026-12-10T15:05:27.436Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-39786'
+2026-12-10T15:05:27.696Z DEBUG profile pool stats active=3 idle=6
+2026-12-10T15:05:29.354Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:32.202Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:32.816Z INFO billing request handled path=/api/items status=200 dur=12ms
+2026-12-10T15:05:33.927Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-96777'
+2026-12-10T15:05:34.662Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-46880'
+2026-12-10T15:05:35.049Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90055'
+2026-12-10T15:05:36.468Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-69215'
+2026-12-10T15:05:37.173Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13015'
+2026-12-10T15:05:37.478Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:38.304Z WARN billing slow request path=/api/session dur=990ms
+2026-12-10T15:05:40.495Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-64898'
+2026-12-10T15:05:41.426Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T15:05:43.262Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-19316'
+2026-12-10T15:05:43.860Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-1554'
+2026-12-10T15:05:44.682Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:46.779Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:47.690Z INFO shipping cache hit key=user:69804
+2026-12-10T15:05:53.251Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:57.113Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49405'
+2026-12-10T15:05:57.386Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:05:58.687Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-99171'
+2026-12-10T15:05:59.939Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:01.987Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:02.261Z INFO billing cache hit key=user:55564
+2026-12-10T15:06:06.676Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-4364'
+2026-12-10T15:06:07.506Z INFO gateway request handled path=/api/session status=200 dur=34ms
+2026-12-10T15:06:07.861Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84193'
+2026-12-10T15:06:11.205Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:11.768Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-75796'
+2026-12-10T15:06:15.665Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-81147'
+2026-12-10T15:06:15.969Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:17.961Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:19.447Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T15:06:19.566Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-44393'
+2026-12-10T15:06:21.249Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-57667'
+2026-12-10T15:06:22.416Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:23.165Z INFO shipping GET /health 200 39ms
+2026-12-10T15:06:23.461Z INFO inventory GET /health 200 32ms
+2026-12-10T15:06:25.427Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82293'
+2026-12-10T15:06:27.078Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-55578'
+2026-12-10T15:06:27.985Z INFO notify cache hit key=user:91877
+2026-12-10T15:06:30.788Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-92261'
+2026-12-10T15:06:42.667Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T15:06:43.525Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:45.482Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T15:06:45.825Z INFO gateway GET /health 200 10ms
+2026-12-10T15:06:51.047Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37522'
+2026-12-10T15:06:53.506Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:54.026Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:06:54.952Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-94681'
+2026-12-10T15:06:55.068Z INFO notify worker heartbeat ok queue_depth=1
+2026-12-10T15:06:58.668Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:01.375Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:03.495Z INFO profile request handled path=/api/orders status=200 dur=7ms
+2026-12-10T15:07:06.522Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-8528'
+2026-12-10T15:07:08.958Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15275'
+2026-12-10T15:07:11.323Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47897'
+2026-12-10T15:07:16.042Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-69674'
+2026-12-10T15:07:17.710Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-60000'
+2026-12-10T15:07:18.366Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-99150'
+2026-12-10T15:07:20.894Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40842'
+2026-12-10T15:07:21.447Z INFO gateway request handled path=/api/prices status=200 dur=71ms
+2026-12-10T15:07:22.634Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-21523'
+2026-12-10T15:07:23.414Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:26.526Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-45022'
+2026-12-10T15:07:27.206Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-34845'
+2026-12-10T15:07:29.203Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:32.812Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:34.714Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:35.580Z INFO shipping cache hit key=user:45213
+2026-12-10T15:07:35.705Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-6525'
+2026-12-10T15:07:36.769Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74590'
+2026-12-10T15:07:38.472Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-3509'
+2026-12-10T15:07:38.579Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:39.669Z WARN notify slow request path=/api/prices dur=1162ms
+2026-12-10T15:07:40.537Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29296'
+2026-12-10T15:07:41.222Z INFO billing request handled path=/api/orders status=200 dur=21ms
+2026-12-10T15:07:41.769Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84711'
+2026-12-10T15:07:42.115Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82321'
+2026-12-10T15:07:44.674Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77518'
+2026-12-10T15:07:44.901Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-59231'
+2026-12-10T15:07:48.290Z INFO inventory cache hit key=user:92881
+2026-12-10T15:07:49.235Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:07:51.427Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37955'
+2026-12-10T15:07:51.883Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-72301'
+2026-12-10T15:07:53.745Z INFO billing GET /health 200 84ms
+2026-12-10T15:07:55.628Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-92448'
+2026-12-10T15:07:57.633Z INFO inventory worker heartbeat ok queue_depth=6
+2026-12-10T15:07:58.025Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97172'
+2026-12-10T15:07:58.783Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43127'
+2026-12-10T15:08:04.059Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-38980'
+2026-12-10T15:08:04.219Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-68503'
+2026-12-10T15:08:04.691Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:05.655Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90322'
+2026-12-10T15:08:08.367Z INFO gateway request handled path=/api/users/me status=200 dur=60ms
+2026-12-10T15:08:08.707Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43510'
+2026-12-10T15:08:08.877Z INFO notify cache hit key=user:79541
+2026-12-10T15:08:09.047Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:11.180Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-75368'
+2026-12-10T15:08:13.822Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-94776'
+2026-12-10T15:08:14.595Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-99208'
+2026-12-10T15:08:15.371Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48571'
+2026-12-10T15:08:16.481Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:17.459Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T15:08:18.222Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:20.448Z INFO billing request handled path=/api/session status=200 dur=22ms
+2026-12-10T15:08:21.650Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-42012'
+2026-12-10T15:08:24.226Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-6671'
+2026-12-10T15:08:24.549Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-3991'
+2026-12-10T15:08:25.235Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:26.043Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-83493'
+2026-12-10T15:08:26.974Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:27.883Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-28468'
+2026-12-10T15:08:27.962Z INFO gateway request handled path=/api/cart status=200 dur=80ms
+2026-12-10T15:08:28.162Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-95865'
+2026-12-10T15:08:30.058Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65700'
+2026-12-10T15:08:30.261Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30857'
+2026-12-10T15:08:31.588Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:32.302Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-45910'
+2026-12-10T15:08:32.529Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:34.552Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86904'
+2026-12-10T15:08:35.441Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:37.602Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-99014'
+2026-12-10T15:08:38.547Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80936'
+2026-12-10T15:08:39.199Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T15:08:42.186Z DEBUG profile pool stats active=2 idle=1
+2026-12-10T15:08:43.814Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-81909'
+2026-12-10T15:08:44.816Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:46.145Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-20904'
+2026-12-10T15:08:46.406Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77621'
+2026-12-10T15:08:47.784Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-98802'
+2026-12-10T15:08:50.243Z INFO inventory cache hit key=user:73508
+2026-12-10T15:08:56.090Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-21333'
+2026-12-10T15:08:56.212Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82683'
+2026-12-10T15:08:56.526Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-85701'
+2026-12-10T15:08:57.817Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37750'
+2026-12-10T15:08:58.600Z INFO gateway GET /health 200 71ms
+2026-12-10T15:08:58.837Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:08:59.478Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-93581'
+2026-12-10T15:08:59.745Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84489'
+2026-12-10T15:09:00.836Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:02.715Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-50652'
+2026-12-10T15:09:03.212Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:06.718Z INFO notify GET /health 200 15ms
+2026-12-10T15:09:08.119Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-79743'
+2026-12-10T15:09:11.163Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-60693'
+2026-12-10T15:09:14.909Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-28576'
+2026-12-10T15:09:18.595Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:20.214Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-38589'
+2026-12-10T15:09:22.523Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-73688'
+2026-12-10T15:09:22.605Z INFO profile request handled path=/api/orders status=200 dur=69ms
+2026-12-10T15:09:22.770Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:23.410Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-24443'
+2026-12-10T15:09:29.671Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:31.541Z INFO shipping cache hit key=user:75563
+2026-12-10T15:09:31.772Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-6085'
+2026-12-10T15:09:34.036Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:09:34.488Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:37.649Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-34829'
+2026-12-10T15:09:38.724Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:40.942Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-73981'
+2026-12-10T15:09:41.067Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:41.498Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26783'
+2026-12-10T15:09:42.384Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:42.459Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:44.771Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-59627'
+2026-12-10T15:09:45.998Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:09:48.178Z DEBUG gateway pool stats active=8 idle=5
+2026-12-10T15:09:49.711Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-62736'
+2026-12-10T15:09:50.408Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:02.072Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-3396'
+2026-12-10T15:10:02.098Z DEBUG shipping pool stats active=9 idle=4
+2026-12-10T15:10:03.186Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:03.768Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:05.743Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-96578'
+2026-12-10T15:10:07.161Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-41512'
+2026-12-10T15:10:09.853Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67530'
+2026-12-10T15:10:12.301Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-7417'
+2026-12-10T15:10:12.748Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-11958'
+2026-12-10T15:10:13.864Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:14.308Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13353'
+2026-12-10T15:10:16.496Z INFO gateway request handled path=/api/search status=200 dur=86ms
+2026-12-10T15:10:19.418Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:19.820Z INFO inventory cache hit key=user:99988
+2026-12-10T15:10:21.428Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67703'
+2026-12-10T15:10:22.127Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:23.330Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80768'
+2026-12-10T15:10:25.506Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-3185'
+2026-12-10T15:10:26.395Z INFO notify cache hit key=user:19414
+2026-12-10T15:10:27.463Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:27.841Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:28.315Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:28.989Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74093'
+2026-12-10T15:10:30.783Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-8626'
+2026-12-10T15:10:43.044Z INFO billing scheduled job sync_prices finished in 15ms
+2026-12-10T15:10:45.143Z INFO shipping request handled path=/api/cart status=200 dur=10ms
+2026-12-10T15:10:46.346Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37513'
+2026-12-10T15:10:46.663Z INFO billing cache hit key=user:29257
+2026-12-10T15:10:51.110Z INFO profile GET /health 200 32ms
+2026-12-10T15:10:51.387Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-28196'
+2026-12-10T15:10:52.637Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:10:53.494Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:10:56.568Z DEBUG inventory pool stats active=9 idle=7
+2026-12-10T15:10:57.148Z INFO inventory cache hit key=user:76538
+2026-12-10T15:11:01.142Z INFO profile GET /health 200 38ms
+2026-12-10T15:11:02.461Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37529'
+2026-12-10T15:11:02.950Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:03.579Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-95193'
+2026-12-10T15:11:03.843Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-33373'
+2026-12-10T15:11:06.036Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-25366'
+2026-12-10T15:11:06.358Z INFO billing GET /health 200 15ms
+2026-12-10T15:11:06.411Z INFO gateway request handled path=/api/session status=200 dur=11ms
+2026-12-10T15:11:09.466Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:10.258Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29318'
+2026-12-10T15:11:11.997Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:15.413Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:19.185Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15098'
+2026-12-10T15:11:26.534Z INFO profile cache hit key=user:66778
+2026-12-10T15:11:29.202Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T15:11:32.116Z INFO profile request handled path=/api/session status=200 dur=56ms
+2026-12-10T15:11:33.251Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-44915'
+2026-12-10T15:11:33.655Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:33.826Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27048'
+2026-12-10T15:11:34.904Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:35.107Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77173'
+2026-12-10T15:11:36.056Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12323'
+2026-12-10T15:11:40.184Z DEBUG inventory pool stats active=7 idle=0
+2026-12-10T15:11:43.705Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:44.330Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:44.424Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:45.496Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-45765'
+2026-12-10T15:11:45.991Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40311'
+2026-12-10T15:11:46.277Z INFO gateway request handled path=/api/search status=200 dur=80ms
+2026-12-10T15:11:50.518Z INFO gateway request handled path=/api/session status=200 dur=79ms
+2026-12-10T15:11:56.467Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:11:58.200Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-45157'
+2026-12-10T15:11:58.263Z INFO gateway GET /health 200 45ms
+2026-12-10T15:11:58.457Z INFO notify cache hit key=user:94671
+2026-12-10T15:12:01.535Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:12:03.473Z INFO inventory request handled path=/api/users/me status=200 dur=67ms
+2026-12-10T15:12:06.207Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84601'
+2026-12-10T15:12:07.748Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-20716'
+2026-12-10T15:12:07.911Z INFO shipping request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:12:11.150Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-87911'
+2026-12-10T15:12:12.023Z DEBUG billing pool stats active=3 idle=8
+2026-12-10T15:12:18.899Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13901'
+2026-12-10T15:12:22.260Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:12:22.884Z INFO notify GET /health 200 87ms
+2026-12-10T15:12:27.058Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-73373'
+2026-12-10T15:12:29.082Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48653'
+2026-12-10T15:12:29.995Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-95829'
+2026-12-10T15:12:32.364Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:12:33.096Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-64911'
+2026-12-10T15:12:34.821Z WARN billing slow request path=/api/prices dur=1528ms
+2026-12-10T15:12:35.002Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30284'
+2026-12-10T15:12:39.254Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30470'
+2026-12-10T15:12:39.504Z INFO inventory request handled path=/api/search status=200 dur=34ms
+2026-12-10T15:12:41.395Z INFO notify request handled path=/api/items status=200 dur=61ms
+2026-12-10T15:12:42.339Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-57111'
+2026-12-10T15:12:42.361Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37636'
+2026-12-10T15:12:42.699Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90614'
+2026-12-10T15:12:42.771Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-68559'
+2026-12-10T15:12:46.265Z DEBUG profile pool stats active=1 idle=9
+2026-12-10T15:12:46.758Z INFO profile request handled path=/api/orders status=200 dur=9ms
+2026-12-10T15:12:47.443Z INFO shipping request handled path=/api/cart status=200 dur=67ms
+2026-12-10T15:12:47.923Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:12:48.055Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:12:50.967Z DEBUG notify pool stats active=4 idle=2
+2026-12-10T15:12:52.435Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-72928'
+2026-12-10T15:12:54.401Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27078'
+2026-12-10T15:12:58.178Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49226'
+2026-12-10T15:13:03.541Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97227'
+2026-12-10T15:13:04.193Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26443'
+2026-12-10T15:13:04.338Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49949'
+2026-12-10T15:13:06.237Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-31073'
+2026-12-10T15:13:06.970Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-99256'
+2026-12-10T15:13:07.955Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-28474'
+2026-12-10T15:13:08.789Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48506'
+2026-12-10T15:13:09.088Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:09.359Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-54777'
+2026-12-10T15:13:09.648Z INFO inventory request handled path=/api/prices status=200 dur=49ms
+2026-12-10T15:13:12.043Z INFO gateway GET /health 200 87ms
+2026-12-10T15:13:14.573Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48780'
+2026-12-10T15:13:20.339Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27900'
+2026-12-10T15:13:23.549Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-41916'
+2026-12-10T15:13:23.601Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:24.272Z INFO shipping GET /health 200 10ms
+2026-12-10T15:13:28.779Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-93067'
+2026-12-10T15:13:29.181Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-87357'
+2026-12-10T15:13:30.445Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37367'
+2026-12-10T15:13:30.795Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-10658'
+2026-12-10T15:13:33.292Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90081'
+2026-12-10T15:13:34.014Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:36.419Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:37.366Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48596'
+2026-12-10T15:13:38.245Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-24928'
+2026-12-10T15:13:38.358Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-32210'
+2026-12-10T15:13:38.937Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:39.087Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T15:13:42.052Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:42.322Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:42.933Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:44.456Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-87227'
+2026-12-10T15:13:46.080Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-64023'
+2026-12-10T15:13:46.313Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:51.471Z INFO notify scheduled job sync_prices finished in 76ms
+2026-12-10T15:13:51.629Z INFO billing scheduled job sync_prices finished in 27ms
+2026-12-10T15:13:55.629Z INFO profile request handled path=/api/search status=200 dur=86ms
+2026-12-10T15:13:57.073Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:13:57.236Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-95227'
+2026-12-10T15:13:57.621Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-20528'
+2026-12-10T15:13:58.065Z INFO gateway request handled path=/api/users/me status=200 dur=6ms
+2026-12-10T15:13:59.100Z INFO shipping cache hit key=user:9824
+2026-12-10T15:13:59.357Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-4562'
+2026-12-10T15:14:02.775Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-88802'
+2026-12-10T15:14:06.059Z INFO inventory GET /health 200 13ms
+2026-12-10T15:14:06.579Z INFO notify GET /health 200 24ms
+2026-12-10T15:14:06.957Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74566'
+2026-12-10T15:14:07.313Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48792'
+2026-12-10T15:14:09.068Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-25982'
+2026-12-10T15:14:10.759Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:14:12.444Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-59791'
+2026-12-10T15:14:12.563Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91493'
+2026-12-10T15:14:13.089Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30729'
+2026-12-10T15:14:14.787Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:14:22.356Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-95215'
+2026-12-10T15:14:23.360Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74543'
+2026-12-10T15:14:25.018Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47684'
+2026-12-10T15:14:29.095Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-2486'
+2026-12-10T15:14:32.028Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66202'
+2026-12-10T15:14:34.866Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91186'
+2026-12-10T15:14:36.291Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53117'
+2026-12-10T15:14:40.031Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:14:41.971Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-68685'
+2026-12-10T15:14:42.142Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:14:42.390Z INFO shipping request handled path=/api/prices status=200 dur=6ms
+2026-12-10T15:14:43.396Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23198'
+2026-12-10T15:14:46.424Z INFO notify worker heartbeat ok queue_depth=0
+2026-12-10T15:14:47.172Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-54711'
+2026-12-10T15:14:47.520Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-33748'
+2026-12-10T15:14:47.950Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-50510'
+2026-12-10T15:14:50.273Z WARN gateway slow request path=/api/search dur=1247ms
+2026-12-10T15:14:51.262Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-32621'
+2026-12-10T15:14:51.413Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-98612'
+2026-12-10T15:14:56.711Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:14:58.129Z INFO shipping request handled path=/api/users/me status=200 dur=32ms
+2026-12-10T15:15:01.132Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:15:01.516Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-89808'
+2026-12-10T15:15:05.121Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23999'
+2026-12-10T15:15:06.392Z INFO inventory request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:15:08.871Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65777'
+2026-12-10T15:15:10.225Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:15:10.346Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23094'
+2026-12-10T15:15:12.334Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43871'
+2026-12-10T15:15:12.843Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66698'
+2026-12-10T15:15:13.067Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:15:13.653Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-22895'
+2026-12-10T15:15:15.303Z INFO shipping cache hit key=user:22377
+2026-12-10T15:15:17.177Z INFO gateway cache hit key=user:75584
+2026-12-10T15:15:19.348Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13602'
+2026-12-10T15:15:22.184Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T15:15:27.670Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:15:34.400Z INFO profile GET /health 200 81ms
+2026-12-10T15:15:36.973Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:15:37.376Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29752'
+2026-12-10T15:15:39.484Z INFO notify GET /health 200 39ms
+2026-12-10T15:15:40.033Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:15:40.199Z INFO gateway worker heartbeat ok queue_depth=7
+2026-12-10T15:15:41.965Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-60259'
+2026-12-10T15:15:44.251Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30018'
+2026-12-10T15:15:45.048Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71404'
+2026-12-10T15:15:45.976Z INFO billing cache hit key=user:99791
+2026-12-10T15:15:47.981Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:15:51.626Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-57527'
+2026-12-10T15:15:52.458Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80157'
+2026-12-10T15:15:54.032Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48457'
+2026-12-10T15:15:55.021Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26213'
+2026-12-10T15:15:57.411Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29933'
+2026-12-10T15:15:57.618Z INFO notify request handled path=/api/search status=200 dur=32ms
+2026-12-10T15:15:57.956Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74298'
+2026-12-10T15:15:58.030Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-88897'
+2026-12-10T15:15:59.056Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-96978'
+2026-12-10T15:15:59.949Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12556'
+2026-12-10T15:16:01.502Z INFO billing request handled path=/api/session status=200 dur=6ms
+2026-12-10T15:16:02.151Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-21462'
+2026-12-10T15:16:05.596Z INFO inventory GET /health 200 71ms
+2026-12-10T15:16:06.523Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-18159'
+2026-12-10T15:16:06.727Z INFO profile GET /health 200 25ms
+2026-12-10T15:16:06.803Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-8208'
+2026-12-10T15:16:08.336Z INFO inventory request handled path=/api/orders status=200 dur=78ms
+2026-12-10T15:16:09.861Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35532'
+2026-12-10T15:16:10.495Z INFO shipping GET /health 200 9ms
+2026-12-10T15:16:15.410Z DEBUG billing pool stats active=0 idle=5
+2026-12-10T15:16:18.010Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-11252'
+2026-12-10T15:16:20.423Z INFO inventory cache hit key=user:60729
+2026-12-10T15:16:26.072Z INFO profile cache hit key=user:11578
+2026-12-10T15:16:26.779Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:16:28.281Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:16:28.546Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-42679'
+2026-12-10T15:16:28.595Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-70154'
+2026-12-10T15:16:29.514Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12688'
+2026-12-10T15:16:29.599Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15490'
+2026-12-10T15:16:29.899Z INFO billing request handled path=/api/items status=200 dur=43ms
+2026-12-10T15:16:30.390Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-14223'
+2026-12-10T15:16:30.587Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-6790'
+2026-12-10T15:16:32.999Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:16:33.389Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47087'
+2026-12-10T15:16:35.119Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65418'
+2026-12-10T15:16:37.799Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13136'
+2026-12-10T15:16:38.191Z INFO inventory cache hit key=user:81576
+2026-12-10T15:16:43.343Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86170'
+2026-12-10T15:16:45.354Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13783'
+2026-12-10T15:16:46.380Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:16:48.609Z INFO notify request handled path=/api/prices status=200 dur=7ms
+2026-12-10T15:16:49.465Z INFO profile request handled path=/api/prices status=200 dur=64ms
+2026-12-10T15:16:51.512Z INFO inventory request handled path=/api/users/me status=200 dur=35ms
+2026-12-10T15:16:52.915Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:16:53.809Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97992'
+2026-12-10T15:16:54.179Z INFO profile worker heartbeat ok queue_depth=4
+2026-12-10T15:16:58.294Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12373'
+2026-12-10T15:16:59.310Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-58335'
+2026-12-10T15:17:00.402Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:01.707Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-45324'
+2026-12-10T15:17:03.548Z INFO inventory GET /health 200 16ms
+2026-12-10T15:17:04.711Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-9606'
+2026-12-10T15:17:04.837Z INFO notify cache hit key=user:8560
+2026-12-10T15:17:07.678Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:09.748Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-4586'
+2026-12-10T15:17:12.073Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37639'
+2026-12-10T15:17:12.448Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-39799'
+2026-12-10T15:17:14.396Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:14.754Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:16.230Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-75104'
+2026-12-10T15:17:16.326Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:16.885Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-99297'
+2026-12-10T15:17:17.371Z INFO gateway GET /health 200 60ms
+2026-12-10T15:17:17.841Z INFO gateway cache hit key=user:65669
+2026-12-10T15:17:18.194Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65473'
+2026-12-10T15:17:18.807Z INFO gateway GET /health 200 46ms
+2026-12-10T15:17:20.602Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71018'
+2026-12-10T15:17:21.171Z INFO profile cache hit key=user:70306
+2026-12-10T15:17:21.601Z INFO gateway scheduled job sync_prices finished in 12ms
+2026-12-10T15:17:23.299Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:26.388Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30858'
+2026-12-10T15:17:26.898Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:29.422Z DEBUG shipping pool stats active=8 idle=1
+2026-12-10T15:17:30.473Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:32.421Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-70699'
+2026-12-10T15:17:37.345Z INFO shipping GET /health 200 66ms
+2026-12-10T15:17:38.145Z INFO billing GET /health 200 32ms
+2026-12-10T15:17:38.863Z DEBUG gateway pool stats active=5 idle=8
+2026-12-10T15:17:39.161Z INFO gateway cache hit key=user:21405
+2026-12-10T15:17:40.025Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-52795'
+2026-12-10T15:17:41.158Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-1213'
+2026-12-10T15:17:44.256Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-21064'
+2026-12-10T15:17:44.302Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-72305'
+2026-12-10T15:17:49.138Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30721'
+2026-12-10T15:17:50.465Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-63711'
+2026-12-10T15:17:51.139Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-3687'
+2026-12-10T15:17:54.777Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-60028'
+2026-12-10T15:17:56.511Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-17011'
+2026-12-10T15:17:56.545Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:17:58.120Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13800'
+2026-12-10T15:17:59.808Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35318'
+2026-12-10T15:18:03.895Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:04.508Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37196'
+2026-12-10T15:18:07.213Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-59568'
+2026-12-10T15:18:07.819Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-92880'
+2026-12-10T15:18:10.441Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-19127'
+2026-12-10T15:18:10.509Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:15.541Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-19346'
+2026-12-10T15:18:16.963Z INFO gateway request handled path=/api/session status=200 dur=80ms
+2026-12-10T15:18:17.253Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:17.955Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-98372'
+2026-12-10T15:18:18.720Z INFO gateway GET /health 200 23ms
+2026-12-10T15:18:22.278Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:23.653Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84080'
+2026-12-10T15:18:24.228Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:25.628Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82804'
+2026-12-10T15:18:30.276Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90566'
+2026-12-10T15:18:30.427Z INFO gateway GET /health 200 56ms
+2026-12-10T15:18:31.342Z INFO gateway cache hit key=user:32887
+2026-12-10T15:18:31.627Z INFO notify cache hit key=user:37913
+2026-12-10T15:18:32.447Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-8098'
+2026-12-10T15:18:33.125Z INFO notify GET /health 200 28ms
+2026-12-10T15:18:33.159Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-39384'
+2026-12-10T15:18:33.279Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:33.410Z INFO inventory request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T15:18:34.242Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-42040'
+2026-12-10T15:18:36.955Z INFO inventory cache hit key=user:23464
+2026-12-10T15:18:39.995Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43288'
+2026-12-10T15:18:45.604Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-72282'
+2026-12-10T15:18:47.803Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:48.017Z DEBUG billing pool stats active=0 idle=7
+2026-12-10T15:18:48.440Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49450'
+2026-12-10T15:18:48.530Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84390'
+2026-12-10T15:18:49.249Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82141'
+2026-12-10T15:18:49.315Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97182'
+2026-12-10T15:18:49.799Z INFO profile GET /health 200 7ms
+2026-12-10T15:18:50.316Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-24971'
+2026-12-10T15:18:50.467Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T15:18:51.624Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15968'
+2026-12-10T15:18:51.835Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-73799'
+2026-12-10T15:18:51.929Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:18:58.745Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43770'
+2026-12-10T15:18:58.987Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-85821'
+2026-12-10T15:19:00.472Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T15:19:00.580Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-85622'
+2026-12-10T15:19:04.050Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:08.779Z DEBUG profile pool stats active=3 idle=6
+2026-12-10T15:19:11.296Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71894'
+2026-12-10T15:19:13.695Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40633'
+2026-12-10T15:19:14.663Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:15.686Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:16.008Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:17.523Z INFO shipping request handled path=/api/prices status=200 dur=7ms
+2026-12-10T15:19:17.704Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:17.754Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:17.767Z INFO inventory cache hit key=user:79205
+2026-12-10T15:19:19.198Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-76389'
+2026-12-10T15:19:20.030Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82711'
+2026-12-10T15:19:20.052Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-96537'
+2026-12-10T15:19:22.359Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:22.843Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-63091'
+2026-12-10T15:19:24.087Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-8584'
+2026-12-10T15:19:24.366Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:26.046Z INFO inventory GET /health 200 15ms
+2026-12-10T15:19:26.895Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-55736'
+2026-12-10T15:19:27.307Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-68976'
+2026-12-10T15:19:27.450Z INFO gateway request handled path=/api/users/me status=200 dur=78ms
+2026-12-10T15:19:28.939Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77806'
+2026-12-10T15:19:29.295Z INFO billing worker heartbeat ok queue_depth=3
+2026-12-10T15:19:30.156Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-55246'
+2026-12-10T15:19:30.886Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13741'
+2026-12-10T15:19:31.701Z INFO inventory request handled path=/api/search status=200 dur=19ms
+2026-12-10T15:19:31.979Z INFO gateway GET /health 200 43ms
+2026-12-10T15:19:35.700Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49467'
+2026-12-10T15:19:41.835Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-39984'
+2026-12-10T15:19:44.897Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:45.658Z INFO shipping request handled path=/api/items status=200 dur=88ms
+2026-12-10T15:19:49.317Z INFO shipping request handled path=/api/items status=200 dur=61ms
+2026-12-10T15:19:52.075Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:19:54.198Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-5526'
+2026-12-10T15:20:00.010Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71702'
+2026-12-10T15:20:00.690Z INFO billing request handled path=/api/items status=200 dur=29ms
+2026-12-10T15:20:02.005Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:05.988Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-55020'
+2026-12-10T15:20:06.364Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:08.600Z INFO profile cache hit key=user:7658
+2026-12-10T15:20:10.808Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-20351'
+2026-12-10T15:20:12.075Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90864'
+2026-12-10T15:20:12.495Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:14.282Z WARN shipping slow request path=/api/orders dur=1483ms
+2026-12-10T15:20:15.172Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-3579'
+2026-12-10T15:20:15.764Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:20.099Z INFO billing request handled path=/api/prices status=200 dur=68ms
+2026-12-10T15:20:20.431Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-42985'
+2026-12-10T15:20:21.320Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-41548'
+2026-12-10T15:20:22.254Z INFO billing cache hit key=user:91094
+2026-12-10T15:20:24.816Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-41987'
+2026-12-10T15:20:26.498Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-1267'
+2026-12-10T15:20:28.418Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-51604'
+2026-12-10T15:20:29.197Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-69020'
+2026-12-10T15:20:29.952Z INFO billing request handled path=/api/orders status=200 dur=68ms
+2026-12-10T15:20:31.154Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91904'
+2026-12-10T15:20:31.269Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80638'
+2026-12-10T15:20:31.325Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:31.853Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65037'
+2026-12-10T15:20:35.077Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:37.767Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35424'
+2026-12-10T15:20:39.017Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35798'
+2026-12-10T15:20:41.412Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:43.080Z INFO notify scheduled job sync_prices finished in 43ms
+2026-12-10T15:20:46.613Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-58049'
+2026-12-10T15:20:47.927Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:48.805Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23303'
+2026-12-10T15:20:50.860Z INFO billing cache hit key=user:21886
+2026-12-10T15:20:52.293Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-5757'
+2026-12-10T15:20:54.551Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:20:56.015Z INFO billing cache hit key=user:49180
+2026-12-10T15:20:57.047Z INFO profile request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:21:01.073Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40484'
+2026-12-10T15:21:01.394Z WARN inventory slow request path=/api/items dur=939ms
+2026-12-10T15:21:04.580Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77212'
+2026-12-10T15:21:06.974Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:21:08.514Z WARN inventory slow request path=/api/items dur=1095ms
+2026-12-10T15:21:11.422Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:21:13.460Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35011'
+2026-12-10T15:21:14.679Z DEBUG gateway pool stats active=8 idle=2
+2026-12-10T15:21:16.634Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66696'
+2026-12-10T15:21:23.153Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-52537'
+2026-12-10T15:21:23.890Z INFO inventory request handled path=/api/cart status=200 dur=32ms
+2026-12-10T15:21:30.175Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:21:31.346Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:21:37.165Z INFO gateway GET /health 200 48ms
+2026-12-10T15:21:38.036Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-52267'
+2026-12-10T15:21:40.232Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-55095'
+2026-12-10T15:21:41.969Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-89085'
+2026-12-10T15:21:43.896Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12083'
+2026-12-10T15:21:44.657Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-56868'
+2026-12-10T15:21:45.124Z DEBUG gateway pool stats active=7 idle=2
+2026-12-10T15:21:46.192Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-12819'
+2026-12-10T15:21:48.337Z INFO profile request handled path=/api/items status=200 dur=37ms
+2026-12-10T15:21:49.281Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:21:52.679Z DEBUG billing pool stats active=1 idle=6
+2026-12-10T15:21:52.788Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-64667'
+2026-12-10T15:21:54.012Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67928'
+2026-12-10T15:21:55.009Z INFO profile cache hit key=user:97757
+2026-12-10T15:21:55.126Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T15:21:56.194Z INFO shipping cache hit key=user:85392
+2026-12-10T15:21:56.691Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-48262'
+2026-12-10T15:21:57.367Z INFO gateway request handled path=/api/cart status=200 dur=27ms
+2026-12-10T15:22:00.277Z INFO gateway request handled path=/api/orders status=200 dur=89ms
+2026-12-10T15:22:01.247Z INFO gateway GET /health 200 74ms
+2026-12-10T15:22:03.784Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-19799'
+2026-12-10T15:22:05.041Z INFO inventory request handled path=/api/search status=200 dur=81ms
+2026-12-10T15:22:08.387Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-64209'
+2026-12-10T15:22:10.882Z INFO gateway GET /health 200 34ms
+2026-12-10T15:22:15.845Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-59280'
+2026-12-10T15:22:16.079Z INFO inventory request handled path=/api/users/me status=200 dur=12ms
+2026-12-10T15:22:18.624Z INFO billing scheduled job sync_prices finished in 10ms
+2026-12-10T15:22:19.081Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-7515'
+2026-12-10T15:22:19.673Z INFO inventory cache hit key=user:37673
+2026-12-10T15:22:20.051Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T15:22:21.308Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:23.729Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-73349'
+2026-12-10T15:22:24.526Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-60554'
+2026-12-10T15:22:25.839Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:29.828Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-89355'
+2026-12-10T15:22:31.350Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77593'
+2026-12-10T15:22:33.653Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65510'
+2026-12-10T15:22:34.576Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:34.854Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-54575'
+2026-12-10T15:22:37.057Z INFO gateway cache hit key=user:46860
+2026-12-10T15:22:37.409Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:37.561Z INFO billing cache hit key=user:23785
+2026-12-10T15:22:38.139Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71457'
+2026-12-10T15:22:39.549Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:39.897Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27186'
+2026-12-10T15:22:40.015Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-11303'
+2026-12-10T15:22:40.814Z INFO billing GET /health 200 15ms
+2026-12-10T15:22:43.442Z INFO notify GET /health 200 48ms
+2026-12-10T15:22:46.310Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:47.754Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-90824'
+2026-12-10T15:22:51.469Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:52.032Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-32389'
+2026-12-10T15:22:52.562Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:22:54.741Z INFO gateway request handled path=/api/users/me status=200 dur=48ms
+2026-12-10T15:22:57.830Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53689'
+2026-12-10T15:22:58.794Z INFO profile GET /health 200 42ms
+2026-12-10T15:23:01.121Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-4966'
+2026-12-10T15:23:01.323Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97650'
+2026-12-10T15:23:02.187Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-87411'
+2026-12-10T15:23:04.529Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-19313'
+2026-12-10T15:23:05.447Z DEBUG gateway pool stats active=3 idle=9
+2026-12-10T15:23:05.464Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-46489'
+2026-12-10T15:23:05.927Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:23:09.997Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-98487'
+2026-12-10T15:23:11.602Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:23:12.483Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-63125'
+2026-12-10T15:23:14.916Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77477'
+2026-12-10T15:23:16.244Z INFO notify GET /health 200 39ms
+2026-12-10T15:23:18.185Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-27002'
+2026-12-10T15:23:19.391Z INFO notify request handled path=/api/prices status=200 dur=28ms
+2026-12-10T15:23:22.455Z INFO shipping request handled path=/api/cart status=200 dur=23ms
+2026-12-10T15:23:27.203Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-88653'
+2026-12-10T15:23:39.636Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-58251'
+2026-12-10T15:23:39.702Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53772'
+2026-12-10T15:23:41.060Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:23:41.099Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-44821'
+2026-12-10T15:23:43.164Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-34845'
+2026-12-10T15:23:43.607Z INFO shipping GET /health 200 14ms
+2026-12-10T15:23:45.687Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-16952'
+2026-12-10T15:23:48.277Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:23:48.477Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43044'
+2026-12-10T15:23:51.814Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:23:51.969Z DEBUG billing pool stats active=2 idle=3
+2026-12-10T15:23:54.921Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-20177'
+2026-12-10T15:23:55.263Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-22980'
+2026-12-10T15:23:55.982Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86568'
+2026-12-10T15:23:56.263Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:23:58.166Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-68256'
+2026-12-10T15:24:00.999Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-1550'
+2026-12-10T15:24:01.406Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35750'
+2026-12-10T15:24:02.310Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-87423'
+2026-12-10T15:24:02.356Z INFO billing GET /health 200 89ms
+2026-12-10T15:24:04.683Z INFO profile request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:24:05.398Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-16990'
+2026-12-10T15:24:05.515Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47350'
+2026-12-10T15:24:05.930Z INFO shipping request handled path=/api/session status=200 dur=88ms
+2026-12-10T15:24:06.119Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-25230'
+2026-12-10T15:24:09.957Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-4096'
+2026-12-10T15:24:14.093Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-84790'
+2026-12-10T15:24:14.115Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49244'
+2026-12-10T15:24:15.183Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-82662'
+2026-12-10T15:24:16.879Z INFO gateway GET /health 200 88ms
+2026-12-10T15:24:23.511Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-18708'
+2026-12-10T15:24:24.186Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:24:24.264Z INFO profile request handled path=/api/items status=200 dur=22ms
+2026-12-10T15:24:29.242Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40250'
+2026-12-10T15:24:33.389Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:24:34.250Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26209'
+2026-12-10T15:24:38.456Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71158'
+2026-12-10T15:24:38.570Z INFO profile GET /health 200 58ms
+2026-12-10T15:24:40.678Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T15:24:42.247Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-4943'
+2026-12-10T15:24:43.071Z INFO shipping request handled path=/api/orders status=200 dur=41ms
+2026-12-10T15:24:45.712Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-62223'
+2026-12-10T15:24:46.209Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-65776'
+2026-12-10T15:24:48.727Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:24:49.101Z INFO gateway request handled path=/api/session status=200 dur=22ms
+2026-12-10T15:24:50.241Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:24:50.644Z INFO profile request handled path=/api/search status=200 dur=49ms
+2026-12-10T15:24:51.290Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-57895'
+2026-12-10T15:24:51.540Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-57049'
+2026-12-10T15:24:51.904Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-25908'
+2026-12-10T15:24:56.783Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-94373'
+2026-12-10T15:24:57.232Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:24:58.004Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-88378'
+2026-12-10T15:24:58.792Z INFO billing cache hit key=user:46625
+2026-12-10T15:25:01.332Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:02.190Z DEBUG inventory pool stats active=0 idle=8
+2026-12-10T15:25:04.069Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-89614'
+2026-12-10T15:25:09.489Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:13.084Z INFO shipping request handled path=/api/search status=200 dur=19ms
+2026-12-10T15:25:13.864Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:14.268Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-78388'
+2026-12-10T15:25:15.425Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91393'
+2026-12-10T15:25:16.655Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-2920'
+2026-12-10T15:25:19.590Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:20.477Z WARN notify slow request path=/api/cart dur=1164ms
+2026-12-10T15:25:26.199Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-58231'
+2026-12-10T15:25:27.578Z INFO gateway GET /health 200 70ms
+2026-12-10T15:25:29.250Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:29.352Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-93538'
+2026-12-10T15:25:29.524Z INFO shipping cache hit key=user:84979
+2026-12-10T15:25:32.255Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30244'
+2026-12-10T15:25:35.806Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-63688'
+2026-12-10T15:25:36.337Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-79566'
+2026-12-10T15:25:37.420Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91761'
+2026-12-10T15:25:38.546Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:39.859Z INFO inventory GET /health 200 70ms
+2026-12-10T15:25:43.540Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35077'
+2026-12-10T15:25:44.119Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:46.018Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23761'
+2026-12-10T15:25:47.021Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-50501'
+2026-12-10T15:25:47.044Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-9747'
+2026-12-10T15:25:49.768Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:25:49.798Z INFO profile GET /health 200 62ms
+2026-12-10T15:25:51.347Z INFO profile request handled path=/api/orders status=200 dur=53ms
+2026-12-10T15:25:54.126Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66926'
+2026-12-10T15:25:55.378Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-33025'
+2026-12-10T15:26:00.324Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:03.322Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86829'
+2026-12-10T15:26:04.569Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:05.286Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-43217'
+2026-12-10T15:26:06.747Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30520'
+2026-12-10T15:26:07.632Z INFO profile request handled path=/api/cart status=200 dur=40ms
+2026-12-10T15:26:08.338Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T15:26:12.196Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:14.488Z DEBUG inventory pool stats active=6 idle=8
+2026-12-10T15:26:15.560Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:16.679Z INFO inventory request handled path=/api/orders status=200 dur=79ms
+2026-12-10T15:26:17.538Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-95111'
+2026-12-10T15:26:17.963Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77246'
+2026-12-10T15:26:17.981Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-77745'
+2026-12-10T15:26:20.962Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-96538'
+2026-12-10T15:26:21.024Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-55381'
+2026-12-10T15:26:23.970Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:24.076Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49479'
+2026-12-10T15:26:24.173Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:24.253Z INFO inventory cache hit key=user:33140
+2026-12-10T15:26:27.061Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-49437'
+2026-12-10T15:26:28.881Z INFO gateway GET /health 200 19ms
+2026-12-10T15:26:29.433Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:31.458Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86193'
+2026-12-10T15:26:32.429Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:38.356Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-66178'
+2026-12-10T15:26:39.672Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-38327'
+2026-12-10T15:26:40.008Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67461'
+2026-12-10T15:26:41.724Z INFO billing request handled path=/api/search status=200 dur=61ms
+2026-12-10T15:26:43.642Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53643'
+2026-12-10T15:26:45.175Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:46.811Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:46.885Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-52297'
+2026-12-10T15:26:49.714Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:52.299Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:26:54.181Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47651'
+2026-12-10T15:26:56.446Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-83471'
+2026-12-10T15:26:59.425Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-21717'
+2026-12-10T15:27:02.311Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:03.012Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T15:27:05.873Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-35528'
+2026-12-10T15:27:06.538Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T15:27:07.957Z INFO shipping cache hit key=user:99799
+2026-12-10T15:27:07.998Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:08.978Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-88317'
+2026-12-10T15:27:09.641Z INFO notify request handled path=/api/search status=200 dur=22ms
+2026-12-10T15:27:10.106Z INFO profile GET /health 200 53ms
+2026-12-10T15:27:12.322Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97362'
+2026-12-10T15:27:15.543Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:16.005Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:17.400Z DEBUG profile pool stats active=7 idle=7
+2026-12-10T15:27:19.060Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:21.620Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-94562'
+2026-12-10T15:27:22.844Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29477'
+2026-12-10T15:27:22.964Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74222'
+2026-12-10T15:27:23.912Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:25.760Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-19643'
+2026-12-10T15:27:27.094Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-14167'
+2026-12-10T15:27:27.166Z INFO shipping request handled path=/api/items status=200 dur=69ms
+2026-12-10T15:27:27.178Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:27.659Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-86191'
+2026-12-10T15:27:29.481Z INFO profile cache hit key=user:31671
+2026-12-10T15:27:30.055Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-37838'
+2026-12-10T15:27:30.359Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:30.758Z INFO shipping request handled path=/api/session status=200 dur=15ms
+2026-12-10T15:27:31.901Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91348'
+2026-12-10T15:27:34.628Z INFO inventory GET /health 200 30ms
+2026-12-10T15:27:35.317Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-47849'
+2026-12-10T15:27:37.163Z INFO billing cache hit key=user:19033
+2026-12-10T15:27:38.484Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-54839'
+2026-12-10T15:27:38.572Z WARN gateway slow request path=/api/cart dur=1116ms
+2026-12-10T15:27:40.514Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:44.358Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:44.390Z INFO billing request handled path=/api/session status=200 dur=44ms
+2026-12-10T15:27:51.911Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-8870'
+2026-12-10T15:27:55.916Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-79240'
+2026-12-10T15:27:56.279Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:27:56.844Z INFO notify request handled path=/api/items status=200 dur=57ms
+2026-12-10T15:27:59.646Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-76976'
+2026-12-10T15:28:01.066Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30363'
+2026-12-10T15:28:02.955Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:28:03.907Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-57802'
+2026-12-10T15:28:04.142Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:28:06.714Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53271'
+2026-12-10T15:28:07.139Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-30797'
+2026-12-10T15:28:07.254Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67082'
+2026-12-10T15:28:08.912Z INFO shipping request handled path=/api/items status=200 dur=45ms
+2026-12-10T15:28:09.668Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97534'
+2026-12-10T15:28:09.830Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-71517'
+2026-12-10T15:28:11.344Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40543'
+2026-12-10T15:28:13.283Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:28:17.740Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-56020'
+2026-12-10T15:28:19.902Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-28025'
+2026-12-10T15:28:21.484Z INFO shipping cache hit key=user:72655
+2026-12-10T15:28:21.717Z INFO notify request handled path=/api/session status=200 dur=82ms
+2026-12-10T15:28:25.217Z INFO profile request handled path=/api/cart status=200 dur=28ms
+2026-12-10T15:28:26.020Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80062'
+2026-12-10T15:28:27.547Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-11447'
+2026-12-10T15:28:27.629Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-75924'
+2026-12-10T15:28:27.940Z INFO profile GET /health 200 74ms
+2026-12-10T15:28:31.051Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-97112'
+2026-12-10T15:28:33.154Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-13410'
+2026-12-10T15:28:34.168Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:28:35.492Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-58710'
+2026-12-10T15:28:36.717Z INFO shipping GET /health 200 64ms
+2026-12-10T15:28:37.354Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91716'
+2026-12-10T15:28:38.153Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-11189'
+2026-12-10T15:28:39.712Z INFO notify cache hit key=user:30208
+2026-12-10T15:28:41.569Z DEBUG gateway pool stats active=6 idle=5
+2026-12-10T15:28:41.847Z INFO inventory request handled path=/api/session status=200 dur=43ms
+2026-12-10T15:28:43.699Z INFO profile cache hit key=user:10202
+2026-12-10T15:28:43.878Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T15:28:45.472Z INFO notify cache hit key=user:32247
+2026-12-10T15:28:49.535Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-31578'
+2026-12-10T15:28:50.156Z INFO billing GET /health 200 33ms
+2026-12-10T15:28:53.547Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-53150'
+2026-12-10T15:28:55.193Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-38784'
+2026-12-10T15:28:57.304Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74539'
+2026-12-10T15:28:58.145Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-26446'
+2026-12-10T15:28:58.287Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-22503'
+2026-12-10T15:28:58.673Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-39799'
+2026-12-10T15:28:59.059Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-40134'
+2026-12-10T15:28:59.146Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-5667'
+2026-12-10T15:28:59.351Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-89575'
+2026-12-10T15:29:01.514Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-10832'
+2026-12-10T15:29:02.051Z INFO profile request handled path=/api/items status=200 dur=70ms
+2026-12-10T15:29:02.415Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:29:02.475Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:29:03.021Z INFO inventory GET /health 200 67ms
+2026-12-10T15:29:05.983Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-80036'
+2026-12-10T15:29:07.352Z INFO gateway request handled path=/api/search status=200 dur=48ms
+2026-12-10T15:29:08.013Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-51149'
+2026-12-10T15:29:08.076Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15286'
+2026-12-10T15:29:10.486Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-91720'
+2026-12-10T15:29:19.012Z INFO billing cache hit key=user:21761
+2026-12-10T15:29:19.153Z INFO gateway GET /health 200 86ms
+2026-12-10T15:29:19.614Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-14694'
+2026-12-10T15:29:21.397Z INFO profile request handled path=/api/session status=200 dur=17ms
+2026-12-10T15:29:22.275Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-74734'
+2026-12-10T15:29:27.470Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T15:29:30.171Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-23193'
+2026-12-10T15:29:33.430Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T15:29:34.536Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-15243'
+2026-12-10T15:29:36.291Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:29:37.032Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-98575'
+2026-12-10T15:29:42.823Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-45593'
+2026-12-10T15:29:44.993Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:29:46.445Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-83646'
+2026-12-10T15:29:46.740Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:29:47.463Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-70792'
+2026-12-10T15:29:48.286Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-75226'
+2026-12-10T15:29:48.447Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-93634'
+2026-12-10T15:29:48.787Z DEBUG gateway pool stats active=8 idle=2
+2026-12-10T15:29:49.139Z INFO inventory request handled path=/api/users/me status=200 dur=65ms
+2026-12-10T15:29:49.359Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-31881'
+2026-12-10T15:29:50.624Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:29:51.457Z INFO shipping GET /health 200 10ms
+2026-12-10T15:29:51.558Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-29180'
+2026-12-10T15:29:53.132Z INFO profile request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T15:29:56.346Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-46072'
+2026-12-10T15:29:59.866Z WARN notify temp file cleanup skipped, volume read only
+2026-12-10T15:30:10.531Z ERROR notify OSError: [Errno 28] No space left on device: '/data/tmp/upload-67448'
+2026-12-10T15:30:17.560Z DEBUG gateway pool stats active=7 idle=9

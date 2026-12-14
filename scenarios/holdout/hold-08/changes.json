@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CHG-143",
+  "ts": "2026-12-10T14:12:00Z",
+  "kind": "deploy",
+  "service": "billing",
+  "summary": "billing routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-147",
+  "ts": "2026-12-10T14:31:00Z",
+  "kind": "config",
+  "service": "inventory",
+  "summary": "raise inventory worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-148",
+  "ts": "2026-12-10T15:13:00Z",
+  "kind": "deploy",
+  "service": "profile",
+  "summary": "profile routine release",
+  "diff": "minor fixes"
+ }
+]

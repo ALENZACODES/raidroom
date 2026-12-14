@@ -1,0 +1,7 @@
+{
+ "id": "dev-03",
+ "title": "orders: latency and timeouts",
+ "alert": "PagerDuty: orders error budget burn above 10x",
+ "service": "orders",
+ "opened_at": "2026-12-10T14:58:00Z"
+}

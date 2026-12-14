@@ -1,0 +1,1722 @@
+2026-12-10T14:00:00.314Z INFO profile cache hit key=user:5196
+2026-12-10T14:00:11.688Z INFO billing request handled path=/api/cart status=200 dur=34ms
+2026-12-10T14:00:15.663Z INFO gateway GET /health 200 60ms
+2026-12-10T14:00:43.804Z INFO profile GET /health 200 11ms
+2026-12-10T14:00:53.231Z INFO gateway request handled path=/api/orders status=200 dur=14ms
+2026-12-10T14:01:05.620Z INFO inventory cache hit key=user:49935
+2026-12-10T14:01:16.383Z INFO gateway request handled path=/api/cart status=200 dur=51ms
+2026-12-10T14:01:17.461Z INFO inventory GET /health 200 85ms
+2026-12-10T14:01:25.737Z WARN gateway slow request path=/api/session dur=1071ms
+2026-12-10T14:01:26.042Z INFO billing request handled path=/api/session status=200 dur=36ms
+2026-12-10T14:01:36.444Z INFO shipping cache hit key=user:55562
+2026-12-10T14:01:38.140Z INFO profile GET /health 200 74ms
+2026-12-10T14:01:38.268Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:01:42.633Z INFO shipping request handled path=/api/items status=200 dur=52ms
+2026-12-10T14:01:44.582Z INFO billing request handled path=/api/prices status=200 dur=49ms
+2026-12-10T14:01:45.456Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:01:46.688Z INFO gateway cache hit key=user:29020
+2026-12-10T14:01:48.242Z INFO billing request handled path=/api/items status=200 dur=7ms
+2026-12-10T14:01:52.273Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:01:58.479Z INFO gateway scheduled job sync_prices finished in 43ms
+2026-12-10T14:01:58.685Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:02:05.122Z INFO billing request handled path=/api/prices status=200 dur=27ms
+2026-12-10T14:02:06.548Z INFO billing GET /health 200 83ms
+2026-12-10T14:02:12.829Z INFO billing GET /health 200 76ms
+2026-12-10T14:02:15.237Z INFO inventory request handled path=/api/cart status=200 dur=74ms
+2026-12-10T14:02:18.569Z INFO notify GET /health 200 56ms
+2026-12-10T14:02:22.271Z INFO notify GET /health 200 48ms
+2026-12-10T14:02:24.479Z INFO shipping cache hit key=user:41611
+2026-12-10T14:02:33.730Z WARN inventory slow request path=/api/session dur=1431ms
+2026-12-10T14:02:35.571Z INFO gateway request handled path=/api/prices status=200 dur=33ms
+2026-12-10T14:02:36.799Z INFO gateway request handled path=/api/search status=200 dur=47ms
+2026-12-10T14:02:41.054Z INFO profile cache hit key=user:58571
+2026-12-10T14:02:53.034Z INFO shipping request handled path=/api/cart status=200 dur=78ms
+2026-12-10T14:03:06.392Z INFO gateway request handled path=/api/cart status=200 dur=72ms
+2026-12-10T14:03:08.592Z INFO notify request handled path=/api/users/me status=200 dur=15ms
+2026-12-10T14:03:11.403Z INFO inventory request handled path=/api/orders status=200 dur=65ms
+2026-12-10T14:03:12.203Z INFO gateway cache hit key=user:69575
+2026-12-10T14:03:28.527Z INFO gateway GET /health 200 29ms
+2026-12-10T14:03:30.148Z INFO gateway request handled path=/api/orders status=200 dur=24ms
+2026-12-10T14:03:39.976Z INFO notify GET /health 200 55ms
+2026-12-10T14:03:42.706Z INFO billing cache hit key=user:52338
+2026-12-10T14:03:44.001Z INFO gateway cache hit key=user:4085
+2026-12-10T14:03:50.220Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:03:52.481Z INFO gateway GET /health 200 47ms
+2026-12-10T14:03:53.567Z INFO profile request handled path=/api/cart status=200 dur=5ms
+2026-12-10T14:03:55.954Z INFO billing scheduled job sync_prices finished in 9ms
+2026-12-10T14:04:02.090Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:04:02.602Z INFO profile GET /health 200 32ms
+2026-12-10T14:04:16.744Z INFO shipping GET /health 200 75ms
+2026-12-10T14:04:22.567Z INFO shipping request handled path=/api/cart status=200 dur=59ms
+2026-12-10T14:04:29.320Z INFO shipping GET /health 200 17ms
+2026-12-10T14:04:35.928Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T14:04:43.564Z INFO billing GET /health 200 10ms
+2026-12-10T14:04:49.929Z INFO gateway request handled path=/api/search status=200 dur=82ms
+2026-12-10T14:05:07.731Z INFO billing cache hit key=user:94829
+2026-12-10T14:05:08.572Z WARN inventory slow request path=/api/orders dur=1337ms
+2026-12-10T14:05:09.605Z INFO billing cache hit key=user:55388
+2026-12-10T14:05:25.395Z INFO inventory scheduled job sync_prices finished in 7ms
+2026-12-10T14:05:31.115Z INFO gateway GET /health 200 66ms
+2026-12-10T14:05:32.331Z INFO profile request handled path=/api/cart status=200 dur=60ms
+2026-12-10T14:05:32.439Z INFO profile GET /health 200 75ms
+2026-12-10T14:05:36.498Z INFO shipping cache hit key=user:50807
+2026-12-10T14:05:37.276Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:05:39.407Z INFO profile GET /health 200 59ms
+2026-12-10T14:05:52.359Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:06:13.076Z INFO inventory request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T14:06:20.153Z DEBUG shipping pool stats active=1 idle=7
+2026-12-10T14:06:20.946Z INFO gateway GET /health 200 56ms
+2026-12-10T14:06:23.397Z INFO profile GET /health 200 41ms
+2026-12-10T14:06:27.446Z INFO notify GET /health 200 54ms
+2026-12-10T14:06:33.174Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:06:39.519Z INFO inventory request handled path=/api/prices status=200 dur=48ms
+2026-12-10T14:06:41.337Z INFO notify GET /health 200 21ms
+2026-12-10T14:06:54.561Z INFO profile cache hit key=user:11427
+2026-12-10T14:06:56.318Z INFO shipping scheduled job sync_prices finished in 67ms
+2026-12-10T14:06:56.346Z INFO gateway cache hit key=user:21987
+2026-12-10T14:07:08.940Z INFO billing worker heartbeat ok queue_depth=5
+2026-12-10T14:07:12.024Z INFO gateway request handled path=/api/session status=200 dur=88ms
+2026-12-10T14:07:14.266Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:07:18.590Z INFO billing GET /health 200 27ms
+2026-12-10T14:07:21.695Z INFO inventory scheduled job sync_prices finished in 27ms
+2026-12-10T14:07:24.981Z INFO inventory GET /health 200 40ms
+2026-12-10T14:07:26.007Z INFO shipping cache hit key=user:91895
+2026-12-10T14:07:31.017Z INFO inventory cache hit key=user:58063
+2026-12-10T14:07:48.942Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:08:03.257Z INFO billing GET /health 200 85ms
+2026-12-10T14:08:04.861Z INFO gateway GET /health 200 14ms
+2026-12-10T14:08:05.585Z WARN gateway slow request path=/api/users/me dur=1054ms
+2026-12-10T14:08:06.363Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:08:15.855Z INFO gateway cache hit key=user:39195
+2026-12-10T14:08:17.500Z DEBUG gateway pool stats active=4 idle=0
+2026-12-10T14:08:30.704Z INFO shipping GET /health 200 23ms
+2026-12-10T14:08:34.795Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:08:39.509Z INFO inventory request handled path=/api/users/me status=200 dur=30ms
+2026-12-10T14:08:46.904Z INFO profile GET /health 200 34ms
+2026-12-10T14:08:50.517Z DEBUG profile pool stats active=7 idle=2
+2026-12-10T14:09:10.888Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:09:16.445Z DEBUG inventory pool stats active=9 idle=5
+2026-12-10T14:09:29.647Z INFO notify GET /health 200 48ms
+2026-12-10T14:09:31.790Z INFO inventory GET /health 200 41ms
+2026-12-10T14:09:34.482Z INFO gateway request handled path=/api/cart status=200 dur=81ms
+2026-12-10T14:09:38.633Z INFO gateway request handled path=/api/cart status=200 dur=68ms
+2026-12-10T14:09:41.481Z INFO inventory GET /health 200 57ms
+2026-12-10T14:09:51.550Z INFO profile GET /health 200 67ms
+2026-12-10T14:09:56.835Z INFO gateway GET /health 200 4ms
+2026-12-10T14:09:58.571Z INFO billing cache hit key=user:75828
+2026-12-10T14:09:59.887Z INFO profile worker heartbeat ok queue_depth=8
+2026-12-10T14:10:03.777Z INFO inventory request handled path=/api/cart status=200 dur=43ms
+2026-12-10T14:10:07.806Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:10:09.144Z INFO shipping request handled path=/api/session status=200 dur=40ms
+2026-12-10T14:10:10.576Z DEBUG gateway pool stats active=0 idle=8
+2026-12-10T14:10:25.990Z DEBUG profile pool stats active=0 idle=9
+2026-12-10T14:10:29.106Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:10:36.667Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T14:10:38.123Z INFO shipping request handled path=/api/prices status=200 dur=59ms
+2026-12-10T14:10:39.117Z INFO gateway request handled path=/api/session status=200 dur=59ms
+2026-12-10T14:10:42.652Z INFO inventory request handled path=/api/search status=200 dur=25ms
+2026-12-10T14:10:45.957Z INFO shipping scheduled job sync_prices finished in 38ms
+2026-12-10T14:10:53.270Z DEBUG profile pool stats active=5 idle=8
+2026-12-10T14:11:04.069Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:11:26.718Z INFO billing GET /health 200 79ms
+2026-12-10T14:11:28.369Z INFO inventory worker heartbeat ok queue_depth=4
+2026-12-10T14:11:34.442Z INFO gateway request handled path=/api/orders status=200 dur=10ms
+2026-12-10T14:11:38.899Z DEBUG billing pool stats active=2 idle=9
+2026-12-10T14:11:43.871Z INFO inventory request handled path=/api/search status=200 dur=54ms
+2026-12-10T14:11:46.125Z INFO inventory GET /health 200 40ms
+2026-12-10T14:11:46.131Z INFO gateway request handled path=/api/items status=200 dur=86ms
+2026-12-10T14:11:47.972Z INFO notify request handled path=/api/prices status=200 dur=13ms
+2026-12-10T14:12:00.767Z INFO inventory request handled path=/api/items status=200 dur=67ms
+2026-12-10T14:12:08.749Z INFO profile cache hit key=user:70308
+2026-12-10T14:12:10.698Z INFO inventory cache hit key=user:21128
+2026-12-10T14:12:18.978Z INFO profile request handled path=/api/orders status=200 dur=89ms
+2026-12-10T14:12:21.650Z INFO inventory cache hit key=user:41830
+2026-12-10T14:12:29.571Z INFO profile GET /health 200 16ms
+2026-12-10T14:12:30.493Z INFO billing cache hit key=user:23958
+2026-12-10T14:12:32.553Z WARN notify slow request path=/api/session dur=1476ms
+2026-12-10T14:12:41.839Z INFO shipping request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:12:42.516Z INFO shipping GET /health 200 7ms
+2026-12-10T14:12:49.563Z DEBUG billing pool stats active=8 idle=9
+2026-12-10T14:13:05.950Z INFO profile cache hit key=user:7634
+2026-12-10T14:13:10.092Z INFO gateway request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T14:13:12.351Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:13:29.520Z INFO gateway request handled path=/api/orders status=200 dur=76ms
+2026-12-10T14:13:35.860Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:13:40.693Z INFO notify GET /health 200 68ms
+2026-12-10T14:13:45.356Z INFO profile request handled path=/api/orders status=200 dur=27ms
+2026-12-10T14:13:45.639Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T14:13:48.461Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:13:51.067Z INFO profile request handled path=/api/items status=200 dur=25ms
+2026-12-10T14:13:51.540Z INFO billing GET /health 200 43ms
+2026-12-10T14:13:59.602Z INFO gateway GET /health 200 14ms
+2026-12-10T14:14:01.885Z DEBUG inventory pool stats active=8 idle=7
+2026-12-10T14:14:04.290Z INFO notify GET /health 200 26ms
+2026-12-10T14:14:13.042Z INFO gateway cache hit key=user:8120
+2026-12-10T14:14:13.815Z INFO shipping request handled path=/api/orders status=200 dur=19ms
+2026-12-10T14:14:14.647Z INFO inventory cache hit key=user:31926
+2026-12-10T14:14:19.132Z INFO profile GET /health 200 60ms
+2026-12-10T14:14:26.517Z INFO inventory GET /health 200 41ms
+2026-12-10T14:14:55.402Z INFO shipping GET /health 200 68ms
+2026-12-10T14:14:57.931Z INFO notify cache hit key=user:3570
+2026-12-10T14:14:59.510Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:15:02.890Z DEBUG inventory pool stats active=5 idle=0
+2026-12-10T14:15:03.437Z INFO shipping cache hit key=user:86395
+2026-12-10T14:15:10.169Z INFO gateway cache hit key=user:76032
+2026-12-10T14:15:11.412Z INFO gateway cache hit key=user:4626
+2026-12-10T14:15:11.823Z INFO profile GET /health 200 86ms
+2026-12-10T14:15:23.796Z INFO notify cache hit key=user:74306
+2026-12-10T14:15:25.014Z DEBUG notify pool stats active=7 idle=3
+2026-12-10T14:15:26.381Z INFO profile cache hit key=user:64487
+2026-12-10T14:15:37.359Z INFO inventory cache hit key=user:53945
+2026-12-10T14:15:37.782Z DEBUG profile pool stats active=4 idle=9
+2026-12-10T14:16:00.695Z INFO notify worker heartbeat ok queue_depth=3
+2026-12-10T14:16:03.996Z INFO billing request handled path=/api/search status=200 dur=23ms
+2026-12-10T14:16:09.969Z DEBUG profile pool stats active=2 idle=1
+2026-12-10T14:16:20.075Z INFO shipping cache hit key=user:75697
+2026-12-10T14:16:20.353Z INFO notify GET /health 200 49ms
+2026-12-10T14:16:27.615Z INFO shipping GET /health 200 7ms
+2026-12-10T14:16:43.034Z INFO gateway cache hit key=user:92677
+2026-12-10T14:16:54.958Z INFO inventory GET /health 200 81ms
+2026-12-10T14:16:56.148Z INFO gateway cache hit key=user:33995
+2026-12-10T14:16:57.126Z INFO gateway GET /health 200 84ms
+2026-12-10T14:16:58.421Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:17:00.458Z INFO profile cache hit key=user:35611
+2026-12-10T14:17:04.292Z INFO profile worker heartbeat ok queue_depth=6
+2026-12-10T14:17:07.177Z INFO inventory request handled path=/api/prices status=200 dur=30ms
+2026-12-10T14:17:14.758Z INFO gateway worker heartbeat ok queue_depth=4
+2026-12-10T14:17:19.993Z INFO profile request handled path=/api/users/me status=200 dur=21ms
+2026-12-10T14:17:33.662Z INFO notify request handled path=/api/orders status=200 dur=72ms
+2026-12-10T14:17:36.914Z INFO notify request handled path=/api/prices status=200 dur=11ms
+2026-12-10T14:17:40.483Z INFO inventory GET /health 200 24ms
+2026-12-10T14:17:41.558Z INFO billing request handled path=/api/cart status=200 dur=39ms
+2026-12-10T14:17:55.172Z INFO gateway cache hit key=user:65275
+2026-12-10T14:18:07.387Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:18:08.055Z INFO notify cache hit key=user:88540
+2026-12-10T14:18:08.572Z INFO shipping cache hit key=user:82301
+2026-12-10T14:18:21.708Z INFO billing request handled path=/api/prices status=200 dur=9ms
+2026-12-10T14:18:45.619Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T14:18:45.994Z INFO billing request handled path=/api/cart status=200 dur=71ms
+2026-12-10T14:18:58.606Z INFO inventory request handled path=/api/prices status=200 dur=42ms
+2026-12-10T14:19:09.821Z INFO gateway cache hit key=user:39725
+2026-12-10T14:19:17.920Z INFO shipping cache hit key=user:84010
+2026-12-10T14:19:22.259Z INFO inventory request handled path=/api/users/me status=200 dur=54ms
+2026-12-10T14:19:29.841Z INFO notify scheduled job sync_prices finished in 61ms
+2026-12-10T14:19:45.937Z INFO gateway GET /health 200 82ms
+2026-12-10T14:19:55.444Z INFO notify GET /health 200 23ms
+2026-12-10T14:19:56.305Z INFO inventory GET /health 200 53ms
+2026-12-10T14:20:14.429Z INFO gateway GET /health 200 73ms
+2026-12-10T14:20:37.173Z INFO notify scheduled job sync_prices finished in 53ms
+2026-12-10T14:20:38.115Z INFO shipping request handled path=/api/search status=200 dur=45ms
+2026-12-10T14:20:43.900Z INFO billing GET /health 200 33ms
+2026-12-10T14:20:45.667Z INFO inventory cache hit key=user:52447
+2026-12-10T14:20:46.795Z INFO shipping GET /health 200 89ms
+2026-12-10T14:20:47.860Z DEBUG notify pool stats active=8 idle=3
+2026-12-10T14:21:02.656Z INFO shipping cache hit key=user:83517
+2026-12-10T14:21:28.647Z INFO profile request handled path=/api/prices status=200 dur=88ms
+2026-12-10T14:21:30.796Z INFO billing request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:21:34.448Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:21:47.873Z INFO shipping request handled path=/api/users/me status=200 dur=28ms
+2026-12-10T14:21:57.203Z INFO profile cache hit key=user:86804
+2026-12-10T14:22:00.827Z INFO gateway request handled path=/api/session status=200 dur=63ms
+2026-12-10T14:22:10.463Z DEBUG profile pool stats active=6 idle=2
+2026-12-10T14:22:30.479Z INFO notify GET /health 200 37ms
+2026-12-10T14:22:33.342Z INFO profile cache hit key=user:84473
+2026-12-10T14:22:34.171Z INFO gateway scheduled job sync_prices finished in 60ms
+2026-12-10T14:22:57.963Z INFO billing GET /health 200 81ms
+2026-12-10T14:22:59.374Z DEBUG billing pool stats active=9 idle=0
+2026-12-10T14:23:02.100Z INFO shipping request handled path=/api/session status=200 dur=50ms
+2026-12-10T14:23:04.972Z INFO gateway GET /health 200 69ms
+2026-12-10T14:23:08.205Z INFO billing request handled path=/api/orders status=200 dur=50ms
+2026-12-10T14:23:10.329Z WARN notify slow request path=/api/prices dur=1379ms
+2026-12-10T14:23:12.591Z INFO profile scheduled job sync_prices finished in 58ms
+2026-12-10T14:23:23.043Z INFO gateway scheduled job sync_prices finished in 87ms
+2026-12-10T14:23:26.037Z DEBUG shipping pool stats active=2 idle=0
+2026-12-10T14:23:36.692Z INFO shipping GET /health 200 84ms
+2026-12-10T14:23:52.272Z INFO billing GET /health 200 72ms
+2026-12-10T14:24:20.548Z INFO gateway cache hit key=user:61069
+2026-12-10T14:24:30.258Z INFO gateway GET /health 200 37ms
+2026-12-10T14:24:33.794Z INFO billing request handled path=/api/search status=200 dur=88ms
+2026-12-10T14:24:42.363Z INFO profile GET /health 200 60ms
+2026-12-10T14:24:47.841Z WARN billing slow request path=/api/cart dur=1511ms
+2026-12-10T14:24:49.669Z WARN profile slow request path=/api/items dur=1406ms
+2026-12-10T14:24:51.076Z INFO billing cache hit key=user:49786
+2026-12-10T14:24:54.479Z DEBUG billing pool stats active=4 idle=3
+2026-12-10T14:25:00.181Z INFO shipping GET /health 200 50ms
+2026-12-10T14:25:06.610Z DEBUG gateway pool stats active=8 idle=5
+2026-12-10T14:25:08.151Z INFO profile cache hit key=user:74784
+2026-12-10T14:25:09.506Z INFO notify GET /health 200 37ms
+2026-12-10T14:25:13.172Z INFO billing cache hit key=user:46292
+2026-12-10T14:25:20.413Z INFO gateway request handled path=/api/items status=200 dur=74ms
+2026-12-10T14:25:22.809Z INFO notify request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:25:37.586Z INFO notify cache hit key=user:72865
+2026-12-10T14:25:46.336Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T14:26:13.201Z INFO profile request handled path=/api/users/me status=200 dur=56ms
+2026-12-10T14:26:13.834Z INFO shipping GET /health 200 19ms
+2026-12-10T14:26:24.291Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T14:26:54.797Z INFO shipping cache hit key=user:78995
+2026-12-10T14:27:05.371Z WARN inventory slow request path=/api/users/me dur=1356ms
+2026-12-10T14:27:07.537Z INFO gateway GET /health 200 29ms
+2026-12-10T14:27:08.512Z DEBUG inventory pool stats active=5 idle=0
+2026-12-10T14:27:13.106Z INFO gateway request handled path=/api/orders status=200 dur=54ms
+2026-12-10T14:27:19.250Z INFO inventory GET /health 200 29ms
+2026-12-10T14:27:24.358Z INFO inventory cache hit key=user:33621
+2026-12-10T14:27:33.937Z DEBUG billing pool stats active=8 idle=9
+2026-12-10T14:27:49.154Z INFO notify GET /health 200 38ms
+2026-12-10T14:27:50.932Z INFO profile cache hit key=user:42734
+2026-12-10T14:28:01.335Z INFO billing GET /health 200 47ms
+2026-12-10T14:28:06.397Z INFO inventory request handled path=/api/items status=200 dur=76ms
+2026-12-10T14:28:15.651Z INFO shipping cache hit key=user:70839
+2026-12-10T14:29:29.729Z INFO notify cache hit key=user:62868
+2026-12-10T14:29:32.342Z INFO inventory GET /health 200 27ms
+2026-12-10T14:29:38.956Z INFO gateway GET /health 200 16ms
+2026-12-10T14:29:39.763Z INFO notify cache hit key=user:25111
+2026-12-10T14:29:41.403Z INFO inventory cache hit key=user:76497
+2026-12-10T14:30:01.732Z INFO billing cache hit key=user:49280
+2026-12-10T14:30:14.286Z INFO profile cache hit key=user:5312
+2026-12-10T14:30:18.927Z INFO billing request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:30:21.380Z INFO shipping cache hit key=user:99480
+2026-12-10T14:30:33.205Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:30:33.857Z INFO gateway request handled path=/api/items status=200 dur=65ms
+2026-12-10T14:30:38.020Z INFO profile worker heartbeat ok queue_depth=1
+2026-12-10T14:30:39.217Z INFO gateway request handled path=/api/items status=200 dur=11ms
+2026-12-10T14:30:40.530Z INFO billing cache hit key=user:13071
+2026-12-10T14:30:40.920Z INFO notify request handled path=/api/cart status=200 dur=70ms
+2026-12-10T14:30:43.807Z DEBUG profile pool stats active=4 idle=7
+2026-12-10T14:30:51.556Z INFO gateway GET /health 200 61ms
+2026-12-10T14:30:56.625Z INFO inventory GET /health 200 69ms
+2026-12-10T14:30:59.507Z WARN gateway slow request path=/api/orders dur=941ms
+2026-12-10T14:31:18.344Z INFO billing request handled path=/api/prices status=200 dur=83ms
+2026-12-10T14:31:22.114Z DEBUG notify pool stats active=6 idle=3
+2026-12-10T14:31:26.100Z INFO notify cache hit key=user:21949
+2026-12-10T14:31:41.749Z INFO notify cache hit key=user:63085
+2026-12-10T14:31:50.486Z INFO shipping GET /health 200 75ms
+2026-12-10T14:31:56.024Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:32:08.038Z INFO inventory GET /health 200 90ms
+2026-12-10T14:32:10.119Z INFO profile request handled path=/api/cart status=200 dur=52ms
+2026-12-10T14:32:12.808Z INFO gateway cache hit key=user:67179
+2026-12-10T14:32:21.997Z INFO notify cache hit key=user:31767
+2026-12-10T14:32:27.604Z INFO notify request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T14:32:27.952Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:32:33.383Z INFO inventory GET /health 200 72ms
+2026-12-10T14:32:34.349Z INFO inventory GET /health 200 45ms
+2026-12-10T14:32:40.242Z INFO billing cache hit key=user:19840
+2026-12-10T14:32:44.710Z INFO profile request handled path=/api/cart status=200 dur=64ms
+2026-12-10T14:32:49.066Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:32:54.526Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:32:57.607Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T14:32:59.614Z INFO inventory request handled path=/api/search status=200 dur=50ms
+2026-12-10T14:33:03.510Z INFO notify request handled path=/api/prices status=200 dur=15ms
+2026-12-10T14:33:04.120Z INFO billing GET /health 200 10ms
+2026-12-10T14:33:09.079Z INFO billing GET /health 200 9ms
+2026-12-10T14:33:10.053Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:33:19.302Z INFO billing request handled path=/api/search status=200 dur=71ms
+2026-12-10T14:33:26.985Z INFO gateway request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T14:33:35.674Z INFO profile request handled path=/api/items status=200 dur=82ms
+2026-12-10T14:33:36.874Z INFO shipping request handled path=/api/session status=200 dur=77ms
+2026-12-10T14:33:46.663Z INFO notify GET /health 200 11ms
+2026-12-10T14:33:49.502Z INFO profile cache hit key=user:38904
+2026-12-10T14:33:56.778Z INFO gateway request handled path=/api/users/me status=200 dur=25ms
+2026-12-10T14:34:01.167Z INFO billing cache hit key=user:63623
+2026-12-10T14:34:08.329Z INFO shipping cache hit key=user:1729
+2026-12-10T14:34:14.022Z DEBUG notify pool stats active=0 idle=2
+2026-12-10T14:34:24.631Z INFO notify GET /health 200 88ms
+2026-12-10T14:34:24.860Z INFO shipping request handled path=/api/orders status=200 dur=43ms
+2026-12-10T14:34:31.751Z INFO gateway cache hit key=user:61678
+2026-12-10T14:34:43.213Z INFO notify request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:34:54.859Z INFO shipping request handled path=/api/cart status=200 dur=89ms
+2026-12-10T14:34:58.667Z INFO gateway request handled path=/api/users/me status=200 dur=14ms
+2026-12-10T14:35:00.013Z INFO inventory cache hit key=user:38436
+2026-12-10T14:35:09.386Z INFO profile worker heartbeat ok queue_depth=3
+2026-12-10T14:35:10.056Z INFO shipping request handled path=/api/items status=200 dur=74ms
+2026-12-10T14:35:10.471Z INFO gateway cache hit key=user:98208
+2026-12-10T14:35:21.574Z DEBUG notify pool stats active=8 idle=2
+2026-12-10T14:35:21.609Z INFO gateway GET /health 200 27ms
+2026-12-10T14:35:23.645Z INFO inventory GET /health 200 53ms
+2026-12-10T14:35:27.106Z INFO gateway request handled path=/api/items status=200 dur=40ms
+2026-12-10T14:35:28.146Z INFO inventory GET /health 200 17ms
+2026-12-10T14:35:43.303Z INFO billing request handled path=/api/orders status=200 dur=32ms
+2026-12-10T14:35:45.633Z INFO inventory scheduled job sync_prices finished in 63ms
+2026-12-10T14:35:49.367Z DEBUG notify pool stats active=2 idle=7
+2026-12-10T14:35:49.537Z INFO shipping cache hit key=user:85981
+2026-12-10T14:35:58.044Z INFO gateway cache hit key=user:69385
+2026-12-10T14:36:04.773Z INFO shipping worker heartbeat ok queue_depth=1
+2026-12-10T14:36:20.771Z DEBUG billing pool stats active=4 idle=3
+2026-12-10T14:36:34.388Z INFO shipping request handled path=/api/cart status=200 dur=23ms
+2026-12-10T14:36:35.578Z DEBUG gateway pool stats active=1 idle=5
+2026-12-10T14:36:39.653Z INFO notify GET /health 200 6ms
+2026-12-10T14:36:39.848Z WARN profile slow request path=/api/search dur=1418ms
+2026-12-10T14:36:43.295Z INFO gateway request handled path=/api/items status=200 dur=32ms
+2026-12-10T14:36:53.107Z INFO gateway GET /health 200 52ms
+2026-12-10T14:36:57.120Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T14:37:00.447Z INFO profile request handled path=/api/prices status=200 dur=74ms
+2026-12-10T14:37:14.629Z INFO notify GET /health 200 69ms
+2026-12-10T14:37:17.032Z INFO profile worker heartbeat ok queue_depth=7
+2026-12-10T14:37:19.365Z INFO notify GET /health 200 57ms
+2026-12-10T14:37:22.145Z INFO notify GET /health 200 6ms
+2026-12-10T14:37:32.818Z INFO profile GET /health 200 56ms
+2026-12-10T14:37:33.737Z INFO profile request handled path=/api/session status=200 dur=45ms
+2026-12-10T14:37:36.808Z INFO profile cache hit key=user:88142
+2026-12-10T14:37:49.152Z INFO inventory GET /health 200 21ms
+2026-12-10T14:37:57.648Z INFO billing GET /health 200 32ms
+2026-12-10T14:38:00.524Z INFO notify request handled path=/api/session status=200 dur=7ms
+2026-12-10T14:38:05.117Z INFO gateway request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:38:20.690Z INFO profile GET /health 200 66ms
+2026-12-10T14:38:31.189Z WARN inventory slow request path=/api/users/me dur=1117ms
+2026-12-10T14:38:38.536Z INFO shipping GET /health 200 81ms
+2026-12-10T14:38:45.671Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:39:01.140Z INFO notify request handled path=/api/search status=200 dur=21ms
+2026-12-10T14:39:10.907Z INFO notify request handled path=/api/search status=200 dur=22ms
+2026-12-10T14:39:13.427Z INFO notify cache hit key=user:63523
+2026-12-10T14:39:20.760Z INFO inventory cache hit key=user:32751
+2026-12-10T14:39:24.390Z INFO inventory scheduled job sync_prices finished in 7ms
+2026-12-10T14:39:29.381Z INFO profile GET /health 200 87ms
+2026-12-10T14:39:32.149Z INFO inventory request handled path=/api/search status=200 dur=67ms
+2026-12-10T14:39:34.492Z DEBUG shipping pool stats active=3 idle=6
+2026-12-10T14:39:44.647Z INFO notify worker heartbeat ok queue_depth=5
+2026-12-10T14:40:09.846Z DEBUG billing pool stats active=4 idle=8
+2026-12-10T14:40:13.622Z INFO gateway worker heartbeat ok queue_depth=5
+2026-12-10T14:40:17.208Z WARN inventory slow request path=/api/orders dur=1297ms
+2026-12-10T14:40:20.949Z INFO notify request handled path=/api/items status=200 dur=74ms
+2026-12-10T14:40:21.400Z INFO gateway scheduled job sync_prices finished in 76ms
+2026-12-10T14:40:31.401Z DEBUG notify pool stats active=0 idle=3
+2026-12-10T14:40:34.724Z WARN billing slow request path=/api/orders dur=1326ms
+2026-12-10T14:40:35.780Z INFO shipping worker heartbeat ok queue_depth=4
+2026-12-10T14:40:40.324Z INFO gateway cache hit key=user:59873
+2026-12-10T14:40:43.361Z INFO billing GET /health 200 89ms
+2026-12-10T14:40:43.881Z INFO profile request handled path=/api/search status=200 dur=26ms
+2026-12-10T14:40:57.938Z INFO shipping GET /health 200 16ms
+2026-12-10T14:40:59.055Z DEBUG billing pool stats active=2 idle=6
+2026-12-10T14:41:01.167Z INFO profile GET /health 200 13ms
+2026-12-10T14:41:02.365Z INFO shipping request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:41:11.391Z DEBUG billing pool stats active=2 idle=8
+2026-12-10T14:41:11.492Z INFO gateway worker heartbeat ok queue_depth=6
+2026-12-10T14:41:17.185Z INFO inventory worker heartbeat ok queue_depth=7
+2026-12-10T14:41:18.235Z INFO inventory request handled path=/api/search status=200 dur=75ms
+2026-12-10T14:41:22.550Z DEBUG profile pool stats active=3 idle=5
+2026-12-10T14:41:30.593Z INFO shipping GET /health 200 49ms
+2026-12-10T14:41:31.723Z INFO gateway request handled path=/api/session status=200 dur=24ms
+2026-12-10T14:41:33.084Z INFO gateway request handled path=/api/search status=200 dur=43ms
+2026-12-10T14:41:42.028Z INFO profile GET /health 200 78ms
+2026-12-10T14:41:52.161Z INFO profile cache hit key=user:49688
+2026-12-10T14:42:10.011Z INFO notify request handled path=/api/search status=200 dur=20ms
+2026-12-10T14:42:13.136Z INFO profile request handled path=/api/cart status=200 dur=66ms
+2026-12-10T14:42:27.445Z WARN inventory slow request path=/api/session dur=1297ms
+2026-12-10T14:42:37.997Z INFO profile GET /health 200 53ms
+2026-12-10T14:42:40.566Z INFO notify request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T14:42:40.751Z INFO notify GET /health 200 47ms
+2026-12-10T14:42:41.041Z WARN profile slow request path=/api/cart dur=1360ms
+2026-12-10T14:42:45.345Z DEBUG gateway pool stats active=1 idle=7
+2026-12-10T14:42:50.722Z INFO shipping request handled path=/api/search status=200 dur=17ms
+2026-12-10T14:42:51.600Z INFO shipping request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:42:56.939Z INFO inventory GET /health 200 44ms
+2026-12-10T14:42:56.979Z WARN inventory slow request path=/api/search dur=1453ms
+2026-12-10T14:42:58.497Z INFO profile scheduled job sync_prices finished in 38ms
+2026-12-10T14:43:10.449Z WARN profile slow request path=/api/cart dur=927ms
+2026-12-10T14:43:12.078Z INFO billing GET /health 200 51ms
+2026-12-10T14:43:22.277Z INFO inventory GET /health 200 39ms
+2026-12-10T14:43:25.159Z DEBUG inventory pool stats active=8 idle=1
+2026-12-10T14:43:26.461Z INFO billing cache hit key=user:30222
+2026-12-10T14:43:31.781Z INFO inventory request handled path=/api/session status=200 dur=31ms
+2026-12-10T14:43:38.200Z INFO gateway GET /health 200 71ms
+2026-12-10T14:43:42.403Z INFO billing cache hit key=user:7996
+2026-12-10T14:43:44.371Z INFO profile request handled path=/api/users/me status=200 dur=80ms
+2026-12-10T14:43:49.394Z INFO billing cache hit key=user:50607
+2026-12-10T14:43:54.817Z INFO gateway scheduled job sync_prices finished in 85ms
+2026-12-10T14:44:03.118Z INFO profile request handled path=/api/cart status=200 dur=56ms
+2026-12-10T14:44:05.975Z INFO inventory request handled path=/api/users/me status=200 dur=52ms
+2026-12-10T14:44:12.943Z INFO billing request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T14:44:13.847Z INFO profile GET /health 200 85ms
+2026-12-10T14:44:14.524Z INFO gateway scheduled job sync_prices finished in 37ms
+2026-12-10T14:44:18.959Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:44:24.914Z INFO inventory scheduled job sync_prices finished in 22ms
+2026-12-10T14:44:32.564Z INFO gateway request handled path=/api/orders status=200 dur=55ms
+2026-12-10T14:44:33.385Z INFO gateway cache hit key=user:76369
+2026-12-10T14:44:38.751Z INFO profile GET /health 200 5ms
+2026-12-10T14:44:39.212Z DEBUG billing pool stats active=8 idle=6
+2026-12-10T14:44:44.197Z INFO profile request handled path=/api/orders status=200 dur=46ms
+2026-12-10T14:44:46.884Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T14:44:50.556Z INFO inventory GET /health 200 70ms
+2026-12-10T14:44:51.660Z INFO inventory scheduled job sync_prices finished in 40ms
+2026-12-10T14:44:53.654Z INFO notify request handled path=/api/search status=200 dur=76ms
+2026-12-10T14:45:16.753Z INFO inventory request handled path=/api/orders status=200 dur=27ms
+2026-12-10T14:45:29.389Z INFO shipping GET /health 200 42ms
+2026-12-10T14:45:34.067Z INFO notify request handled path=/api/search status=200 dur=35ms
+2026-12-10T14:45:36.531Z INFO notify request handled path=/api/prices status=200 dur=19ms
+2026-12-10T14:45:47.057Z WARN gateway slow request path=/api/search dur=1301ms
+2026-12-10T14:45:56.601Z INFO notify request handled path=/api/cart status=200 dur=80ms
+2026-12-10T14:46:08.576Z INFO notify GET /health 200 25ms
+2026-12-10T14:46:18.523Z INFO billing GET /health 200 10ms
+2026-12-10T14:46:29.612Z INFO profile request handled path=/api/users/me status=200 dur=85ms
+2026-12-10T14:46:51.692Z DEBUG profile pool stats active=9 idle=6
+2026-12-10T14:46:54.882Z INFO inventory request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:46:59.846Z INFO notify GET /health 200 44ms
+2026-12-10T14:47:01.446Z INFO gateway cache hit key=user:20399
+2026-12-10T14:47:06.118Z WARN inventory slow request path=/api/cart dur=1113ms
+2026-12-10T14:47:11.259Z WARN inventory slow request path=/api/search dur=1325ms
+2026-12-10T14:47:13.880Z INFO profile scheduled job sync_prices finished in 39ms
+2026-12-10T14:47:26.583Z INFO shipping GET /health 200 32ms
+2026-12-10T14:47:35.366Z INFO inventory request handled path=/api/search status=200 dur=40ms
+2026-12-10T14:48:18.830Z INFO gateway request handled path=/api/search status=200 dur=77ms
+2026-12-10T14:48:32.403Z INFO billing GET /health 200 8ms
+2026-12-10T14:48:36.478Z INFO profile request handled path=/api/orders status=200 dur=66ms
+2026-12-10T14:48:50.919Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T14:48:51.200Z INFO billing cache hit key=user:29037
+2026-12-10T14:48:54.712Z INFO shipping request handled path=/api/search status=200 dur=42ms
+2026-12-10T14:48:59.568Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T14:49:10.781Z INFO billing scheduled job sync_prices finished in 86ms
+2026-12-10T14:49:17.826Z INFO shipping request handled path=/api/search status=200 dur=17ms
+2026-12-10T14:49:28.205Z INFO notify scheduled job sync_prices finished in 29ms
+2026-12-10T14:49:50.531Z DEBUG profile pool stats active=6 idle=3
+2026-12-10T14:50:03.337Z INFO gateway GET /health 200 6ms
+2026-12-10T14:50:05.025Z INFO profile GET /health 200 19ms
+2026-12-10T14:50:06.181Z INFO billing cache hit key=user:51392
+2026-12-10T14:50:08.726Z INFO notify worker heartbeat ok queue_depth=4
+2026-12-10T14:50:21.700Z INFO billing request handled path=/api/users/me status=200 dur=47ms
+2026-12-10T14:50:27.483Z INFO profile cache hit key=user:76071
+2026-12-10T14:50:54.018Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:50:55.266Z INFO notify request handled path=/api/search status=200 dur=32ms
+2026-12-10T14:50:58.983Z INFO notify cache hit key=user:14670
+2026-12-10T14:51:23.102Z INFO inventory scheduled job sync_prices finished in 13ms
+2026-12-10T14:51:23.725Z INFO inventory cache hit key=user:96094
+2026-12-10T14:51:33.035Z INFO inventory GET /health 200 88ms
+2026-12-10T14:51:36.451Z INFO inventory request handled path=/api/search status=200 dur=68ms
+2026-12-10T14:51:37.300Z INFO notify GET /health 200 78ms
+2026-12-10T14:51:44.331Z INFO shipping GET /health 200 22ms
+2026-12-10T14:51:55.728Z INFO notify worker heartbeat ok queue_depth=2
+2026-12-10T14:51:57.522Z INFO inventory request handled path=/api/orders status=200 dur=17ms
+2026-12-10T14:51:58.924Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:52:11.727Z INFO shipping GET /health 200 78ms
+2026-12-10T14:52:12.075Z INFO inventory cache hit key=user:14615
+2026-12-10T14:52:13.981Z INFO shipping request handled path=/api/search status=200 dur=63ms
+2026-12-10T14:52:14.697Z DEBUG gateway pool stats active=3 idle=0
+2026-12-10T14:52:18.951Z INFO gateway cache hit key=user:9729
+2026-12-10T14:52:26.128Z INFO profile request handled path=/api/search status=200 dur=15ms
+2026-12-10T14:52:26.436Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:52:38.184Z INFO shipping cache hit key=user:58675
+2026-12-10T14:52:40.739Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T14:52:40.764Z INFO notify request handled path=/api/items status=200 dur=30ms
+2026-12-10T14:52:47.624Z WARN billing slow request path=/api/search dur=1173ms
+2026-12-10T14:52:49.306Z INFO inventory request handled path=/api/items status=200 dur=80ms
+2026-12-10T14:53:03.110Z INFO profile cache hit key=user:98008
+2026-12-10T14:53:05.647Z INFO inventory request handled path=/api/session status=200 dur=51ms
+2026-12-10T14:53:06.857Z INFO inventory cache hit key=user:15316
+2026-12-10T14:53:08.506Z INFO billing request handled path=/api/users/me status=200 dur=23ms
+2026-12-10T14:53:10.401Z INFO gateway GET /health 200 63ms
+2026-12-10T14:53:22.589Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T14:53:26.003Z WARN notify slow request path=/api/session dur=1524ms
+2026-12-10T14:53:27.142Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T14:53:30.298Z INFO notify GET /health 200 62ms
+2026-12-10T14:53:38.773Z INFO notify worker heartbeat ok queue_depth=6
+2026-12-10T14:53:39.179Z INFO notify request handled path=/api/session status=200 dur=79ms
+2026-12-10T14:53:40.524Z INFO gateway request handled path=/api/items status=200 dur=45ms
+2026-12-10T14:53:40.955Z INFO profile GET /health 200 52ms
+2026-12-10T14:53:43.538Z INFO gateway cache hit key=user:2220
+2026-12-10T14:53:50.769Z INFO shipping request handled path=/api/orders status=200 dur=67ms
+2026-12-10T14:54:14.105Z INFO notify request handled path=/api/search status=200 dur=44ms
+2026-12-10T14:54:15.791Z INFO notify GET /health 200 45ms
+2026-12-10T14:54:26.479Z INFO billing worker heartbeat ok queue_depth=8
+2026-12-10T14:54:26.713Z INFO gateway GET /health 200 30ms
+2026-12-10T14:54:34.450Z INFO notify GET /health 200 41ms
+2026-12-10T14:54:35.898Z INFO profile GET /health 200 42ms
+2026-12-10T14:54:56.774Z INFO gateway request handled path=/api/users/me status=200 dur=4ms
+2026-12-10T14:54:59.555Z INFO gateway worker heartbeat ok queue_depth=0
+2026-12-10T14:54:59.957Z INFO profile request handled path=/api/items status=200 dur=16ms
+2026-12-10T14:55:13.322Z INFO inventory request handled path=/api/session status=200 dur=33ms
+2026-12-10T14:55:18.671Z INFO shipping request handled path=/api/orders status=200 dur=10ms
+2026-12-10T14:55:23.466Z INFO shipping GET /health 200 68ms
+2026-12-10T14:55:34.625Z INFO gateway GET /health 200 13ms
+2026-12-10T14:55:36.431Z WARN inventory slow request path=/api/items dur=1582ms
+2026-12-10T14:55:36.590Z INFO inventory request handled path=/api/session status=200 dur=82ms
+2026-12-10T14:55:37.403Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T14:55:41.058Z INFO billing cache hit key=user:18835
+2026-12-10T14:55:46.508Z INFO billing request handled path=/api/users/me status=200 dur=61ms
+2026-12-10T14:55:57.599Z INFO shipping request handled path=/api/orders status=200 dur=15ms
+2026-12-10T14:55:57.713Z INFO billing request handled path=/api/items status=200 dur=62ms
+2026-12-10T14:56:11.874Z INFO gateway worker heartbeat ok queue_depth=8
+2026-12-10T14:56:17.998Z INFO gateway cache hit key=user:20095
+2026-12-10T14:56:26.875Z INFO shipping cache hit key=user:20078
+2026-12-10T14:56:28.025Z INFO billing request handled path=/api/users/me status=200 dur=73ms
+2026-12-10T14:56:33.280Z INFO billing request handled path=/api/session status=200 dur=71ms
+2026-12-10T14:56:35.041Z DEBUG shipping pool stats active=2 idle=1
+2026-12-10T14:56:38.704Z INFO notify request handled path=/api/search status=200 dur=31ms
+2026-12-10T14:56:46.142Z DEBUG billing pool stats active=2 idle=2
+2026-12-10T14:56:49.918Z INFO inventory GET /health 200 58ms
+2026-12-10T14:57:00.769Z INFO profile cache hit key=user:61282
+2026-12-10T14:57:05.319Z INFO shipping request handled path=/api/users/me status=200 dur=27ms
+2026-12-10T14:57:10.106Z INFO notify GET /health 200 43ms
+2026-12-10T14:57:12.763Z INFO billing request handled path=/api/items status=200 dur=15ms
+2026-12-10T14:57:13.306Z INFO notify request handled path=/api/session status=200 dur=44ms
+2026-12-10T14:57:18.900Z INFO notify request handled path=/api/items status=200 dur=53ms
+2026-12-10T14:57:57.694Z INFO profile worker heartbeat ok queue_depth=9
+2026-12-10T14:57:59.177Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T14:58:09.368Z INFO gateway request handled path=/api/items status=200 dur=20ms
+2026-12-10T14:58:22.406Z INFO shipping cache hit key=user:40370
+2026-12-10T14:58:23.033Z INFO billing request handled path=/api/search status=200 dur=7ms
+2026-12-10T14:58:24.550Z INFO gateway worker heartbeat ok queue_depth=3
+2026-12-10T14:58:24.846Z INFO shipping GET /health 200 35ms
+2026-12-10T14:58:27.417Z INFO shipping cache hit key=user:64303
+2026-12-10T14:58:28.275Z INFO profile GET /health 200 41ms
+2026-12-10T14:58:46.046Z DEBUG gateway pool stats active=4 idle=6
+2026-12-10T14:58:48.284Z INFO notify GET /health 200 12ms
+2026-12-10T14:59:02.402Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:03.586Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:04.571Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:05.003Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:06.562Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:08.417Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:09.368Z INFO notify request handled path=/api/session status=200 dur=59ms
+2026-12-10T14:59:10.527Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:11.461Z WARN shipping throttled by upstream, queueing request
+2026-12-10T14:59:15.681Z INFO notify GET /health 200 63ms
+2026-12-10T14:59:16.391Z INFO inventory cache hit key=user:49271
+2026-12-10T14:59:21.840Z INFO gateway request handled path=/api/search status=200 dur=9ms
+2026-12-10T14:59:22.590Z WARN shipping throttled by upstream, queueing request
+2026-12-10T14:59:23.673Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:23.951Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:24.090Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:24.510Z INFO notify cache hit key=user:99296
+2026-12-10T14:59:27.804Z INFO inventory GET /health 200 69ms
+2026-12-10T14:59:28.737Z INFO gateway cache hit key=user:52424
+2026-12-10T14:59:30.949Z WARN shipping throttled by upstream, queueing request
+2026-12-10T14:59:35.259Z WARN shipping throttled by upstream, queueing request
+2026-12-10T14:59:38.098Z WARN shipping throttled by upstream, queueing request
+2026-12-10T14:59:38.835Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:39.055Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:39.897Z INFO shipping request handled path=/api/search status=200 dur=89ms
+2026-12-10T14:59:40.233Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:43.708Z INFO gateway scheduled job sync_prices finished in 83ms
+2026-12-10T14:59:44.271Z INFO shipping worker heartbeat ok queue_depth=5
+2026-12-10T14:59:44.512Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:45.346Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:45.886Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:48.432Z INFO notify request handled path=/api/cart status=200 dur=47ms
+2026-12-10T14:59:48.454Z WARN shipping throttled by upstream, queueing request
+2026-12-10T14:59:50.077Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:51.183Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:51.826Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:52.728Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:53.512Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T14:59:57.276Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:06.428Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:07.376Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:08.375Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:09.729Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:11.415Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:11.560Z INFO inventory request handled path=/api/items status=200 dur=20ms
+2026-12-10T15:00:13.580Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:14.710Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:18.743Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:19.856Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:19.909Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:20.329Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:20.931Z INFO profile request handled path=/api/session status=200 dur=22ms
+2026-12-10T15:00:21.868Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:22.191Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:22.463Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:23.394Z INFO shipping request handled path=/api/items status=200 dur=26ms
+2026-12-10T15:00:25.943Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:27.303Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:27.498Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:28.629Z INFO notify GET /health 200 33ms
+2026-12-10T15:00:29.896Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:30.071Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:30.121Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:30.965Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:33.497Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:00:34.589Z INFO gateway request handled path=/api/prices status=200 dur=38ms
+2026-12-10T15:00:38.311Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:41.906Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:00:44.066Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:45.710Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:49.156Z INFO gateway request handled path=/api/cart status=200 dur=22ms
+2026-12-10T15:00:51.791Z INFO shipping worker heartbeat ok queue_depth=9
+2026-12-10T15:00:53.317Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:54.269Z INFO gateway request handled path=/api/items status=200 dur=31ms
+2026-12-10T15:00:55.410Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:57.998Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:00:58.265Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:05.360Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:05.729Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:09.468Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:09.979Z INFO notify cache hit key=user:37765
+2026-12-10T15:01:13.077Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:13.373Z INFO gateway request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:01:14.933Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:01:15.304Z INFO shipping worker heartbeat ok queue_depth=3
+2026-12-10T15:01:15.892Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:16.207Z DEBUG billing pool stats active=1 idle=3
+2026-12-10T15:01:16.663Z INFO billing cache hit key=user:30070
+2026-12-10T15:01:17.324Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:17.855Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:18.959Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:19.680Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:23.457Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:24.833Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:26.960Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:31.888Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:32.318Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:33.931Z DEBUG notify pool stats active=4 idle=8
+2026-12-10T15:01:33.986Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:37.974Z INFO gateway request handled path=/api/search status=200 dur=79ms
+2026-12-10T15:01:39.519Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:46.531Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:01:47.312Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:50.584Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:01:55.044Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:01:56.664Z INFO billing GET /health 200 31ms
+2026-12-10T15:01:57.871Z INFO inventory request handled path=/api/items status=200 dur=18ms
+2026-12-10T15:01:58.337Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:01.306Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:03.435Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:03.900Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:05.416Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:06.391Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:08.795Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:09.259Z INFO gateway cache hit key=user:42201
+2026-12-10T15:02:09.552Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:09.733Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:09.903Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:10.372Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:11.713Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:12.200Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:13.569Z INFO shipping cache hit key=user:25489
+2026-12-10T15:02:16.351Z DEBUG billing pool stats active=1 idle=0
+2026-12-10T15:02:17.994Z INFO billing scheduled job sync_prices finished in 42ms
+2026-12-10T15:02:19.173Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:20.550Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:21.965Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:22.393Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:26.847Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:26.888Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:31.215Z INFO billing GET /health 200 52ms
+2026-12-10T15:02:35.482Z INFO billing GET /health 200 38ms
+2026-12-10T15:02:38.553Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:40.776Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:40.949Z INFO shipping cache hit key=user:46153
+2026-12-10T15:02:41.361Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:43.172Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:43.628Z INFO shipping request handled path=/api/search status=200 dur=61ms
+2026-12-10T15:02:44.075Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:48.599Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:50.676Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:54.594Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:54.854Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:55.740Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:57.366Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:02:59.106Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:02:59.252Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:00.220Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:07.010Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:07.736Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:09.888Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:11.015Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:12.339Z INFO notify cache hit key=user:43671
+2026-12-10T15:03:13.197Z INFO billing request handled path=/api/orders status=200 dur=46ms
+2026-12-10T15:03:16.040Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:18.391Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:18.725Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:20.246Z INFO shipping request handled path=/api/items status=200 dur=41ms
+2026-12-10T15:03:22.097Z INFO profile request handled path=/api/session status=200 dur=34ms
+2026-12-10T15:03:22.826Z INFO billing GET /health 200 36ms
+2026-12-10T15:03:23.499Z INFO gateway request handled path=/api/prices status=200 dur=88ms
+2026-12-10T15:03:26.972Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T15:03:27.526Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:27.624Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:29.627Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:30.445Z INFO inventory GET /health 200 62ms
+2026-12-10T15:03:31.174Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:33.804Z INFO gateway scheduled job sync_prices finished in 87ms
+2026-12-10T15:03:36.424Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:36.731Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:39.547Z INFO notify request handled path=/api/cart status=200 dur=5ms
+2026-12-10T15:03:39.688Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:39.926Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:40.335Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:40.525Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:42.510Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:42.765Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:45.857Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:46.234Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:46.937Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:03:47.276Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:50.550Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:51.067Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:53.703Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:03:54.398Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:54.684Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:03:55.767Z DEBUG profile pool stats active=5 idle=2
+2026-12-10T15:03:59.473Z INFO profile worker heartbeat ok queue_depth=5
+2026-12-10T15:03:59.682Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:01.274Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:02.540Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:02.655Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:06.222Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:09.314Z INFO notify request handled path=/api/session status=200 dur=57ms
+2026-12-10T15:04:10.938Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:11.523Z INFO inventory request handled path=/api/users/me status=200 dur=81ms
+2026-12-10T15:04:13.268Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:13.678Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:13.883Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:16.169Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:17.358Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:18.119Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:19.261Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:20.227Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:21.335Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:21.361Z INFO billing cache hit key=user:84868
+2026-12-10T15:04:23.970Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:24.622Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:24.849Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:25.287Z INFO inventory worker heartbeat ok queue_depth=8
+2026-12-10T15:04:26.943Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:31.135Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:32.384Z INFO notify request handled path=/api/users/me status=200 dur=20ms
+2026-12-10T15:04:35.766Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:42.446Z INFO inventory GET /health 200 51ms
+2026-12-10T15:04:42.852Z INFO profile GET /health 200 16ms
+2026-12-10T15:04:43.781Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:45.375Z INFO profile request handled path=/api/orders status=200 dur=8ms
+2026-12-10T15:04:48.234Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:50.696Z INFO profile cache hit key=user:44250
+2026-12-10T15:04:51.494Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:04:52.188Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:54.588Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:56.061Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:04:59.152Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:02.400Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:05.433Z INFO notify request handled path=/api/session status=200 dur=14ms
+2026-12-10T15:05:08.012Z INFO profile GET /health 200 79ms
+2026-12-10T15:05:08.898Z INFO billing GET /health 200 47ms
+2026-12-10T15:05:12.036Z INFO profile GET /health 200 69ms
+2026-12-10T15:05:14.598Z INFO shipping worker heartbeat ok queue_depth=2
+2026-12-10T15:05:15.056Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:20.631Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:24.649Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:25.303Z DEBUG gateway pool stats active=4 idle=2
+2026-12-10T15:05:26.434Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T15:05:27.923Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:31.023Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:31.393Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:34.034Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:37.663Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:38.097Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:40.538Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:43.410Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:44.811Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:45.278Z INFO shipping GET /health 200 75ms
+2026-12-10T15:05:47.056Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:47.070Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:47.102Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:48.919Z INFO notify request handled path=/api/search status=200 dur=66ms
+2026-12-10T15:05:49.276Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:54.768Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:05:57.447Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:05:57.645Z INFO inventory request handled path=/api/session status=200 dur=57ms
+2026-12-10T15:06:00.942Z INFO shipping worker heartbeat ok queue_depth=0
+2026-12-10T15:06:01.344Z INFO inventory request handled path=/api/cart status=200 dur=8ms
+2026-12-10T15:06:01.448Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:10.721Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:12.170Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:13.204Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:13.682Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:14.001Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:16.232Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:18.923Z DEBUG profile pool stats active=4 idle=5
+2026-12-10T15:06:27.846Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:30.322Z INFO notify request handled path=/api/cart status=200 dur=71ms
+2026-12-10T15:06:31.325Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:32.898Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:33.381Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:36.052Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:36.781Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:39.655Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:44.503Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:44.699Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:06:53.046Z WARN inventory slow request path=/api/prices dur=1256ms
+2026-12-10T15:06:55.247Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:06:58.543Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:01.093Z DEBUG notify pool stats active=0 idle=6
+2026-12-10T15:07:04.469Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:07.772Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:09.397Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:09.580Z INFO inventory GET /health 200 46ms
+2026-12-10T15:07:09.938Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:12.151Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:12.712Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:07:15.298Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:22.072Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:22.226Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:07:24.357Z INFO billing request handled path=/api/session status=200 dur=84ms
+2026-12-10T15:07:28.867Z INFO billing request handled path=/api/cart status=200 dur=86ms
+2026-12-10T15:07:29.284Z INFO inventory GET /health 200 77ms
+2026-12-10T15:07:29.315Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:31.369Z INFO inventory cache hit key=user:7531
+2026-12-10T15:07:31.386Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:32.570Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:07:36.003Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:36.947Z INFO notify request handled path=/api/search status=200 dur=78ms
+2026-12-10T15:07:37.195Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:37.535Z DEBUG gateway pool stats active=9 idle=7
+2026-12-10T15:07:37.888Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:38.281Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:07:39.234Z INFO profile request handled path=/api/search status=200 dur=55ms
+2026-12-10T15:07:39.673Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:39.960Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:41.030Z INFO gateway worker heartbeat ok queue_depth=2
+2026-12-10T15:07:43.133Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:43.293Z INFO shipping GET /health 200 13ms
+2026-12-10T15:07:43.415Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:44.954Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T15:07:45.420Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:07:47.055Z INFO notify worker heartbeat ok queue_depth=8
+2026-12-10T15:07:49.457Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:07:51.681Z INFO inventory worker heartbeat ok queue_depth=3
+2026-12-10T15:07:52.007Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:53.907Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:54.144Z INFO billing GET /health 200 90ms
+2026-12-10T15:07:55.740Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:07:59.462Z INFO gateway request handled path=/api/search status=200 dur=61ms
+2026-12-10T15:08:01.646Z INFO profile GET /health 200 12ms
+2026-12-10T15:08:02.309Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:04.664Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:06.875Z WARN inventory slow request path=/api/items dur=1318ms
+2026-12-10T15:08:07.377Z INFO profile request handled path=/api/cart status=200 dur=51ms
+2026-12-10T15:08:08.006Z INFO inventory request handled path=/api/users/me status=200 dur=35ms
+2026-12-10T15:08:08.915Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:08.954Z INFO billing request handled path=/api/orders status=200 dur=85ms
+2026-12-10T15:08:09.836Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:09.950Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:14.281Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:16.194Z INFO shipping scheduled job sync_prices finished in 63ms
+2026-12-10T15:08:19.646Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:19.908Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:21.944Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:22.413Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:23.254Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:24.640Z INFO profile GET /health 200 13ms
+2026-12-10T15:08:24.894Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:25.445Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T15:08:28.501Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:36.275Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:37.014Z INFO billing request handled path=/api/search status=200 dur=51ms
+2026-12-10T15:08:39.288Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:39.327Z INFO billing request handled path=/api/cart status=200 dur=55ms
+2026-12-10T15:08:45.682Z INFO billing request handled path=/api/session status=200 dur=54ms
+2026-12-10T15:08:46.160Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:46.740Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:52.820Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:54.531Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:08:54.568Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:08:55.988Z WARN gateway slow request path=/api/prices dur=1560ms
+2026-12-10T15:08:58.311Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:01.128Z INFO notify GET /health 200 83ms
+2026-12-10T15:09:01.220Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:02.800Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:03.403Z INFO shipping GET /health 200 44ms
+2026-12-10T15:09:09.059Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:09:09.166Z INFO notify request handled path=/api/cart status=200 dur=57ms
+2026-12-10T15:09:11.022Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:11.834Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:12.805Z INFO shipping cache hit key=user:60049
+2026-12-10T15:09:13.872Z INFO billing scheduled job sync_prices finished in 33ms
+2026-12-10T15:09:18.740Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:20.546Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:24.925Z INFO gateway request handled path=/api/search status=200 dur=10ms
+2026-12-10T15:09:27.050Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:09:30.402Z INFO gateway cache hit key=user:73431
+2026-12-10T15:09:34.748Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:35.877Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:36.286Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:09:41.272Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:41.540Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:42.435Z INFO notify GET /health 200 86ms
+2026-12-10T15:09:43.197Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:44.945Z INFO notify request handled path=/api/prices status=200 dur=30ms
+2026-12-10T15:09:48.974Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:09:48.977Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:09:50.544Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:09:50.878Z INFO shipping GET /health 200 20ms
+2026-12-10T15:09:52.832Z INFO notify scheduled job sync_prices finished in 74ms
+2026-12-10T15:10:02.529Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:02.704Z INFO billing cache hit key=user:84052
+2026-12-10T15:10:03.406Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:03.424Z INFO profile request handled path=/api/session status=200 dur=60ms
+2026-12-10T15:10:04.735Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:06.384Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:09.051Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:10.689Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:14.366Z WARN gateway slow request path=/api/prices dur=914ms
+2026-12-10T15:10:15.116Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:16.363Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:17.026Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:19.119Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:22.783Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:22.977Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:24.094Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:24.655Z INFO billing cache hit key=user:90920
+2026-12-10T15:10:24.819Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:25.147Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:25.526Z INFO notify GET /health 200 82ms
+2026-12-10T15:10:25.670Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:25.703Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:26.438Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:30.016Z INFO notify request handled path=/api/items status=200 dur=35ms
+2026-12-10T15:10:31.134Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:32.925Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:36.905Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:38.315Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:39.919Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:43.484Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:45.196Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:45.314Z DEBUG billing pool stats active=8 idle=7
+2026-12-10T15:10:45.847Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:47.925Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:10:50.021Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:52.743Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:10:56.979Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:00.238Z INFO shipping worker heartbeat ok queue_depth=8
+2026-12-10T15:11:00.411Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:01.262Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:11:04.087Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:04.347Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:08.260Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:09.640Z INFO notify request handled path=/api/search status=200 dur=16ms
+2026-12-10T15:11:10.375Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:11:13.447Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:16.430Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:16.992Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:17.232Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:18.442Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:19.221Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:19.261Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:23.991Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:26.930Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:27.440Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:11:27.499Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:30.709Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:34.350Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:36.168Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:11:40.217Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:11:41.998Z INFO gateway cache hit key=user:8876
+2026-12-10T15:11:47.211Z INFO billing GET /health 200 34ms
+2026-12-10T15:11:51.593Z INFO gateway request handled path=/api/users/me status=200 dur=5ms
+2026-12-10T15:11:51.673Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:11:51.912Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:52.880Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:53.577Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:53.580Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:54.595Z INFO notify cache hit key=user:65232
+2026-12-10T15:11:56.398Z INFO shipping GET /health 200 61ms
+2026-12-10T15:11:56.466Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:11:59.561Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:00.206Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:01.131Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:01.805Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:12:02.225Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:03.115Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:03.356Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:12:03.478Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:09.415Z INFO inventory GET /health 200 32ms
+2026-12-10T15:12:09.677Z INFO inventory cache hit key=user:29067
+2026-12-10T15:12:10.270Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:12.615Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:15.016Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:15.455Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:21.322Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:21.367Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:12:22.733Z INFO inventory cache hit key=user:28055
+2026-12-10T15:12:22.895Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:31.407Z INFO shipping cache hit key=user:48425
+2026-12-10T15:12:32.154Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:12:37.168Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:38.148Z INFO shipping request handled path=/api/users/me status=200 dur=39ms
+2026-12-10T15:12:40.058Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:40.624Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:12:41.309Z INFO profile scheduled job sync_prices finished in 44ms
+2026-12-10T15:12:44.385Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:44.435Z INFO notify request handled path=/api/session status=200 dur=14ms
+2026-12-10T15:12:44.749Z DEBUG gateway pool stats active=0 idle=5
+2026-12-10T15:12:46.155Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:47.388Z DEBUG notify pool stats active=0 idle=0
+2026-12-10T15:12:48.846Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:49.795Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:52.810Z INFO billing cache hit key=user:81181
+2026-12-10T15:12:53.296Z INFO billing request handled path=/api/cart status=200 dur=67ms
+2026-12-10T15:12:54.136Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:12:55.739Z INFO shipping request handled path=/api/search status=200 dur=44ms
+2026-12-10T15:12:59.942Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:01.123Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:01.718Z INFO gateway request handled path=/api/search status=200 dur=32ms
+2026-12-10T15:13:03.017Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:06.046Z DEBUG shipping pool stats active=6 idle=8
+2026-12-10T15:13:06.468Z INFO gateway cache hit key=user:38914
+2026-12-10T15:13:09.846Z INFO profile scheduled job sync_prices finished in 21ms
+2026-12-10T15:13:10.150Z INFO billing scheduled job sync_prices finished in 87ms
+2026-12-10T15:13:10.332Z INFO gateway request handled path=/api/users/me status=200 dur=84ms
+2026-12-10T15:13:12.984Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:14.854Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:15.270Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:15.613Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:18.496Z INFO gateway GET /health 200 36ms
+2026-12-10T15:13:19.133Z INFO gateway request handled path=/api/prices status=200 dur=69ms
+2026-12-10T15:13:21.001Z INFO inventory request handled path=/api/session status=200 dur=66ms
+2026-12-10T15:13:21.119Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:22.399Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:24.964Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:25.717Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:25.764Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:27.016Z INFO notify request handled path=/api/items status=200 dur=82ms
+2026-12-10T15:13:32.694Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:34.067Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:35.115Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:37.484Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:38.303Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:38.424Z INFO gateway cache hit key=user:18383
+2026-12-10T15:13:38.720Z INFO shipping GET /health 200 26ms
+2026-12-10T15:13:39.691Z INFO profile worker heartbeat ok queue_depth=0
+2026-12-10T15:13:40.324Z INFO inventory request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T15:13:44.646Z INFO shipping cache hit key=user:38014
+2026-12-10T15:13:46.338Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:46.573Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:46.972Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:46.980Z INFO inventory worker heartbeat ok queue_depth=5
+2026-12-10T15:13:47.363Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:47.453Z INFO gateway request handled path=/api/items status=200 dur=36ms
+2026-12-10T15:13:49.130Z INFO gateway GET /health 200 44ms
+2026-12-10T15:13:50.882Z DEBUG gateway pool stats active=4 idle=5
+2026-12-10T15:13:50.904Z INFO profile cache hit key=user:73479
+2026-12-10T15:13:52.322Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:53.589Z INFO shipping request handled path=/api/session status=200 dur=65ms
+2026-12-10T15:13:56.121Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:56.584Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:13:56.814Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:57.911Z INFO billing cache hit key=user:27117
+2026-12-10T15:13:58.898Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:13:59.911Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:03.530Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:04.300Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:05.065Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:08.082Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:08.937Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:09.172Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:09.684Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:10.323Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:10.688Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:11.476Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:12.126Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:13.337Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:13.359Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:16.244Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:16.337Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:16.870Z INFO inventory request handled path=/api/cart status=200 dur=6ms
+2026-12-10T15:14:18.930Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:19.780Z INFO billing request handled path=/api/orders status=200 dur=4ms
+2026-12-10T15:14:21.220Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:21.227Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:22.163Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:23.358Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:26.901Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:31.259Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:33.970Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:37.784Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:38.343Z INFO gateway cache hit key=user:47916
+2026-12-10T15:14:38.427Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:40.495Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:40.795Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:42.418Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:42.962Z INFO inventory cache hit key=user:42279
+2026-12-10T15:14:43.225Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:43.774Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:44.570Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:45.866Z INFO notify request handled path=/api/prices status=200 dur=24ms
+2026-12-10T15:14:46.507Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:14:47.941Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:48.350Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:49.609Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:49.725Z INFO profile cache hit key=user:26990
+2026-12-10T15:14:50.216Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:52.057Z INFO profile request handled path=/api/users/me status=200 dur=68ms
+2026-12-10T15:14:52.272Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:14:55.478Z INFO shipping GET /health 200 19ms
+2026-12-10T15:14:59.160Z INFO billing GET /health 200 45ms
+2026-12-10T15:15:00.495Z INFO shipping cache hit key=user:83228
+2026-12-10T15:15:03.110Z INFO profile request handled path=/api/prices status=200 dur=32ms
+2026-12-10T15:15:03.764Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:07.839Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:07.843Z INFO profile cache hit key=user:22518
+2026-12-10T15:15:08.070Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:10.701Z DEBUG billing pool stats active=6 idle=6
+2026-12-10T15:15:11.203Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:12.164Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:12.470Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:12.974Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:15.168Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:15:15.465Z INFO gateway GET /health 200 18ms
+2026-12-10T15:15:15.641Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:16.865Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:19.098Z INFO shipping request handled path=/api/users/me status=200 dur=58ms
+2026-12-10T15:15:19.786Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:22.263Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:23.353Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:24.480Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:26.366Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:27.060Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:32.362Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:32.814Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:35.131Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:35.300Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:37.714Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:37.743Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:38.033Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:38.828Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:41.620Z INFO notify request handled path=/api/prices status=200 dur=4ms
+2026-12-10T15:15:50.457Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:15:51.568Z INFO profile request handled path=/api/search status=200 dur=90ms
+2026-12-10T15:15:52.589Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:54.788Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:15:59.211Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:00.006Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:06.148Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:06.836Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:07.617Z WARN inventory slow request path=/api/cart dur=1059ms
+2026-12-10T15:16:07.926Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:09.068Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:09.146Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:10.906Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:12.390Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:13.780Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:14.717Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:14.959Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:16.910Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:21.023Z INFO shipping cache hit key=user:14208
+2026-12-10T15:16:23.477Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:23.791Z INFO shipping GET /health 200 13ms
+2026-12-10T15:16:25.409Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:28.179Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:33.435Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:37.170Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:37.541Z INFO profile request handled path=/api/items status=200 dur=41ms
+2026-12-10T15:16:38.944Z INFO inventory GET /health 200 6ms
+2026-12-10T15:16:42.505Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:42.564Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:46.969Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:48.597Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:48.912Z INFO profile GET /health 200 89ms
+2026-12-10T15:16:49.033Z INFO billing scheduled job sync_prices finished in 87ms
+2026-12-10T15:16:50.692Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:52.463Z INFO notify GET /health 200 76ms
+2026-12-10T15:16:53.365Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:16:53.902Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:16:56.290Z INFO inventory scheduled job sync_prices finished in 77ms
+2026-12-10T15:16:59.700Z INFO gateway request handled path=/api/orders status=200 dur=36ms
+2026-12-10T15:17:00.809Z INFO gateway request handled path=/api/session status=200 dur=13ms
+2026-12-10T15:17:01.012Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:02.618Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:04.042Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:05.079Z INFO billing scheduled job sync_prices finished in 47ms
+2026-12-10T15:17:05.640Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:17:06.054Z INFO gateway request handled path=/api/users/me status=200 dur=34ms
+2026-12-10T15:17:06.313Z INFO billing cache hit key=user:84172
+2026-12-10T15:17:06.706Z INFO shipping cache hit key=user:60267
+2026-12-10T15:17:08.148Z INFO billing request handled path=/api/cart status=200 dur=80ms
+2026-12-10T15:17:08.884Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:10.051Z INFO notify request handled path=/api/users/me status=200 dur=54ms
+2026-12-10T15:17:15.356Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:18.142Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:21.083Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:22.041Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:25.730Z INFO gateway scheduled job sync_prices finished in 22ms
+2026-12-10T15:17:26.824Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:26.915Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:17:27.892Z INFO shipping GET /health 200 74ms
+2026-12-10T15:17:29.082Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:31.373Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:44.355Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:17:45.158Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:17:45.210Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:17:46.647Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:17:48.770Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:17:50.681Z INFO notify request handled path=/api/session status=200 dur=9ms
+2026-12-10T15:17:56.920Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:01.802Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:02.690Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:02.791Z INFO shipping request handled path=/api/prices status=200 dur=15ms
+2026-12-10T15:18:02.859Z DEBUG notify pool stats active=6 idle=8
+2026-12-10T15:18:04.542Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:04.554Z INFO inventory scheduled job sync_prices finished in 34ms
+2026-12-10T15:18:04.676Z DEBUG inventory pool stats active=6 idle=1
+2026-12-10T15:18:06.700Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:09.644Z INFO shipping request handled path=/api/users/me status=200 dur=82ms
+2026-12-10T15:18:10.161Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:11.058Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:11.108Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:12.939Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:19.151Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:20.239Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:21.264Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:21.583Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:24.193Z INFO billing cache hit key=user:46678
+2026-12-10T15:18:24.315Z INFO inventory GET /health 200 22ms
+2026-12-10T15:18:25.739Z DEBUG profile pool stats active=1 idle=0
+2026-12-10T15:18:27.539Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:29.843Z INFO inventory GET /health 200 10ms
+2026-12-10T15:18:31.651Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:33.258Z INFO notify request handled path=/api/users/me status=200 dur=10ms
+2026-12-10T15:18:33.326Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:33.556Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:35.012Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:40.919Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:42.055Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:42.119Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:42.912Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:43.151Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:43.995Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:45.269Z INFO gateway worker heartbeat ok queue_depth=9
+2026-12-10T15:18:46.412Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:47.534Z INFO billing GET /health 200 87ms
+2026-12-10T15:18:48.207Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:18:49.137Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:50.292Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:50.682Z INFO notify request handled path=/api/search status=200 dur=56ms
+2026-12-10T15:18:53.001Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:53.722Z INFO profile GET /health 200 80ms
+2026-12-10T15:18:55.042Z INFO billing GET /health 200 85ms
+2026-12-10T15:18:55.864Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:18:56.678Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:00.136Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:00.242Z INFO profile request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:19:01.804Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:05.549Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:05.875Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:06.427Z WARN billing slow request path=/api/session dur=1482ms
+2026-12-10T15:19:09.013Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:10.304Z DEBUG profile pool stats active=7 idle=0
+2026-12-10T15:19:12.079Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:12.548Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:13.027Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:18.754Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:22.315Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:22.321Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:25.008Z DEBUG billing pool stats active=4 idle=3
+2026-12-10T15:19:25.091Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:26.226Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:26.511Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:27.489Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:28.096Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:29.015Z INFO gateway cache hit key=user:10378
+2026-12-10T15:19:29.340Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:30.528Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:31.787Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:32.744Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:33.259Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:35.142Z INFO inventory scheduled job sync_prices finished in 38ms
+2026-12-10T15:19:37.650Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:38.075Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:40.257Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:40.524Z INFO inventory request handled path=/api/orders status=200 dur=16ms
+2026-12-10T15:19:40.838Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:44.151Z INFO shipping GET /health 200 11ms
+2026-12-10T15:19:46.004Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:47.469Z INFO billing request handled path=/api/session status=200 dur=69ms
+2026-12-10T15:19:49.290Z DEBUG profile pool stats active=1 idle=7
+2026-12-10T15:19:50.926Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:19:54.057Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:19:55.631Z INFO notify request handled path=/api/users/me status=200 dur=74ms
+2026-12-10T15:19:57.322Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:58.494Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:19:59.102Z INFO profile request handled path=/api/prices status=200 dur=63ms
+2026-12-10T15:19:59.833Z INFO inventory worker heartbeat ok queue_depth=1
+2026-12-10T15:20:01.718Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:05.946Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:08.035Z INFO profile GET /health 200 83ms
+2026-12-10T15:20:08.377Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:11.722Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:11.751Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:13.188Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:14.643Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:17.097Z INFO billing GET /health 200 59ms
+2026-12-10T15:20:17.942Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:18.966Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:19.015Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:22.925Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:23.355Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:23.942Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:24.909Z INFO billing GET /health 200 76ms
+2026-12-10T15:20:28.217Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:28.486Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:30.218Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:31.295Z INFO profile cache hit key=user:10750
+2026-12-10T15:20:35.319Z INFO shipping scheduled job sync_prices finished in 70ms
+2026-12-10T15:20:38.230Z INFO billing worker heartbeat ok queue_depth=6
+2026-12-10T15:20:42.804Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:43.758Z INFO shipping request handled path=/api/cart status=200 dur=38ms
+2026-12-10T15:20:44.585Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:45.930Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:46.517Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:46.551Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:49.605Z INFO inventory request handled path=/api/search status=200 dur=69ms
+2026-12-10T15:20:50.159Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:50.505Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:50.777Z INFO shipping GET /health 200 54ms
+2026-12-10T15:20:52.738Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:55.924Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:56.254Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:20:56.624Z INFO shipping request handled path=/api/cart status=200 dur=67ms
+2026-12-10T15:20:57.456Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:20:59.022Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:00.605Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:01.086Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:02.305Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:05.461Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:06.743Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:07.932Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:09.757Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:13.210Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:17.471Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:17.575Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:18.020Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:20.511Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:20.524Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:20.789Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:23.065Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:23.164Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:27.819Z INFO gateway cache hit key=user:61331
+2026-12-10T15:21:29.141Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:34.783Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:36.667Z INFO gateway request handled path=/api/orders status=200 dur=75ms
+2026-12-10T15:21:38.094Z INFO gateway request handled path=/api/search status=200 dur=64ms
+2026-12-10T15:21:40.619Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:41.186Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:41.355Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:43.037Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:44.750Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:48.682Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:49.352Z INFO shipping worker heartbeat ok queue_depth=6
+2026-12-10T15:21:53.871Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:21:54.031Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:57.741Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:57.790Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:21:58.880Z INFO shipping cache hit key=user:45269
+2026-12-10T15:22:01.570Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:01.627Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:02.108Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:03.653Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:07.532Z INFO shipping GET /health 200 61ms
+2026-12-10T15:22:08.518Z INFO gateway request handled path=/api/search status=200 dur=13ms
+2026-12-10T15:22:09.362Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:10.730Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:11.902Z INFO notify GET /health 200 36ms
+2026-12-10T15:22:13.182Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:17.209Z DEBUG billing pool stats active=3 idle=1
+2026-12-10T15:22:18.104Z INFO profile GET /health 200 87ms
+2026-12-10T15:22:18.581Z INFO profile request handled path=/api/search status=200 dur=38ms
+2026-12-10T15:22:20.698Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:23.073Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:23.721Z INFO gateway request handled path=/api/items status=200 dur=19ms
+2026-12-10T15:22:25.239Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:26.560Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:27.549Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:28.727Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:29.862Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:36.217Z INFO billing GET /health 200 59ms
+2026-12-10T15:22:36.872Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:37.453Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:38.060Z INFO notify GET /health 200 89ms
+2026-12-10T15:22:39.850Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:40.771Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:41.804Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:42.009Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:51.608Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:51.862Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:53.589Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:53.831Z INFO gateway request handled path=/api/users/me status=200 dur=46ms
+2026-12-10T15:22:55.005Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:22:56.615Z INFO billing scheduled job sync_prices finished in 80ms
+2026-12-10T15:22:57.136Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:22:59.959Z WARN gateway slow request path=/api/items dur=929ms
+2026-12-10T15:23:01.974Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:02.040Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:02.915Z INFO notify cache hit key=user:20845
+2026-12-10T15:23:04.935Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:05.818Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:06.030Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:07.714Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:09.203Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:10.590Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:12.937Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:14.983Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:15.052Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:15.964Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:20.866Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:21.075Z INFO gateway GET /health 200 46ms
+2026-12-10T15:23:21.988Z INFO profile request handled path=/api/session status=200 dur=17ms
+2026-12-10T15:23:25.425Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:28.345Z INFO shipping request handled path=/api/search status=200 dur=62ms
+2026-12-10T15:23:28.438Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:29.474Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:30.651Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:33.284Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:33.568Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:34.923Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:37.086Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:37.434Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:42.595Z INFO inventory GET /health 200 22ms
+2026-12-10T15:23:43.141Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:48.610Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:50.546Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:51.163Z INFO shipping cache hit key=user:2449
+2026-12-10T15:23:53.692Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:23:53.911Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:23:54.409Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:01.887Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:02.287Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:03.316Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:06.921Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:07.408Z INFO inventory cache hit key=user:81090
+2026-12-10T15:24:07.616Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:09.143Z INFO shipping cache hit key=user:13054
+2026-12-10T15:24:09.731Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:10.394Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:10.870Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:11.157Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:11.898Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:13.616Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:15.064Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:17.712Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:20.265Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:21.789Z INFO shipping cache hit key=user:7814
+2026-12-10T15:24:25.391Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:26.083Z INFO gateway cache hit key=user:74565
+2026-12-10T15:24:26.725Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:29.918Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:30.545Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:31.724Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:33.349Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:35.497Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:37.561Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:39.055Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:39.671Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:40.281Z INFO billing cache hit key=user:24300
+2026-12-10T15:24:41.956Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:44.661Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:45.634Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:46.056Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:48.913Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:49.260Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:49.394Z DEBUG inventory pool stats active=1 idle=4
+2026-12-10T15:24:49.476Z INFO shipping scheduled job sync_prices finished in 30ms
+2026-12-10T15:24:49.743Z INFO profile scheduled job sync_prices finished in 20ms
+2026-12-10T15:24:51.522Z INFO shipping GET /health 200 36ms
+2026-12-10T15:24:51.765Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:57.443Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:58.237Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:24:58.969Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:24:59.287Z INFO profile cache hit key=user:10675
+2026-12-10T15:25:01.061Z INFO gateway request handled path=/api/search status=200 dur=67ms
+2026-12-10T15:25:02.329Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:03.733Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:07.844Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:08.037Z INFO notify request handled path=/api/items status=200 dur=4ms
+2026-12-10T15:25:10.848Z INFO profile request handled path=/api/items status=200 dur=16ms
+2026-12-10T15:25:12.067Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:16.412Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:16.447Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:18.019Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:18.559Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:18.623Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:20.668Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:22.014Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:22.758Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:23.576Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:24.610Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:25.677Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:27.356Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:28.506Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:28.644Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:29.392Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:29.418Z INFO gateway request handled path=/api/session status=200 dur=47ms
+2026-12-10T15:25:31.632Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:32.013Z INFO billing GET /health 200 62ms
+2026-12-10T15:25:32.989Z INFO inventory request handled path=/api/items status=200 dur=4ms
+2026-12-10T15:25:33.638Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:35.556Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:36.741Z INFO inventory request handled path=/api/session status=200 dur=32ms
+2026-12-10T15:25:39.900Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:41.789Z INFO notify request handled path=/api/items status=200 dur=21ms
+2026-12-10T15:25:44.463Z INFO billing cache hit key=user:60421
+2026-12-10T15:25:46.651Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:47.029Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:47.700Z DEBUG billing pool stats active=1 idle=9
+2026-12-10T15:25:48.560Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:25:50.349Z WARN profile slow request path=/api/orders dur=1393ms
+2026-12-10T15:25:50.587Z INFO profile GET /health 200 32ms
+2026-12-10T15:25:57.572Z INFO billing worker heartbeat ok queue_depth=2
+2026-12-10T15:25:58.455Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:58.545Z INFO profile cache hit key=user:38862
+2026-12-10T15:25:58.570Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:25:59.194Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:01.556Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:04.415Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:04.425Z INFO notify worker heartbeat ok queue_depth=7
+2026-12-10T15:26:06.965Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:16.653Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:16.823Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:17.639Z INFO profile GET /health 200 57ms
+2026-12-10T15:26:19.958Z INFO shipping worker heartbeat ok queue_depth=7
+2026-12-10T15:26:23.567Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:23.916Z INFO billing cache hit key=user:87337
+2026-12-10T15:26:24.354Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:27.360Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:27.996Z DEBUG gateway pool stats active=9 idle=8
+2026-12-10T15:26:28.827Z DEBUG profile pool stats active=5 idle=1
+2026-12-10T15:26:31.090Z WARN shipping slow request path=/api/prices dur=1196ms
+2026-12-10T15:26:32.519Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:35.567Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:37.243Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:37.697Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:41.253Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:41.423Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:42.290Z INFO billing request handled path=/api/items status=200 dur=76ms
+2026-12-10T15:26:43.293Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:43.511Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:46.021Z INFO inventory GET /health 200 90ms
+2026-12-10T15:26:47.522Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:47.820Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:47.835Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:48.917Z INFO billing worker heartbeat ok queue_depth=7
+2026-12-10T15:26:49.006Z INFO profile request handled path=/api/prices status=200 dur=5ms
+2026-12-10T15:26:50.435Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:50.482Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:51.485Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:52.044Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:52.059Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:53.065Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:53.431Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:53.715Z INFO profile worker heartbeat ok queue_depth=2
+2026-12-10T15:26:54.455Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:26:55.717Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:26:56.549Z INFO profile cache hit key=user:23298
+2026-12-10T15:26:58.768Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:02.798Z INFO inventory GET /health 200 74ms
+2026-12-10T15:27:04.946Z INFO billing worker heartbeat ok queue_depth=0
+2026-12-10T15:27:06.569Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:07.892Z INFO notify GET /health 200 9ms
+2026-12-10T15:27:10.131Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:11.413Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:11.932Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:14.173Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:16.594Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:16.886Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:18.454Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:19.146Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:19.927Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:22.863Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:26.709Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:28.078Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:30.410Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:32.400Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:34.342Z INFO notify request handled path=/api/users/me status=200 dur=72ms
+2026-12-10T15:27:37.091Z INFO shipping cache hit key=user:1920
+2026-12-10T15:27:42.901Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:43.005Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:44.671Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:44.832Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:46.456Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:49.394Z INFO profile GET /health 200 43ms
+2026-12-10T15:27:49.940Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:50.272Z INFO shipping request handled path=/api/search status=200 dur=26ms
+2026-12-10T15:27:53.854Z INFO shipping request handled path=/api/search status=200 dur=36ms
+2026-12-10T15:27:54.782Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:27:58.224Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:27:58.545Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:01.652Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:02.084Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:03.800Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:04.999Z INFO billing cache hit key=user:18453
+2026-12-10T15:28:07.117Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:07.284Z INFO notify GET /health 200 27ms
+2026-12-10T15:28:08.411Z INFO shipping GET /health 200 89ms
+2026-12-10T15:28:09.523Z INFO gateway request handled path=/api/session status=200 dur=21ms
+2026-12-10T15:28:13.975Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:15.457Z INFO billing worker heartbeat ok queue_depth=4
+2026-12-10T15:28:17.025Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:17.522Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:18.219Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:18.342Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:20.310Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:20.348Z INFO inventory worker heartbeat ok queue_depth=0
+2026-12-10T15:28:21.569Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:22.889Z INFO notify request handled path=/api/cart status=200 dur=29ms
+2026-12-10T15:28:23.700Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:24.107Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:24.966Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:25.026Z INFO inventory request handled path=/api/cart status=200 dur=64ms
+2026-12-10T15:28:25.058Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:26.664Z INFO profile request handled path=/api/search status=200 dur=17ms
+2026-12-10T15:28:27.174Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:30.393Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:33.068Z INFO inventory worker heartbeat ok queue_depth=9
+2026-12-10T15:28:33.410Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:33.591Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:34.710Z INFO billing worker heartbeat ok queue_depth=1
+2026-12-10T15:28:34.818Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:35.826Z INFO notify request handled path=/api/search status=200 dur=57ms
+2026-12-10T15:28:35.988Z INFO gateway request handled path=/api/items status=200 dur=62ms
+2026-12-10T15:28:38.371Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:38.864Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:43.393Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:46.817Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:51.345Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:28:53.596Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:28:57.970Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:02.671Z INFO shipping cache hit key=user:19197
+2026-12-10T15:29:04.034Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:04.380Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:07.361Z INFO inventory GET /health 200 71ms
+2026-12-10T15:29:08.431Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:10.822Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:11.452Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:12.008Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:15.359Z INFO notify scheduled job sync_prices finished in 39ms
+2026-12-10T15:29:15.545Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:16.121Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:16.641Z INFO profile request handled path=/api/session status=200 dur=20ms
+2026-12-10T15:29:17.287Z INFO notify request handled path=/api/prices status=200 dur=39ms
+2026-12-10T15:29:17.927Z INFO notify GET /health 200 14ms
+2026-12-10T15:29:18.406Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:18.784Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:20.721Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:21.014Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:22.333Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:22.578Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:26.905Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:27.817Z INFO billing cache hit key=user:70669
+2026-12-10T15:29:29.018Z INFO gateway request handled path=/api/cart status=200 dur=69ms
+2026-12-10T15:29:30.567Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:34.732Z INFO inventory cache hit key=user:17012
+2026-12-10T15:29:35.054Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:36.649Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:36.693Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:37.498Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:38.167Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:39.066Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:40.315Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:41.725Z INFO gateway request handled path=/api/cart status=200 dur=38ms
+2026-12-10T15:29:41.813Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:45.521Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:45.780Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:48.341Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:49.256Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:49.763Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:50.675Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:51.078Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:52.240Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:52.473Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:53.026Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:56.046Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:57.963Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:58.229Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:29:58.289Z WARN shipping throttled by upstream, queueing request
+2026-12-10T15:29:58.505Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:30:00.060Z ERROR shipping maps API quota exceeded: rate limit reached for project, status 429
+2026-12-10T15:30:03.038Z DEBUG profile pool stats active=5 idle=9

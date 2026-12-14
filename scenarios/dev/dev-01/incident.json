@@ -1,0 +1,7 @@
+{
+ "id": "dev-01",
+ "title": "checkout: 5xx spike",
+ "alert": "PagerDuty: checkout error budget burn above 10x",
+ "service": "checkout",
+ "opened_at": "2026-12-10T15:02:00Z"
+}

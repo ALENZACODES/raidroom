@@ -1,0 +1,34 @@
+[
+ {
+  "id": "CHG-626",
+  "ts": "2026-12-10T14:02:00Z",
+  "kind": "deploy",
+  "service": "checkout",
+  "summary": "checkout routine release",
+  "diff": "dependency bumps; copy changes"
+ },
+ {
+  "id": "CHG-633",
+  "ts": "2026-12-10T14:18:12Z",
+  "kind": "config",
+  "service": "catalog",
+  "summary": "catalog verbose logging for investigation",
+  "diff": "log.level: info -> debug"
+ },
+ {
+  "id": "CHG-631",
+  "ts": "2026-12-10T14:40:00Z",
+  "kind": "config",
+  "service": "payments",
+  "summary": "raise payments worker count",
+  "diff": "workers: 4 -> 6"
+ },
+ {
+  "id": "CHG-636",
+  "ts": "2026-12-10T15:03:00Z",
+  "kind": "deploy",
+  "service": "search",
+  "summary": "search routine release",
+  "diff": "minor fixes"
+ }
+]

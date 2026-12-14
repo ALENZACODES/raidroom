@@ -1,0 +1,7 @@
+{
+ "id": "hold-05",
+ "title": "notify: write failures",
+ "alert": "PagerDuty: notify error budget burn above 10x",
+ "service": "notify",
+ "opened_at": "2026-12-10T15:04:00Z"
+}

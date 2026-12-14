@@ -1,0 +1,7 @@
+{
+ "id": "hold-06",
+ "title": "profile: pods restarting",
+ "alert": "PagerDuty: profile error budget burn above 10x",
+ "service": "profile",
+ "opened_at": "2026-12-10T14:55:00Z"
+}

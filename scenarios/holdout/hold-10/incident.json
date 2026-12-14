@@ -1,0 +1,7 @@
+{
+ "id": "hold-10",
+ "title": "gateway: login failures",
+ "alert": "PagerDuty: gateway error budget burn above 10x",
+ "service": "gateway",
+ "opened_at": "2026-12-10T14:51:00Z"
+}

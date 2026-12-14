@@ -1,0 +1,7 @@
+{
+ "id": "dev-11",
+ "title": "auth: 5xx spike",
+ "alert": "PagerDuty: auth error budget burn above 10x",
+ "service": "auth",
+ "opened_at": "2026-12-10T15:00:00Z"
+}

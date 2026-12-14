@@ -1,0 +1,7 @@
+{
+ "id": "dev-10",
+ "title": "auth: login failures",
+ "alert": "PagerDuty: auth error budget burn above 10x",
+ "service": "auth",
+ "opened_at": "2026-12-10T14:52:00Z"
+}
