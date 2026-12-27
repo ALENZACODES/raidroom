@@ -1,0 +1,638 @@
+{
+  "date_utc": "2026-12-27T22:56:04Z",
+  "commit": "9a09159",
+  "endpoint": "https://raidroom.onrender.com/api/run",
+  "budget_s": 45.0,
+  "call_timeout_s": 11.0,
+  "sets": {
+    "dev": {
+      "n": 12,
+      "category_ok": 12,
+      "change_ok": 12,
+      "both_ok": 12
+    },
+    "holdout": {
+      "n": 12,
+      "category_ok": 12,
+      "change_ok": 12,
+      "both_ok": 12
+    },
+    "public": {
+      "n": 6,
+      "category_ok": 6,
+      "change_ok": 6,
+      "both_ok": 6
+    }
+  },
+  "summary": {
+    "n": 30,
+    "errors": 0,
+    "category_ok": 30,
+    "change_ok": 30,
+    "both_ok": 30,
+    "within_45s": 30,
+    "min_ms": 6597,
+    "median_ms": 12376,
+    "p95_ms": 34447,
+    "max_ms": 39636,
+    "total_model_calls": 198,
+    "total_retries": 4,
+    "total_fallbacks": 52,
+    "total_offline_answers": 6,
+    "total_template_replacements": 18
+  },
+  "runs": [
+    {
+      "scenario": "dev/dev-01",
+      "set": "dev",
+      "duration_ms": 7916,
+      "wall_ms": 8521,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "dev/dev-02",
+      "set": "dev",
+      "duration_ms": 7109,
+      "wall_ms": 7315,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "dev/dev-03",
+      "set": "dev",
+      "duration_ms": 7542,
+      "wall_ms": 8128,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere"
+      ]
+    },
+    {
+      "scenario": "dev/dev-04",
+      "set": "dev",
+      "duration_ms": 28138,
+      "wall_ms": 28493,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 9,
+      "retries": 0,
+      "fallbacks": 6,
+      "offline_answers": 2,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "offline",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "dev/dev-05",
+      "set": "dev",
+      "duration_ms": 9652,
+      "wall_ms": 10292,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 6,
+      "retries": 0,
+      "fallbacks": 1,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "dev/dev-06",
+      "set": "dev",
+      "duration_ms": 11186,
+      "wall_ms": 11772,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "zai",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "dev/dev-07",
+      "set": "dev",
+      "duration_ms": 10015,
+      "wall_ms": 10324,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "dev/dev-08",
+      "set": "dev",
+      "duration_ms": 12624,
+      "wall_ms": 13339,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "dev/dev-09",
+      "set": "dev",
+      "duration_ms": 12333,
+      "wall_ms": 12658,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "dev/dev-10",
+      "set": "dev",
+      "duration_ms": 14394,
+      "wall_ms": 15376,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "zai",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "dev/dev-11",
+      "set": "dev",
+      "duration_ms": 34447,
+      "wall_ms": 34837,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 8,
+      "retries": 1,
+      "fallbacks": 3,
+      "offline_answers": 1,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "offline",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "dev/dev-12",
+      "set": "dev",
+      "duration_ms": 7795,
+      "wall_ms": 8055,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-01",
+      "set": "holdout",
+      "duration_ms": 17628,
+      "wall_ms": 18632,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 6,
+      "retries": 0,
+      "fallbacks": 3,
+      "offline_answers": 1,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "offline",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-02",
+      "set": "holdout",
+      "duration_ms": 17039,
+      "wall_ms": 17485,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 6,
+      "retries": 0,
+      "fallbacks": 3,
+      "offline_answers": 1,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "offline",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-03",
+      "set": "holdout",
+      "duration_ms": 35820,
+      "wall_ms": 36371,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 8,
+      "retries": 2,
+      "fallbacks": 1,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-04",
+      "set": "holdout",
+      "duration_ms": 7882,
+      "wall_ms": 8516,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-05",
+      "set": "holdout",
+      "duration_ms": 12725,
+      "wall_ms": 13262,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 6,
+      "retries": 0,
+      "fallbacks": 1,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-06",
+      "set": "holdout",
+      "duration_ms": 15362,
+      "wall_ms": 15776,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-07",
+      "set": "holdout",
+      "duration_ms": 13546,
+      "wall_ms": 14134,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-08",
+      "set": "holdout",
+      "duration_ms": 11065,
+      "wall_ms": 11335,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "zai",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-09",
+      "set": "holdout",
+      "duration_ms": 39636,
+      "wall_ms": 40335,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 8,
+      "retries": 1,
+      "fallbacks": 3,
+      "offline_answers": 1,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "offline",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-10",
+      "set": "holdout",
+      "duration_ms": 6597,
+      "wall_ms": 6967,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-11",
+      "set": "holdout",
+      "duration_ms": 12420,
+      "wall_ms": 12656,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 6,
+      "retries": 0,
+      "fallbacks": 1,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-12",
+      "set": "holdout",
+      "duration_ms": 11869,
+      "wall_ms": 12604,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "public/pub-01",
+      "set": "public",
+      "duration_ms": 13912,
+      "wall_ms": 14564,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "public/pub-02",
+      "set": "public",
+      "duration_ms": 11116,
+      "wall_ms": 11776,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "public/pub-03",
+      "set": "public",
+      "duration_ms": 13017,
+      "wall_ms": 13342,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "public/pub-04",
+      "set": "public",
+      "duration_ms": 11944,
+      "wall_ms": 12646,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "zai",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "public/pub-05",
+      "set": "public",
+      "duration_ms": 10936,
+      "wall_ms": 11523,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "zai",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "public/pub-06",
+      "set": "public",
+      "duration_ms": 14468,
+      "wall_ms": 15098,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 0,
+      "fallbacks": 2,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template",
+        "zai"
+      ]
+    }
+  ]
+}

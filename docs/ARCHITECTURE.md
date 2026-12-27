@@ -29,8 +29,8 @@ Scout and Oracle run in parallel threads. Tinker waits for the onset time from t
 
 `raidroom/llm.py` routes live requests through three free providers in order: Cohere (`command-a-03-2025`), Z.AI (`glm-4.5-flash`), and OpenRouter (`nvidia/nemotron-3.5-lightning:free`). Every provider instance is shared process-wide via `default_providers()`:
 
-- **Shared raid time budget:** `DEFAULT_DEADLINE_S = 45.0` seconds per raid. If remaining budget drops to `<= 1.0 s`, the router falls back immediately to the offline deterministic engine.
-- **Per-call timeout:** `18.0` seconds default, clamped per attempt to `max(2.0, min(timeout, remaining_s - 0.5))`.
+- **Shared raid time budget:** `DEFAULT_DEADLINE_S = 45.0` seconds per raid with a `BUDGET_RESERVE_S = 1.2` second safety margin. If remaining budget drops to `<= 1.7 s`, the router falls back immediately to the offline deterministic engine.
+- **Per-call hard deadline:** `DEFAULT_CALL_TIMEOUT_S = 11.0` seconds default, clamped per attempt to `min(timeout, remaining_s - 1.2)`. Each provider call runs on a daemon thread joined for that hard deadline; any slow in-flight `urllib` socket past the deadline is abandoned immediately and the run falls back.
 - **Retries and sleep:** up to `3` attempts per provider. Retryable provider errors sleep `min(0.4, remaining_s / 10.0)` seconds before retrying (fixed cap of `0.4 s`, no random jitter) when `remaining_s > 3.0 s`. Invalid JSON or schema validation errors retry immediately up to 2 times before tripping a breaker failure.
 - **Call budget:** `max_calls = 12` model calls per raid.
 - **Circuit breakers:** process-wide `Breaker(threshold=3, cooldown=60.0)` opens for 60 seconds after 3 consecutive failures.
@@ -63,12 +63,13 @@ Scout and Oracle run in parallel threads. Tinker waits for the onset time from t
 - **Paired verification checks (30/30 each, 0 false positives):** wrong timestamps appearing elsewhere in evidence (30/30), unit-only errors (30/30), metric-value swaps (30/30), percentage swaps (30/30), cross-service metric mix-ups blocked (30/30), and accurate controls accepted (30/30).
 - **Chaos resilience:** 90/90 runs at 30 percent injected fault rate finished with the same answer (240 faults injected, 240 retries).
 - **Challenge presets:** All 4 judge presets (misleading change, missing metric, conflicting symptoms, model failure) work across the catalog, with `conflicting_symptoms` triggering Round 2 on 30/30 bundles.
-- **Test suite:** 56 unit, integration and server tests (`python3 -m unittest -v`).
+- **Live 30-bundle Render benchmark (`eval/results-live-30.json`):** 30/30 completed with 0 errors, 30/30 root cause and culprit change (12/12 `dev`, 12/12 `holdout`, 6/6 `public`), 30/30 within the 45 s hard budget (min 6.6 s, median 12.4 s, p95 34.4 s, max 39.6 s; 198 model calls, 4 retries, 52 fallbacks, 6 offline answers, 18 Warden template replacements).
+- **Test suite:** 57 unit, integration and server tests (`python3 -m unittest -v`).
 
 ## 6. How to run it
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 56 tests, no network needed
+    python3 -m unittest -v                         # 57 tests, no network needed
     python3 -m raidroom eval --set all --chaos-runs 3
     python3 -m raidroom run scenarios/dev/dev-11
     PORT=8000 python3 server.py                    # open http://localhost:8000

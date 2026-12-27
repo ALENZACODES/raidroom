@@ -38,10 +38,11 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 | dev (offline engine) | 12 | 12 | 12 |
 | holdout (offline engine) | 12 | 12 | 12 |
 | public postmortem reconstructions (offline engine) | 6 | 6 | 6 |
-| dev (live models, Dec 14 2026 24-bundle v0.1 run) | 12 | 12 | 12 |
-| holdout (live models, Dec 14 2026 24-bundle v0.1 run) | 12 | 12 | 12 |
+| dev (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 12 | 12 | 12 |
+| holdout (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 12 | 12 | 12 |
+| public (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 6 | 6 | 6 |
 
-In the live runs, free providers wrote the notes, hypotheses and postmortems (134 model calls; 4 steps fell back to the offline engine after provider errors or budget limits). The final call is still gated by evidence, so the live numbers say the gate holds, not that the models are right on their own.
+In the live 30-bundle benchmark run sequentially against the deployed Render API (`eval/results-live-30.json`), free providers wrote the notes, hypotheses and postmortems: 30/30 completed with 0 HTTP errors, 30/30 root cause and culprit change right, 30/30 within the hard 45-second raid budget (min 6.6 s, median 12.4 s, p95 34.4 s, max 39.6 s), 198 live model calls, 4 retries, 52 provider fallbacks, 6 offline step answers, and 18 Warden template replacements. The final call is still gated by evidence, so the live numbers show the gate holds under real provider latency and faults.
 
 Offline latency (30 runs under the shared 45-second budget, matching eval/results-offline.json): median 72 ms, p95 86 ms, max 90 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
 
@@ -55,7 +56,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 56 tests
+    python3 -m unittest -v                         # 57 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000
