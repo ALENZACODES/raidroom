@@ -100,10 +100,64 @@ def _apply_challenge(preset, bundle, chaos):
         bundle.source = "%s+missing_metric" % bundle.source
     elif preset == "conflicting_symptoms":
         svc = bundle.incident.get("service") or "api"
-        bundle.logs = list(bundle.logs) + [
-            "2026-12-10T14:59:10.000Z ERROR %s downstream returned 500 while writing response" % svc,
-            "2026-12-10T14:59:12.000Z ERROR %s downstream returned 502 bad gateway" % svc,
-        ]
+        # Pick a competing symptom distinct from the scenario's own logs and match error volume so Round 2 reliably triggers
+        import math
+        from raidroom import tools as _tools
+        joined = "\n".join(bundle.logs[-80:]).lower()
+        if "no such host" in joined or "dns" in joined:
+            templates = [
+                "write /var/log/app.log failed: no space left on device",
+                "flush wal segment failed: ENOSPC on volume",
+                "checkpoint commit error: errno 28 disk is full",
+                "append journal failed: filesystem read only after disk full",
+                "spool write aborted: no space left on mount",
+                "temp file create error: ENOSPC writing buffer",
+            ]
+        else:
+            templates = [
+                "DNS resolution failed: no such host db.internal",
+                "upstream lookup error: ENOTFOUND auth.internal",
+                "resolver returned NXDOMAIN for cache.internal",
+                "name resolution timeout querying primary.internal",
+                "dns resolution error contacting queue.internal",
+                "lookup failure: no such host metrics.internal",
+            ]
+        last_ts = "2026-12-10T14:59:00"
+        for line in reversed(bundle.logs):
+            if len(line) >= 19 and line[4] == "-" and line[10] == "T":
+                last_ts = line[:19]
+                break
+        try:
+            t_base = datetime.strptime(last_ts, "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+        except ValueError:
+            t_base = datetime(2026, 12, 10, 14, 59, 0, tzinfo=timezone.utc)
+        _lr = _tools.log_scan(bundle.logs)
+        _mr = _tools.metric_scan(bundle.metrics)
+        _sc, _ = _tools.score_categories(_lr, _mr)
+        top_sc = max(_sc.values()) if _sc else 2.5
+        target_sc = top_sc * 0.90
+        best_extra = []
+        best_ratio = 0.0
+        for n_sigs in (1, 2, 3, 4, 5, 6):
+            for per_sig in (15, 35, 60):
+                cand = []
+                idx_t = 0
+                for tmpl in templates[:n_sigs]:
+                    for _ in range(per_sig):
+                        cand.append("%s.000Z ERROR %s %s" % ((t_base + timedelta(seconds=idx_t)).strftime("%Y-%m-%dT%H:%M:%S"), svc, tmpl))
+                        idx_t += 1
+                _sc2, _ = _tools.score_categories(_tools.log_scan(list(bundle.logs) + cand), _mr)
+                vals = sorted(_sc2.values(), reverse=True)
+                ratio = (vals[1] / vals[0]) if len(vals) >= 2 and vals[0] > 0 else 0.0
+                if ratio > best_ratio:
+                    best_ratio = ratio
+                    best_extra = cand
+                if ratio >= 0.80:
+                    break
+            if best_ratio >= 0.80:
+                break
+        extra = best_extra
+        bundle.logs = list(bundle.logs) + extra
         bundle.source = "%s+conflicting_symptoms" % bundle.source
     elif preset == "model_failure":
         chaos = max(chaos, 0.5)

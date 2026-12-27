@@ -72,7 +72,7 @@ def check_citations(ids, evidence):
 TS_RE = re.compile(r"(?<!\d)([0-2]\d:[0-5]\d(?::[0-5]\d)?)(?!\d)")
 NUM = re.compile(r"(?<![\w.:-])\d+(?:[.,]\d+)?(?![\w:-])")
 UNIT_NUM = re.compile(
-    r"(?<![\w.:-])(\d+(?:[.,]\d+)?)\s*(%|percent|ms|milliseconds?|s|sec|secs|seconds?|m|min|mins|minutes?|h|hr|hrs|hours?|gb|mb|kb|replicas?|retries?|lines?|errors?|x)\b",
+    r"(?<![\w.:-])(\d+(?:[.,]\d+)?)\s*(%|(?:percent|ms|milliseconds?|s|sec|secs|seconds?|m|min|mins|minutes?|h|hr|hrs|hours?|gb|mb|kb|replicas?|retries?|lines?|errors?|x)\b)",
     re.I,
 )
 _UNIT_CANON = {
@@ -199,14 +199,34 @@ def verify_postmortem_sources(text, culprit, onset_str, evidence_map):
     sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text or "") if s.strip()]
     culprit_id = culprit.get("id") if isinstance(culprit, dict) else None
     culprit_ts_list = _extract_timestamps(str(culprit.get("ts", ""))) if isinstance(culprit, dict) else []
+    onset_ts_list = _extract_timestamps(str(onset_str or ""))
+    onset_ctx_re = re.compile(r"(?i)\b(error(?:s)?\s+(?:began|started|spiked|onset)|onset|alert(?:\s+fired)?|spike(?:d)?|first\s+seen|degraded\s+at|began\s+at|started\s+at)\b")
     for sent in sentences:
-        # 1. Change-timestamp binding check
+        # 1. Clause-level change-timestamp binding check (allows naming both deploy time and error onset in one sentence)
         if culprit_id and culprit_ts_list:
-            mentions_change = (culprit_id in sent) or (CHANGE_VERB_RE.search(sent) and not re.search(r"(?i)\berror(s)?\s+began\b", sent))
-            if mentions_change:
-                for ts in _extract_timestamps(sent):
-                    if not _ts_grounded(ts, culprit_ts_list):
-                        issues.append("%s timestamp %s does not match source %s" % (culprit_id, ts, culprit_ts_list[0]))
+            clauses = [cl.strip() for cl in re.split(r"(?:,|;|\band\b|\bwhile\b|\bbefore\b|\bafter\b|\bthen\b)", sent, flags=re.I) if cl.strip()]
+            for cl in clauses:
+                cl_ts = _extract_timestamps(cl)
+                if not cl_ts:
+                    continue
+                is_onset_cl = bool(onset_ctx_re.search(cl))
+                is_change_cl = (culprit_id in cl) or bool(CHANGE_VERB_RE.search(cl))
+                for ts in cl_ts:
+                    if is_onset_cl and not is_change_cl:
+                        if onset_ts_list and not _ts_grounded(ts, onset_ts_list):
+                            issues.append("onset timestamp %s does not match %s" % (ts, onset_ts_list[0]))
+                    elif is_change_cl and not is_onset_cl:
+                        if not _ts_grounded(ts, culprit_ts_list):
+                            issues.append("%s timestamp %s does not match source %s" % (culprit_id, ts, culprit_ts_list[0]))
+                    elif is_change_cl and is_onset_cl:
+                        # Both cues in one tight clause: inspect the 35 chars immediately before this timestamp
+                        pos = cl.find(ts)
+                        prefix = cl[max(0, pos - 35):pos]
+                        if onset_ctx_re.search(prefix) and not CHANGE_VERB_RE.search(prefix):
+                            if onset_ts_list and not _ts_grounded(ts, onset_ts_list):
+                                issues.append("onset timestamp %s does not match %s" % (ts, onset_ts_list[0]))
+                        elif not _ts_grounded(ts, culprit_ts_list):
+                            issues.append("%s timestamp %s does not match source %s" % (culprit_id, ts, culprit_ts_list[0]))
         # 2. Explicit citation source check
         cited = EVID_ID_RE.findall(sent)
         if cited:

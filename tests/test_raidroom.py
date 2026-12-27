@@ -470,3 +470,120 @@ class LiveAuditFixes(unittest.TestCase):
         res, _ = run_bundle(from_payload({"logs": logs}), mode="offline")
         self.assertTrue(res["comparison"]["triggered"])
         self.assertEqual(res["comparison"]["winner"], "disk_full")
+
+
+class Round8Fixes(unittest.TestCase):
+    def test_unrelated_metric_spike_with_generic_502_returns_inconclusive(self):
+        from raidroom.bundle import from_payload
+        logs = "\n".join("2026-12-10T14:58:%02dZ ERROR api upstream returned 502" % i for i in range(7))
+        metrics_rows = ["ts,service,metric,value"]
+        for m in range(20):
+            val = 5000.0 if m >= 15 else 10.0
+            metrics_rows.append("2026-12-10T14:%02d:00Z,mailer,email_volume,%.1f" % (40 + m, val))
+        b = from_payload({"incident": {"service": "api"}, "logs": logs, "metrics": "\n".join(metrics_rows)})
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLessEqual(res["confidence"], 0.45)
+
+    def test_live_inconclusive_and_no_incident_use_fixed_template(self):
+        from raidroom.agents import Squad
+        from raidroom.bundle import from_payload
+        from raidroom.llm import Breaker, Bucket
+        class BadBardProvider:
+            name = "fake-live"
+            available = True
+            breaker = Breaker()
+            bucket = Bucket(100)
+            bard_called = False
+            def complete(self, system, user, timeout):
+                if "You are Bard" in system:
+                    self.bard_called = True
+                    return json.dumps({
+                        "status_update": "Roll back deployment immediately to restore service.",
+                        "summary": "Roll back now.",
+                        "next_steps": ["kubectl rollout undo deploy/api"]
+                    })
+                return json.dumps({"summary": "Checked logs.", "evidence": []})
+        # 1. no_incident
+        b_ok = from_payload({"logs": "2026-12-10T14:00:01Z INFO api GET /health 200 4ms\n2026-12-10T14:00:05Z INFO api GET /items 200 8ms"})
+        sq1 = Squad(b_ok, mode="live")
+        p1 = BadBardProvider()
+        sq1.router.providers = [p1]
+        r1 = sq1.run()
+        self.assertEqual(r1["category"], "no_incident")
+        self.assertFalse(p1.bard_called)
+        self.assertNotIn("roll back", json.dumps(r1["postmortem"]).lower())
+        # 2. inconclusive
+        b_inc = from_payload({"logs": "\n".join("2026-12-10T14:58:%02dZ ERROR api upstream returned 502" % i for i in range(7))})
+        sq2 = Squad(b_inc, mode="live")
+        p2 = BadBardProvider()
+        sq2.router.providers = [p2]
+        r2 = sq2.run()
+        self.assertEqual(r2["category"], "inconclusive")
+        self.assertFalse(p2.bard_called)
+        self.assertNotIn("roll back", json.dumps(r2["postmortem"]).lower())
+
+    def test_non_numeric_hypothesis_confidence_handled_gracefully(self):
+        from raidroom.agents import Squad
+        from raidroom.llm import Breaker, Bucket
+        class HighConfProvider:
+            name = "fake-high"
+            available = True
+            breaker = Breaker()
+            bucket = Bucket(100)
+            def complete(self, system, user, timeout):
+                if "You are Captain" in system:
+                    return json.dumps({"hypotheses": [{"category": "bad_deploy", "statement": "bad deploy", "evidence": ["L1"], "confidence": "high"}]})
+                if "You are Bard" in system:
+                    return json.dumps({"status_update": "Degraded.", "summary": "Errors began.", "next_steps": ["Check logs"]})
+                return json.dumps({"summary": "Checked.", "evidence": []})
+        sq = Squad(load_dir(DEV[0]), mode="live")
+        sq.router.providers = [HighConfProvider()]
+        res = sq.run()
+        self.assertEqual(res["category"], "bad_deploy")
+        self.assertGreaterEqual(res["stats"]["invalid_json"], 1)
+
+    def test_sentence_naming_both_deploy_time_and_onset_passes(self):
+        culprit = {"id": "CHG-291", "ts": "2026-12-10T14:52:54Z"}
+        ev = {"C:CHG-291": "CHG-291 deploy auth 2026-12-10T14:52:54Z"}
+        good = "Change CHG-291 landed at 14:52 and errors began at 14:58."
+        self.assertEqual(guard.verify_postmortem_sources(good, culprit, "14:58", ev), [])
+        bad = "Change CHG-291 deployed at 14:58."
+        self.assertTrue(len(guard.verify_postmortem_sources(bad, culprit, "14:58", ev)) > 0)
+
+    def test_percentage_unit_matching(self):
+        corpus = "CPU reached 92% on checkout."
+        self.assertEqual(guard.ungrounded_numbers("CPU hit 92%.", corpus), [])
+        self.assertEqual(guard.ungrounded_numbers("CPU hit 92 percent.", corpus), [])
+        self.assertTrue(len(guard.ungrounded_numbers("CPU hit 92 seconds.", corpus)) > 0)
+        self.assertTrue(len(guard.ungrounded_numbers("Error rate rose 5%.", corpus)) > 0)
+
+    def test_conflicting_symptoms_preset_triggers_round2(self):
+        import server
+        for idx in (0, 10):
+            b = load_dir(DEV[idx])
+            b2, _ = server._apply_challenge("conflicting_symptoms", b, 0.0)
+            res, _ = run_bundle(b2, mode="offline")
+            self.assertTrue(res["comparison"]["triggered"], "Round 2 did not trigger on DEV[%d]" % idx)
+
+    def test_rejected_hypothesis_text_and_reason_kept_in_trace(self):
+        from raidroom.agents import Squad
+        from raidroom.llm import Breaker, Bucket
+        class BogusHypProvider:
+            name = "fake-hyp"
+            available = True
+            breaker = Breaker()
+            bucket = Bucket(100)
+            def complete(self, system, user, timeout):
+                if "You are Captain" in system:
+                    return json.dumps({"hypotheses": [
+                        {"category": "cert_expiry", "statement": "TLS cert expired on auth", "evidence": ["L99999"], "confidence": 0.8},
+                        {"category": "bad_deploy", "statement": "Bad deploy broke checkout", "evidence": ["L1"], "confidence": 0.9},
+                    ]})
+                if "You are Bard" in system:
+                    return json.dumps({"status_update": "Degraded.", "summary": "Errors began.", "next_steps": ["Check logs"]})
+                return json.dumps({"summary": "Checked.", "evidence": []})
+        sq = Squad(load_dir(DEV[0]), mode="live")
+        sq.router.providers = [BogusHypProvider()]
+        res = sq.run()
+        self.assertTrue(any(h["category"] == "cert_expiry" and "TLS cert expired" in h["statement"] and h["reason"] for h in res["rejected_hypotheses"]))

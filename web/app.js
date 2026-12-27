@@ -271,8 +271,8 @@ async function loadProof() {
   try {
     const d = await (await fetch("/api/eval")).json();
     let h = "";
-    for (const m of ["offline", "live"]) { if (!d[m]) continue; h += "<b>" + m + " engine</b><table><tr><th>set</th><th>root cause</th><th>culprit change</th></tr>"; for (const [k, v] of Object.entries(d[m].sets)) h += "<tr><td>" + k + "</td><td>" + v.category_ok + "/" + v.n + "</td><td>" + v.change_ok + "/" + v.n + "</td></tr>"; h += "</table>"; if (d[m].chaos) { const c = d[m].chaos; h += "<p>Chaos test at " + Math.round(c.rate * 100) + "% provider fault rate: " + c.same_answer + " of " + c.runs + " runs finished with the same answer after " + c.injected_faults + " injected faults.</p>"; } }
-    h += "<p style='color:#9c95c9;margin-top:8px'>dev and holdout are synthetic bundles (scenarios/gen.py). public contains 6 reconstructions of real-world engineering postmortems (Cloudflare, GitHub, Fastly, AWS Kinesis, Kafka, canary flag).</p>";
+    for (const m of ["offline", "live"]) { if (!d[m]) continue; const lbl = m === "live" ? "live engine (older Dec 14 2026 24-bundle v0.1 run)" : "offline engine (current 30-bundle run)"; h += "<b>" + lbl + "</b><table><tr><th>set</th><th>root cause</th><th>culprit change</th></tr>"; for (const [k, v] of Object.entries(d[m].sets)) h += "<tr><td>" + k + "</td><td>" + v.category_ok + "/" + v.n + "</td><td>" + v.change_ok + "/" + v.n + "</td></tr>"; h += "</table>"; if (d[m].chaos) { const c = d[m].chaos; h += "<p>Chaos test at " + Math.round(c.rate * 100) + "% provider fault rate: " + c.same_answer + " of " + c.runs + " runs finished with the same answer after " + c.injected_faults + " injected faults.</p>"; } }
+    h += "<p style='color:#9c95c9;margin-top:8px'>dev and holdout are synthetic bundles (scenarios/gen.py). public contains 4 reconstructions of published postmortems (Cloudflare, GitHub, Fastly, AWS Kinesis) plus 2 common production failure patterns (Kafka consumer lag, canary feature flag).</p>";
     $("proof").innerHTML = h;
   } catch (e) { $("proof").textContent = "Eval results not available."; }
 }

@@ -4,7 +4,7 @@
 <p align="center"><b>An incident response squad. Six agents, evidence-gated root-cause triage.</b></p>
 <p align="center"><a href="https://raidroom.onrender.com">Live demo</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/RaidRoom-Architecture.pdf">Architecture PDF</a> · <a href="#run-it">Run it</a></p>
 
-When production breaks, the first 30 minutes go to reading logs, staring at dashboards and asking "what changed?" in chat. RaidRoom does that first pass in seconds. Give it the logs, metrics and change history for an incident and a squad of agents returns a calibrated root-cause assessment (or explicitly reports inconclusive or no incident detected), a diff-ranked culprit change when one clearly matches, approval-gated action recommendations, and a grounded postmortem draft.
+When production breaks, the first 30 minutes go to reading logs, staring at dashboards and asking "what changed?" in chat. RaidRoom does that first pass in seconds. Give it the logs, metrics and change history for an incident and a squad of agents returns a heuristic root-cause assessment (or explicitly reports inconclusive or no incident detected), a diff-ranked culprit change when one clearly matches, approval-gated action recommendations, and a grounded postmortem draft.
 
 The squad is drawn as a party of pixel heroes fighting **The Outage**. Every speech bubble, gem and hit on the screen is a real event from the run, streamed live from the server.
 
@@ -43,19 +43,19 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 
 In the live runs, free providers wrote the notes, hypotheses and postmortems (134 model calls; 4 steps fell back to the offline engine after provider errors or budget limits). The final call is still gated by evidence, so the live numbers say the gate holds, not that the models are right on their own.
 
-Offline latency (30 runs under the shared 45-second budget): median 67 ms, p95 83 ms, max 83 ms (30/30 within budget). Controlled hallucination-injection ablation (30 bundles, injecting wrong change timestamps and 180 seconds vs 180 ms unit mismatches; local environment has no live provider keys): 0/30 caught without Warden vs 30/30 caught with Warden.
+Offline latency (30 runs under the shared 45-second budget): median 67 ms, p95 82 ms, max 83 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 timestamp-only errors caught, 30/30 unit-only errors caught (including percentage and ms/seconds mismatches), and 30/30 correct controls accepted (0 false positives, including sentences naming both deploy time and error onset).
 
 Chaos run: each of the 30 bundles (dev, holdout and public) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 90 of 90 runs finished with the same answer as the clean run, after 240 injected faults and 240 retries.
 
 
-The dev and holdout bundles are synthetic (scenarios/gen.py). The public set contains 6 reconstructions modeled on published engineering postmortems (Cloudflare 2019 WAF regex backtracking, GitHub 2018 MySQL network partition, Fastly 2021 VCL config push, AWS Kinesis 2020 OS thread limit, Kafka consumer lag, and a canary feature-flag rollout). RaidRoom covers 14 root-cause categories total.
+The dev and holdout bundles are synthetic (scenarios/gen.py). The public set contains 4 reconstructions modeled on published engineering postmortems (Cloudflare 2019 WAF regex backtracking, GitHub 2018 MySQL network partition, Fastly 2021 VCL config push, AWS Kinesis 2020 OS thread limit) plus 2 common production failure patterns (Kafka consumer lag, canary feature-flag rollout). RaidRoom covers 14 root-cause categories total.
 
 ## Run it
 
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 43 tests
+    python3 -m unittest -v                         # 50 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000

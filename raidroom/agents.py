@@ -261,8 +261,11 @@ class Squad:
             if not isinstance(hs, list) or not hs:
                 raise ValueError("no hypotheses")
             for h in hs:
-                if h.get("category") not in cats or not isinstance(h.get("evidence"), list):
+                if not isinstance(h, dict) or h.get("category") not in cats or not isinstance(h.get("evidence"), list):
                     raise ValueError("bad hypothesis shape")
+                c_val = h.get("confidence", 0.0)
+                if isinstance(c_val, bool) or not isinstance(c_val, (int, float)) or not (0.0 <= float(c_val) <= 1.0):
+                    raise ValueError("hypothesis confidence must be a number between 0 and 1")
 
         facts = "Notes:\n" + "\n".join(n[0] for n in notes) + "\nEvidence:\n" + "\n".join("%s: %s" % (k, self.evidence[k][:200]) for k in list(self.verified)[:12]) + \
                 "\nChanges:\n" + "\n".join("%s: %s" % (c["evidence"], self.evidence[c["evidence"]][:160]) for c in ranked[:4])
@@ -270,17 +273,32 @@ class Squad:
                   "Shape: {\"hypotheses\": [{\"category\": \"...\", \"statement\": \"one sentence\", \"evidence\": [\"ids\"], \"confidence\": 0.0}]}") % (", ".join(cats), DATA_RULE)
         hobj, hmeta = self.router.ask("captain", "hypotheses", system, "<data>\n%s\n</data>" % facts, validate_h, offline_h)
         verified = []
+        rejected = []
         for h in hobj["hypotheses"][:3]:
+            raw_conf = h.get("confidence", 0.0)
+            conf_ok = (not isinstance(raw_conf, bool)) and isinstance(raw_conf, (int, float)) and (0.0 <= float(raw_conf) <= 1.0)
             ok, bad = guard.check_citations([str(x) for x in h.get("evidence", [])], self.evidence)
             ok = [i for i in ok if i not in quarantined]
             supports = [i for i in ok if h["category"] in tools.symptom_hits(self.evidence[i]) or
                         any(i.startswith("M:%s@" % m) for m, _ in tools.CORROBORATE.get(h["category"], []))]
-            passed = bool(supports)
-            self.emit("warden", "verify", "%s: %d cited, %d exist, %d support it -> %s" % (h["category"], len(h.get("evidence", [])), len(ok), len(supports), "VERIFIED" if passed else "REJECTED"),
-                      {"category": h["category"], "supports": supports, "missing": bad})
+            if not conf_ok:
+                passed, rej_reason = False, "invalid confidence %r (must be between 0 and 1)" % (raw_conf,)
+            elif not ok:
+                passed, rej_reason = False, "no valid non-quarantined citations (missing: %s)" % (", ".join(bad[:4]) or "none")
+            elif not supports:
+                passed, rej_reason = False, "cited evidence does not show symptoms for %s" % h["category"]
+            else:
+                passed, rej_reason = True, None
+            stmt = str(h.get("statement") or "")[:240]
+            self.emit("warden", "verify", "%s: %d cited, %d exist, %d support it -> %s%s" % (
+                h["category"], len(h.get("evidence", [])), len(ok), len(supports),
+                "VERIFIED" if passed else "REJECTED", (" (" + rej_reason + ")") if rej_reason else ""),
+                {"category": h["category"], "statement": stmt, "supports": supports, "missing": bad, "passed": passed, "reason": rej_reason})
             if passed:
-                verified.append({**h, "evidence": ok})
-        self.emit("captain", "hypothesis", " | ".join("%s (%.2f)" % (h["category"], float(h.get("confidence", 0) or 0)) for h in verified) or "none verified", {"verified": verified, **hmeta})
+                verified.append({**h, "confidence": float(raw_conf), "evidence": ok})
+            else:
+                rejected.append({"category": h.get("category"), "statement": stmt, "evidence": list(h.get("evidence", [])), "confidence": raw_conf, "reason": rej_reason})
+        self.emit("captain", "hypothesis", " | ".join("%s (%.2f)" % (h["category"], float(h["confidence"])) for h in verified) or "none verified", {"verified": verified, "rejected": rejected, **hmeta})
 
         rules_top = rank[0][0] if rank else None
         choice, why = rules_top, "rule scores"
@@ -295,8 +313,10 @@ class Squad:
                 for s in sigs
             )
             has_matched_deploy = tools.link_change("bad_deploy", ranked, onset, None, log_signatures=sigs) is not None
-            if not has_code_exc and not has_matched_deploy and not mres:
-                choice, why = "inconclusive", "generic HTTP 5xx errors without a code exception, matching deploy, or metric corroboration"
+            bad_deploy_metrics = {("error_rate", "up"), ("error_rate_pct", "up"), ("p95_latency_ms", "up"), ("http_5xx", "up")}
+            rel_metrics = [m for m in mres if (not svc or not m.get("service") or m.get("service") == svc) and (m["metric"], m["direction"]) in bad_deploy_metrics]
+            if not has_code_exc and not has_matched_deploy and not rel_metrics:
+                choice, why = "inconclusive", "generic HTTP 5xx errors without a code exception, matching deploy, or related service metric corroboration"
         elif verified and hmeta.get("provider") == "offline":
             why = "offline engine, rule scores"
         elif verified:
@@ -375,8 +395,12 @@ class Squad:
             "\n".join("%s (%s)" % (act["title"], act["verdict"]) for act in actions))
         system = ("You are Bard, who writes incident updates for engineers and customers. %s Shape: {\"status_update\": \"one sentence for a status page\", "
                   "\"summary\": \"three sentences for engineers\", \"next_steps\": [\"short items\"]}. Only use numbers and timestamps that appear verbatim in the data.") % DATA_RULE
-        pobj, pmeta = self.router.ask("bard", "postmortem", system, "<data>\n%s\n</data>" % facts, validate_p,
-                                      lambda: {"status_update": off_status, "summary": off_summary, "next_steps": off_steps})
+        if choice in ("no_incident", "inconclusive"):
+            pobj = {"status_update": off_status, "summary": off_summary, "next_steps": off_steps}
+            pmeta = {"provider": "template", "attempts": 0}
+        else:
+            pobj, pmeta = self.router.ask("bard", "postmortem", system, "<data>\n%s\n</data>" % facts, validate_p,
+                                          lambda: {"status_update": off_status, "summary": off_summary, "next_steps": off_steps})
         corpus = (facts + " " + " ".join(n[0] for n in notes) + " " + self.corpus(evid) + " "
                   + json.dumps(_jsonable(b.incident)) + " " + json.dumps(_jsonable(culprit or {})))
         pm_prose = pobj["status_update"] + " " + pobj["summary"]
@@ -413,7 +437,7 @@ class Squad:
         spans = _build_spans(self.events)
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
-                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "comparison": comparison, "claim_checks": claim_checks,
+                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks,
                   "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})
