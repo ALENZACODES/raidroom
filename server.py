@@ -1,17 +1,24 @@
-"""HTTP server: static UI, run API with server-sent events, persistent SQLite store, live connectors, health and eval endpoints. Python standard library only."""
+"""HTTP server: static UI, run API with SSE, per-session SQLite store with delete & 24h retention,
+live GitHub (deployments + commits) and Prometheus connectors, and Challenge Judge presets. Python stdlib only."""
 import json
 import os
 import threading
 import time
+import urllib.parse
 import uuid
 from collections import OrderedDict, defaultdict, deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from raidroom.agents import Squad
 from raidroom.bundle import BundleError, from_payload, load_dir
-from raidroom.connectors import ConnectorError, fetch_github_changes
-from raidroom.llm import default_providers
-from raidroom.store import SQLiteRunStore
+from raidroom.connectors import (
+    ConnectorError,
+    fetch_github_changes,
+    fetch_github_deployments,
+    fetch_prometheus_metrics,
+)
+from raidroom.llm import DEFAULT_DEADLINE_S, default_providers
+from raidroom.store import DEFAULT_RETENTION_HOURS, SQLiteRunStore
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.join(ROOT, "web")
@@ -20,7 +27,7 @@ MAX_RUNS = 200
 LIVE_SLOTS = threading.BoundedSemaphore(int(os.environ.get("LIVE_SLOTS", "3")))
 RUNS = OrderedDict()
 RUNS_LOCK = threading.Lock()
-STORE = SQLiteRunStore()
+STORE = SQLiteRunStore(retention_hours=DEFAULT_RETENTION_HOURS)
 HITS = defaultdict(deque)
 TYPES = {".html": "text/html; charset=utf-8", ".js": "application/javascript", ".css": "text/css", ".svg": "image/svg+xml",
          ".png": "image/png", ".json": "application/json", ".ico": "image/x-icon", ".webp": "image/webp", ".gif": "image/gif"}
@@ -44,7 +51,7 @@ def live_available():
     return any(p.available for p in default_providers())
 
 
-def allow(ip, limit=12, per=60.0):
+def allow(ip, limit=20, per=60.0):
     q = HITS[ip]
     now = time.time()
     while q and now - q[0] > per:
@@ -55,14 +62,46 @@ def allow(ip, limit=12, per=60.0):
     return True
 
 
+def _apply_challenge(preset, bundle, chaos):
+    """Apply one of the 4 'Challenge the diagnosis' judge presets to test robustness."""
+    if preset == "misleading_change":
+        svc = bundle.incident.get("service") or "checkout"
+        # Inject an unrelated benign change 15s after the last change on the same service
+        ts = bundle.changes[-1]["ts"] if bundle.changes else "2026-12-10T14:55:17Z"
+        bundle.changes = list(bundle.changes) + [{
+            "id": "CHG-DECOY-15S",
+            "ts": ts[:-1] + "Z" if ts.endswith("Z") else ts,
+            "kind": "deploy",
+            "service": svc,
+            "summary": "routine docs and css copy change",
+            "diff": "readme typo and lint formatting only",
+        }]
+        bundle.source = "%s+misleading_change" % bundle.source
+    elif preset == "missing_metric":
+        bundle.metrics = []
+        bundle.source = "%s+missing_metric" % bundle.source
+    elif preset == "conflicting_symptoms":
+        svc = bundle.incident.get("service") or "api"
+        bundle.logs = list(bundle.logs) + [
+            "2026-12-10T14:59:10.000Z ERROR %s downstream returned 500 while writing response" % svc,
+            "2026-12-10T14:59:12.000Z ERROR %s downstream returned 502 bad gateway" % svc,
+        ]
+        bundle.source = "%s+conflicting_symptoms" % bundle.source
+    elif preset == "model_failure":
+        chaos = max(chaos, 0.5)
+        bundle.source = "%s+model_failure" % bundle.source
+    return bundle, chaos
+
+
 class Run:
-    def __init__(self, bundle, mode, chaos):
+    def __init__(self, bundle, mode, chaos, session_id=""):
         self.id = uuid.uuid4().hex[:12]
+        self.session_id = str(session_id or "")
         self.source = bundle.source
         self.events, self.result, self.error, self.done = [], None, None, False
         self.cv = threading.Condition()
         self.mode = mode
-        self.squad = Squad(bundle, mode=mode, chaos=chaos, on_event=self.push)
+        self.squad = Squad(bundle, mode=mode, chaos=chaos, on_event=self.push, deadline_s=DEFAULT_DEADLINE_S)
 
     def push(self, ev):
         with self.cv:
@@ -80,14 +119,14 @@ class Run:
                         self.squad.mode = self.mode = "offline"
                         self.squad.emit("captain", "ratelimit", "All live slots are busy; this raid runs on the offline engine")
                 self.result = self.squad.run()
-            except Exception as e:  # keep the server alive and tell the client
+            except Exception as e:
                 self.error = "%s: %s" % (type(e).__name__, e)
                 self.push({"seq": len(self.events), "t_ms": 0, "agent": "captain", "kind": "error", "text": self.error, "data": None})
             finally:
                 if got:
                     LIVE_SLOTS.release()
                 try:
-                    STORE.save(self.id, self.source, self.mode, self.result, self.events, self.error)
+                    STORE.save(self.id, self.source, self.mode, self.result, self.events, self.error, session_id=self.session_id)
                 except Exception:
                     pass
                 with self.cv:
@@ -97,7 +136,7 @@ class Run:
 
 
 class H(BaseHTTPRequestHandler):
-    server_version = "raidroom/0.2"
+    server_version = "raidroom/0.3"
 
     def log_message(self, fmt, *a):
         pass
@@ -115,6 +154,13 @@ class H(BaseHTTPRequestHandler):
         xf = self.headers.get("X-Forwarded-For", "")
         return xf.split(",")[0].strip() if xf else self.client_address[0]
 
+    def _session_id(self):
+        hdr = (self.headers.get("X-Session-Id") or "").strip()[:64]
+        if hdr:
+            return hdr
+        qs = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+        return (qs.get("session", [""])[0] or "").strip()[:64]
+
     def do_HEAD(self):
         p = self.path.split("?")[0]
         if p in ("/api/health", "/"):
@@ -126,8 +172,16 @@ class H(BaseHTTPRequestHandler):
 
     def do_GET(self):
         p = self.path.split("?")[0]
+        sid = self._session_id()
         if p == "/api/health":
-            return self._json(200, {"ok": True, "live_available": live_available(), "runs": len(RUNS), "persisted_runs": STORE.count()})
+            return self._json(200, {
+                "ok": True,
+                "live_available": live_available(),
+                "runs": len(RUNS),
+                "persisted_runs": STORE.count(),
+                "retention_hours": STORE.retention_hours,
+                "deadline_s": DEFAULT_DEADLINE_S,
+            })
         if p == "/api/scenarios":
             return self._json(200, {"scenarios": scenarios(), "live_available": live_available()})
         if p == "/api/eval":
@@ -141,13 +195,15 @@ class H(BaseHTTPRequestHandler):
                     out[k] = {"sets": {s: {kk: v[kk] for kk in ("n", "category_ok", "change_ok", "both_ok")} for s, v in d["sets"].items()}, "chaos": d.get("chaos")}
             return self._json(200, out)
         if p == "/api/runs":
-            return self._json(200, {"runs": STORE.list_recent(25)})
+            return self._json(200, {"runs": STORE.list_recent(25, session_id=sid), "retention_hours": STORE.retention_hours})
         if p.startswith("/api/runs/"):
             parts = p.split("/")
             rid = parts[3] if len(parts) > 3 else None
             run = RUNS.get(rid) if rid else None
+            if run and run.session_id and sid and run.session_id != sid:
+                return self._json(404, {"error": "unknown run"})
             if not run and rid and not (len(parts) > 4 and parts[4] == "stream"):
-                saved = STORE.get(rid)
+                saved = STORE.get(rid, session_id=sid if sid else None)
                 if saved:
                     return self._json(200, saved)
             if not run:
@@ -156,6 +212,27 @@ class H(BaseHTTPRequestHandler):
                 return self._stream(run)
             return self._json(200, {"id": run.id, "done": run.done, "error": run.error, "result": run.result, "events": run.events})
         return self._static(p)
+
+    def do_DELETE(self):
+        p = self.path.split("?")[0]
+        sid = self._session_id()
+        if not p.startswith("/api/runs/"):
+            return self._json(404, {"error": "not found"})
+        parts = p.split("/")
+        rid = parts[3] if len(parts) > 3 else None
+        if not rid:
+            return self._json(400, {"error": "missing run id"})
+        removed = False
+        with RUNS_LOCK:
+            run = RUNS.get(rid)
+            if run and (not run.session_id or not sid or run.session_id == sid):
+                RUNS.pop(rid, None)
+                removed = True
+        if STORE.delete(rid, session_id=sid or None):
+            removed = True
+        if not removed:
+            return self._json(404, {"error": "unknown run"})
+        return self._json(200, {"deleted": True, "id": rid})
 
     def _stream(self, run):
         self.send_response(200)
@@ -203,7 +280,7 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(b)
 
     def do_POST(self):
-        if self.path not in ("/api/run", "/api/connectors/github"):
+        if self.path not in ("/api/run", "/api/connectors/github", "/api/connectors/prometheus"):
             return self._json(404, {"error": "not found"})
         if not allow(self._ip()):
             return self._json(429, {"error": "too many requests from this address, try again in a minute"})
@@ -217,12 +294,30 @@ class H(BaseHTTPRequestHandler):
 
         if self.path == "/api/connectors/github":
             try:
-                changes = fetch_github_changes(body.get("repo", ""), service=body.get("service") or "app", limit=body.get("limit", 10))
-                return self._json(200, {"repo": body.get("repo"), "changes": changes})
+                deps = fetch_github_deployments(body.get("repo", ""), service=body.get("service") or "app", limit=body.get("limit", 10))
+                commits = fetch_github_changes(body.get("repo", ""), service=body.get("service") or "app", limit=body.get("limit", 10))
+                return self._json(200, {"repo": body.get("repo"), "deployments": deps, "commits": commits, "changes": deps + commits})
             except ConnectorError as e:
                 return self._json(400, {"error": str(e)})
 
-        mode = "live" if body.get("mode") == "live" and live_available() else "offline"
+        if self.path == "/api/connectors/prometheus":
+            try:
+                rows = fetch_prometheus_metrics(
+                    body.get("base_url", ""),
+                    body.get("query", ""),
+                    body.get("start", ""),
+                    body.get("end", ""),
+                    step=body.get("step", "60s"),
+                    metric_name=body.get("metric_name", "prom_metric"),
+                )
+                return self._json(200, {"metrics": rows, "count": len(rows)})
+            except ConnectorError as e:
+                return self._json(400, {"error": str(e)})
+
+        want_live = body.get("mode") == "live" and live_available()
+        if want_live and not body.get("provider_consent"):
+            return self._json(400, {"error": "Explicit consent (provider_consent: true) is required before sending redacted incident data to external model providers."})
+        mode = "live" if want_live else "offline"
         try:
             chaos = max(0.0, min(0.6, float(body.get("chaos", 0) or 0)))
         except (TypeError, ValueError):
@@ -235,12 +330,28 @@ class H(BaseHTTPRequestHandler):
                 bundle = load_dir(os.path.join(SCEN, body["scenario"]))
             else:
                 bundle = from_payload(body)
+                svc = bundle.incident.get("service") or "app"
                 if body.get("github_repo"):
-                    gh_changes = fetch_github_changes(body["github_repo"], service=bundle.incident.get("service") or "app", limit=15)
-                    bundle.changes = list(bundle.changes) + gh_changes
+                    deps = fetch_github_deployments(body["github_repo"], service=svc, limit=10)
+                    commits = fetch_github_changes(body["github_repo"], service=svc, limit=10)
+                    bundle.changes = list(bundle.changes) + deps + commits
+                if isinstance(body.get("prometheus"), dict) and body["prometheus"].get("base_url"):
+                    pm = body["prometheus"]
+                    rows = fetch_prometheus_metrics(
+                        pm.get("base_url", ""),
+                        pm.get("query", ""),
+                        pm.get("start", ""),
+                        pm.get("end", ""),
+                        step=pm.get("step", "60s"),
+                        metric_name=pm.get("metric_name", "prom_metric"),
+                    )
+                    bundle.metrics = list(bundle.metrics) + rows
+            if body.get("challenge"):
+                bundle, chaos = _apply_challenge(body["challenge"], bundle, chaos)
         except (BundleError, ConnectorError) as e:
             return self._json(400, {"error": str(e)})
-        run = Run(bundle, mode, chaos)
+        sid = self._session_id()
+        run = Run(bundle, mode, chaos, session_id=sid)
         with RUNS_LOCK:
             RUNS[run.id] = run
             while len(RUNS) > MAX_RUNS:
@@ -253,7 +364,7 @@ def main():
     port = int(os.environ.get("PORT", "8000"))
     srv = ThreadingHTTPServer(("0.0.0.0", port), H)
     srv.daemon_threads = True
-    print("raidroom listening on :%d (live models %s)" % (port, "on" if live_available() else "off"), flush=True)
+    print("raidroom listening on :%d (live models %s, retention %dh)" % (port, "on" if live_available() else "off", STORE.retention_hours), flush=True)
     srv.serve_forever()
 
 

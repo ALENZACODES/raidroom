@@ -1,5 +1,5 @@
-"""Model router: free providers in order, with timeouts, retries, circuit breakers, JSON validation and an
-offline engine as the last stop so a run always finishes."""
+"""Model router: free providers in order, with shared circuit breakers, shared token buckets,
+a shared per-raid time budget (45s), retries, JSON validation, and an offline engine fallback."""
 import json
 import os
 import random
@@ -8,6 +8,8 @@ import threading
 import time
 import urllib.error
 import urllib.request
+
+DEFAULT_DEADLINE_S = 45.0
 
 
 class ProviderError(Exception):
@@ -42,7 +44,7 @@ class Breaker:
 
 
 class Bucket:
-    """Token bucket so one busy demo cannot burn a provider's free quota."""
+    """Token bucket shared across raids so concurrent demos cannot burn a provider's free quota."""
 
     def __init__(self, rate_per_min):
         self.cap = float(rate_per_min)
@@ -113,12 +115,21 @@ class Cohere:
             raise ProviderError("bad response shape")
 
 
+_SHARED_LOCK = threading.Lock()
+_SHARED_PROVIDERS = None
+
+
 def default_providers():
-    return [
-        Cohere(),
-        OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=10, extra={"thinking": {"type": "disabled"}}),
-        OpenAICompat("openrouter", "https://openrouter.ai/api/v1", "nvidia/nemotron-3.5-lightning:free", "OPENROUTER_API_KEY", rpm=10),
-    ]
+    """Return process-wide shared provider instances so circuit breakers and rate buckets are shared across raids."""
+    global _SHARED_PROVIDERS
+    with _SHARED_LOCK:
+        if _SHARED_PROVIDERS is None:
+            _SHARED_PROVIDERS = [
+                Cohere(),
+                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=10, extra={"thinking": {"type": "disabled"}}),
+                OpenAICompat("openrouter", "https://openrouter.ai/api/v1", "nvidia/nemotron-3.5-lightning:free", "OPENROUTER_API_KEY", rpm=10),
+            ]
+        return list(_SHARED_PROVIDERS)
 
 
 def extract_json(text):
@@ -143,71 +154,98 @@ class Chaos:
 
 
 class Router:
-    def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=12, deadline_s=45.0):
+    def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=12, deadline_s=DEFAULT_DEADLINE_S, deadline=None):
         self.mode = mode
-        self.providers = [p for p in (providers if providers is not None else default_providers()) if p.available] if mode == "live" else []
         self.chaos = Chaos(chaos, seed)
         self.emit = emit or (lambda *a, **k: None)
-        self.calls = 0
+        self.providers = list(providers) if providers is not None else (default_providers() if mode == "live" else [])
         self.max_calls = max_calls
-        self.deadline = time.time() + deadline_s
-        self.budget_noted = False
+        self.deadline_s = float(deadline_s)
+        self.deadline = float(deadline) if deadline is not None else (time.time() + self.deadline_s)
+        self.lock = threading.Lock()
         self.stats = {"model_calls": 0, "retries": 0, "fallbacks": 0, "invalid_json": 0, "injected_faults": 0, "offline_answers": 0}
 
-    def _attempt(self, name, fn):
-        fault = self.chaos.maybe()
-        if fault:
-            self.stats["injected_faults"] += 1
-            if fault == "timeout":
-                raise ProviderError("injected timeout")
-            if fault == "429":
-                raise ProviderError("injected HTTP 429")
-            return "here are my thoughts {not json"
-        return fn()
+    def remaining_s(self):
+        return max(0.0, self.deadline - time.time())
 
-    def ask(self, agent, task, system, user, validate, offline_answer, timeout=15.0):
-        """Return (obj, meta). validate(obj) raises ValueError on bad shape. offline_answer() builds the template answer."""
-        chain = [(p.name, p) for p in self.providers if p.breaker.allow()] + [("offline", None)]
-        for name, p in chain:
-            if name != "offline" and (self.calls >= self.max_calls or time.time() > self.deadline):
-                if not self.budget_noted:
-                    self.budget_noted = True
-                    self.emit(agent, "budget", "model budget used up, switching to offline engine")
+    def _bump(self, k):
+        with self.lock:
+            self.stats[k] += 1
+
+    def ask(self, agent, task, system, user, validate, offline_fn, timeout=18.0):
+        avail = [p for p in self.providers if p.available]
+        if self.mode == "offline" or not avail:
+            attempts = 0
+            for _ in range(3):
+                attempts += 1
+                fault = self.chaos.maybe()
+                if not fault:
+                    break
+                self._bump("injected_faults")
+                self._bump("retries")
+                self.emit(agent, "retry", "Simulated %s on %s; retrying on offline engine" % (fault, task), {"fault": fault})
+            self._bump("offline_answers")
+            return offline_fn(), {"provider": "offline", "attempts": attempts}
+
+        attempts = 0
+        for idx, p in enumerate(avail):
+            if not p.breaker.allow():
+                self.emit(agent, "fallback", "Skipping %s (circuit breaker open)" % p.name, {"provider": p.name})
                 continue
-            if p is not None and not p.bucket.take():
-                self.emit(agent, "ratelimit", "%s local rate limit reached, skipping" % name)
-                continue
-            for attempt in range(3):
-                t0 = time.time()
-                try:
-                    if p is None:
-                        raw = self._attempt(name, lambda: json.dumps(offline_answer()))
-                    else:
-                        self.calls += 1
-                        self.stats["model_calls"] += 1
-                        raw = self._attempt(name, lambda: p.complete(system, user, timeout))
-                    try:
-                        obj = extract_json(raw)
-                        validate(obj)
-                    except (ValueError, KeyError, TypeError) as e:
-                        self.stats["invalid_json"] += 1
-                        raise ProviderError("invalid output: %s" % str(e)[:80])
-                    if p is not None:
-                        p.breaker.ok()
-                    else:
+            for tries in range(3):
+                rem = self.remaining_s()
+                if rem <= 1.0:
+                    self.emit(agent, "fallback", "Shared raid time budget (%.0fs) exhausted; using offline engine" % self.deadline_s)
+                    self._bump("fallbacks")
+                    self._bump("offline_answers")
+                    return offline_fn(), {"provider": "offline", "attempts": attempts}
+                with self.lock:
+                    if self.stats["model_calls"] >= self.max_calls:
+                        self.emit(agent, "fallback", "Call budget reached; using offline engine")
+                        self.stats["fallbacks"] += 1
                         self.stats["offline_answers"] += 1
-                    return obj, {"provider": name, "model": getattr(p, "model", "rules"), "ms": int((time.time() - t0) * 1000), "attempt": attempt + 1}
+                        return offline_fn(), {"provider": "offline", "attempts": attempts}
+                    self.stats["model_calls"] += 1
+                if not p.bucket.take():
+                    self.emit(agent, "fallback", "%s rate bucket empty; trying next provider" % p.name, {"provider": p.name})
+                    break
+                attempts += 1
+                try:
+                    fault = self.chaos.maybe()
+                    if fault:
+                        self._bump("injected_faults")
+                        if fault == "garbled":
+                            raw = "{not valid json"
+                        else:
+                            raise ProviderError("injected " + fault, retryable=True)
+                    else:
+                        call_timeout = max(2.0, min(timeout, rem - 0.5))
+                        raw = p.complete(system, user, timeout=call_timeout)
+                    obj = extract_json(raw)
+                    validate(obj)
+                    p.breaker.ok()
+                    return obj, {"provider": p.name, "attempts": attempts}
+                except ValueError as e:
+                    self._bump("invalid_json")
+                    self.emit(agent, "retry", "%s returned invalid JSON for %s (%s)" % (p.name, task, e), {"provider": p.name})
+                    if tries < 2:
+                        self._bump("retries")
+                        continue
+                    p.breaker.fail()
+                    break
                 except ProviderError as e:
-                    if p is not None:
-                        p.breaker.fail()
-                    self.emit(agent, "retry", "%s %s failed (%s), attempt %d of 3" % (task, name, e, attempt + 1))
-                    self.stats["retries"] += 1
-                    if not e.retryable or (p is not None and not p.breaker.allow()):
-                        break
-                    time.sleep(min(2.0, 0.15 * (2 ** attempt)) * (0.5 + random.random()) if p is not None else 0.01)
-            self.stats["fallbacks"] += 1
-            self.emit(agent, "fallback", "%s gave up on %s, trying next provider" % (task, name))
-        # offline engine can only fail under chaos 3 times in a row; final guaranteed answer without chaos
-        obj = offline_answer()
-        self.stats["offline_answers"] += 1
-        return obj, {"provider": "offline", "model": "rules", "ms": 0, "attempt": 4}
+                    p.breaker.fail()
+                    self.emit(agent, "retry", "%s failed on %s: %s" % (p.name, task, e), {"provider": p.name})
+                    if e.retryable and tries < 2 and self.remaining_s() > 3.0:
+                        self._bump("retries")
+                        time.sleep(min(0.4, self.remaining_s() / 10.0))
+                        continue
+                    break
+            if idx < len(avail) - 1:
+                self._bump("fallbacks")
+                self.emit(agent, "fallback", "Falling back from %s to %s" % (p.name, avail[idx + 1].name), {"from": p.name, "to": avail[idx + 1].name})
+
+        self._bump("fallbacks")
+        self._bump("offline_answers")
+        self.emit(agent, "fallback", "All live providers unavailable; using offline engine")
+        return offline_fn(), {"provider": "offline", "attempts": attempts}

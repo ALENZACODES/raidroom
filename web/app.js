@@ -190,7 +190,21 @@ window.intro = () => { introOn = true; boss.active = true; boss.appear = 1; boss
 // ---------- DOM side ----------
 const $ = id => document.getElementById(id);
 const feed = $("feed");
-let lastRun = null, mode = "offline";
+let lastRun = null, mode = "offline", activeES = null;
+let reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const SESSION_ID = (() => {
+  try {
+    let s = sessionStorage.getItem("raidroom_sid");
+    if (!s) { s = "s-" + Math.random().toString(36).slice(2) + Date.now().toString(36); sessionStorage.setItem("raidroom_sid", s); }
+    return s;
+  } catch (e) { return "s-anon"; }
+})();
+function apiHeaders(extra) { return Object.assign({"X-Session-Id": SESSION_ID}, extra || {}); }
+function skipAnimation() {
+  while (queue.length) { const ev = queue.shift(); addFeed(ev); }
+  done = true; boss.hp = 0; boss.shown = 0; boss.dead = 1;
+  if (lastRun && lastRun.result) finish();
+}
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c])); }
 function addFeed(ev) {
   if (CAPTURE) return;
@@ -220,10 +234,14 @@ function renderTimeline(res) {
 async function loadRecentRuns() {
   const el = $("recentRuns"); if (!el) return;
   try {
-    const d = await (await fetch("/api/runs")).json();
-    const list = (d.runs || []).slice(0, 6);
+    const d = await (await fetch("/api/runs", {headers: apiHeaders()})).json();
+    const list = (d.runs || []).slice(0, 8);
     if (!list.length) { el.innerHTML = ""; return; }
-    el.innerHTML = "<h4>PERSISTED RUNS (SQLITE)</h4><ul class='runs-list'>" + list.map(r => "<li><b>" + esc(r.id) + "</b> " + esc(r.source) + " &rarr; " + esc(r.category || "err") + " (" + r.duration_ms + "ms)</li>").join("") + "</ul>";
+    el.innerHTML = "<h4>SESSION RUNS (24H RETENTION)</h4><ul class='runs-list'>" + list.map(r => "<li><span><b>" + esc(r.id) + "</b> " + esc(r.source) + " &rarr; " + esc(r.category || "err") + " (" + r.duration_ms + "ms)</span><button class='del-run' data-id='" + esc(r.id) + "'>Delete</button></li>").join("") + "</ul>";
+    el.querySelectorAll(".del-run").forEach(b => b.onclick = async () => {
+      await fetch("/api/runs/" + b.dataset.id, {method: "DELETE", headers: apiHeaders()});
+      loadRecentRuns();
+    });
   } catch (e) {}
 }
 function finish() {
@@ -236,6 +254,7 @@ function finish() {
   $("rcName").textContent = res.category_name;
   $("rcChange").textContent = res.culprit_change ? "culprit change " + res.culprit_change : "no change to blame";
   $("status").textContent = res.postmortem.status_update;
+  if ($("advisory") && res.advisory_notice) $("advisory").textContent = res.advisory_notice;
   $("acts").innerHTML = res.actions.map(a => "<div class=act><span>" + esc(a.command) + "</span><span class='v " + a.verdict + "'>" + a.verdict.replace("_", " ").toUpperCase() + "</span></div>").join("");
   $("evid").innerHTML = res.evidence.map(e => "<li><b>" + esc(e.id) + "</b> " + esc(e.text) + "</li>").join("") + (res.quarantined.length ? "<li><b>quarantined</b> " + esc(res.quarantined.join(", ")) + " (untrusted text, never sent to a model)</li>" : "");
   const p = res.postmortem;
@@ -257,12 +276,15 @@ function reset() {
   queue = []; nextAt = simT + 200; done = false; current = null; stamp = null; banner = null; shots = []; floats = [];
   boss = {hp: 100, shown: 100, flash: 0, dead: 0, appear: 0, active: false};
   for (const id in AG) { const a = AG[id]; a.bubble = null; a.xp = 0; walk(id, "home"); }
-  if (!CAPTURE) { feed.innerHTML = ""; $("lootBody").classList.add("hidden"); $("lootEmpty").classList.remove("hidden"); document.querySelectorAll(".hero .xp i").forEach(i => i.style.width = "0"); }
+  if (activeES) { activeES.close(); activeES = null; }
+  lastRun = null;
+  if (!CAPTURE) { feed.innerHTML = ""; $("evid").innerHTML = ""; $("post").textContent = "Raid in progress..."; if ($("traceTimeline")) $("traceTimeline").innerHTML = ""; $("traceStats").innerHTML = ""; $("lootBody").classList.add("hidden"); $("lootEmpty").classList.remove("hidden"); $("lootEmpty").textContent = "Raid in progress..."; document.querySelectorAll(".hero .xp i").forEach(i => i.style.width = "0"); }
 }
 async function startRun(body) {
   reset();
   if (!CAPTURE) { $("err").classList.add("hidden"); $("raid").disabled = true; $("raidPaste").disabled = true; }
-  const r = await fetch("/api/run", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  if (body.mode === "live" && $("consentChk")) body.provider_consent = !!$("consentChk").checked;
+  const r = await fetch("/api/run", {method: "POST", headers: apiHeaders({"Content-Type": "application/json"}), body: JSON.stringify(body)});
   const j = await r.json();
   if (!r.ok) { if (!CAPTURE) { $("err").textContent = j.error || "error"; $("err").classList.remove("hidden"); $("raid").disabled = false; $("raidPaste").disabled = false; } return; }
   lastRun = {id: j.id, events: [], result: null};
@@ -273,9 +295,9 @@ async function startRun(body) {
     window.__stats = d.result.stats.events + " events, " + d.result.stats.duration_ms + " ms, engine " + d.result.mode + (d.result.stats.injected_faults ? ", " + d.result.stats.injected_faults + " injected faults" : "");
     return d;
   }
-  const es = new EventSource(j.stream);
-  es.addEventListener("step", e => { const ev = JSON.parse(e.data); lastRun.events.push(ev); queue.push(ev); if (ev.kind === "intake") window.__title = ev.text.replace("Incident: ", ""); });
-  es.addEventListener("result", e => { const d = JSON.parse(e.data); lastRun.result = d.result; es.close(); if (d.result) window.__stats = d.result.stats.events + " events in " + d.result.stats.duration_ms + " ms, engine " + d.result.mode; if (d.error) { $("err").textContent = d.error; $("err").classList.remove("hidden"); } if (!queue.length) finish(); });
+  const es = new EventSource(j.stream + "?session=" + encodeURIComponent(SESSION_ID)); activeES = es;
+  es.addEventListener("step", e => { const ev = JSON.parse(e.data); lastRun.events.push(ev); if (reducedMotion) { addFeed(ev); } else { queue.push(ev); } if (ev.kind === "intake") window.__title = ev.text.replace("Incident: ", ""); });
+  es.addEventListener("result", e => { const d = JSON.parse(e.data); lastRun.result = d.result; es.close(); activeES = null; if (d.result) { window.__stats = d.result.stats.events + " events in " + d.result.stats.duration_ms + " ms, engine " + d.result.mode; finish(); if (reducedMotion) { done = true; boss.hp = 0; boss.shown = 0; boss.dead = 1; } } if (d.error) { $("err").textContent = d.error; $("err").classList.remove("hidden"); $("raid").disabled = false; $("raidPaste").disabled = false; } });
   es.onerror = () => { es.close(); };
 }
 window.startCapture = (scenario, m, chaos) => startRun({scenario, mode: m || "offline", chaos: chaos || 0});
@@ -291,14 +313,25 @@ async function init() {
   $("scenario").innerHTML = d.scenarios.map(s => "<option value='" + s.id + "'>" + s.id + "  " + esc(s.title) + "</option>").join("");
   if (Q.get("scenario")) $("scenario").value = Q.get("scenario");
   if (!d.live_available) { $("liveBtn").disabled = true; $("liveBtn").title = "No model keys on this server"; }
-  document.querySelectorAll("#modeSeg button").forEach(b => b.onclick = () => { if (b.disabled) return; mode = b.dataset.mode; document.querySelectorAll("#modeSeg button").forEach(x => x.classList.toggle("on", x === b)); });
+  document.querySelectorAll("#modeSeg button").forEach(b => b.onclick = () => { if (b.disabled) return; mode = b.dataset.mode; document.querySelectorAll("#modeSeg button").forEach(x => x.classList.toggle("on", x === b)); if ($("consentWrap")) $("consentWrap").classList.toggle("hidden", mode !== "live"); });
   $("chaos").oninput = () => $("chaosVal").textContent = $("chaos").value + "%";
   $("speed").onclick = () => { speed = speed === 1 ? 2 : speed === 2 ? 4 : 1; $("speed").textContent = speed + "x"; };
   $("pasteBtn").onclick = () => $("paste").classList.toggle("hidden");
   $("raid").onclick = () => startRun({scenario: $("scenario").value, mode, chaos: $("chaos").value / 100});
-  $("raidPaste").onclick = () => startRun({logs: $("pLogs").value, metrics: $("pMetrics").value, changes: $("pChanges").value, github_repo: ($("pRepo") ? $("pRepo").value.trim() : ""), mode, chaos: $("chaos").value / 100});
+  if ($("skipBtn")) $("skipBtn").onclick = skipAnimation;
+  if ($("reducedMotion")) { $("reducedMotion").checked = reducedMotion; $("reducedMotion").onchange = () => { reducedMotion = $("reducedMotion").checked; if (reducedMotion) skipAnimation(); }; }
+  document.querySelectorAll("[data-challenge]").forEach(b => b.onclick = () => startRun({scenario: $("scenario").value, challenge: b.dataset.challenge, mode, chaos: $("chaos").value / 100}));
+  $("raidPaste").onclick = () => {
+    const promUrl = $("pPromUrl") ? $("pPromUrl").value.trim() : "";
+    const promQuery = $("pPromQuery") ? $("pPromQuery").value.trim() : "";
+    const nowIso = new Date().toISOString();
+    const startIso = new Date(Date.now() - 3600 * 1000).toISOString();
+    const body = {logs: $("pLogs").value, metrics: $("pMetrics").value, changes: $("pChanges").value, github_repo: ($("pRepo") ? $("pRepo").value.trim() : ""), mode, chaos: $("chaos").value / 100};
+    if (promUrl && promQuery) body.prometheus = {base_url: promUrl, query: promQuery, start: startIso, end: nowIso};
+    startRun(body);
+  };
   document.querySelectorAll(".tabbar button").forEach(b => b.onclick = () => { document.querySelectorAll(".tabbar button").forEach(x => x.classList.toggle("on", x === b)); document.querySelectorAll(".tab").forEach(t => t.classList.toggle("hidden", t.id !== "tab-" + b.dataset.tab)); });
-  $("dl").onclick = () => { if (!lastRun) return; fetch("/api/runs/" + lastRun.id).then(r => r.json()).then(d => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], {type: "application/json"})); a.download = "raidroom-trace-" + lastRun.id + ".json"; a.click(); }); };
+  $("dl").onclick = () => { if (!lastRun) return; fetch("/api/runs/" + lastRun.id, {headers: apiHeaders()}).then(r => r.json()).then(d => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], {type: "application/json"})); a.download = "raidroom-trace-" + lastRun.id + ".json"; a.click(); }); };
   loadProof(); loadRecentRuns();
   let last = performance.now();
   const loop = (now) => { update(Math.min(50, now - last)); last = now; draw(); requestAnimationFrame(loop); };

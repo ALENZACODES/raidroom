@@ -1,6 +1,6 @@
 # RaidRoom architecture and setup
 
-RaidRoom takes one incident bundle (logs, metrics, change history) and returns a root cause, the change that caused it, safe next actions and a postmortem. Six agents share one blackboard. A model can propose, but nothing reaches the result until the Warden has checked it against real input.
+RaidRoom takes one incident bundle (logs, metrics, change history) and returns a calibrated root-cause assessment (including explicit inconclusive and no-incident outcomes), a diff-ranked culprit change when clear, approval-gated action recommendations, and a grounded postmortem. Six agents share one blackboard. A model can propose, but nothing reaches the result until the Warden has checked it against real input.
 
 ![architecture](architecture.svg)
 
@@ -15,7 +15,7 @@ RaidRoom takes one incident bundle (logs, metrics, change history) and returns a
 | Warden | safety and truth | redact, injection_lines, check_citations, ungrounded_numbers, policy | guard, verify and action events |
 | Bard | communication | none, writes from verified facts | status update, summary, timeline, next steps |
 
-Scout and Oracle run in parallel threads. Tinker waits for the onset time from them. The three specialist notes are also requested in parallel, so a live raid makes about five model calls and usually finishes in 5 to 15 seconds.
+Scout and Oracle run in parallel threads. Tinker waits for the onset time from them. The three specialist notes are also requested in parallel, so a live raid makes about five model calls and usually finishes within a shared 45-second raid time budget (with process-wide shared provider circuit breakers and token buckets).
 
 ## 2. The run, step by step
 
@@ -60,8 +60,8 @@ The squad is stateless apart from the run record, so more web instances can sit 
 ## 6. How to test it
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                 # 26 tests, no network needed
-    python3 -m raidroom eval               # accuracy on 24 bundles plus the chaos run
+    python3 -m unittest -v                 # 36 tests, no network needed
+    python3 -m raidroom eval               # accuracy on 30 bundles (12 dev, 12 holdout, 6 public postmortem reconstructions) plus the chaos run
     python3 -m raidroom run scenarios/dev/dev-11
     PORT=8000 python3 server.py            # open http://localhost:8000
 
@@ -72,3 +72,14 @@ For live models, set COHERE_API_KEY, ZAI_API_KEY or OPENROUTER_API_KEY (any one 
 - The 24 incident bundles are synthetic. scenarios/gen.py writes them, with a dev set and a holdout set that uses other services, timings, noise and message wording. They show that the patterns are covered; they do not measure accuracy on real production data.
 - The symptom catalog covers ten common root-cause categories. Anything outside it comes back with low confidence.
 - Runbook commands are proposals. Nothing is executed.
+
+
+## 6. Safety, privacy and connectors
+
+- **Calibrated outcomes:** Healthy logs return `no_incident` (confidence 0.0, no actions). Sparse or ambiguous signals return `inconclusive` (confidence <= 0.45). Neither state claims "fix in progress".
+- **Action safety (recommendations only):** RaidRoom never executes commands. All mutating commands (`kubectl rollout undo`, `kubectl scale`, `configctl revert`, `flagctl set`, `certctl renew`, `logrotate`, `chronyc`) are marked `needs_approval`; only read-only diagnostic commands are marked `allowed`. Rollbacks are suggested only when a matched deployment (`kind="deploy"`) exists, not for un-deployed commits.
+- **Diff-aware culprit ranking:** `link_change` ranks candidates by diff-to-symptom keyword match, log-signature token overlap, service match, and timing, penalizing benign diffs (docs/CSS/lint) and abstaining on ambiguous ties. Verified against a 15-second decoy test across all culprit scenarios.
+- **Claim-level verification:** Warden verifies citations, timestamps (`HH:MM` / `HH:MM:SS`), units, and single-digit numbers across notes, postmortem summaries, and `next_steps`.
+- **Privacy & persistence:** Warden redacts secrets, emails, card numbers, and IPv4 addresses across logs, incident metadata, and change diffs before tools or models run. Runs are stored in SQLite WAL mode isolated by browser session (`X-Session-Id`), retained for 24 hours, and deletable via `DELETE /api/runs/<id>`. Live model mode requires explicit `provider_consent: true`.
+- **Live connectors & judge presets:** Built-in `urllib.request` connectors fetch live GitHub deployments vs commits (`/api/connectors/github`) and Prometheus `query_range` metrics (`/api/connectors/prometheus`, with SSRF protection). The UI includes 4 "Challenge the diagnosis" judge presets (misleading change, missing metric, conflicting symptoms, model failure), a Skip button, immediate result rendering, and a Reduced Motion toggle.
+- **Verification:** 36 unit/integration tests pass (`python3 -m unittest`); offline eval scores 12/12 on `dev`, 12/12 on `holdout`, 6/6 on `public`, and 90/90 on 30% chaos fault injection (240 faults injected, 240 retries) under the shared 45-second budget.

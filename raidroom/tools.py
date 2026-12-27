@@ -221,21 +221,84 @@ def score_categories(log_res, metric_res):
     return dict(scores), dict(support)
 
 
-def link_change(category, ranked_changes, onset, drift_start=None):
+OUTCOME_NAMES = {
+    **CATEGORY_NAMES,
+    "inconclusive": "Inconclusive (insufficient evidence)",
+    "no_incident": "No incident detected",
+}
+
+DIFF_KEYWORDS = {
+    "bad_deploy": r"null|dto|mapping|parser|refactor|handler|exception|timeout|query|schema|auth|serialize|endpoint|api|checkout|order|payment|discount|release|v\d+",
+    "memory_leak": r"cache|buffer|stream|heap|leak|session|retain|map|alloc|worker|pool|memory|release|v\d+",
+    "config_change": r"config|vcl|flag|timeout|limit|rule|route|override|setting|env|yaml|toml|param|default|ttl|retry|backoff",
+    "db_pool_exhaustion": r"pool|db\.|connection|hikari|max_conn|idle",
+    "disk_full": r"log|disk|debug|volume|retention|verbose|rotate",
+    "dns_failure": r"resolv|dns|nameserver|zone|coredns",
+    "cache_stampede": r"cache|redis|flush|ttl|evict|inval",
+    "clock_skew": r"ntp|chrony|clock|time|sync",
+    "queue_backlog": r"consumer|batch|prefetch|kafka|queue|worker|poll|lag",
+    "thread_pool_exhaustion": r"thread|worker|pool|concurrency|ulimit|regex|waf|executor|nproc",
+    "feature_flag_rollout": r"flag|rollout|canary|percent|target|experiment|bucket",
+    "network_partition": r"network|bgp|route|firewall|vlan|switch|peering|link|quorum",
+}
+BENIGN_DIFF = re.compile(r"(?i)\b(copy change|readme|docs?\b|typo|css|icon|comment|dependency bump|minor fix|lint|formatting|chore|changelog|test only)\b")
+
+
+def _sig_tokens(log_signatures):
+    toks = set()
+    for s in (log_signatures or [])[:5]:
+        for w in re.findall(r"[a-z_]{4,}", (s.get("sample", "") + " " + s.get("signature", "")).lower()):
+            if w not in ("error", "warn", "info", "failed", "request", "service", "status", "handled"):
+                toks.add(w)
+    return toks
+
+
+def link_change(category, ranked_changes, onset, drift_start=None, log_signatures=None):
+    """Rank candidate culprit changes by diff-to-symptom match, service match, and timing; abstain when ambiguous."""
     if category not in CHANGE_LINK:
         return None
     kinds, kw, window = CHANGE_LINK[category]
     anchor = drift_start if (drift_start and onset and drift_start < onset) else onset
-    best = None
+    sig_toks = _sig_tokens(log_signatures)
+    cat_kw = DIFF_KEYWORDS.get(category)
+    scored = []
     for c in ranked_changes:
         t = parse_ts(c["ts"])
         mins = (anchor - t).total_seconds() / 60.0 if (t and anchor) else 999
         if c.get("kind") not in kinds or mins < -2 or mins > window:
             continue
-        if kw and not re.search(kw, (c.get("diff", "") + " " + c.get("summary", "")).lower()):
+        blob = (c.get("diff", "") + " " + c.get("summary", "")).lower()
+        if kw and not re.search(kw, blob):
             continue
         if kw is None and not c["same_service"]:
             continue
-        if best is None or c["score"] > best["score"]:
-            best = c
-    return best
+        has_cat_kw = bool(cat_kw and re.search(cat_kw, blob))
+        has_strong_kw = bool(kw and re.search(kw, blob))
+        is_benign = bool(BENIGN_DIFF.search(blob)) and not has_strong_kw
+        c_toks = set(re.findall(r"[a-z_]{4,}", blob))
+        overlap = len(c_toks & sig_toks) / max(1, min(len(sig_toks), 6)) if sig_toks else 0.0
+        prox = math.exp(-max(mins, 0) / 45.0)
+        # Diff-to-symptom match dominates recency so an unrelated change seconds later cannot steal blame.
+        match_score = (1.5 if c["same_service"] else 0.0)
+        if has_strong_kw:
+            match_score += 2.2
+        elif has_cat_kw and not is_benign:
+            match_score += 1.6
+        match_score += 1.5 * overlap
+        if is_benign:
+            match_score -= 1.8
+        total_score = match_score + 0.65 * prox
+        scored.append((total_score, match_score, c))
+    if not scored:
+        return None
+    scored.sort(key=lambda x: -x[0])
+    top_total, top_match, top_c = scored[0]
+    # Abstain when no change has meaningful diff/service evidence
+    if top_match < 0.8:
+        return None
+    # Abstain when two distinct changes are practically tied in both total and diff match
+    if len(scored) >= 2:
+        sec_total, sec_match, _ = scored[1]
+        if (top_total - sec_total) < 0.15 and abs(top_match - sec_match) < 0.2:
+            return None
+    return top_c

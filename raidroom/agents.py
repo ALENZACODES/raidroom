@@ -73,9 +73,11 @@ class Squad:
         self.events = []
         self.evidence = {}
         self.t0 = time.time()
+        self.deadline_s = float(deadline_s)
+        self.deadline = self.t0 + self.deadline_s
         self.lock = threading.Lock()
         self.on_event = on_event
-        self.router = Router(mode=mode, chaos=chaos, seed=seed, emit=self.emit, deadline_s=deadline_s)
+        self.router = Router(mode=mode, chaos=chaos, seed=seed, emit=self.emit, deadline_s=self.deadline_s, deadline=self.deadline)
         self.verified = set()
 
     # blackboard ---------------------------------------------------------
@@ -124,6 +126,7 @@ class Squad:
     # the run ------------------------------------------------------------
     def run(self):
         b = self.b
+        b.incident, _n_inc_pre = guard.redact_dict(b.incident)
         svc = b.incident.get("service", "")
         self.emit("captain", "intake", "Incident: %s" % b.incident.get("title", "untitled"),
                   {"logs": len(b.logs), "metric_rows": len(b.metrics), "changes": len(b.changes), "mode": self.mode,
@@ -133,8 +136,11 @@ class Squad:
                ["captain: rank hypotheses", "warden: verify", "bard: write postmortem"]
         self.emit("captain", "plan", "Plan: " + "; ".join(plan), {"steps": plan})
 
-        # Warden preflight
-        red, n = guard.redact(b.logs)
+        # Warden preflight: redact logs, incident metadata, and change diffs
+        red, n_logs = guard.redact(b.logs)
+        b.incident, n_inc = guard.redact_dict(b.incident)
+        b.changes, n_chg = guard.redact_changes(b.changes)
+        n = n_logs + n_inc + n_chg
         recs = tools.parse_logs(red)
         inj = guard.injection_lines(recs)
         for r in recs:
@@ -259,7 +265,12 @@ class Squad:
 
         rules_top = rank[0][0] if rank else None
         choice, why = rules_top, "rule scores"
-        if verified and hmeta.get("provider") == "offline":
+        err_sigs = [s for s in sigs if s["level"] in ("ERROR", "FATAL", "CRITICAL")]
+        if not err_sigs and not mres:
+            choice, why = "no_incident", "no error lines or metric anomalies detected"
+        elif not rank or (rank[0][1] < 1.2 and not any(e.startswith("M:") for e in support.get(rank[0][0], []))):
+            choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
+        elif verified and hmeta.get("provider") == "offline":
             why = "offline engine, rule scores"
         elif verified:
             mtop = verified[0]["category"]
@@ -269,36 +280,61 @@ class Squad:
                 choice, why = mtop, "verified hypothesis with strong rule support"
             else:
                 why = "verified hypothesis had weak rule support; kept the rule leader"
+
         total = sum(scores.values()) or 1.0
         corroborated = any(e.startswith("M:") for e in support.get(choice or "", []))
-        conf = round(min(0.97, (scores.get(choice, 0) / total) * (1.1 if corroborated else 0.9)), 2) if choice else 0.0
-        self.emit("captain", "decision", "Root cause: %s (confidence %.2f, %s)" % (tools.CATEGORY_NAMES.get(choice, "unknown"), conf, why),
+        if choice == "no_incident":
+            conf = 0.0
+        elif choice == "inconclusive":
+            conf = round(min(0.45, (rank[0][1] / 3.0) if rank else 0.15), 2)
+        elif choice:
+            top_score = scores.get(choice, 0.0)
+            second_score = rank[1][1] if len(rank) > 1 else 0.0
+            share = top_score / total
+            strength = min(1.0, top_score / 3.5)
+            margin = (top_score - second_score) / max(top_score, 1e-9)
+            corrob_adj = 0.10 if corroborated else -0.05
+            conf = round(max(0.25, min(0.95, 0.45 * share + 0.35 * strength + 0.15 * margin + corrob_adj)), 2)
+        else:
+            conf = 0.0
+        name = tools.OUTCOME_NAMES.get(choice, "Unknown cause")
+        self.emit("captain", "decision", "Root cause: %s (confidence %.2f, %s)" % (name, conf, why),
                   {"category": choice, "confidence": conf, "why": why})
 
-        # Tinker: link a change
+        # Tinker: link a change using diff-to-symptom ranking (abstain if inconclusive/no_incident or ambiguous)
         drift = None
-        for a in mres:
-            if (a["metric"], a["direction"]) in tools.CORROBORATE.get(choice or "", []):
-                drift = a["drift_start"] if drift is None else min(drift, a["drift_start"])
-        culprit = tools.link_change(choice, ranked, onset, drift) if choice else None
+        for a_m in mres:
+            if (a_m["metric"], a_m["direction"]) in tools.CORROBORATE.get(choice or "", []):
+                drift = a_m["drift_start"] if drift is None else min(drift, a_m["drift_start"])
+        culprit = tools.link_change(choice, ranked, onset, drift, log_signatures=sigs) if choice not in (None, "no_incident", "inconclusive") else None
         if culprit:
             self.add_evidence(culprit["evidence"], self.evidence[culprit["evidence"]], "tinker")
             self.emit("tinker", "culprit", "Culprit change: %s %s (%s), %.0f min before onset" % (culprit["id"], culprit["summary"], culprit["diff"], culprit["minutes_before_onset"]), {"change": culprit["id"]})
         else:
-            self.emit("tinker", "culprit", "No change in the window explains %s" % (choice or "this"), {"change": None})
+            self.emit("tinker", "culprit", "No change in the window clearly explains %s" % (choice or "this"), {"change": None})
 
-        # actions through policy
+        # actions through policy (recommendations only; rollbacks require a matching deployment)
         actions = []
-        for a in actions_for(choice, svc, culprit["id"] if culprit else None):
-            verdict, why2 = guard.policy(a)
-            actions.append({**a, "verdict": verdict, "why": why2})
-            self.emit("warden", "action", "%s: %s -> %s" % (a["title"], a["command"], verdict.upper()), {"verdict": verdict})
+        culprit_kind = culprit.get("kind") if culprit else None
+        for act in actions_for(choice, svc, culprit["id"] if culprit else None, change_kind=culprit_kind):
+            verdict, why2 = guard.policy(act)
+            actions.append({**act, "verdict": verdict, "why": why2})
+            self.emit("warden", "action", "%s: %s -> %s" % (act["title"], act["command"], verdict.upper()), {"verdict": verdict})
 
         # Bard
         evid = [e for e in list(self.verified) if e not in quarantined][:8]
-        name = tools.CATEGORY_NAMES.get(choice, "Unknown cause")
-        off_status = "%s is degraded. Likely cause: %s%s. Fix in progress." % (svc or "The service", name.lower(), (" after change %s" % culprit["id"]) if culprit else "")
-        off_summary = "Errors began at %s. %s%s" % (tools.hhmm(onset), (notes[0][0] + " ") if notes else "", ("Change %s (%s) landed %.0f minutes earlier." % (culprit["id"], culprit["diff"], culprit["minutes_before_onset"])) if culprit else "No recent change explains it.")
+        if choice == "no_incident":
+            off_status = "No active incident detected for %s. Logs and metrics are within normal baseline." % (svc or "the service")
+            off_summary = "No error lines or metric anomalies were found in the submitted bundle. No remediation action is recommended."
+            off_steps = ["Continue standard monitoring", "Confirm alert thresholds if this alert fired unexpectedly"]
+        elif choice == "inconclusive":
+            off_status = "Investigation for %s is inconclusive. Additional logs, metrics, or traces are needed before taking action." % (svc or "the service")
+            off_summary = "Signals in the bundle were too sparse or ambiguous to confirm a single root cause. Review raw logs and recent changes manually before making production changes."
+            off_steps = ["Collect wider log window and service metrics", "Inspect recent deployments and config diffs manually"]
+        else:
+            off_status = "%s is degraded. Likely cause: %s%s. Review recommended actions before applying changes." % (svc or "The service", name.lower(), (" after change %s" % culprit["id"]) if culprit else "")
+            off_summary = "Errors began at %s. %s%s" % (tools.hhmm(onset), (notes[0][0] + " ") if notes else "", ("Change %s (%s) landed %.0f minutes earlier." % (culprit["id"], culprit["diff"], culprit["minutes_before_onset"])) if culprit else "No recent change clearly explains it.")
+            off_steps = [act["title"] for act in actions if act["verdict"] != "blocked"] + ["Add an alert on the first metric that moved"]
 
         def validate_p(o):
             for k in ("status_update", "summary"):
@@ -309,18 +345,26 @@ class Squad:
 
         facts = "root_cause=%s confidence=%.2f culprit=%s onset=%s\nevidence:\n%s\nactions:\n%s" % (
             name, conf, culprit["id"] if culprit else "none", tools.hhmm(onset), "\n".join("%s: %s" % (e, self.evidence[e][:180]) for e in evid),
-            "\n".join("%s (%s)" % (a["title"], a["verdict"]) for a in actions))
+            "\n".join("%s (%s)" % (act["title"], act["verdict"]) for act in actions))
         system = ("You are Bard, who writes incident updates for engineers and customers. %s Shape: {\"status_update\": \"one sentence for a status page\", "
-                  "\"summary\": \"three sentences for engineers\", \"next_steps\": [\"short items\"]}. Only use numbers that appear in the data.") % DATA_RULE
+                  "\"summary\": \"three sentences for engineers\", \"next_steps\": [\"short items\"]}. Only use numbers and timestamps that appear verbatim in the data.") % DATA_RULE
         pobj, pmeta = self.router.ask("bard", "postmortem", system, "<data>\n%s\n</data>" % facts, validate_p,
-                                      lambda: {"status_update": off_status, "summary": off_summary, "next_steps": [a["title"] for a in actions if a["verdict"] != "blocked"] + ["Add an alert on the first metric that moved"]})
-        corpus = facts + " " + " ".join(n[0] for n in notes) + " " + self.corpus(evid) + " " + json.dumps(_jsonable(b.incident))
+                                      lambda: {"status_update": off_status, "summary": off_summary, "next_steps": off_steps})
+        corpus = (facts + " " + " ".join(n[0] for n in notes) + " " + self.corpus(evid) + " "
+                  + json.dumps(_jsonable(b.incident)) + " " + json.dumps(_jsonable(culprit or {})))
         bad_nums = guard.ungrounded_numbers(pobj["status_update"] + " " + pobj["summary"], corpus)
         if bad_nums:
-            self.emit("warden", "guard", "Postmortem had numbers not in the evidence (%s); replaced with the grounded template" % ", ".join(bad_nums[:5]))
+            self.emit("warden", "guard", "Postmortem had ungrounded numbers or timestamps (%s); replaced with the grounded template" % ", ".join(bad_nums[:5]))
             pobj = {"status_update": off_status, "summary": off_summary, "next_steps": pobj.get("next_steps", [])}
             pmeta = {**pmeta, "provider": pmeta["provider"] + "+template"}
-        pobj["next_steps"] = [str(s)[:160] for s in pobj.get("next_steps", [])][:6]
+        checked_steps = []
+        for step in [str(s)[:160] for s in pobj.get("next_steps", [])][:6]:
+            bad_step = guard.ungrounded_numbers(step, corpus)
+            if bad_step:
+                self.emit("warden", "guard", "Dropped next step with ungrounded number/timestamp (%s)" % ", ".join(bad_step[:3]))
+            else:
+                checked_steps.append(step)
+        pobj["next_steps"] = checked_steps or off_steps
         self.emit("bard", "postmortem", pobj["status_update"], {**pobj, **pmeta})
 
         timeline = []
@@ -338,7 +382,7 @@ class Squad:
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
                   "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified,
-                  "actions": actions, "postmortem": pobj, "timeline": timeline, "quarantined": inj,
+                  "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})
         return _jsonable(result)

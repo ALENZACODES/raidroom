@@ -70,3 +70,14 @@ input[type=text]{width:100%;margin-top:6px;background:#0d0922;color:var(--txt);b
 .tl-bar{position:absolute;top:0;bottom:0;border-radius:3px;min-width:4px}
 .tl-ms{color:var(--dim);font-size:10px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .runs-list{list-style:none;font:11px 'JetBrains Mono';margin-top:4px}.runs-list li{padding:4px 0;border-bottom:1px solid #221a4d;color:var(--dim)}.runs-list b{color:var(--cyan)}
+
+.chk{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--dim);margin:8px 0;cursor:pointer}
+.chk input{width:auto;margin:0}
+.advisory{font-size:11px;color:#ffd23f;background:#241c52;border:1px solid #4a3a07;border-radius:6px;padding:7px 8px;margin:8px 0;line-height:1.4}
+.challenge-box{margin-top:8px;padding-top:8px;border-top:1px solid #241c52}
+.c-label{font:8px 'Press Start 2P';color:var(--cyan);margin-bottom:6px}
+.c-btns{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ghost.sm{padding:6px 8px;font-size:11px;border-radius:6px}
+.privacy-note{font-size:11px;color:var(--dim);margin:8px 0 4px;line-height:1.4}
+.runs-list li{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.del-run{background:#4d0f18;color:#ff8a95;border:1px solid #8a2030;border-radius:4px;padding:2px 6px;font:10px Inter;cursor:pointer}

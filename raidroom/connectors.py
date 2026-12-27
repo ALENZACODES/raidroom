@@ -42,14 +42,14 @@ def normalize_github_commits(commits, service="app"):
         msg = str(commit.get("message") or "").splitlines()[0][:240]
         if not sha or not ts:
             continue
-        kind = "config" if re.search(r"config|flag|env|yaml|toml|ttl|pool|dns|nginx|vcl", msg, re.I) else "deploy"
+        kind = "config" if re.search(r"config|flag|env|yaml|toml|ttl|pool|dns|nginx|vcl", msg, re.I) else "commit"
         out.append({
             "id": "GH-%s" % sha,
             "ts": ts,
             "kind": kind,
             "service": service or "app",
             "summary": msg,
-            "diff": "commit %s (%s)" % (sha, author.get("name") or "unknown"),
+            "change_type": "commit", "diff": "commit %s (%s)" % (sha, author.get("name") or "unknown"),
         })
     return out
 
@@ -76,6 +76,52 @@ def fetch_github_changes(repo, service="app", since_iso=None, limit=15, token=No
     if not isinstance(data, list):
         raise ConnectorError("Unexpected GitHub API response")
     return normalize_github_commits(data, service=service or slug.split("/")[1])
+
+
+
+
+def normalize_github_deployments(items, service="app"):
+    out = []
+    for d in items or []:
+        if not isinstance(d, dict):
+            continue
+        did = str(d.get("id") or d.get("tag_name") or "")[:16]
+        ts = str(d.get("created_at") or d.get("published_at") or "")
+        if not did or not ts:
+            continue
+        env = d.get("environment") or "production"
+        ref = d.get("ref") or d.get("tag_name") or ""
+        desc = str(d.get("description") or d.get("name") or ("deploy %s to %s" % (ref, env)))[:240]
+        out.append({
+            "id": "DEP-%s" % did,
+            "ts": ts,
+            "kind": "deploy",
+            "change_type": "deployment",
+            "service": service or "app",
+            "summary": desc,
+            "diff": "deployment ref=%s env=%s" % (ref, env),
+        })
+    return out
+
+
+def fetch_github_deployments(repo, service="app", limit=10, token=None, timeout_s=8.0):
+    slug = validate_repo(repo)
+    lim = max(1, min(30, int(limit)))
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": UA}
+    tok = token or os.environ.get("GITHUB_TOKEN")
+    if tok:
+        headers["Authorization"] = "Bearer " + tok
+    for endpoint in ("deployments", "releases"):
+        url = "https://api.github.com/repos/%s/%s?per_page=%d" % (slug, endpoint, lim)
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+                data = json.loads(resp.read().decode("utf-8", errors="replace"))
+            if isinstance(data, list) and data:
+                return normalize_github_deployments(data, service=service or slug.split("/")[1])
+        except Exception:
+            continue
+    return []
 
 
 def _check_public_url(url):

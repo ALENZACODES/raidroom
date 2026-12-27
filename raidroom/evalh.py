@@ -28,7 +28,7 @@ def run_eval(a):
     report = {"mode": mode, "sets": {}}
     lines = []
     for s in sets:
-        rows = [score(p, mode=mode, deadline_s=90) for p in sorted(glob.glob(os.path.join(ROOT, s, "*")))]
+        rows = [score(p, mode=mode, deadline_s=45.0) for p in sorted(glob.glob(os.path.join(ROOT, s, "*")))]
         n = len(rows)
         cat = sum(r["category_ok"] for r in rows)
         chg = sum(r["change_ok"] for r in rows)

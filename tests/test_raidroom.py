@@ -62,7 +62,8 @@ class Guard(unittest.TestCase):
 
     def test_policy(self):
         self.assertEqual(guard.policy({"command": "DROP TABLE users;"})[0], "blocked")
-        self.assertEqual(guard.policy({"command": "kubectl rollout undo deploy/api", "risk": "medium"})[0], "allowed")
+        self.assertEqual(guard.policy({"command": "kubectl rollout undo deploy/api", "risk": "medium"})[0], "needs_approval")
+        self.assertEqual(guard.policy({"command": "kubectl rollout status deploy/api", "risk": "low"})[0], "allowed")
         self.assertEqual(guard.policy({"command": "kubectl rollout undo deploy/api", "risk": "high"})[0], "needs_approval")
         self.assertEqual(guard.policy({"command": "ssh prod sudo reboot"})[0], "needs_approval")
 
@@ -271,3 +272,107 @@ class Upgrades(unittest.TestCase):
             self.assertEqual(res["category"], lbl["category"], p)
             self.assertEqual(res["culprit_change"], lbl["culprit_change"], p)
             self.assertTrue(len(res["spans"]) >= 4, p)
+
+
+class HardeningTests(unittest.TestCase):
+    def test_no_incident_and_inconclusive_outcomes(self):
+        from raidroom.bundle import from_payload
+        healthy = from_payload({"logs": "2026-12-10T14:00:01Z INFO api GET /health 200 4ms\n2026-12-10T14:00:05Z INFO api GET /items 200 9ms"})
+        res_h, _ = run_bundle(healthy, mode="offline")
+        self.assertEqual(res_h["category"], "no_incident")
+        self.assertEqual(res_h["confidence"], 0.0)
+        self.assertEqual(res_h["actions"], [])
+        self.assertNotIn("fix in progress", res_h["postmortem"]["status_update"].lower())
+
+        weak = from_payload({"logs": "2026-12-10T14:00:01Z INFO api GET /health 200 4ms\n2026-12-10T14:05:00Z ERROR api upstream returned 502"})
+        res_w, _ = run_bundle(weak, mode="offline")
+        self.assertEqual(res_w["category"], "inconclusive")
+        self.assertLessEqual(res_w["confidence"], 0.45)
+        self.assertNotIn("fix in progress", res_w["postmortem"]["status_update"].lower())
+
+    def test_action_approval_and_deploy_only_rollback(self):
+        from raidroom.runbook import actions_for
+        for cmd in ("kubectl rollout undo deploy/api", "kubectl scale deploy/api --replicas=8", "configctl revert CHG-1"):
+            self.assertEqual(guard.policy({"command": cmd, "risk": "medium"})[0], "needs_approval")
+        self.assertEqual(guard.policy({"command": "df -h /var/log", "risk": "low"})[0], "allowed")
+        acts_commit = actions_for("bad_deploy", "api", "GH-abc123", change_kind="commit")
+        self.assertFalse(any("rollout undo" in a["command"] for a in acts_commit))
+        acts_deploy = actions_for("bad_deploy", "api", "DEP-1", change_kind="deploy")
+        self.assertTrue(any("rollout undo" in a["command"] for a in acts_deploy))
+
+    def test_claim_timestamp_and_single_digit_grounding(self):
+        corpus = "Change CHG-1 deployed at 14:52:54 with 2 errors and p95 latency 180ms."
+        bad_ts = guard.ungrounded_numbers("The deploy landed at 14:58 causing 5% errors.", corpus)
+        self.assertIn("14:58", bad_ts)
+        self.assertTrue(any("5" in x for x in bad_ts))
+        ok_ts = guard.ungrounded_numbers("The deploy landed at 14:52 with 2 errors.", corpus)
+        self.assertEqual(ok_ts, [])
+        chk = guard.verify_claim_against_sources("Deploy at 14:58", ["C:CHG-1"], {"C:CHG-1": "CHG-1 deployed at 14:52:54"})
+        self.assertFalse(chk["passed"])
+
+    def test_misleading_change_15s_later_preserves_culprit_accuracy(self):
+        from datetime import datetime, timedelta, timezone
+        base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        checked = 0
+        for s in ("dev", "holdout", "public"):
+            for p in sorted(glob.glob(os.path.join(base_dir, "scenarios", s, "*"))):
+                with open(os.path.join(p, "label.json"), encoding="utf-8") as fh:
+                    lbl = json.load(fh)
+                if not lbl.get("culprit_change"):
+                    continue
+                b = load_dir(p)
+                real = next((c for c in b.changes if c["id"] == lbl["culprit_change"]), None)
+                if not real:
+                    continue
+                t = datetime.strptime(real["ts"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) + timedelta(seconds=15)
+                decoy = {
+                    "id": "CHG-DECOY-15S",
+                    "ts": t.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "kind": real["kind"],
+                    "service": real["service"],
+                    "summary": "routine docs and css copy change",
+                    "diff": "readme typo and lint formatting only",
+                }
+                b.changes = list(b.changes) + [decoy]
+                res, _ = run_bundle(b, mode="offline")
+                self.assertEqual(res["culprit_change"], lbl["culprit_change"], "Decoy fooled culprit on " + p)
+                checked += 1
+        self.assertGreaterEqual(checked, 21)
+
+    def test_shared_providers_and_45s_budget(self):
+        from raidroom.llm import DEFAULT_DEADLINE_S, default_providers
+        self.assertEqual(DEFAULT_DEADLINE_S, 45.0)
+        p1 = default_providers()
+        p2 = default_providers()
+        self.assertIs(p1[0], p2[0])
+
+    def test_privacy_session_isolation_redaction_and_delete(self):
+        import tempfile
+        from raidroom.bundle import from_payload
+        from raidroom.store import SQLiteRunStore
+        b = from_payload({
+            "incident": {"title": "Alert for alice@example.com", "service": "api"},
+            "logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device\n2026-12-10T14:58:01Z ERROR api write /var/log/app.log: no space left on device\n2026-12-10T14:58:02Z ERROR api write /var/log/app.log: no space left on device",
+            "changes": [{"id": "CHG-1", "ts": "2026-12-10T14:50:00Z", "kind": "config", "service": "api", "summary": "set api_key=supersecret999 for bob@example.com", "diff": "verbose log debug on 10.0.0.5"}],
+        })
+        res, _ = run_bundle(b, mode="offline")
+        res_txt = json.dumps(res)
+        self.assertNotIn("supersecret999", res_txt)
+        self.assertNotIn("alice@example.com", res_txt)
+        self.assertNotIn("bob@example.com", res_txt)
+        with tempfile.TemporaryDirectory() as td:
+            st = SQLiteRunStore(path=os.path.join(td, "runs.db"))
+            st.save("rA", "dev/dev-01", "offline", {"category": "bad_deploy", "stats": {"duration_ms": 10}}, [], session_id="sess-A")
+            st.save("rB", "dev/dev-02", "offline", {"category": "disk_full", "stats": {"duration_ms": 10}}, [], session_id="sess-B")
+            self.assertEqual([r["id"] for r in st.list_recent(10, session_id="sess-A")], ["rA"])
+            self.assertEqual([r["id"] for r in st.list_recent(10, session_id="sess-B")], ["rB"])
+            self.assertEqual(st.list_recent(10, session_id=""), [])
+            self.assertTrue(st.delete("rA", session_id="sess-A"))
+            self.assertIsNone(st.get("rA", session_id="sess-A"))
+
+    def test_github_commit_vs_deployment(self):
+        from raidroom.connectors import normalize_github_commits, normalize_github_deployments
+        cm = normalize_github_commits([{"sha": "11223344", "commit": {"message": "refactor handler", "author": {"name": "John K", "date": "2026-12-12T13:40:00Z"}}}])
+        dp = normalize_github_deployments([{"id": 99, "ref": "v1.2.3", "environment": "production", "created_at": "2026-12-12T13:42:00Z"}])
+        self.assertEqual(cm[0]["kind"], "commit")
+        self.assertEqual(dp[0]["kind"], "deploy")

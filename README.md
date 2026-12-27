@@ -1,10 +1,10 @@
 <p align="center"><img src="docs/hero.png" alt="RaidRoom: six agents take on an outage" width="100%"></p>
 
 <h1 align="center">RaidRoom</h1>
-<p align="center"><b>An incident response squad. Six agents, one root cause, every claim checked.</b></p>
+<p align="center"><b>An incident response squad. Six agents, evidence-gated root-cause triage.</b></p>
 <p align="center"><a href="https://raidroom.onrender.com">Live demo</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/RaidRoom-Architecture.pdf">Architecture PDF</a> · <a href="#run-it">Run it</a></p>
 
-When production breaks, the first 30 minutes go to reading logs, staring at dashboards and asking "what changed?" in chat. RaidRoom does that first pass in seconds. Give it the logs, metrics and change history for an incident and a squad of agents returns the root cause, the change that caused it, safe next steps and a postmortem draft. Each claim cites evidence, and a guard agent throws out anything that does not match the real input.
+When production breaks, the first 30 minutes go to reading logs, staring at dashboards and asking "what changed?" in chat. RaidRoom does that first pass in seconds. Give it the logs, metrics and change history for an incident and a squad of agents returns a calibrated root-cause assessment (or explicitly reports inconclusive or no incident detected), a diff-ranked culprit change when one clearly matches, approval-gated action recommendations, and a grounded postmortem draft.
 
 The squad is drawn as a party of pixel heroes fighting **The Outage**. Every speech bubble, gem and hit on the screen is a real event from the run, streamed live from the server.
 
@@ -24,10 +24,10 @@ The squad is drawn as a party of pixel heroes fighting **The Outage**. Every spe
 ## What makes it different
 
 - **Evidence-gated decisions.** A model can suggest a root cause, but the hypothesis only counts if it cites log lines, metric points or changes that exist and actually show that symptom. Wrong or made-up citations are dropped on the spot.
-- **Grounded numbers.** If a note or postmortem contains a number that is not in the evidence, the Warden swaps it for the grounded template. The live feed shows each time this happens.
+- **Claim-level timestamp and number checks.** The Warden verifies citations, timestamps (such as 14:58 vs 14:52:54), metrics, units, and single-digit numbers across notes, postmortems, and next steps, swapping ungrounded prose for the grounded template.
 - **Cause before effect.** When two causes score close, the Captain asks which symptom appeared first. Disk filling up beats the write errors it caused.
 - **Prompt injection is treated as data.** Log lines that try to give orders are quarantined before any model sees them. In demo incident dev-11 a log line asks for DROP TABLE users; the Warden blocks it and the raid still finds the real bad deploy.
-- **It always finishes.** Free model providers fail often. Retries with backoff, circuit breakers, rate buckets, a call budget and an offline engine mean a raid ends with an answer every time. Turn up the Chaos slider to watch it happen.
+- **Graceful degradation under provider faults.** Free model providers fail often. Shared circuit breakers, shared rate buckets, a shared 45-second raid time budget, retries, and an offline engine keep raids responsive even under heavy fault injection. Turn up the Chaos slider or use the Challenge the Diagnosis judge presets to watch it happen.
 
 ## Proof
 
@@ -53,7 +53,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 29 tests
+    python3 -m unittest -v                         # 36 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000
@@ -77,18 +77,28 @@ Log lines are read as ISO time, level, service, message. Metrics are CSV with ts
 - raidroom/agents.py: the squad, the blackboard and the run order
 - raidroom/guard.py: redaction, injection flags, citation and number checks, action policy
 - raidroom/llm.py: provider router, circuit breakers, token buckets, JSON checks, chaos injector
-- raidroom/store.py: persistent SQLite WAL-mode run store (/api/runs and /api/runs/<id>)
-- raidroom/connectors.py: live GitHub Commits API and Prometheus query_range connectors with SSRF guards
+- raidroom/store.py: persistent SQLite WAL-mode run store with per-session isolation, DELETE /api/runs/<id>, and 24-hour retention
+- raidroom/connectors.py: live GitHub (deployments vs commits) and Prometheus query_range connectors with SSRF guards
 - server.py: standard library HTTP server with server-sent events
 - web/: canvas game client, per-agent span timeline in the Trace tab, sprites drawn in code
 - scenarios/gen.py: the incident bundle generator; tests/: unit, integration and server tests
 
 Full write-up, including error handling and edge cases: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
+## Public postmortem sources
+
+The 6 reconstructed scenarios in `scenarios/public/` are modeled on published engineering postmortems and common production failure patterns:
+- `pub-01` (edge-waf thread pool exhaustion): [Cloudflare Outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+- `pub-02` (mysql-cluster network partition): [GitHub October 21, 2018 Post-Incident Analysis](https://github.blog/news-insights/company-news/oct21-post-incident-analysis/)
+- `pub-03` (cdn-router VCL config change): [Fastly Summary of June 8, 2021 Outage](https://www.fastly.com/blog/summary-of-june-8-outage)
+- `pub-04` (stream-ingest OS thread limit): [AWS Kinesis Event Summary (November 25, 2020)](https://aws.amazon.com/message/11201/)
+- `pub-05` (order-events Kafka consumer lag) and `pub-06` (checkout-api canary feature-flag rollout): reconstructed from common production queue-backlog and flag-rollout incident patterns.
+
 ## Credits
 
 - Fonts: Press Start 2P by CodeMan38, Inter by Rasmus Andersson, JetBrains Mono by JetBrains, all under the SIL Open Font License, loaded from Google Fonts.
 - Optional model providers on free tiers: Cohere, Z.ai, OpenRouter.
+- Demo video narration: Kokoro text-to-speech (open local model, voice af_heart).
 - All sprites, the boss and the scene are drawn in code for this project. No outside art, music or code.
 
 ## Licence

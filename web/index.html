@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RaidRoom: incident response squad</title>
-<meta name="description" content="Six agents find the root cause of a production incident from logs, metrics and change history, and every claim is checked against real evidence.">
+<meta name="description" content="Six agents triage a production incident from logs, metrics and change history with evidence-gated hypotheses and grounded postmortems.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
 <body>
 <header>
   <div class="logo"><span class="l1">RAID</span><span class="l2">ROOM</span></div>
-  <div class="tag">An incident response squad. Six agents, one root cause, every claim checked.</div>
+  <div class="tag">An incident response squad. Six agents, evidence-gated root-cause triage.</div>
   <div class="hdr-right"><span id="modeChip" class="chip">OFFLINE ENGINE</span><a class="chip link" href="https://github.com/ALENZACODES/raidroom" target="_blank" rel="noopener">SOURCE</a></div>
 </header>
 <main>
@@ -34,16 +34,30 @@
         </label>
         <label class="grow">Chaos <b id="chaosVal">0%</b><input id="chaos" type="range" min="0" max="50" value="0" step="10"></label>
       </div>
+      <label id="consentWrap" class="chk hidden"><input id="consentChk" type="checkbox"> Consent: send redacted incident data to external model providers</label>
       <div class="row">
         <button id="raid" class="raid">START RAID</button>
+        <button id="skipBtn" class="ghost" title="Skip animation to final state">Skip</button>
         <button id="speed" class="ghost" title="Playback speed">1x</button>
         <button id="pasteBtn" class="ghost">Your logs</button>
+      </div>
+      <label class="chk"><input id="reducedMotion" type="checkbox"> Reduced motion (skip battle animation)</label>
+      <div class="challenge-box">
+        <div class="c-label">CHALLENGE THE DIAGNOSIS (JUDGE PRESETS)</div>
+        <div class="c-btns">
+          <button class="ghost sm" data-challenge="misleading_change">Misleading change</button>
+          <button class="ghost sm" data-challenge="missing_metric">Missing metric</button>
+          <button class="ghost sm" data-challenge="conflicting_symptoms">Conflicting symptoms</button>
+          <button class="ghost sm" data-challenge="model_failure">Model failure</button>
+        </div>
       </div>
       <div id="paste" class="paste hidden">
         <textarea id="pLogs" placeholder="Paste log lines here (ISO time, level, service, message)"></textarea>
         <textarea id="pMetrics" placeholder="Optional metrics.csv: ts,service,metric,value"></textarea>
         <textarea id="pChanges" placeholder='Optional changes JSON: [{"id":"CHG-1","ts":"2026-12-10T14:40:00Z","kind":"deploy","service":"api","summary":"...","diff":"..."}]'></textarea>
-        <input id="pRepo" type="text" placeholder="Optional GitHub repo for live commit history (e.g. ALENZACODES/raidroom)">
+        <input id="pRepo" type="text" placeholder="Optional GitHub repo for live deployments & commits (e.g. ALENZACODES/raidroom)">
+        <input id="pPromUrl" type="text" placeholder="Optional Prometheus base URL (https://...)">
+        <input id="pPromQuery" type="text" placeholder="Optional PromQL query (e.g. rate(http_requests_total[5m]))">
         <button id="raidPaste" class="raid small">RAID MY LOGS</button>
       </div>
       <div id="err" class="err hidden"></div>
@@ -54,6 +68,7 @@
       <div id="lootBody" class="hidden">
         <div class="rc"><div class="ring" id="ring"><span id="conf">0</span></div><div><div class="rcl">ROOT CAUSE</div><div class="rcv" id="rcName"></div><div class="rcc" id="rcChange"></div></div></div>
         <div class="status" id="status"></div>
+        <div class="advisory" id="advisory">Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.</div>
         <div class="acts" id="acts"></div>
       </div>
     </div>
@@ -62,7 +77,7 @@
       <div class="tab" id="tab-feed"><ol id="feed"></ol></div>
       <div class="tab hidden" id="tab-evidence"><ul id="evid"></ul></div>
       <div class="tab hidden" id="tab-post"><div id="post">No postmortem yet.</div></div>
-      <div class="tab hidden" id="tab-trace"><div id="traceTimeline"></div><div id="traceStats"></div><button id="dl" class="ghost">Download trace JSON</button><div id="recentRuns"></div></div>
+      <div class="tab hidden" id="tab-trace"><div id="traceTimeline"></div><div id="traceStats"></div><button id="dl" class="ghost">Download trace JSON</button><div class="privacy-note">Runs are isolated to this browser session and retained for up to 24 hours. Delete any run below.</div><div id="recentRuns"></div></div>
       <div class="tab hidden" id="tab-proof"><div id="proof">Loading eval results...</div></div>
     </div>
   </aside>
