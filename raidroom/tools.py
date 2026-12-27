@@ -201,29 +201,48 @@ def symptom_hits(text):
     return [cat for cat, pats in SYMPTOMS.items() if any(re.search(p, t) for p in pats)]
 
 
-def score_categories(log_res, metric_res, target_service=None):
-    scores = defaultdict(float)
-    support = defaultdict(list)
-    affected = set()
+def affected_services(log_res, target_service=None):
+    """Derive affected services from target_service and ERROR/symptom signatures only (never unrelated WARN/INFO)."""
+    aff = set()
     if target_service:
-        affected.add(target_service)
+        aff.add(target_service)
     for s in log_res["signatures"]:
         if log_res["onset"] and s["new_after_onset"] < 0.6:
             continue
-        if s.get("service"):
-            affected.add(s["service"])
-        for cat in symptom_hits(s["sample"] + " " + s["signature"]):
+        svc = s.get("service")
+        if not svc:
+            continue
+        if s["level"] in ("ERROR", "FATAL", "CRITICAL"):
+            aff.add(svc)
+    return aff
+
+
+def score_categories(log_res, metric_res, target_service=None):
+    scores = defaultdict(float)
+    support = defaultdict(list)
+    cat_services = defaultdict(set)
+    for s in log_res["signatures"]:
+        if log_res["onset"] and s["new_after_onset"] < 0.6:
+            continue
+        hits = symptom_hits(s["sample"] + " " + s["signature"])
+        for cat in hits:
             w = math.log1p(s["count"]) * (1.0 if s["level"] in ("ERROR", "FATAL", "CRITICAL") else 0.7)
             if cat == "bad_deploy":
                 w *= 0.6  # generic crash words are weak evidence on their own
             scores[cat] += w
             support[cat] += s["evidence"][:2]
+            if s.get("service") and s["level"] in ("ERROR", "FATAL", "CRITICAL"):
+                cat_services[cat].add(s["service"])
+    if target_service:
+        for cat in scores:
+            cat_services[cat].add(target_service)
     for a in metric_res:
         msvc = a.get("service") or ""
-        if affected and msvc and msvc not in affected:
-            continue  # ignore metric anomalies on unrelated services
         for cat, pairs in CORROBORATE.items():
             if (a["metric"], a["direction"]) in pairs and cat in scores:
+                allowed_svcs = cat_services.get(cat)
+                if allowed_svcs and msvc and msvc not in allowed_svcs:
+                    continue  # ignore metric anomalies on services not showing this symptom
                 scores[cat] += 2.0
                 support[cat].append(a["evidence"])
     return dict(scores), dict(support)

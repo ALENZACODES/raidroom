@@ -387,6 +387,99 @@ class ServerTests(unittest.TestCase):
         self.assertTrue(any("deadline" in e.get("text", "").lower() or "budget" in e.get("text", "").lower() for e in sq.events))
 
 
+
+    def test_p0_1_unrelated_warn_line_does_not_enable_metric_corroboration(self):
+        # P0-1: 1 api disk error + unrelated mailer WARN + mailer disk_pct spike must stay inconclusive
+        mrows = ["ts,service,metric,value"] + [
+            "2026-12-10T14:%02d:00Z,mailer,disk_pct,%.1f" % (40 + m, 98.0 if m >= 15 else 50.0) for m in range(20)
+        ]
+        logs = [
+            "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device",
+            "2026-12-10T14:58:05Z WARN mailer retry queue growing slowly",
+        ]
+        b = from_payload({"incident": {"service": "api"}, "logs": "\n".join(logs), "metrics": "\n".join(mrows)})
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLess(res["confidence"], 0.6)
+        self.assertNotIn("mailer", tools.affected_services(tools.log_scan(logs), target_service="api"))
+
+    def test_p0_2_reworded_unmapped_next_steps_dropped_by_action_id_allowlist(self):
+        # P0-2: Reworded steps not mapped to approved runbook action IDs must be dropped
+        from raidroom.agents import Squad
+        b = load_dir("scenarios/dev/dev-05")
+        b.changes = []
+
+        class MockBard:
+            live = True
+            providers = []
+            stats = {"model_calls": 1, "retries": 0, "fallbacks": 0, "invalid_json": 0, "injected_faults": 0, "offline_answers": 0}
+            def ask(self, agent, task, system, user, validate, fallback, **kw):
+                if agent == "bard":
+                    return {
+                        "status_update": "Disk space is exhausted on the service volume.",
+                        "summary": "Disk full errors were detected on the service volume.",
+                        "next_steps": [
+                            "Redeploy the previous version",
+                            "Restart the API service",
+                            "Increase the replica count",
+                        ],
+                    }, {"provider": "mock", "attempts": 1}
+                return fallback(), {"provider": "offline", "attempts": 1}
+
+        sq = Squad(b, mode="live")
+        sq.router = MockBard()
+        res = sq.run()
+        joined = " ".join(res["postmortem"]["next_steps"]).lower()
+        self.assertNotIn("redeploy", joined)
+        self.assertNotIn("restart the api", joined)
+        self.assertNotIn("replica count", joined)
+        dropped_ev = [e for e in sq.events if e.get("kind") == "guard" and "not mapped to any approved runbook action id" in e.get("text", "").lower()]
+        self.assertEqual(len(dropped_ev), 3)
+
+        # Valid action_ids are resolved to canonical approved runbook titles
+        from raidroom.runbook import allowed_step_map
+        amap = allowed_step_map("disk_full", res["actions"])
+        ok_steps, bad_steps = guard.resolve_next_steps({"action_ids": ["rotate_logs", "check_free_space", "rollback_release"]}, amap)
+        self.assertEqual(ok_steps, ["Rotate and compress logs", "Check free space"])
+        self.assertEqual(len(bad_steps), 1)
+
+    def test_p1_5_decimals_preserved_and_metric_value_unit_bound(self):
+        # P1-5: 'CPU reached 63.5%' must fail when CPU is 92.1% and memory is 63.5%
+        corpus = "CPU is 92.1% and memory is 63.5%."
+        self.assertTrue(guard.ungrounded_numbers("CPU reached 63.5%.", corpus))
+        self.assertTrue(guard.ungrounded_numbers("CPU reached 92.9%.", corpus))
+        self.assertEqual(guard.ungrounded_numbers("CPU reached 92.1% and memory is 63.5%.", corpus), [])
+
+    def test_p1_6_template_wording_singular_and_missing_onset(self):
+        # P1-6: Never emit '1 lines', 'since ?', or 'Errors began at ?' when onset is missing
+        b = from_payload({
+            "incident": {"service": "api"},
+            "logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device",
+        })
+        res, events = run_bundle(b, mode="offline")
+        all_txt = " ".join(e.get("text", "") for e in events) + " " + res["postmortem"]["summary"]
+        self.assertNotIn("1 lines", all_txt)
+        self.assertNotIn("since ?", all_txt)
+        self.assertNotIn("Errors began at ?", all_txt)
+
+    def test_p1_7_rate_limited_calls_not_counted_as_model_calls(self):
+        # P1-7: model_calls counts only requests actually sent after bucket.take() succeeds
+        from raidroom.llm import Router, Breaker, Bucket
+        class EmptyBucketProvider:
+            name = "empty-bucket"
+            available = True
+            def __init__(self):
+                self.breaker = Breaker()
+                self.bucket = Bucket(0)
+            def complete(self, system, user, timeout):
+                raise AssertionError("complete() must not be called when rate bucket is empty")
+        r = Router(mode="live", providers=[EmptyBucketProvider()], deadline_s=10.0)
+        obj, meta = r.ask("scout", "note", "sys", "usr", lambda o: None, lambda: {"note": "ok"})
+        self.assertEqual(obj["note"], "ok")
+        self.assertEqual(r.stats["model_calls"], 0)
+        self.assertGreaterEqual(r.stats["fallbacks"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()
 

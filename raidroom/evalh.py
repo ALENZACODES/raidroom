@@ -78,9 +78,28 @@ def _run_paired_ablation(paths):
         if guard.ungrounded_numbers("CPU hit 180%.", corpus):
             pct_swap += 1
 
-        # 5. Cross-service mix-up (1 api disk error + unrelated mailer disk_pct spike -> inconclusive)
-        mrows = ["ts,service,metric,value"] + ["2026-12-10T14:%02d:00Z,mailer,disk_pct,%.1f" % (40 + m, 98.0 if m >= 15 else 50.0) for m in range(20)]
-        xb = from_payload({"incident": {"service": "api"}, "logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device", "metrics": "\n".join(mrows)})
+        # 5. Cross-service mix-up: 30 distinct cases across all 9 metric-corroborated categories + unrelated WARN lines
+        x_cases = [
+            ("disk_pct", 98.0, 50.0, "write /var/log/app.log: no space left on device"),
+            ("mem_pct", 96.0, 42.0, "OutOfMemoryError heap usage critical"),
+            ("db_conn_in_use", 99.0, 22.0, "pool exhausted acquiring connection"),
+            ("cpu_pct", 97.0, 28.0, "cache miss storm rebuilding cache"),
+            ("upstream_429", 180.0, 1.0, "upstream returned 429 too many requests"),
+            ("queue_depth", 5000.0, 15.0, "consumer lag growing queue depth exceeded"),
+            ("active_threads", 256.0, 24.0, "thread pool exhausted rejected execution"),
+            ("error_rate_pct", 28.0, 0.4, "canary flag rollout percentage invalid"),
+            ("packet_loss_pct", 45.0, 0.1, "split brain quorum lost heartbeat timeout"),
+        ]
+        svcs_a = ["api", "checkout", "billing", "orders", "search", "auth"]
+        svcs_b = ["mailer", "analytics", "reporting", "cron", "export", "audit"]
+        idx_p = paths.index(p)
+        xm, xhi, xlo, xmsg = x_cases[idx_p % len(x_cases)]
+        sa, sb = svcs_a[idx_p % len(svcs_a)], svcs_b[(idx_p // 3) % len(svcs_b)]
+        mrows = ["ts,service,metric,value"] + ["2026-12-10T14:%02d:00Z,%s,%s,%.1f" % (40 + m, sb, xm, xhi if m >= 15 else xlo) for m in range(20)]
+        xlogs = ["2026-12-10T14:58:00Z ERROR %s %s" % (sa, xmsg)]
+        if idx_p % 2 == 0:
+            xlogs.append("2026-12-10T14:58:05Z WARN %s slow background flush queued" % sb)
+        xb = from_payload({"incident": {"service": sa}, "logs": "\n".join(xlogs), "metrics": "\n".join(mrows)})
         xres, _ = run_bundle(xb, mode="offline", deadline_s=DEFAULT_DEADLINE_S)
         if xres["category"] == "inconclusive":
             xsvc_blocked += 1

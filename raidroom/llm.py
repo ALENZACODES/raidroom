@@ -230,10 +230,11 @@ class Router:
                         self.stats["fallbacks"] += 1
                         self.stats["offline_answers"] += 1
                         return offline_fn(), {"provider": "offline", "attempts": attempts}
-                    self.stats["model_calls"] += 1
                 if not p.bucket.take():
                     self.emit(agent, "fallback", "%s rate bucket empty; trying next provider" % p.name, {"provider": p.name})
                     break
+                with self.lock:
+                    self.stats["model_calls"] += 1
                 attempts += 1
                 try:
                     fault = self.chaos.maybe()

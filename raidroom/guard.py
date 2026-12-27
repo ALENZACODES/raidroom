@@ -195,22 +195,47 @@ METRIC_FAMILIES = {
 }
 
 
+CLAUSE_SPLIT = re.compile(r"(?:[,;!?\n]|(?<!\d)\.(?!\d)|\band\b|\bwhile\b)", re.I)
+IMPLIED_UNIT = {
+    "latency": "ms",
+    "cpu": "%",
+    "memory": "%",
+    "disk": "%",
+    "error_rate": "%",
+    "cache_hit": "%",
+    "packet_loss": "%",
+}
+
+
+def _norm_num(v):
+    s = (v or "").replace(",", "").strip()
+    if "." in s:
+        s = s.rstrip("0").rstrip(".") or "0"
+    return s
+
+
 def _metric_values_in_corpus(corpus):
-    """Map each metric family mentioned in corpus to numeric values bound to that metric (stopping at clause/metric boundaries)."""
+    """Map each metric family mentioned in corpus to {(norm_val, canon_unit)} pairs (keeping decimals intact)."""
     clean = TS_RE.sub(" ", corpus or "")
     by_fam = {k: set() for k in METRIC_FAMILIES}
-    for cl in re.split(r"(?:[,;.!?\n]|\band\b|\bwhile\b)", clean, flags=re.I):
+
+    def _collect(fam, span):
+        for val, unit in UNIT_NUM.findall(span):
+            by_fam[fam].add((_norm_num(val), _canon_unit(unit)))
+        imp = IMPLIED_UNIT.get(fam, "")
+        for val in NUM.findall(span):
+            nv = _norm_num(val)
+            by_fam[fam].add((nv, ""))
+            if imp:
+                by_fam[fam].add((nv, imp))
+
+    for cl in CLAUSE_SPLIT.split(clean):
         cl = cl.strip()
         if not cl:
             continue
         fams = [f for f, pat in METRIC_FAMILIES.items() if re.search(pat, cl, re.I)]
         if len(fams) == 1:
-            fam = fams[0]
-            for v in NUM.findall(cl):
-                vn = v.replace(",", "")
-                by_fam[fam].add(vn)
-                if "." in vn:
-                    by_fam[fam].add(vn.split(".")[0])
+            _collect(fams[0], cl)
         elif len(fams) > 1:
             hits = []
             for f in fams:
@@ -219,21 +244,21 @@ def _metric_values_in_corpus(corpus):
             hits.sort()
             for i, (st, en, f) in enumerate(hits):
                 nxt = hits[i + 1][0] if i + 1 < len(hits) else len(cl)
-                for v in NUM.findall(cl[st:nxt]):
-                    vn = v.replace(",", "")
-                    by_fam[f].add(vn)
-                    if "." in vn:
-                        by_fam[f].add(vn.split(".")[0])
+                _collect(f, cl[st:nxt])
     return by_fam
 
 
 def _check_metric_value_binding(text, corpus):
-    """Reject cross-metric value swaps such as 'Latency reached 92 ms' when evidence has 180 ms latency and 92% CPU."""
+    """Bind metric family, exact decimal value, and unit together.
+    Rejects e.g. 'Latency reached 92 ms' against 180 ms latency & 92% CPU,
+    and 'CPU reached 63.5%' when CPU is 92.1% and memory is 63.5%."""
     clean_t = TS_RE.sub(" ", text or "")
     by_fam = _metric_values_in_corpus(corpus)
     issues = []
-    clauses = [cl.strip() for cl in re.split(r"(?:[.!?;,]|\band\b|\bwhile\b)", clean_t, flags=re.I) if cl.strip()]
-    for cl in clauses:
+    for cl in CLAUSE_SPLIT.split(clean_t):
+        cl = cl.strip()
+        if not cl:
+            continue
         fams = [f for f, pat in METRIC_FAMILIES.items() if re.search(pat, cl, re.I)]
         if len(fams) != 1:
             continue
@@ -241,36 +266,68 @@ def _check_metric_value_binding(text, corpus):
         if not by_fam[fam]:
             continue
         for val, unit in UNIT_NUM.findall(cl):
-            v = val.replace(",", "")
-            if v not in by_fam[fam] and (v.split(".")[0] not in by_fam[fam]):
-                tag = "%s %s (%s mismatch)" % (v, _canon_unit(unit), fam)
+            nv = _norm_num(val)
+            cu = _canon_unit(unit)
+            if (nv, cu) not in by_fam[fam]:
+                tag = "%s %s (%s mismatch)" % (nv, cu, fam)
                 if tag not in issues:
                     issues.append(tag)
     return issues
 
 
+def resolve_next_steps(pobj, allowed_map):
+    """Check model-written next steps strictly against approved runbook action IDs.
+    Returns (approved_titles, dropped_reasons)."""
+    allowed = dict(allowed_map or {})
+    title_to_id = {t.strip().lower(): aid for aid, t in allowed.items()}
+    approved = []
+    seen = set()
+    dropped = []
+
+    raw_ids = pobj.get("action_ids") if isinstance(pobj, dict) else None
+    if isinstance(raw_ids, list) and raw_ids:
+        for item in raw_ids[:8]:
+            aid = str(item).strip()
+            if aid in allowed:
+                if aid not in seen:
+                    seen.add(aid)
+                    approved.append(allowed[aid])
+            else:
+                dropped.append((aid, "action ID not in approved runbook allowlist"))
+
+    raw_steps = pobj.get("next_steps") if isinstance(pobj, dict) else None
+    if isinstance(raw_steps, list):
+        for step in raw_steps[:8]:
+            s = str(step).strip()
+            if not s:
+                continue
+            low = s.lower()
+            if s in allowed:
+                aid = s
+            elif low in title_to_id:
+                aid = title_to_id[low]
+            else:
+                # Check prefix like "rotate_logs: Rotate and compress logs"
+                pref = s.split(":", 1)[0].strip()
+                if pref in allowed:
+                    aid = pref
+                else:
+                    dropped.append((s[:80], "step not mapped to any approved runbook action ID"))
+                    continue
+            if aid not in seen:
+                seen.add(aid)
+                approved.append(allowed[aid])
+    return approved, dropped
+
+
 def verify_next_step(step, actions, category, culprit_kind=None):
-    """Verify a model-written next_step against the approved runbook/actions for this category."""
-    low = (step or "").lower().strip()
-    if not low:
-        return False, "empty step"
-    for p in DENY:
-        if re.search(p, low):
-            return False, "matches deny rule"
-    cmds = " ".join((a.get("command") or "").lower() for a in (actions or []) if a.get("verdict") != "blocked")
-    if re.search(r"\b(roll\s*back|rollback|rollout\s+undo|previous\s+release|undo\s+deploy)\b", low):
-        if "rollout undo" not in cmds and culprit_kind != "deploy":
-            return False, "rollback not permitted without a matched deployment"
-    if re.search(r"\b(restart\s+(all\s+)?pods?|restart\s+(the\s+)?(service|cluster|nodes?)|kill\s+pods?|bounce\s+pods?)\b", low):
-        if "restart" not in cmds:
-            return False, "pod/service restart not in approved runbook for %s" % (category or "this category")
-    if re.search(r"\bscale\s+(up|out|down|replicas|deploy)\b", low):
-        if "kubectl scale" not in cmds:
-            return False, "scaling not in approved runbook for %s" % (category or "this category")
-    if re.search(r"\b(revert\s+config|configctl\s+revert|disable\s+flag|flip\s+flag|flagctl)\b", low):
-        if "configctl" not in cmds and "flagctl" not in cmds:
-            return False, "config/flag mutation not in approved runbook for %s" % (category or "this category")
-    return True, None
+    """Verify a single next step against the approved runbook action ID allowlist."""
+    from .runbook import allowed_step_map
+    amap = allowed_step_map(category, actions)
+    approved, dropped = resolve_next_steps({"next_steps": [step]}, amap)
+    if approved:
+        return True, None
+    return False, (dropped[0][1] if dropped else "step not mapped to any approved runbook action ID")
 
 
 def verify_claim_against_sources(claim_text, cited_ids, evidence_map):
