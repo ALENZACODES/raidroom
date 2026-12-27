@@ -1,0 +1,18 @@
+[
+ {
+  "id": "CHG-VCL-308",
+  "ts": "2026-12-12T13:15:00Z",
+  "kind": "deploy",
+  "service": "billing",
+  "summary": "billing invoice job",
+  "diff": "update tax table"
+ },
+ {
+  "id": "CHG-VCL-312",
+  "ts": "2026-12-12T13:46:00Z",
+  "kind": "config",
+  "service": "cdn-router",
+  "summary": "push VCL routing config update",
+  "diff": "vcl_recv: update backend override rule"
+ }
+]

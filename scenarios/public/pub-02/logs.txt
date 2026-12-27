@@ -1,0 +1,155 @@
+2026-12-12T13:10:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:10:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:11:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:11:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:12:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:12:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:13:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:13:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:14:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:14:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:15:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:15:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:16:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:16:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:17:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:17:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:18:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:18:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:19:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:19:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:20:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:20:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:21:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:21:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:22:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:22:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:23:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:23:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:24:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:24:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:25:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:25:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:26:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:26:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:27:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:27:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:28:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:28:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:29:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:29:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:30:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:30:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:31:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:31:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:32:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:32:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:33:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:33:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:34:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:34:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:35:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:35:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:36:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:36:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:37:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:37:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:38:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:38:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:39:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:39:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:40:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:40:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:41:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:41:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:42:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:42:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:43:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:43:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:44:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:44:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:45:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:45:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:46:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:46:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:47:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:47:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:48:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:48:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:49:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:49:22.410Z INFO gateway request handled service=mysql-cluster status=200
+2026-12-12T13:50:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:50:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:50:10.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:50:24.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:50:38.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:51:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:51:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:51:10.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:51:24.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:51:38.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:52:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:52:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:52:10.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:52:24.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:52:38.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:53:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:53:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:53:10.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:53:24.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:53:38.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:54:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:54:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:54:10.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:54:24.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:54:38.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:55:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:55:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:55:10.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:55:24.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:55:38.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:56:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:56:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:56:10.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:56:24.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:56:38.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:57:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:57:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:57:10.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:57:24.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:57:38.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:58:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:58:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:58:10.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T13:58:24.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:58:38.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:59:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T13:59:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T13:59:10.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T13:59:24.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T13:59:38.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T14:00:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T14:00:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T14:00:10.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T14:00:24.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T14:00:38.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T14:01:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T14:01:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T14:01:10.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T14:01:24.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T14:01:38.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T14:02:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T14:02:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T14:02:10.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T14:02:24.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T14:02:38.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T14:03:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T14:03:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T14:03:10.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west
+2026-12-12T14:03:24.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T14:03:38.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T14:04:05.120Z INFO mysql-cluster healthcheck status=200 dur=8ms
+2026-12-12T14:04:22.410Z INFO gateway request handled service=mysql-cluster status=503
+2026-12-12T14:04:10.300Z ERROR mysql-cluster quorum lost in orchestrator; split brain risk prevented automatic failover
+2026-12-12T14:04:24.300Z ERROR mysql-cluster replication lag exceeded 45s due to packet loss across peering link
+2026-12-12T14:04:38.300Z ERROR mysql-cluster network partition detected: peer unreachable on replication channel east-west

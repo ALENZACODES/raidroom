@@ -1,0 +1,18 @@
+[
+ {
+  "id": "CHG-WAF-101",
+  "ts": "2026-12-12T13:10:00Z",
+  "kind": "deploy",
+  "service": "dns-edge",
+  "summary": "dns-edge routine release",
+  "diff": "bump resolver deps"
+ },
+ {
+  "id": "CHG-WAF-104",
+  "ts": "2026-12-12T13:42:00Z",
+  "kind": "config",
+  "service": "edge-waf",
+  "summary": "deploy new WAF managed rule bundle",
+  "diff": "waf_rule 100048: add backtracking regex (?:(?:=|:[a-z0-9]+)*)"
+ }
+]

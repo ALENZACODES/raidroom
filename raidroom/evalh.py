@@ -23,7 +23,7 @@ def score(path, **kw):
 
 
 def run_eval(a):
-    sets = ["dev", "holdout"] if a.set == "all" else [a.set]
+    sets = ["dev", "holdout", "public"] if a.set == "all" else [a.set]
     mode = "live" if a.live else "offline"
     report = {"mode": mode, "sets": {}}
     lines = []

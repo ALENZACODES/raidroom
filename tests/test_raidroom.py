@@ -231,3 +231,43 @@ class ServerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Upgrades(unittest.TestCase):
+    def test_sqlite_store_roundtrip(self):
+        import tempfile
+        from raidroom.store import SQLiteRunStore
+        with tempfile.TemporaryDirectory() as td:
+            st = SQLiteRunStore(path=os.path.join(td, "runs.db"), max_runs=15)
+            st.save("r1", "public/pub-01", "offline", {"category": "thread_pool_exhaustion", "culprit_change": "CHG-1", "confidence": 0.91, "stats": {"duration_ms": 18}}, [{"seq": 0, "agent": "captain"}])
+            got = st.get("r1")
+            self.assertIsNotNone(got)
+            self.assertEqual(got["result"]["category"], "thread_pool_exhaustion")
+            self.assertEqual(len(st.list_recent(10)), 1)
+
+    def test_connectors_validation_and_normalization(self):
+        from raidroom.connectors import ConnectorError, normalize_github_commits, normalize_prometheus_matrix, validate_repo, _check_public_url
+        self.assertEqual(validate_repo("https://github.com/ALENZACODES/raidroom.git"), "ALENZACODES/raidroom")
+        with self.assertRaises(ConnectorError):
+            validate_repo("not a repo!!")
+        with self.assertRaises(ConnectorError):
+            _check_public_url("http://127.0.0.1:9090")
+        ch = normalize_github_commits([{"sha": "abcdef123456", "commit": {"message": "fix waf config rule", "author": {"name": "John K", "date": "2026-12-12T13:42:00Z"}}}], service="edge-waf")
+        self.assertEqual(len(ch), 1)
+        self.assertEqual(ch[0]["id"], "GH-abcdef12")
+        self.assertEqual(ch[0]["kind"], "config")
+        rows = normalize_prometheus_matrix({"data": {"result": [{"metric": {"service": "api", "__name__": "cpu_pct"}, "values": [[1765545600, "88.5"]]}]}})
+        self.assertEqual(len(rows), 1)
+        self.assertAlmostEqual(rows[0]["value"], 88.5)
+
+    def test_public_postmortems_and_spans(self):
+        base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        pub_dirs = sorted(glob.glob(os.path.join(base_dir, "scenarios", "public", "*")))
+        self.assertEqual(len(pub_dirs), 6)
+        for p in pub_dirs:
+            with open(os.path.join(p, "label.json"), encoding="utf-8") as fh:
+                lbl = json.load(fh)
+            res, _ = run_bundle(load_dir(p), mode="offline")
+            self.assertEqual(res["category"], lbl["category"], p)
+            self.assertEqual(res["culprit_change"], lbl["culprit_change"], p)
+            self.assertTrue(len(res["spans"]) >= 4, p)

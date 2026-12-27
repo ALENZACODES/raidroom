@@ -157,17 +157,27 @@ SYMPTOMS = {
     "clock_skew": [r"clock skew", r"\biat\b", r"\bnbf\b", r"not yet valid", r"time offset", r"clock drift", r"ntp"],
     "config_change": [r"invalid config", r"config (value|reload)", r"feature flag", r"unknown variant", r"safe defaults"],
     "bad_deploy": [r"nullpointer", r"typeerror", r"cannot read propert", r"undefined", r"returned 500", r"\b502\b", r"exception at"],
+    "queue_backlog": [r"consumer lag", r"queue depth", r"dead letter", r"dlq", r"broker backlog", r"message backlog", r"lag exceeded"],
+    "thread_pool_exhaustion": [r"thread pool", r"worker pool", r"rejected execution", r"no idle (threads|workers)", r"os thread limit", r"executor queue full", r"pthread_create"],
+    "feature_flag_rollout": [r"rollout percentage", r"canary flag", r"targeting rule", r"flag rollout", r"experiment bucket"],
+    "network_partition": [r"split brain", r"quorum lost", r"peer unreachable", r"network partition", r"replication lag", r"raft leader lost", r"packet loss"],
 }
 CORROBORATE = {
     "disk_full": [("disk_pct", "up")], "memory_leak": [("mem_pct", "up")],
     "db_pool_exhaustion": [("db_conn_in_use", "up"), ("p95_latency_ms", "up")],
     "cache_stampede": [("cache_hit_pct", "down"), ("cpu_pct", "up")], "upstream_rate_limit": [("upstream_429", "up")],
+    "queue_backlog": [("queue_depth", "up"), ("consumer_lag", "up")],
+    "thread_pool_exhaustion": [("active_threads", "up"), ("cpu_pct", "up"), ("p95_latency_ms", "up")],
+    "feature_flag_rollout": [("error_rate_pct", "up"), ("p95_latency_ms", "up")],
+    "network_partition": [("packet_loss_pct", "up"), ("replication_lag_s", "up")],
 }
 CATEGORY_NAMES = {
     "bad_deploy": "Bad deploy", "config_change": "Bad config change", "db_pool_exhaustion": "Database pool exhaustion",
     "cert_expiry": "Expired TLS certificate", "disk_full": "Disk full", "memory_leak": "Memory leak",
     "dns_failure": "DNS resolution failure", "upstream_rate_limit": "Upstream rate limiting",
     "cache_stampede": "Cache stampede", "clock_skew": "Clock skew",
+    "queue_backlog": "Queue backlog", "thread_pool_exhaustion": "Thread pool exhaustion",
+    "feature_flag_rollout": "Bad feature flag rollout", "network_partition": "Network partition",
 }
 # Which change kinds and diff keywords can explain each category.
 CHANGE_LINK = {
@@ -179,6 +189,10 @@ CHANGE_LINK = {
     "dns_failure": ({"infra", "config"}, r"resolv|dns|nameserver|zone", 120),
     "cache_stampede": ({"infra", "config"}, r"cache|redis|flush|ttl", 60),
     "clock_skew": ({"infra"}, r"ntp|chrony|clock|time", 240),
+    "queue_backlog": ({"deploy", "config", "infra"}, r"consumer|batch|prefetch|kafka|queue|worker", 180),
+    "thread_pool_exhaustion": ({"deploy", "config", "infra"}, r"thread|worker|pool|concurrency|ulimit|regex|waf", 180),
+    "feature_flag_rollout": ({"config", "deploy"}, r"flag|rollout|canary|percent|target", 60),
+    "network_partition": ({"infra", "config"}, r"network|bgp|route|firewall|vlan|switch|peering|link", 120),
 }
 
 

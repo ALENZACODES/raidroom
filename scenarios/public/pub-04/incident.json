@@ -1,0 +1,8 @@
+{
+ "id": "pub-04",
+ "title": "stream-ingest: OS thread limit hit after fleet scale-up (AWS Kinesis 2020 pattern)",
+ "alert": "Stream ingest front-end fleet failing shard writes",
+ "service": "stream-ingest",
+ "opened_at": "2026-12-12T13:52:00Z",
+ "reference": "Modeled after AWS Kinesis November 2020 OS thread limit postmortem"
+}

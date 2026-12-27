@@ -1,0 +1,18 @@
+[
+ {
+  "id": "CHG-STR-402",
+  "ts": "2026-12-12T12:55:00Z",
+  "kind": "deploy",
+  "service": "metrics-ui",
+  "summary": "dashboard chart fix",
+  "diff": "axis label rounding"
+ },
+ {
+  "id": "CHG-STR-407",
+  "ts": "2026-12-12T13:40:00Z",
+  "kind": "infra",
+  "service": "stream-ingest",
+  "summary": "add 120 front-end capacity nodes to shard map",
+  "diff": "cluster concurrency thread fan-out increased; ulimit nproc unchanged"
+ }
+]

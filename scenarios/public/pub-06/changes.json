@@ -1,0 +1,18 @@
+[
+ {
+  "id": "CHG-FLG-615",
+  "ts": "2026-12-12T13:20:00Z",
+  "kind": "deploy",
+  "service": "inventory",
+  "summary": "inventory cache warmup",
+  "diff": "startup preload"
+ },
+ {
+  "id": "CHG-FLG-621",
+  "ts": "2026-12-12T13:47:00Z",
+  "kind": "config",
+  "service": "checkout-api",
+  "summary": "raise new-pricing canary flag rollout percentage",
+  "diff": "flag checkout.new_pricing rollout_pct: 5 -> 100"
+ }
+]

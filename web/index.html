@@ -43,6 +43,7 @@
         <textarea id="pLogs" placeholder="Paste log lines here (ISO time, level, service, message)"></textarea>
         <textarea id="pMetrics" placeholder="Optional metrics.csv: ts,service,metric,value"></textarea>
         <textarea id="pChanges" placeholder='Optional changes JSON: [{"id":"CHG-1","ts":"2026-12-10T14:40:00Z","kind":"deploy","service":"api","summary":"...","diff":"..."}]'></textarea>
+        <input id="pRepo" type="text" placeholder="Optional GitHub repo for live commit history (e.g. ALENZACODES/raidroom)">
         <button id="raidPaste" class="raid small">RAID MY LOGS</button>
       </div>
       <div id="err" class="err hidden"></div>
@@ -61,7 +62,7 @@
       <div class="tab" id="tab-feed"><ol id="feed"></ol></div>
       <div class="tab hidden" id="tab-evidence"><ul id="evid"></ul></div>
       <div class="tab hidden" id="tab-post"><div id="post">No postmortem yet.</div></div>
-      <div class="tab hidden" id="tab-trace"><div id="traceStats"></div><button id="dl" class="ghost">Download trace JSON</button></div>
+      <div class="tab hidden" id="tab-trace"><div id="traceTimeline"></div><div id="traceStats"></div><button id="dl" class="ghost">Download trace JSON</button><div id="recentRuns"></div></div>
       <div class="tab hidden" id="tab-proof"><div id="proof">Loading eval results...</div></div>
     </div>
   </aside>

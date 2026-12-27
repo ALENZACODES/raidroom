@@ -1,0 +1,8 @@
+{
+ "id": "pub-03",
+ "title": "cdn-router: global 503 on VCL config push (Fastly 2021 pattern)",
+ "alert": "CDN edge returning 503 Service Unavailable",
+ "service": "cdn-router",
+ "opened_at": "2026-12-12T13:52:00Z",
+ "reference": "Modeled after Fastly June 2021 VCL customer config validation postmortem"
+}

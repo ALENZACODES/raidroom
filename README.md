@@ -37,22 +37,23 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 | --- | --- | --- | --- |
 | dev (offline engine) | 12 | 12 | 12 |
 | holdout (offline engine) | 12 | 12 | 12 |
+| public postmortem reconstructions (offline engine) | 6 | 6 | 6 |
 | dev (live models) | 12 | 12 | 12 |
 | holdout (live models) | 12 | 12 | 12 |
 
 In the live runs, free providers wrote the notes, hypotheses and postmortems (134 model calls; 4 steps fell back to the offline engine after provider errors or budget limits). The final call is still gated by evidence, so the live numbers say the gate holds, not that the models are right on their own.
 
-Chaos run: each of the 24 bundles raided 5 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 120 of 120 runs finished with the same answer as the clean run, after 288 injected faults and 288 retries.
+Chaos run: each of the 30 bundles (dev, holdout and public) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 90 of 90 runs finished with the same answer as the clean run, after 240 injected faults and 240 retries.
 
 
-The bundles are synthetic and come from scenarios/gen.py. The holdout set uses other services, timings, noise and message wording than the dev set. These numbers show the patterns are covered; they are not a measure of accuracy on real production data.
+The dev and holdout bundles are synthetic (scenarios/gen.py). The public set contains 6 reconstructions modeled on published engineering postmortems (Cloudflare 2019 WAF regex backtracking, GitHub 2018 MySQL network partition, Fastly 2021 VCL config push, AWS Kinesis 2020 OS thread limit, Kafka consumer lag, and a canary feature-flag rollout). RaidRoom covers 14 root-cause categories total.
 
 ## Run it
 
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 26 tests
+    python3 -m unittest -v                         # 29 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000
@@ -64,7 +65,7 @@ Live models are optional. Set any of COHERE_API_KEY, ZAI_API_KEY or OPENROUTER_A
 Click "Your logs" in the page, or POST to /api/run:
 
     curl -X POST https://raidroom.onrender.com/api/run -H 'Content-Type: application/json' \
-      -d '{"logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device"}'
+      -d '{"logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device", "github_repo": "ALENZACODES/raidroom"}'
 
 Log lines are read as ISO time, level, service, message. Metrics are CSV with ts,service,metric,value. Changes are a JSON list of {id, ts, kind, service, summary, diff}. Logs alone are enough.
 
@@ -76,8 +77,10 @@ Log lines are read as ISO time, level, service, message. Metrics are CSV with ts
 - raidroom/agents.py: the squad, the blackboard and the run order
 - raidroom/guard.py: redaction, injection flags, citation and number checks, action policy
 - raidroom/llm.py: provider router, circuit breakers, token buckets, JSON checks, chaos injector
+- raidroom/store.py: persistent SQLite WAL-mode run store (/api/runs and /api/runs/<id>)
+- raidroom/connectors.py: live GitHub Commits API and Prometheus query_range connectors with SSRF guards
 - server.py: standard library HTTP server with server-sent events
-- web/: canvas game client, sprites drawn in code
+- web/: canvas game client, per-agent span timeline in the Trace tab, sprites drawn in code
 - scenarios/gen.py: the incident bundle generator; tests/: unit, integration and server tests
 
 Full write-up, including error handling and edge cases: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).

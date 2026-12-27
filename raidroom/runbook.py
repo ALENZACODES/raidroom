@@ -41,6 +41,22 @@ RUNBOOK = {
         {"title": "Re-enable time sync on nodes", "command": "chronyc makestep", "risk": "medium", "reversible": True},
         {"title": "Check the offset", "command": "timedatectl status", "risk": "low", "reversible": True},
     ],
+    "queue_backlog": [
+        {"title": "Scale consumer workers", "command": "kubectl scale deploy/{svc}-consumer --replicas=12", "risk": "low", "reversible": True},
+        {"title": "Revert consumer change", "command": "configctl revert {chg}", "risk": "medium", "reversible": True, "needs_change": True},
+    ],
+    "thread_pool_exhaustion": [
+        {"title": "Revert the concurrency or rule change", "command": "configctl revert {chg}", "risk": "medium", "reversible": True, "needs_change": True},
+        {"title": "Scale out replicas to relieve worker pressure", "command": "kubectl scale deploy/{svc} --replicas=8", "risk": "low", "reversible": True},
+    ],
+    "feature_flag_rollout": [
+        {"title": "Roll back the feature flag to 0%", "command": "flagctl set {svc}.rollout_pct 0", "risk": "low", "reversible": True},
+        {"title": "Revert flag config", "command": "configctl revert {chg}", "risk": "low", "reversible": True, "needs_change": True},
+    ],
+    "network_partition": [
+        {"title": "Revert the network routing change", "command": "configctl revert {chg}", "risk": "medium", "reversible": True, "needs_change": True},
+        {"title": "Verify cluster quorum and peer reachability", "command": "netctl status --service {svc}", "risk": "low", "reversible": True},
+    ],
 }
 
 

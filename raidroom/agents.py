@@ -33,6 +33,39 @@ def _jsonable(o):
     return o
 
 
+
+def _build_spans(events):
+    """Aggregate per-agent execution spans (start_ms, end_ms, provider, attempts, kinds) for the Trace timeline."""
+    by_agent = {}
+    for ev in events:
+        ag = ev.get("agent")
+        if not ag:
+            continue
+        t = int(ev.get("t_ms") or 0)
+        d = ev.get("data") if isinstance(ev.get("data"), dict) else {}
+        s = by_agent.get(ag)
+        if s is None:
+            s = {"agent": ag, "start_ms": t, "end_ms": t, "events": 0, "provider": None, "attempts": 0, "kinds": []}
+            by_agent[ag] = s
+        s["start_ms"] = min(s["start_ms"], t)
+        s["end_ms"] = max(s["end_ms"], t)
+        s["events"] += 1
+        if d.get("provider"):
+            s["provider"] = d["provider"]
+        if d.get("attempts"):
+            s["attempts"] += int(d["attempts"])
+        k = ev.get("kind")
+        if k and k not in s["kinds"]:
+            s["kinds"].append(k)
+    out = []
+    for ag in AGENTS:
+        if ag in by_agent:
+            s = by_agent[ag]
+            s["duration_ms"] = max(1, s["end_ms"] - s["start_ms"])
+            out.append(s)
+    return out
+
+
 class Squad:
     def __init__(self, bundle, mode="offline", chaos=0.0, seed=None, on_event=None, deadline_s=45.0):
         self.b = bundle
@@ -301,7 +334,8 @@ class Squad:
             timeline.append({"ts": b.incident["opened_at"], "event": "Alert fired", "evidence": None})
         timeline.sort(key=lambda x: x["ts"])
 
-        result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf,
+        spans = _build_spans(self.events)
+        result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
                   "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified,
                   "actions": actions, "postmortem": pobj, "timeline": timeline, "quarantined": inj,

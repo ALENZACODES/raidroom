@@ -1,4 +1,4 @@
-"""HTTP server: static UI, run API with server-sent events, health and eval endpoints. Python standard library only."""
+"""HTTP server: static UI, run API with server-sent events, persistent SQLite store, live connectors, health and eval endpoints. Python standard library only."""
 import json
 import os
 import threading
@@ -9,7 +9,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from raidroom.agents import Squad
 from raidroom.bundle import BundleError, from_payload, load_dir
+from raidroom.connectors import ConnectorError, fetch_github_changes
 from raidroom.llm import default_providers
+from raidroom.store import SQLiteRunStore
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.join(ROOT, "web")
@@ -18,6 +20,7 @@ MAX_RUNS = 200
 LIVE_SLOTS = threading.BoundedSemaphore(int(os.environ.get("LIVE_SLOTS", "3")))
 RUNS = OrderedDict()
 RUNS_LOCK = threading.Lock()
+STORE = SQLiteRunStore()
 HITS = defaultdict(deque)
 TYPES = {".html": "text/html; charset=utf-8", ".js": "application/javascript", ".css": "text/css", ".svg": "image/svg+xml",
          ".png": "image/png", ".json": "application/json", ".ico": "image/x-icon", ".webp": "image/webp", ".gif": "image/gif"}
@@ -25,10 +28,14 @@ TYPES = {".html": "text/html; charset=utf-8", ".js": "application/javascript", "
 
 def scenarios():
     out = []
-    for s in ("dev", "holdout"):
+    for s in ("dev", "holdout", "public"):
         d = os.path.join(SCEN, s)
         for n in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-            inc = json.load(open(os.path.join(d, n, "incident.json")))
+            p = os.path.join(d, n, "incident.json")
+            if not os.path.isfile(p):
+                continue
+            with open(p, encoding="utf-8") as fh:
+                inc = json.load(fh)
             out.append({"id": "%s/%s" % (s, n), "title": inc.get("title"), "service": inc.get("service"), "set": s})
     return out
 
@@ -51,6 +58,7 @@ def allow(ip, limit=12, per=60.0):
 class Run:
     def __init__(self, bundle, mode, chaos):
         self.id = uuid.uuid4().hex[:12]
+        self.source = bundle.source
         self.events, self.result, self.error, self.done = [], None, None, False
         self.cv = threading.Condition()
         self.mode = mode
@@ -78,6 +86,10 @@ class Run:
             finally:
                 if got:
                     LIVE_SLOTS.release()
+                try:
+                    STORE.save(self.id, self.source, self.mode, self.result, self.events, self.error)
+                except Exception:
+                    pass
                 with self.cv:
                     self.done = True
                     self.cv.notify_all()
@@ -85,7 +97,7 @@ class Run:
 
 
 class H(BaseHTTPRequestHandler):
-    server_version = "raidroom/0.1"
+    server_version = "raidroom/0.2"
 
     def log_message(self, fmt, *a):
         pass
@@ -100,12 +112,22 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(b)
 
     def _ip(self):
-        return (self.headers.get("X-Forwarded-For") or self.client_address[0]).split(",")[0].strip()
+        xf = self.headers.get("X-Forwarded-For", "")
+        return xf.split(",")[0].strip() if xf else self.client_address[0]
+
+    def do_HEAD(self):
+        p = self.path.split("?")[0]
+        if p in ("/api/health", "/"):
+            self.send_response(200)
+            self.end_headers()
+            return
+        self.send_response(404)
+        self.end_headers()
 
     def do_GET(self):
         p = self.path.split("?")[0]
         if p == "/api/health":
-            return self._json(200, {"ok": True, "live_available": live_available(), "runs": len(RUNS)})
+            return self._json(200, {"ok": True, "live_available": live_available(), "runs": len(RUNS), "persisted_runs": STORE.count()})
         if p == "/api/scenarios":
             return self._json(200, {"scenarios": scenarios(), "live_available": live_available()})
         if p == "/api/eval":
@@ -114,12 +136,20 @@ class H(BaseHTTPRequestHandler):
             out = {}
             for k, fn in (("offline", f), ("live", lv)):
                 if os.path.exists(fn):
-                    d = json.load(open(fn))
+                    with open(fn, encoding="utf-8") as fh:
+                        d = json.load(fh)
                     out[k] = {"sets": {s: {kk: v[kk] for kk in ("n", "category_ok", "change_ok", "both_ok")} for s, v in d["sets"].items()}, "chaos": d.get("chaos")}
             return self._json(200, out)
+        if p == "/api/runs":
+            return self._json(200, {"runs": STORE.list_recent(25)})
         if p.startswith("/api/runs/"):
             parts = p.split("/")
-            run = RUNS.get(parts[3]) if len(parts) > 3 else None
+            rid = parts[3] if len(parts) > 3 else None
+            run = RUNS.get(rid) if rid else None
+            if not run and rid and not (len(parts) > 4 and parts[4] == "stream"):
+                saved = STORE.get(rid)
+                if saved:
+                    return self._json(200, saved)
             if not run:
                 return self._json(404, {"error": "unknown run"})
             if len(parts) > 4 and parts[4] == "stream":
@@ -163,7 +193,8 @@ class H(BaseHTTPRequestHandler):
         f = os.path.normpath(os.path.join(WEB, p.lstrip("/")))
         if not f.startswith(WEB) or not os.path.isfile(f):
             return self._json(404, {"error": "not found"})
-        b = open(f, "rb").read()
+        with open(f, "rb") as fh:
+            b = fh.read()
         self.send_response(200)
         self.send_header("Content-Type", TYPES.get(os.path.splitext(f)[1], "application/octet-stream"))
         self.send_header("Content-Length", str(len(b)))
@@ -172,10 +203,10 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(b)
 
     def do_POST(self):
-        if self.path != "/api/run":
+        if self.path not in ("/api/run", "/api/connectors/github"):
             return self._json(404, {"error": "not found"})
         if not allow(self._ip()):
-            return self._json(429, {"error": "too many raids from this address, try again in a minute"})
+            return self._json(429, {"error": "too many requests from this address, try again in a minute"})
         n = int(self.headers.get("Content-Length") or 0)
         if n > 2_500_000:
             return self._json(413, {"error": "payload too large"})
@@ -183,6 +214,14 @@ class H(BaseHTTPRequestHandler):
             body = json.loads(self.rfile.read(n) or b"{}")
         except json.JSONDecodeError:
             return self._json(400, {"error": "body must be JSON"})
+
+        if self.path == "/api/connectors/github":
+            try:
+                changes = fetch_github_changes(body.get("repo", ""), service=body.get("service") or "app", limit=body.get("limit", 10))
+                return self._json(200, {"repo": body.get("repo"), "changes": changes})
+            except ConnectorError as e:
+                return self._json(400, {"error": str(e)})
+
         mode = "live" if body.get("mode") == "live" and live_available() else "offline"
         try:
             chaos = max(0.0, min(0.6, float(body.get("chaos", 0) or 0)))
@@ -196,7 +235,10 @@ class H(BaseHTTPRequestHandler):
                 bundle = load_dir(os.path.join(SCEN, body["scenario"]))
             else:
                 bundle = from_payload(body)
-        except BundleError as e:
+                if body.get("github_repo"):
+                    gh_changes = fetch_github_changes(body["github_repo"], service=bundle.incident.get("service") or "app", limit=15)
+                    bundle.changes = list(bundle.changes) + gh_changes
+        except (BundleError, ConnectorError) as e:
             return self._json(400, {"error": str(e)})
         run = Run(bundle, mode, chaos)
         with RUNS_LOCK:

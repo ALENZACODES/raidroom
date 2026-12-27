@@ -1,0 +1,8 @@
+{
+ "id": "pub-02",
+ "title": "mysql-cluster: split-brain and replication lag (GitHub 2018 pattern)",
+ "alert": "Primary DB quorum lost between US-East and EU sites",
+ "service": "mysql-cluster",
+ "opened_at": "2026-12-12T13:52:00Z",
+ "reference": "Modeled after GitHub October 2018 43-second network partition postmortem"
+}

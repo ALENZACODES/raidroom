@@ -1,0 +1,18 @@
+[
+ {
+  "id": "CHG-NET-205",
+  "ts": "2026-12-12T13:05:00Z",
+  "kind": "deploy",
+  "service": "web-fe",
+  "summary": "frontend asset bundle",
+  "diff": "css and icon tweaks"
+ },
+ {
+  "id": "CHG-NET-209",
+  "ts": "2026-12-12T13:44:00Z",
+  "kind": "infra",
+  "service": "mysql-cluster",
+  "summary": "optical link maintenance on East-Coast peering",
+  "diff": "network peering link swap; bgp route flap on vlan-42"
+ }
+]

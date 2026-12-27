@@ -1,0 +1,18 @@
+[
+ {
+  "id": "CHG-KFK-510",
+  "ts": "2026-12-12T13:02:00Z",
+  "kind": "deploy",
+  "service": "catalog",
+  "summary": "catalog search boost",
+  "diff": "synonyms update"
+ },
+ {
+  "id": "CHG-KFK-518",
+  "ts": "2026-12-12T13:43:00Z",
+  "kind": "config",
+  "service": "order-events",
+  "summary": "tune kafka consumer prefetch and batch size",
+  "diff": "kafka.consumer.max_poll_records: 500 -> 10; prefetch=1"
+ }
+]
