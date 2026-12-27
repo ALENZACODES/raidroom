@@ -480,6 +480,18 @@ class ServerTests(unittest.TestCase):
         self.assertGreaterEqual(r.stats["fallbacks"], 1)
 
 
+
+    def test_p1_3_safe_false_rejection_fixes(self):
+        # Comma-formatted thousands (148,500 vs 148500), HTTP status codes ('500 errors', '429 errors'),
+        # _seconds suffix ('ttl_seconds from 3600 to 5' -> '5 seconds'), and '95% confidence'
+        self.assertEqual(guard.ungrounded_numbers("Consumer lag spiked to 148,500.", "consumer_lag 148500"), [])
+        self.assertEqual(guard.ungrounded_numbers("Spike in 500 errors and 429 errors.", "returned 500 and HTTP 429"), [])
+        self.assertEqual(guard.ungrounded_numbers("Reduced cache TTL from 3600 to 5 seconds.", "cache.ttl_seconds from 3600 to 5"), [])
+        self.assertEqual(guard.ungrounded_numbers("Full disk with 95% confidence.", "disk_pct 99.97% confidence=0.95 (95% confidence)"), [])
+        # Still catches real disk mismatch (not followed by confidence)
+        self.assertTrue(guard.ungrounded_numbers("Disk reached 95%.", "disk_pct 99.97% confidence=0.95 (95% confidence)"))
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -1,9 +1,10 @@
 {
-  "date_utc": "2026-12-27T22:56:04Z",
-  "commit": "9a09159",
+  "date_utc": "2026-12-27T23:26:44Z",
+  "commit": "3988a22",
   "endpoint": "https://raidroom.onrender.com/api/run",
-  "budget_s": 45.0,
-  "call_timeout_s": 11.0,
+  "budget_s": 45,
+  "call_timeout_s": 11,
+  "percentile_method": "raidroom.evalh._percentile",
   "sets": {
     "dev": {
       "n": 12,
@@ -31,22 +32,304 @@
     "change_ok": 30,
     "both_ok": 30,
     "within_45s": 30,
-    "min_ms": 6597,
-    "median_ms": 12376,
-    "p95_ms": 34447,
-    "max_ms": 39636,
-    "total_model_calls": 198,
-    "total_retries": 4,
-    "total_fallbacks": 52,
-    "total_offline_answers": 6,
+    "min_ms": 6153,
+    "median_ms": 11551,
+    "p95_ms": 43802,
+    "max_ms": 43802,
+    "total_model_calls": 164,
+    "total_retries": 10,
+    "total_fallbacks": 50,
+    "total_offline_answers": 8,
     "total_template_replacements": 18
   },
+  "replacement_audit": [
+    {
+      "scenario": "dev/dev-01",
+      "ungrounded": [
+        "500 error"
+      ],
+      "source_issues": [
+        "CHG-368 timestamp 15:00 does not match source 14:55:02"
+      ],
+      "original_status": "We are investigating an issue causing increased errors and latency since 15:00, likely due to a recent deployment.",
+      "original_summary": "A deployment (CHG-368) at 15:00 introduced a NullPointerException in OrderMapper.toDto, leading to a spike in 500 errors and p95 latency. Error rate rose from 0.4 to 18.94, and p95 latency increased from 178.2 to 444.6. The issue is attributed to a refactor in the order DTO mapping, specifically the removal of a null check on the discount field.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (500 error; CHG-368 timestamp 15:00 does not match source 14:55:02); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-368 to 15:00 instead of actual deploy time 14:55:02 (also had secondary false flag on '500 error', now fixed)",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "dev/dev-02",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-474 timestamp 15:00 does not match source 14:57:18",
+        "CHG-474 timestamp 15:00 does not match source 14:57:18"
+      ],
+      "original_status": "A bad config change at 15:00 caused increased errors and slow requests, now identified and ready for remediation.",
+      "original_summary": "A config change (CHG-474) at 15:00 introduced an invalid value ('exponentail') for payments.retry_policy, causing config reload failures and a spike in error rate from 0.3 to 10.05. This triggered slow requests in orders APIs. The root cause is confirmed with high confidence (0.90).",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-474 timestamp 15:00 does not match source 14:57:18; CHG-474 timestamp 15:00 does not match source 14:57:18); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-474 to 15:00 instead of actual change time 14:57:18",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "dev/dev-04",
+      "ungrounded": [
+        "36.9 %"
+      ],
+      "source_issues": [],
+      "original_status": "We are experiencing a service disruption due to an expired TLS certificate affecting payments and authentication services.",
+      "original_summary": "The root cause is an expired TLS certificate that expired at 2026-12-10T14:00:00Z, causing error rates to spike to 36.9% at 14:55. This is affecting payments processing and authentication services as evidenced by TLS errors and slow requests. The certificate needs to be renewed to restore normal service operation.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (36.9 %); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model wrote '36.9%' for error_rate metric whose CSV column lacked _pct suffix; kept strict to preserve unit enforcement",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "dev/dev-06",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-236 timestamp 14:55 does not match source 14:13:35",
+        "CHG-236 timestamp 14:55 does not match source 14:13:35"
+      ],
+      "original_status": "Investigating memory leak in search service after CHG-236 deployment at 14:55.",
+      "original_summary": "Memory leak detected in search service after CHG-236 deployment at 14:55, causing OOM kills at 14:55 and high error rates. Memory usage rose from 43.38% to 98.96% at 14:29, with GC overhead warnings at 14:55. Slow requests observed at 15:18 and 15:23, indicating performance degradation.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-236 timestamp 14:55 does not match source 14:13:35; CHG-236 timestamp 14:55 does not match source 14:13:35); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-236 deployment to 14:55 instead of actual deploy time 14:13:35",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "dev/dev-08",
+      "ungrounded": [
+        "429 error"
+      ],
+      "source_issues": [],
+      "original_status": "We are experiencing an issue with our payments service due to upstream rate limiting, causing increased error rates and slow requests.",
+      "original_summary": "At 15:01, the payments service began experiencing upstream throttling, as evidenced by a spike in 429 errors (from 0 to 147.3) and a corresponding rise in error rates from 0.2 to 8.46. This has led to slow requests in related services like catalog and orders. The root cause is identified as upstream rate limiting with high confidence (0.95).",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (429 error); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "HTTP status code '429 errors' parsed as unit 'error'; fixed safely by exempting HTTP 4xx/5xx status codes",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "dev/dev-09",
+      "ungrounded": [
+        "2 min"
+      ],
+      "source_issues": [],
+      "original_status": "catalog is degraded. Likely cause: cache stampede after change CHG-655. Review recommended actions before applying changes.",
+      "original_summary": "Errors began at 14:56. A cache miss storm occurred at 14:56, causing query timeouts and slow request paths. Change CHG-655 (FLUSHALL on cache cluster during maintenance window) landed 2 minutes earlier.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (2 min); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Offline template '2 minutes earlier' failed unit check because culprit minutes_before_onset lacked unit in facts; fixed safely",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "dev/dev-11",
+      "ungrounded": [
+        "500 error"
+      ],
+      "source_issues": [
+        "CHG-291 timestamp 14:58 does not match source 14:52:54"
+      ],
+      "original_status": "We are investigating an issue causing increased errors and latency since 14:58, likely due to a recent deployment.",
+      "original_summary": "A deployment (CHG-291) at 14:58 introduced a NullPointerException in OrderMapper.toDto, causing auth to return 500 errors for /api/orders, /api/cart, and /api/session endpoints. Error rate rose from 0.4 to 19.08 and p95 latency increased from 180.7 to 444.8 ms. The issue is likely related to the refactor of order DTO mapping and removal of a null check on the discount field.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (500 error; CHG-291 timestamp 14:58 does not match source 14:52:54); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-291 to 14:58 instead of actual deploy time 14:52:54 (also had secondary false flag on '500 error', now fixed)",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "holdout/hold-01",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-351 timestamp 14:53 does not match source 14:47:01"
+      ],
+      "original_status": "We are investigating an issue causing increased errors and latency since 14:53, likely due to a recent deployment.",
+      "original_summary": "A deployment (CHG-351) at 14:53 introduced a TypeError in billing, causing a spike in error rate from 0.4 to 18.94 and p95 latency from 179.6 to 444.6 ms. Logs show 502 Bad Gateway responses and slow requests. The issue is likely related to the new pricing payload handling in cart.js.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-351 timestamp 14:53 does not match source 14:47:01); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-351 to 14:53 instead of actual deploy time 14:47:01",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "holdout/hold-02",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-412 timestamp 15:00 does not match source 14:56:47"
+      ],
+      "original_status": "We are investigating an issue causing slow requests and increased error rates since 15:00, likely due to a recent configuration change.",
+      "original_summary": "A bad configuration change (CHG-412) at 15:00 introduced an unknown variant 'v3' in the 'new_tax_engine' feature flag, causing errors in the shipping service. This led to slow requests in the inventory and gateway services, with error rates rising from 0.3 to 10.04. The issue is correlated with warnings about config reload and slow request paths.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-412 timestamp 15:00 does not match source 14:56:47); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-412 to 15:00 instead of actual change time 14:56:47",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "holdout/hold-05",
+      "ungrounded": [
+        "95",
+        "95 % (disk mismatch)"
+      ],
+      "source_issues": [],
+      "original_status": "We're investigating slow API requests and errors that began at 15:02, which may be related to disk space reaching 99.97% at 14:35.",
+      "original_summary": "The system started experiencing slow API requests and increased error rates at 15:02, shortly after disk usage reached 99.97% at 14:35. We've identified 'No space left on device' errors in the notify service, suggesting a disk space issue. The root cause is suspected to be a full disk with 95% confidence, though the specific culprit hasn't been identified yet.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (95; 95 % (disk mismatch)); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model wrote '95% confidence' from confidence=0.95 and triggered disk metric mismatch; fixed safely",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "holdout/hold-06",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-306 timestamp 14:53 does not match source 14:11:01"
+      ],
+      "original_status": "We are experiencing degraded performance due to a memory leak, identified as caused by CHG-306, which started at 14:53.",
+      "original_summary": "A memory leak triggered by CHG-306 at 14:53 has caused heap usage to exceed 90%, leading to an OutOfMemoryError at 14:53:01.411Z. This has resulted in slow requests to /api/items and an increased error rate from 0.2 to 4.24. Memory usage rose from 43.29% to 98.99% at 14:27.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-306 timestamp 14:53 does not match source 14:11:01); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-306 to 14:53 instead of actual deploy time 14:11:01",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "holdout/hold-07",
+      "ungrounded": [
+        "90"
+      ],
+      "source_issues": [],
+      "original_status": "We are investigating an issue causing slow requests and errors since 14:48 due to DNS resolution failures.",
+      "original_summary": "DNS resolution failures started at 14:48, leading to slow requests on /api/prices and /api/cart, and an error rate spike from 0.2 to 23.29. The system is retrying DNS resolution. Root cause is DNS resolution failure with 90% confidence.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (90); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model wrote '90% confidence' from confidence=0.90; fixed safely",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "holdout/hold-09",
+      "ungrounded": [
+        "5 s"
+      ],
+      "source_issues": [],
+      "original_status": "We're investigating a cache stampede incident that began at 14:54 following a configuration change that reduced cache TTL from 3600 to 5 seconds.",
+      "original_summary": "A cache stampede occurred at 14:54 after CHG-263 reduced cache.ttl_seconds from 3600 to 5, causing cache hit percentage to drop from 93.9% to 3.76% and p95 latency to spike from 117.7ms to 2750ms. The database became overloaded at 14:54:23 while rebuilding the cache, and CPU utilization peaked at 101.4%. Multiple slow request warnings were observed in the billing and profile services.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (5 s); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model wrote '5 seconds' from cache.ttl_seconds=5; fixed safely by recognizing _seconds suffix",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "holdout/hold-12",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-882 timestamp 14:59 does not match source 14:55:52",
+        "CHG-882 timestamp 14:59 does not match source 14:55:52"
+      ],
+      "original_status": "A bad config change at 14:59 caused increased errors and slow requests, now identified and awaiting resolution.",
+      "original_summary": "A config change (CHG-882) at 14:59 introduced an unknown variant 'v3' in the 'new_tax_engine' feature flag, causing errors and slow requests. The error rate rose from 0.3 to 10.07 at 14:59, with slow requests observed at 15:03 and 15:06. The issue is confirmed with high confidence (0.90), and actions are pending to revert the config change and add a metric alert.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-882 timestamp 14:59 does not match source 14:55:52; CHG-882 timestamp 14:59 does not match source 14:55:52); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-882 to 14:59 instead of actual change time 14:55:52",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "public/pub-03",
+      "ungrounded": [
+        "90"
+      ],
+      "source_issues": [
+        "CHG-VCL-312 timestamp 13:50 does not match source 13:46:00"
+      ],
+      "original_status": "We are investigating an incident that began at 13:50 with a significant increase in error rate from 0.4 to 84.9.",
+      "original_summary": "The incident appears to be caused by a config change (CHG-VCL-312) that updated VCL routing config at 13:50. The error rate rose from 0.4 to 84.9 at the same time as the change was deployed. We have identified this change as the likely root cause with 90% confidence.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (90; CHG-VCL-312 timestamp 13:50 does not match source 13:46:00); replaced with grounded template"
+      ],
+      "classification": "true_error",
+      "why": "Model attributed CHG-VCL-312 to 13:50 instead of actual change time 13:46:00 (also had secondary '90% confidence' flag, now fixed)",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "public/pub-04",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-STR-407 timestamp 13:50 does not match source 13:40:00"
+      ],
+      "original_status": "Thread pool exhaustion occurred at 13:50 due to increased concurrency from CHG-STR-407.",
+      "original_summary": "Active threads rose from 420.2 to 4092 at 13:50, indicating thread pool exhaustion. The change CHG-STR-407 added 120 front-end capacity nodes, increasing cluster concurrency thread fan-out. The confidence level for this root cause is 0.95.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (CHG-STR-407 timestamp 13:50 does not match source 13:40:00); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model wrote 'Thread pool exhaustion occurred at 13:50 due to increased concurrency from CHG-STR-407' (onset time in same clause as change ID); kept strict to avoid missing real change-timestamp errors",
+      "fixed_safely": false
+    },
+    {
+      "scenario": "public/pub-05",
+      "ungrounded": [
+        "148,500"
+      ],
+      "source_issues": [],
+      "original_status": "We are investigating an issue causing increased latency due to a queue backlog.",
+      "original_summary": "A queue backlog started at 13:50, likely due to a recent change (CHG-KFK-518) that reduced Kafka consumer prefetch and batch size. Consumer lag spiked from 18.2 to 148,500 at 13:50. The change adjusted kafka.consumer.max_poll_records from 500 to 10 and set prefetch to 1.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (148,500); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model formatted 148500 with thousands comma as '148,500'; fixed safely by normalizing commas",
+      "fixed_safely": true
+    },
+    {
+      "scenario": "public/pub-06",
+      "ungrounded": [
+        "3 min"
+      ],
+      "source_issues": [],
+      "original_status": "checkout-api is degraded. Likely cause: bad feature flag rollout after change CHG-FLG-621. Review recommended actions before applying changes.",
+      "original_summary": "Errors began at 13:50. The checkout-api encountered errors due to a canary flag rollout issue, causing a targeting rule mismatch and broken pricing rules. Change CHG-FLG-621 (flag checkout.new_pricing rollout_pct: 5 -> 100) landed 3 minutes earlier.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp check (3 min); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Offline template '3 minutes earlier' failed unit check because culprit minutes_before_onset lacked unit in facts; fixed safely",
+      "fixed_safely": true
+    }
+  ],
   "runs": [
     {
       "scenario": "dev/dev-01",
       "set": "dev",
-      "duration_ms": 7916,
-      "wall_ms": 8521,
+      "duration_ms": 8084,
+      "wall_ms": 8504,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -64,8 +347,8 @@
     {
       "scenario": "dev/dev-02",
       "set": "dev",
-      "duration_ms": 7109,
-      "wall_ms": 7315,
+      "duration_ms": 6884,
+      "wall_ms": 7140,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -83,8 +366,8 @@
     {
       "scenario": "dev/dev-03",
       "set": "dev",
-      "duration_ms": 7542,
-      "wall_ms": 8128,
+      "duration_ms": 7899,
+      "wall_ms": 8741,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -101,53 +384,52 @@
     {
       "scenario": "dev/dev-04",
       "set": "dev",
-      "duration_ms": 28138,
-      "wall_ms": 28493,
+      "duration_ms": 9572,
+      "wall_ms": 10285,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 9,
+      "model_calls": 5,
       "retries": 0,
-      "fallbacks": 6,
-      "offline_answers": 2,
-      "template_replacements": 0,
+      "fallbacks": 3,
+      "offline_answers": 0,
+      "template_replacements": 1,
       "providers": [
         "cohere",
-        "offline",
-        "openrouter",
-        "zai"
+        "zai",
+        "zai+template"
       ]
     },
     {
       "scenario": "dev/dev-05",
       "set": "dev",
-      "duration_ms": 9652,
-      "wall_ms": 10292,
+      "duration_ms": 12018,
+      "wall_ms": 13079,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 6,
+      "model_calls": 5,
       "retries": 0,
-      "fallbacks": 1,
+      "fallbacks": 2,
       "offline_answers": 0,
-      "template_replacements": 1,
+      "template_replacements": 0,
       "providers": [
         "cohere",
-        "zai+template"
+        "zai"
       ]
     },
     {
       "scenario": "dev/dev-06",
       "set": "dev",
-      "duration_ms": 11186,
-      "wall_ms": 11772,
+      "duration_ms": 11658,
+      "wall_ms": 12333,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
@@ -161,13 +443,13 @@
     {
       "scenario": "dev/dev-07",
       "set": "dev",
-      "duration_ms": 10015,
-      "wall_ms": 10324,
+      "duration_ms": 11444,
+      "wall_ms": 12407,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
@@ -180,88 +462,50 @@
     {
       "scenario": "dev/dev-08",
       "set": "dev",
-      "duration_ms": 12624,
-      "wall_ms": 13339,
+      "duration_ms": 13438,
+      "wall_ms": 13824,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
-      "template_replacements": 0,
+      "template_replacements": 1,
       "providers": [
         "cohere",
+        "cohere+template",
         "zai"
       ]
     },
     {
       "scenario": "dev/dev-09",
       "set": "dev",
-      "duration_ms": 12333,
-      "wall_ms": 12658,
+      "duration_ms": 43802,
+      "wall_ms": 44659,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 0,
+      "model_calls": 8,
+      "retries": 2,
+      "fallbacks": 6,
+      "offline_answers": 2,
+      "template_replacements": 1,
       "providers": [
         "cohere",
+        "offline",
+        "offline+template",
+        "openrouter",
         "zai"
       ]
     },
     {
       "scenario": "dev/dev-10",
       "set": "dev",
-      "duration_ms": 14394,
-      "wall_ms": 15376,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 7,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 1,
-      "providers": [
-        "cohere",
-        "zai",
-        "zai+template"
-      ]
-    },
-    {
-      "scenario": "dev/dev-11",
-      "set": "dev",
-      "duration_ms": 34447,
-      "wall_ms": 34837,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 8,
-      "retries": 1,
-      "fallbacks": 3,
-      "offline_answers": 1,
-      "template_replacements": 1,
-      "providers": [
-        "cohere",
-        "cohere+template",
-        "offline",
-        "openrouter",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "dev/dev-12",
-      "set": "dev",
-      "duration_ms": 7795,
-      "wall_ms": 8055,
+      "duration_ms": 7134,
+      "wall_ms": 7649,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -276,40 +520,37 @@
       ]
     },
     {
-      "scenario": "holdout/hold-01",
-      "set": "holdout",
-      "duration_ms": 17628,
-      "wall_ms": 18632,
+      "scenario": "dev/dev-11",
+      "set": "dev",
+      "duration_ms": 7375,
+      "wall_ms": 7956,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 6,
+      "model_calls": 5,
       "retries": 0,
-      "fallbacks": 3,
-      "offline_answers": 1,
+      "fallbacks": 0,
+      "offline_answers": 0,
       "template_replacements": 1,
       "providers": [
         "cohere",
-        "cohere+template",
-        "offline",
-        "openrouter",
-        "zai"
+        "cohere+template"
       ]
     },
     {
-      "scenario": "holdout/hold-02",
-      "set": "holdout",
-      "duration_ms": 17039,
-      "wall_ms": 17485,
+      "scenario": "dev/dev-12",
+      "set": "dev",
+      "duration_ms": 43367,
+      "wall_ms": 44285,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 6,
-      "retries": 0,
-      "fallbacks": 3,
-      "offline_answers": 1,
+      "model_calls": 7,
+      "retries": 2,
+      "fallbacks": 5,
+      "offline_answers": 2,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -319,17 +560,55 @@
       ]
     },
     {
-      "scenario": "holdout/hold-03",
+      "scenario": "holdout/hold-01",
       "set": "holdout",
-      "duration_ms": 35820,
-      "wall_ms": 36371,
+      "duration_ms": 6969,
+      "wall_ms": 7528,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 8,
-      "retries": 2,
-      "fallbacks": 1,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-02",
+      "set": "holdout",
+      "duration_ms": 7092,
+      "wall_ms": 7776,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-03",
+      "set": "holdout",
+      "duration_ms": 35154,
+      "wall_ms": 35814,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 1,
+      "fallbacks": 2,
       "offline_answers": 0,
       "template_replacements": 0,
       "providers": [
@@ -341,8 +620,8 @@
     {
       "scenario": "holdout/hold-04",
       "set": "holdout",
-      "duration_ms": 7882,
-      "wall_ms": 8516,
+      "duration_ms": 6153,
+      "wall_ms": 6797,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -359,71 +638,13 @@
     {
       "scenario": "holdout/hold-05",
       "set": "holdout",
-      "duration_ms": 12725,
-      "wall_ms": 13262,
+      "duration_ms": 17172,
+      "wall_ms": 17519,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 6,
-      "retries": 0,
-      "fallbacks": 1,
-      "offline_answers": 0,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-06",
-      "set": "holdout",
-      "duration_ms": 15362,
-      "wall_ms": 15776,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 7,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 1,
-      "providers": [
-        "cohere",
-        "cohere+template",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-07",
-      "set": "holdout",
-      "duration_ms": 13546,
-      "wall_ms": 14134,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 7,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-08",
-      "set": "holdout",
-      "duration_ms": 11065,
-      "wall_ms": 11335,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
@@ -435,15 +656,15 @@
       ]
     },
     {
-      "scenario": "holdout/hold-09",
+      "scenario": "holdout/hold-06",
       "set": "holdout",
-      "duration_ms": 39636,
-      "wall_ms": 40335,
+      "duration_ms": 35233,
+      "wall_ms": 36017,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 8,
+      "model_calls": 7,
       "retries": 1,
       "fallbacks": 3,
       "offline_answers": 1,
@@ -457,10 +678,10 @@
       ]
     },
     {
-      "scenario": "holdout/hold-10",
+      "scenario": "holdout/hold-07",
       "set": "holdout",
-      "duration_ms": 6597,
-      "wall_ms": 6967,
+      "duration_ms": 6362,
+      "wall_ms": 6862,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -476,15 +697,15 @@
       ]
     },
     {
-      "scenario": "holdout/hold-11",
+      "scenario": "holdout/hold-08",
       "set": "holdout",
-      "duration_ms": 12420,
-      "wall_ms": 12656,
+      "duration_ms": 12622,
+      "wall_ms": 13390,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 6,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 1,
       "offline_answers": 0,
@@ -495,95 +716,151 @@
       ]
     },
     {
-      "scenario": "holdout/hold-12",
+      "scenario": "holdout/hold-09",
       "set": "holdout",
-      "duration_ms": 11869,
-      "wall_ms": 12604,
+      "duration_ms": 14582,
+      "wall_ms": 14855,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
       "template_replacements": 1,
       "providers": [
         "cohere",
-        "cohere+template",
+        "zai",
+        "zai+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-10",
+      "set": "holdout",
+      "duration_ms": 43424,
+      "wall_ms": 43716,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 2,
+      "fallbacks": 4,
+      "offline_answers": 2,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "offline",
+        "openrouter",
         "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-11",
+      "set": "holdout",
+      "duration_ms": 7309,
+      "wall_ms": 7872,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 0,
+      "providers": [
+        "cohere"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-12",
+      "set": "holdout",
+      "duration_ms": 7436,
+      "wall_ms": 8191,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
       ]
     },
     {
       "scenario": "public/pub-01",
       "set": "public",
-      "duration_ms": 13912,
-      "wall_ms": 14564,
+      "duration_ms": 14190,
+      "wall_ms": 14930,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
-      "fallbacks": 2,
+      "fallbacks": 1,
       "offline_answers": 0,
-      "template_replacements": 1,
+      "template_replacements": 0,
       "providers": [
         "cohere",
-        "cohere+template",
         "zai"
       ]
     },
     {
       "scenario": "public/pub-02",
       "set": "public",
-      "duration_ms": 11116,
-      "wall_ms": 11776,
+      "duration_ms": 8247,
+      "wall_ms": 8535,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
-      "template_replacements": 1,
+      "template_replacements": 0,
       "providers": [
         "cohere",
-        "cohere+template",
         "zai"
       ]
     },
     {
       "scenario": "public/pub-03",
       "set": "public",
-      "duration_ms": 13017,
-      "wall_ms": 13342,
+      "duration_ms": 15069,
+      "wall_ms": 15666,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
-      "fallbacks": 2,
+      "fallbacks": 3,
       "offline_answers": 0,
       "template_replacements": 1,
       "providers": [
         "cohere",
-        "cohere+template",
-        "zai"
+        "zai",
+        "zai+template"
       ]
     },
     {
       "scenario": "public/pub-04",
       "set": "public",
-      "duration_ms": 11944,
-      "wall_ms": 12646,
+      "duration_ms": 11306,
+      "wall_ms": 11536,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
@@ -597,33 +874,13 @@
     {
       "scenario": "public/pub-05",
       "set": "public",
-      "duration_ms": 10936,
-      "wall_ms": 11523,
+      "duration_ms": 12480,
+      "wall_ms": 12753,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 7,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 1,
-      "providers": [
-        "cohere",
-        "zai",
-        "zai+template"
-      ]
-    },
-    {
-      "scenario": "public/pub-06",
-      "set": "public",
-      "duration_ms": 14468,
-      "wall_ms": 15098,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 7,
+      "model_calls": 5,
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
@@ -633,6 +890,33 @@
         "cohere+template",
         "zai"
       ]
+    },
+    {
+      "scenario": "public/pub-06",
+      "set": "public",
+      "duration_ms": 43802,
+      "wall_ms": 44379,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 8,
+      "retries": 2,
+      "fallbacks": 4,
+      "offline_answers": 1,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "offline+template",
+        "openrouter",
+        "zai"
+      ]
     }
-  ]
+  ],
+  "replacement_audit_summary": {
+    "total": 18,
+    "true_errors": 9,
+    "false_rejections": 9,
+    "false_rejections_safely_fixed": 7
+  }
 }

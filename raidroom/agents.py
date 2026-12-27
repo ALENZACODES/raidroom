@@ -393,8 +393,8 @@ class Squad:
                 raise ValueError("next_steps must be a list")
 
         allowed_steps = allowed_step_map(choice, actions)
-        facts = "root_cause=%s confidence=%.2f culprit=%s onset=%s\nevidence:\n%s\nallowed_action_ids:\n%s" % (
-            name, conf, culprit["id"] if culprit else "none", tools.hhmm(onset), "\n".join("%s: %s" % (e, self.evidence[e][:180]) for e in evid),
+        facts = "root_cause=%s confidence=%.2f (%.0f%% confidence) culprit=%s%s onset=%s\nevidence:\n%s\nallowed_action_ids:\n%s" % (
+            name, conf, round(conf * 100), culprit["id"] if culprit else "none", (" (%.0f minutes earlier)" % culprit["minutes_before_onset"]) if culprit else "", tools.hhmm(onset), "\n".join("%s: %s" % (e, self.evidence[e][:180]) for e in evid),
             "\n".join("%s: %s" % (aid, title) for aid, title in allowed_steps.items()))
         system = ("You are Bard, who writes incident updates for engineers and customers. %s Shape: {\"status_update\": \"one sentence for a status page\", "
                   "\"summary\": \"three sentences for engineers\", \"action_ids\": [\"ids from allowed_action_ids only\"]}. Only use numbers and timestamps that appear verbatim in the data.") % DATA_RULE

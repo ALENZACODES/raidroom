@@ -115,11 +115,18 @@ def ungrounded_timestamps(text, corpus):
     return bad
 
 
+HTTP_STATUS_CODES = {"400", "401", "403", "404", "408", "429", "500", "502", "503", "504"}
+
+
 def _extract_unit_pairs(text):
     clean = TS_RE.sub(" ", text or "")
     out = []
-    for val, unit in UNIT_NUM.findall(clean):
-        out.append((val.replace(",", ""), _canon_unit(unit)))
+    for m in UNIT_NUM.finditer(clean):
+        val = m.group(1).replace(",", "")
+        unit = _canon_unit(m.group(2))
+        if unit == "error" and val in HTTP_STATUS_CODES:
+            continue
+        out.append((val, unit))
     return out
 
 
@@ -143,7 +150,9 @@ def _unit_pair_grounded(val, unit, corpus_pairs, corpus_text):
         return True
     if unit == "%" and re.search(r"_pct\b[^\n]{0,40}\b" + re.escape(val) + r"\b", corpus_text or "", re.I):
         return True
-    if unit == "s" and re.search(r"_s\b[^\n]{0,40}\b" + re.escape(val) + r"\b", corpus_text or "", re.I):
+    if unit == "s" and re.search(r"_(?:s|sec|seconds?)\b[^\n]{0,45}\b" + re.escape(val) + r"\b", corpus_text or "", re.I):
+        return True
+    if unit == "min" and re.search(r"minutes_before_onset\W{1,6}" + re.escape(val) + r"\b", corpus_text or "", re.I):
         return True
     return False
 
@@ -156,7 +165,7 @@ def ungrounded_numbers(text, corpus):
         bad.append(ts)
     clean_text = TS_RE.sub(" ", text or "")
     clean_corpus = TS_RE.sub(" ", corpus or "")
-    allowed = set(NUM.findall(clean_corpus))
+    allowed = set(x.replace(",", "") for x in NUM.findall(clean_corpus))
     for a in list(allowed):
         if "." in a:
             allowed.add(a.split(".")[0])
@@ -171,7 +180,7 @@ def ungrounded_numbers(text, corpus):
             if tag not in bad:
                 bad.append(tag)
     for n in NUM.findall(clean_text):
-        if n in allowed:
+        if n.replace(",", "") in allowed:
             continue
         if n not in bad and not any(b.startswith(n + " ") for b in bad):
             bad.append(n)
@@ -217,6 +226,7 @@ def _norm_num(v):
 def _metric_values_in_corpus(corpus):
     """Map each metric family mentioned in corpus to {(norm_val, canon_unit)} pairs (keeping decimals intact)."""
     clean = TS_RE.sub(" ", corpus or "")
+    clean = re.sub(r"\(?\b\d+(?:\.\d+)?%\s+confidence\b\)?|confidence\s*=\s*\d+(?:\.\d+)?", " ", clean, flags=re.I)
     by_fam = {k: set() for k in METRIC_FAMILIES}
 
     def _collect(fam, span):
@@ -265,7 +275,10 @@ def _check_metric_value_binding(text, corpus):
         fam = fams[0]
         if not by_fam[fam]:
             continue
-        for val, unit in UNIT_NUM.findall(cl):
+        for m_u in UNIT_NUM.finditer(cl):
+            val, unit = m_u.group(1), m_u.group(2)
+            if _canon_unit(unit) == "%" and re.match(r"\s+confidence\b", cl[m_u.end():], re.I):
+                continue
             nv = _norm_num(val)
             cu = _canon_unit(unit)
             if (nv, cu) not in by_fam[fam]:
