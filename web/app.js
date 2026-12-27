@@ -179,7 +179,7 @@ function draw() {
     ctx.globalAlpha = a; ctx.fillStyle = "rgba(10,7,24,.72)"; ctx.fillRect(0, 250, Wd, 230);
     ctx.font = "84px 'Press Start 2P'"; const w1 = ctx.measureText("RAID").width, w2 = ctx.measureText("ROOM").width; const x0 = Wd / 2 - (w1 + w2) / 2;
     pxText("RAID", x0, 380, 84, "#ffd23f", "left"); pxText("ROOM", x0 + w1, 380, 84, "#ff3d6e", "left");
-    pxText("SIX AGENTS. ONE ROOT CAUSE. EVERY CLAIM CHECKED.", Wd / 2, 440, 16, "#ece9ff", "center");
+    pxText("SIX AGENTS. EVIDENCE-GATED ROOT-CAUSE TRIAGE.", Wd / 2, 440, 16, "#ece9ff", "center");
     ctx.globalAlpha = 1;
   }
   ctx.restore();
@@ -256,7 +256,11 @@ function finish() {
   $("status").textContent = res.postmortem.status_update;
   if ($("advisory") && res.advisory_notice) $("advisory").textContent = res.advisory_notice;
   $("acts").innerHTML = res.actions.map(a => "<div class=act><span>" + esc(a.command) + "</span><span class='v " + a.verdict + "'>" + a.verdict.replace("_", " ").toUpperCase() + "</span></div>").join("");
-  $("evid").innerHTML = res.evidence.map(e => "<li><b>" + esc(e.id) + "</b> " + esc(e.text) + "</li>").join("") + (res.quarantined.length ? "<li><b>quarantined</b> " + esc(res.quarantined.join(", ")) + " (untrusted text, never sent to a model)</li>" : "");
+  let cmpHtml = "";
+  if (res.comparison && res.comparison.triggered) {
+    cmpHtml = "<li><b>round 2 comparison</b> (" + esc(res.comparison.reason || "") + "): " + res.comparison.candidates.map(c => esc(c.category_name) + " [score " + c.rule_score + ", " + (c.metric_corroborated ? "metric yes" : "metric no") + ", change " + esc(c.matched_change || "none") + " -> " + esc(c.verdict.toUpperCase()) + "]").join(" vs ") + "</li>";
+  }
+  $("evid").innerHTML = cmpHtml + res.evidence.map(e => "<li><b>" + esc(e.id) + "</b> " + esc(e.text) + "</li>").join("") + (res.quarantined.length ? "<li><b>quarantined</b> " + esc(res.quarantined.join(", ")) + " (untrusted text, never sent to a model)</li>" : "");
   const p = res.postmortem;
   $("post").innerHTML = "<h4>STATUS PAGE</h4><p>" + esc(p.status_update) + "</p><h4>FOR ENGINEERS</h4><p>" + esc(p.summary) + "</p><h4>TIMELINE</h4><ul>" + res.timeline.map(t => "<li>" + esc(t.ts.slice(11, 16)) + " UTC " + esc(t.event) + (t.evidence ? " [" + esc(t.evidence) + "]" : "") + "</li>").join("") + "</ul><h4>NEXT STEPS</h4><ul>" + (p.next_steps || []).map(s => "<li>" + esc(s) + "</li>").join("") + "</ul>";
   const s = res.stats;
@@ -295,7 +299,8 @@ async function startRun(body) {
     window.__stats = d.result.stats.events + " events, " + d.result.stats.duration_ms + " ms, engine " + d.result.mode + (d.result.stats.injected_faults ? ", " + d.result.stats.injected_faults + " injected faults" : "");
     return d;
   }
-  const es = new EventSource(j.stream + "?session=" + encodeURIComponent(SESSION_ID)); activeES = es;
+  const esUrl = j.stream.includes("session=") ? j.stream : (j.stream + "?session=" + encodeURIComponent(SESSION_ID));
+  const es = new EventSource(esUrl); activeES = es;
   es.addEventListener("step", e => { const ev = JSON.parse(e.data); lastRun.events.push(ev); if (reducedMotion) { addFeed(ev); } else { queue.push(ev); } if (ev.kind === "intake") window.__title = ev.text.replace("Incident: ", ""); });
   es.addEventListener("result", e => { const d = JSON.parse(e.data); lastRun.result = d.result; es.close(); activeES = null; if (d.result) { window.__stats = d.result.stats.events + " events in " + d.result.stats.duration_ms + " ms, engine " + d.result.mode; finish(); if (reducedMotion) { done = true; boss.hp = 0; boss.shown = 0; boss.dead = 1; } } if (d.error) { $("err").textContent = d.error; $("err").classList.remove("hidden"); $("raid").disabled = false; $("raidPaste").disabled = false; } });
   es.onerror = () => { es.close(); };

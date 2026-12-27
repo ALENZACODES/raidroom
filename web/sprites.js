@@ -29,7 +29,7 @@ const HEROES = [
   {id: "scout", name: "SCOUT", role: "Reads logs", P: {C: "#2fb45a", D: "#1d6e38", A: "#a3f7b5", K: "#2fb45a", H: "#24924a", S: "#e0a97a", B: "#2f2414", E: "#111", M: "#b0604a"}, item: "glass"},
   {id: "oracle", name: "ORACLE", role: "Reads metrics", P: {C: "#8e44ff", D: "#4e1fa0", A: "#ff7af5", K: "#7a35e8", H: "#e6e3ff", S: "#f0c9a8", B: "#2a1a4a", E: "#111", M: "#c0705a"}, item: "orb"},
   {id: "tinker", name: "TINKER", role: "Reads change history", P: {C: "#ff8a1f", D: "#9c4a00", A: "#5be1ff", K: "#3a3a3a", H: "#d9502a", S: "#d99a6c", B: "#3a2a1a", E: "#111", M: "#a0503a"}, item: "wrench"},
-  {id: "warden", name: "WARDEN", role: "Checks every claim", P: {C: "#b8c4d6", D: "#6d7b91", A: "#34e7ff", K: "#9aa8bd", H: "#444", S: "#f2c29b", B: "#4a5466", E: "#111", M: "#c0705a"}, item: "shield"},
+  {id: "warden", name: "WARDEN", role: "Verifies citations & policy", P: {C: "#b8c4d6", D: "#6d7b91", A: "#34e7ff", K: "#9aa8bd", H: "#444", S: "#f2c29b", B: "#4a5466", E: "#111", M: "#c0705a"}, item: "shield"},
   {id: "bard", name: "BARD", role: "Writes the postmortem", P: {C: "#ff3d6e", D: "#a0163c", A: "#ffe066", K: "#ff3d6e", H: "#3b2210", S: "#f2c29b", B: "#3a1a22", E: "#111", M: "#c0705a"}, item: "quill"},
 ];
 

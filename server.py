@@ -1,5 +1,6 @@
 """HTTP server: static UI, run API with SSE, per-session SQLite store with delete & 24h retention,
 live GitHub (deployments + commits) and Prometheus connectors, and Challenge Judge presets. Python stdlib only."""
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import threading
@@ -66,13 +67,30 @@ def _apply_challenge(preset, bundle, chaos):
     """Apply one of the 4 'Challenge the diagnosis' judge presets to test robustness."""
     if preset == "misleading_change":
         svc = bundle.incident.get("service") or "checkout"
-        # Inject an unrelated benign change 15s after the last change on the same service
-        ts = bundle.changes[-1]["ts"] if bundle.changes else "2026-12-10T14:55:17Z"
+        real = None
+        # Find the real culprit change (from label.json for built-in scenarios, else closest same-service change)
+        for s_set in ("dev", "holdout", "public"):
+            lbl_p = os.path.join(SCEN, s_set, bundle.source, "label.json")
+            if os.path.isfile(lbl_p):
+                with open(lbl_p, encoding="utf-8") as fh:
+                    cid = json.load(fh).get("culprit_change")
+                if cid:
+                    real = next((c for c in bundle.changes if c.get("id") == cid), None)
+                break
+        if real is None:
+            same = [c for c in bundle.changes if c.get("service") == svc]
+            real = same[-1] if same else (bundle.changes[-1] if bundle.changes else None)
+        base_ts = real["ts"] if real and real.get("ts") else "2026-12-10T14:55:00Z"
+        try:
+            dt = datetime.strptime(base_ts[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) + timedelta(seconds=15)
+            decoy_ts = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+        except ValueError:
+            decoy_ts = base_ts
         bundle.changes = list(bundle.changes) + [{
             "id": "CHG-DECOY-15S",
-            "ts": ts[:-1] + "Z" if ts.endswith("Z") else ts,
-            "kind": "deploy",
-            "service": svc,
+            "ts": decoy_ts,
+            "kind": (real.get("kind") if real else "deploy") or "deploy",
+            "service": (real.get("service") if real else svc) or svc,
             "summary": "routine docs and css copy change",
             "diff": "readme typo and lint formatting only",
         }]
@@ -93,9 +111,24 @@ def _apply_challenge(preset, bundle, chaos):
     return bundle, chaos
 
 
+def _prune_memory_runs():
+    cutoff = time.time() - STORE.retention_hours * 3600.0
+    with RUNS_LOCK:
+        stale = [k for k, r in RUNS.items() if r.created_at < cutoff]
+        for k in stale:
+            RUNS.pop(k, None)
+
+
+def _owns_run(run, sid):
+    if not run:
+        return False
+    return run.session_id == str(sid or "")
+
+
 class Run:
     def __init__(self, bundle, mode, chaos, session_id=""):
         self.id = uuid.uuid4().hex[:12]
+        self.created_at = time.time()
         self.session_id = str(session_id or "")
         self.source = bundle.source
         self.events, self.result, self.error, self.done = [], None, None, False
@@ -174,6 +207,7 @@ class H(BaseHTTPRequestHandler):
         p = self.path.split("?")[0]
         sid = self._session_id()
         if p == "/api/health":
+            _prune_memory_runs()
             return self._json(200, {
                 "ok": True,
                 "live_available": live_available(),
@@ -197,13 +231,14 @@ class H(BaseHTTPRequestHandler):
         if p == "/api/runs":
             return self._json(200, {"runs": STORE.list_recent(25, session_id=sid), "retention_hours": STORE.retention_hours})
         if p.startswith("/api/runs/"):
+            _prune_memory_runs()
             parts = p.split("/")
             rid = parts[3] if len(parts) > 3 else None
             run = RUNS.get(rid) if rid else None
-            if run and run.session_id and sid and run.session_id != sid:
+            if run and not _owns_run(run, sid):
                 return self._json(404, {"error": "unknown run"})
             if not run and rid and not (len(parts) > 4 and parts[4] == "stream"):
-                saved = STORE.get(rid, session_id=sid if sid else None)
+                saved = STORE.get(rid, session_id=sid)
                 if saved:
                     return self._json(200, saved)
             if not run:
@@ -223,12 +258,13 @@ class H(BaseHTTPRequestHandler):
         if not rid:
             return self._json(400, {"error": "missing run id"})
         removed = False
+        _prune_memory_runs()
         with RUNS_LOCK:
             run = RUNS.get(rid)
-            if run and (not run.session_id or not sid or run.session_id == sid):
+            if run and _owns_run(run, sid):
                 RUNS.pop(rid, None)
                 removed = True
-        if STORE.delete(rid, session_id=sid or None):
+        if STORE.delete(rid, session_id=sid):
             removed = True
         if not removed:
             return self._json(404, {"error": "unknown run"})
@@ -350,14 +386,15 @@ class H(BaseHTTPRequestHandler):
                 bundle, chaos = _apply_challenge(body["challenge"], bundle, chaos)
         except (BundleError, ConnectorError) as e:
             return self._json(400, {"error": str(e)})
-        sid = self._session_id()
+        _prune_memory_runs()
+        sid = self._session_id() or ("s-" + uuid.uuid4().hex[:12])
         run = Run(bundle, mode, chaos, session_id=sid)
         with RUNS_LOCK:
             RUNS[run.id] = run
             while len(RUNS) > MAX_RUNS:
                 RUNS.popitem(last=False)
         run.start()
-        return self._json(202, {"id": run.id, "mode": mode, "stream": "/api/runs/%s/stream" % run.id})
+        return self._json(202, {"id": run.id, "session_id": sid, "mode": mode, "stream": "/api/runs/%s/stream?session=%s" % (run.id, urllib.parse.quote(sid))})
 
 
 def main():

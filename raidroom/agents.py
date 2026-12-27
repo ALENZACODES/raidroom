@@ -10,6 +10,7 @@ Bard     writes the status update and postmortem
 All agents share one blackboard. Every claim must cite evidence ids that exist on it.
 """
 import json
+import re
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -214,23 +215,41 @@ class Squad:
         scores, support = tools.score_categories(lres, mres)
         rank = sorted(scores.items(), key=lambda kv: -kv[1])
         self.emit("captain", "tool_result", "Rule scores: " + ", ".join("%s %.1f" % (k, v) for k, v in rank[:4]) if rank else "No category matched", {"scores": scores})
-        if len(rank) >= 2 and rank[1][1] >= 0.8 * rank[0][1]:
-            # close call: cause comes before effect, so prefer the category whose evidence shows up first
-            def first_seen(cat):
-                ts = []
-                for s in sigs:
-                    if cat in tools.symptom_hits(s["sample"]) and s["first_ts"]:
-                        ts.append(s["first_ts"])
-                for a in mres:
-                    if (a["metric"], a["direction"]) in tools.CORROBORATE.get(cat, []):
-                        ts.append(a["drift_start"])
-                return min(ts) if ts else None
-            a, bb = rank[0][0], rank[1][0]
-            fa, fb = first_seen(a), first_seen(bb)
-            self.emit("captain", "plan", "Close call between %s and %s, asking for first-seen times" % (a, bb))
-            if fa and fb and fb < fa:
+        comparison = {"triggered": False, "candidates": [], "winner": None, "reason": None}
+        if len(rank) >= 2 and rank[1][1] >= 0.75 * rank[0][1]:
+            # Round 2 targeted investigation comparing the top two competing hypotheses across logs, metrics, and changes
+            def _inspect_candidate(cat, sc):
+                log_ts = [s["first_ts"] for s in sigs if cat in tools.symptom_hits(s["sample"]) and s["first_ts"]]
+                met_ts = [a["drift_start"] for a in mres if (a["metric"], a["direction"]) in tools.CORROBORATE.get(cat, [])]
+                all_ts = log_ts + met_ts
+                fs = min(all_ts) if all_ts else None
+                chg = tools.link_change(cat, ranked, onset, min(met_ts) if met_ts else None, log_signatures=sigs)
+                return {
+                    "category": cat,
+                    "category_name": tools.CATEGORY_NAMES.get(cat, cat),
+                    "rule_score": round(sc, 2),
+                    "first_seen": fs,
+                    "metric_corroborated": bool(met_ts),
+                    "matched_change": chg["id"] if chg else None,
+                }
+            ca = _inspect_candidate(rank[0][0], rank[0][1])
+            cb = _inspect_candidate(rank[1][0], rank[1][1])
+            self.emit("captain", "plan", "Round 2 investigation: comparing competing hypotheses %s (%.1f) vs %s (%.1f)" % (ca["category"], ca["rule_score"], cb["category"], cb["rule_score"]))
+            reason = "higher rule score"
+            if ca["first_seen"] and cb["first_seen"] and cb["first_seen"] < ca["first_seen"]:
                 rank[0], rank[1] = rank[1], rank[0]
-                self.emit("captain", "decision", "%s shows up first (%s vs %s), so it leads" % (bb, tools.hhmm(fb), tools.hhmm(fa)))
+                ca, cb = cb, ca
+                reason = "%s appeared earlier (%s vs %s)" % (ca["category"], tools.hhmm(ca["first_seen"]), tools.hhmm(cb["first_seen"]))
+                self.emit("captain", "decision", "Round 2 result: %s leads (%s)" % (ca["category"], reason))
+            elif cb["metric_corroborated"] and not ca["metric_corroborated"] and cb["matched_change"] and not ca["matched_change"]:
+                rank[0], rank[1] = rank[1], rank[0]
+                ca, cb = cb, ca
+                reason = "%s has both metric corroboration and a matched change (%s)" % (ca["category"], ca["matched_change"])
+                self.emit("captain", "decision", "Round 2 result: %s leads (%s)" % (ca["category"], reason))
+            else:
+                self.emit("captain", "decision", "Round 2 confirmed %s over %s (%s)" % (ca["category"], cb["category"], reason))
+            ca["verdict"], cb["verdict"] = "winner", "runner_up"
+            comparison = {"triggered": True, "candidates": [ca, cb], "winner": ca["category"], "reason": reason}
         cats = list(tools.CATEGORY_NAMES)
 
         def offline_h():
@@ -270,6 +289,14 @@ class Squad:
             choice, why = "no_incident", "no error lines or metric anomalies detected"
         elif not rank or (rank[0][1] < 1.2 and not any(e.startswith("M:") for e in support.get(rank[0][0], []))):
             choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
+        elif choice == "bad_deploy":
+            has_code_exc = any(
+                re.search(r"(?i)(nullpointer|typeerror|cannot read propert|undefined|exception at|traceback|keyerror|attributeerror|segfault|panic:)", s["sample"])
+                for s in sigs
+            )
+            has_matched_deploy = tools.link_change("bad_deploy", ranked, onset, None, log_signatures=sigs) is not None
+            if not has_code_exc and not has_matched_deploy and not mres:
+                choice, why = "inconclusive", "generic HTTP 5xx errors without a code exception, matching deploy, or metric corroboration"
         elif verified and hmeta.get("provider") == "offline":
             why = "offline engine, rule scores"
         elif verified:
@@ -352,14 +379,19 @@ class Squad:
                                       lambda: {"status_update": off_status, "summary": off_summary, "next_steps": off_steps})
         corpus = (facts + " " + " ".join(n[0] for n in notes) + " " + self.corpus(evid) + " "
                   + json.dumps(_jsonable(b.incident)) + " " + json.dumps(_jsonable(culprit or {})))
-        bad_nums = guard.ungrounded_numbers(pobj["status_update"] + " " + pobj["summary"], corpus)
-        if bad_nums:
-            self.emit("warden", "guard", "Postmortem had ungrounded numbers or timestamps (%s); replaced with the grounded template" % ", ".join(bad_nums[:5]))
+        pm_prose = pobj["status_update"] + " " + pobj["summary"]
+        bad_nums = guard.ungrounded_numbers(pm_prose, corpus)
+        src_issues = guard.verify_postmortem_sources(pm_prose, culprit, tools.hhmm(onset), self.evidence)
+        claim_checks = {"ungrounded": bad_nums, "source_issues": src_issues, "replaced": False}
+        if bad_nums or src_issues:
+            all_flags = bad_nums + src_issues
+            self.emit("warden", "guard", "Postmortem failed source/unit/timestamp check (%s); replaced with grounded template" % "; ".join(all_flags[:4]))
             pobj = {"status_update": off_status, "summary": off_summary, "next_steps": pobj.get("next_steps", [])}
             pmeta = {**pmeta, "provider": pmeta["provider"] + "+template"}
+            claim_checks["replaced"] = True
         checked_steps = []
         for step in [str(s)[:160] for s in pobj.get("next_steps", [])][:6]:
-            bad_step = guard.ungrounded_numbers(step, corpus)
+            bad_step = guard.ungrounded_numbers(step, corpus) + guard.verify_postmortem_sources(step, culprit, tools.hhmm(onset), self.evidence)
             if bad_step:
                 self.emit("warden", "guard", "Dropped next step with ungrounded number/timestamp (%s)" % ", ".join(bad_step[:3]))
             else:
@@ -381,7 +413,7 @@ class Squad:
         spans = _build_spans(self.events)
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
-                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified,
+                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "comparison": comparison, "claim_checks": claim_checks,
                   "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})

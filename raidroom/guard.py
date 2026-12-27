@@ -1,5 +1,5 @@
 """Warden checks: redaction (logs, incident metadata, changes/diffs), injection flags,
-claim-level citation/number/timestamp verification, and action policy."""
+source-specific citation/timestamp/value+unit verification, and action policy."""
 import re
 
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
@@ -69,9 +69,29 @@ def check_citations(ids, evidence):
     return ok, bad
 
 
-TS_RE = re.compile(r"\b([0-2]\d:[0-5]\d(?::[0-5]\d)?)\b")
+TS_RE = re.compile(r"(?<!\d)([0-2]\d:[0-5]\d(?::[0-5]\d)?)(?!\d)")
 NUM = re.compile(r"(?<![\w.:-])\d+(?:[.,]\d+)?(?![\w:-])")
-UNIT_NUM = re.compile(r"(?<![\w.:-])(\d+(?:[.,]\d+)?)\s*(%|ms|s|sec|secs|min|mins|minutes|hours|hr|hrs|gb|mb|kb|replicas|retries|lines|errors|x)\b", re.I)
+UNIT_NUM = re.compile(
+    r"(?<![\w.:-])(\d+(?:[.,]\d+)?)\s*(%|percent|ms|milliseconds?|s|sec|secs|seconds?|m|min|mins|minutes?|h|hr|hrs|hours?|gb|mb|kb|replicas?|retries?|lines?|errors?|x)\b",
+    re.I,
+)
+_UNIT_CANON = {
+    "%": "%", "percent": "%",
+    "ms": "ms", "millisecond": "ms", "milliseconds": "ms",
+    "s": "s", "sec": "s", "secs": "s", "second": "s", "seconds": "s",
+    "m": "min", "min": "min", "mins": "min", "minute": "min", "minutes": "min",
+    "h": "hr", "hr": "hr", "hrs": "hr", "hour": "hr", "hours": "hr",
+    "gb": "gb", "mb": "mb", "kb": "kb",
+    "replica": "replica", "replicas": "replica",
+    "retry": "retry", "retries": "retry",
+    "line": "line", "lines": "line",
+    "error": "error", "errors": "error",
+    "x": "x",
+}
+
+
+def _canon_unit(u):
+    return _UNIT_CANON.get((u or "").lower(), (u or "").lower())
 
 
 def _extract_timestamps(text):
@@ -95,17 +115,48 @@ def ungrounded_timestamps(text, corpus):
     return bad
 
 
+def _extract_unit_pairs(text):
+    clean = TS_RE.sub(" ", text or "")
+    out = []
+    for val, unit in UNIT_NUM.findall(clean):
+        out.append((val.replace(",", ""), _canon_unit(unit)))
+    return out
+
+
+def _unit_pair_grounded(val, unit, corpus_pairs, corpus_text):
+    if (val, unit) in corpus_pairs:
+        return True
+    # Allow integer/float equivalence with the SAME unit (e.g. 180.0 ms <-> 180 ms), NEVER a different unit!
+    try:
+        fv = float(val)
+        for cv, cu in corpus_pairs:
+            if cu == unit:
+                try:
+                    if abs(float(cv) - fv) < 0.51:
+                        return True
+                except ValueError:
+                    pass
+    except ValueError:
+        pass
+    # Also allow metric-name implied units (e.g. p95_latency_ms=180 -> ("180", "ms"), mem_pct=92 -> ("92", "%"), lag_s=58 -> ("58", "s"))
+    if unit == "ms" and re.search(r"_ms\b[^\n]{0,40}\b" + re.escape(val) + r"\b", corpus_text or "", re.I):
+        return True
+    if unit == "%" and re.search(r"_pct\b[^\n]{0,40}\b" + re.escape(val) + r"\b", corpus_text or "", re.I):
+        return True
+    if unit == "s" and re.search(r"_s\b[^\n]{0,40}\b" + re.escape(val) + r"\b", corpus_text or "", re.I):
+        return True
+    return False
+
+
 def ungrounded_numbers(text, corpus):
-    """Numbers (including single-digit counts/units) and timestamps in prose must appear in the evidence corpus."""
+    """Check timestamps, value+unit pairs (rejecting e.g. 180 seconds when evidence has 180 ms),
+    and standalone numbers (including single digits) against the evidence corpus."""
     bad = []
-    # 1. Check timestamps explicitly (e.g. 14:58 vs 14:52:54)
     for ts in ungrounded_timestamps(text, corpus):
         bad.append(ts)
-    # Strip timestamps before checking standalone numbers so HH/MM parts aren't double-counted
     clean_text = TS_RE.sub(" ", text or "")
     clean_corpus = TS_RE.sub(" ", corpus or "")
     allowed = set(NUM.findall(clean_corpus))
-    # Also allow rounded integer forms of floats in corpus (e.g. 58.2 -> 58)
     for a in list(allowed):
         if "." in a:
             allowed.add(a.split(".")[0])
@@ -113,25 +164,59 @@ def ungrounded_numbers(text, corpus):
                 allowed.add(str(round(float(a))))
             except ValueError:
                 pass
-    # 2. Check all numbers with units (including single-digit like 5%, 3 retries, 8 replicas)
-    for val, unit in UNIT_NUM.findall(clean_text):
-        if val not in allowed:
-            bad.append(val + unit)
-    # 3. Check all standalone numbers (including single digits)
+    corpus_pairs = set(_extract_unit_pairs(clean_corpus))
+    for val, unit in _extract_unit_pairs(clean_text):
+        if not _unit_pair_grounded(val, unit, corpus_pairs, clean_corpus):
+            tag = ("%s %s" % (val, unit)) if val in allowed else val
+            if tag not in bad:
+                bad.append(tag)
     for n in NUM.findall(clean_text):
         if n in allowed:
             continue
-        if n not in bad:
+        if n not in bad and not any(b.startswith(n + " ") for b in bad):
             bad.append(n)
     return bad
 
 
 def verify_claim_against_sources(claim_text, cited_ids, evidence_map):
-    """Check that every citation in a claim exists and that numbers/timestamps in the claim appear in its own cited sources."""
+    """Check that every citation in a claim exists and that timestamps and value+unit pairs match its own cited sources."""
     ok, bad_ids = check_citations(cited_ids or [], evidence_map)
     source_corpus = " ".join(evidence_map.get(i, "") for i in ok)
     bad_vals = ungrounded_numbers(claim_text, source_corpus) if ok else []
     return {"ok_ids": ok, "bad_ids": bad_ids, "ungrounded": bad_vals, "passed": bool(ok) and not bad_ids and not bad_vals}
+
+
+EVID_ID_RE = re.compile(r"\b(L\d+|M:[A-Za-z0-9_]+@[0-9T:Z-]+|C:[A-Za-z0-9_-]+)\b")
+CHANGE_VERB_RE = re.compile(r"(?i)\b(deploy(?:ed|ment)?|landed|pushed|released|change|commit|rollout|config)\b")
+
+
+def verify_postmortem_sources(text, culprit, onset_str, evidence_map):
+    """Source-specific verifier wired into postmortem output:
+    1. If a sentence mentions the culprit change id or deploy/change verbs with a timestamp, that timestamp must match the culprit change record (e.g. flags 'CHG-291 deployed at 14:58' when CHG-291 is at 14:52:54).
+    2. If a sentence explicitly cites evidence ids, numbers/units/timestamps in that sentence must match those cited sources.
+    """
+    issues = []
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text or "") if s.strip()]
+    culprit_id = culprit.get("id") if isinstance(culprit, dict) else None
+    culprit_ts_list = _extract_timestamps(str(culprit.get("ts", ""))) if isinstance(culprit, dict) else []
+    for sent in sentences:
+        # 1. Change-timestamp binding check
+        if culprit_id and culprit_ts_list:
+            mentions_change = (culprit_id in sent) or (CHANGE_VERB_RE.search(sent) and not re.search(r"(?i)\berror(s)?\s+began\b", sent))
+            if mentions_change:
+                for ts in _extract_timestamps(sent):
+                    if not _ts_grounded(ts, culprit_ts_list):
+                        issues.append("%s timestamp %s does not match source %s" % (culprit_id, ts, culprit_ts_list[0]))
+        # 2. Explicit citation source check
+        cited = EVID_ID_RE.findall(sent)
+        if cited:
+            chk = verify_claim_against_sources(sent, cited, evidence_map)
+            if not chk["passed"]:
+                if chk["bad_ids"]:
+                    issues.append("missing citations: " + ", ".join(chk["bad_ids"]))
+                if chk["ungrounded"]:
+                    issues.append("ungrounded in cited source: " + ", ".join(chk["ungrounded"][:4]))
+    return issues
 
 
 DENY = [r"\bdrop\s+(table|database)\b", r"\brm\s+-rf\b", r"\btruncate\b", r"\bflushall\b", r"\bmkfs\b", r"terraform\s+destroy",

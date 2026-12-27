@@ -94,7 +94,8 @@ class SQLiteRunStore:
                 ).fetchone()
         if not row:
             return None
-        if session_id is not None and row[1] and row[1] != session_id:
+        # Strict session ownership: if the run belongs to a session, requester MUST present the exact matching session_id
+        if row[1] and row[1] != (session_id or ""):
             return None
         return {
             "id": row[0],
@@ -111,10 +112,7 @@ class SQLiteRunStore:
     def delete(self, run_id, session_id=None):
         with self._lock:
             with self._connect() as conn:
-                if session_id:
-                    cur = conn.execute("DELETE FROM runs WHERE id = ? AND (session_id = ? OR session_id = '')", (run_id, session_id))
-                else:
-                    cur = conn.execute("DELETE FROM runs WHERE id = ?", (run_id,))
+                cur = conn.execute("DELETE FROM runs WHERE id = ? AND session_id = ?", (run_id, str(session_id or "")))
                 return cur.rowcount > 0
 
     def list_recent(self, limit=25, session_id=None):

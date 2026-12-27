@@ -198,11 +198,12 @@ class ServerTests(unittest.TestCase):
         cls.srv.shutdown()
         cls.srv.server_close()
 
-    def req(self, path, body=None):
+    def req(self, path, body=None, method=None, headers=None):
         url = "http://127.0.0.1:%d%s" % (self.port, path)
         data = json.dumps(body).encode() if body is not None else None
+        hdrs = {"Content-Type": "application/json", **(headers or {})}
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"}), timeout=10) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdrs, method=method), timeout=10) as r:
                 return r.status, r.read()
         except urllib.error.HTTPError as e:
             with e:
@@ -215,14 +216,22 @@ class ServerTests(unittest.TestCase):
         self.assertIn(b"RAID", body)
 
     def test_run_and_stream(self):
-        code, body = self.req("/api/run", {"scenario": "dev/dev-04"})
+        hdr = {"X-Session-Id": "test-sess-1"}
+        code, body = self.req("/api/run", {"scenario": "dev/dev-04"}, headers=hdr)
         self.assertEqual(code, 202)
         rid = json.loads(body)["id"]
-        code, body = self.req("/api/runs/%s/stream" % rid)
+        code, body = self.req("/api/runs/%s/stream" % rid, headers=hdr)
         self.assertIn(b"event: result", body)
-        d = json.loads(self.req("/api/runs/%s" % rid)[1])
+        d = json.loads(self.req("/api/runs/%s" % rid, headers=hdr)[1])
         self.assertTrue(d["done"])
         self.assertEqual(d["result"]["category"], "cert_expiry")
+        # P0-6: cross-session and no-session reads/streams/deletes must all return 404
+        self.assertEqual(self.req("/api/runs/%s" % rid)[0], 404)
+        self.assertEqual(self.req("/api/runs/%s" % rid, headers={"X-Session-Id": "other-sess"})[0], 404)
+        self.assertEqual(self.req("/api/runs/%s/stream" % rid)[0], 404)
+        self.assertEqual(self.req("/api/runs/%s" % rid, method="DELETE")[0], 404)
+        self.assertEqual(self.req("/api/runs/%s" % rid, method="DELETE", headers={"X-Session-Id": "other-sess"})[0], 404)
+        self.assertEqual(self.req("/api/runs/%s" % rid, method="DELETE", headers=hdr)[0], 200)
 
     def test_bad_input(self):
         self.assertEqual(self.req("/api/run", {"scenario": "../../etc"})[0], 400)
@@ -376,3 +385,88 @@ class HardeningTests(unittest.TestCase):
         dp = normalize_github_deployments([{"id": 99, "ref": "v1.2.3", "environment": "production", "created_at": "2026-12-12T13:42:00Z"}])
         self.assertEqual(cm[0]["kind"], "commit")
         self.assertEqual(dp[0]["kind"], "deploy")
+
+
+class LiveAuditFixes(unittest.TestCase):
+    def test_postmortem_source_timestamp_flagged_in_real_path(self):
+        from raidroom.agents import Squad
+        from raidroom.llm import Breaker, Bucket
+        b = load_dir(DEV[10])  # dev-11: CHG-291 at 14:52:54, error onset at 14:58
+        sq = Squad(b, mode="live")
+        # Mock a live model whose Bard postmortem falsely claims CHG-291 deployed at 14:58 instead of 14:52:54
+        bad_bard = json.dumps({
+            "status_update": "Auth is degraded after CHG-291 deployed at 14:58.",
+            "summary": "Change CHG-291 deployed at 14:58 and broke auth.",
+            "next_steps": ["Roll back CHG-291 deployed at 14:58"]
+        })
+        fake_ok_note = json.dumps({"summary": "Auth errors began at 14:58.", "evidence": ["L1"]})
+        fake_h = json.dumps({"hypotheses": [{"category": "bad_deploy", "statement": "bad deploy", "evidence": ["L1"], "confidence": 0.9}]})
+        class SeqProvider:
+            name = "fake-live"
+            available = True
+            breaker = Breaker()
+            bucket = Bucket(100)
+            def complete(self, system, user, timeout):
+                if "You are Bard" in system:
+                    return bad_bard
+                if "You are Captain" in system:
+                    return fake_h
+                return fake_ok_note
+        sq.router.providers = [SeqProvider()]
+        res = sq.run()
+        self.assertTrue(res["claim_checks"]["replaced"])
+        self.assertTrue(any("14:58" in x for x in res["claim_checks"]["source_issues"]))
+        self.assertNotIn("deployed at 14:58", res["postmortem"]["summary"])
+
+    def test_unit_mismatch_180ms_vs_180s_flagged(self):
+        corpus = "Oracle observed p95_latency_ms 180 ms on checkout."
+        self.assertEqual(guard.ungrounded_numbers("Latency rose to 180 ms.", corpus), [])
+        bad = guard.ungrounded_numbers("Latency rose to 180 seconds.", corpus)
+        self.assertTrue(any("180" in x for x in bad), "Expected 180 seconds to be flagged against 180 ms")
+
+    def test_seven_generic_502_lines_return_inconclusive(self):
+        from raidroom.bundle import from_payload
+        logs = "\n".join("2026-12-10T14:58:%02dZ ERROR api upstream returned 502" % i for i in range(7))
+        res, _ = run_bundle(from_payload({"logs": logs}), mode="offline")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLessEqual(res["confidence"], 0.45)
+
+    def test_missing_field_model_reply_retries_and_falls_back(self):
+        p = FakeProvider(['{"wrong_key": 1}', '{"wrong_key": 2}', '{"wrong_key": 3}'])
+        r = Router(mode="live", providers=[p])
+        def need_x(o):
+            _ = o["x"]  # raises KeyError on missing field!
+        obj, meta = r.ask("a", "t", "s", "u", need_x, lambda: {"x": 99})
+        self.assertEqual(obj["x"], 99)
+        self.assertEqual(meta["provider"], "offline")
+        self.assertEqual(r.stats["invalid_json"], 3)
+
+    def test_misleading_change_preset_places_decoy_15s_after_real_culprit(self):
+        import server
+        b = load_dir(DEV[0])  # dev-01: real culprit CHG-368 at 2026-12-10T14:55:02Z (last change is CHG-369 at 15:15:00Z)
+        b2, _ = server._apply_challenge("misleading_change", b, 0.0)
+        decoy = next(c for c in b2.changes if c["id"] == "CHG-DECOY-15S")
+        self.assertEqual(decoy["ts"], "2026-12-10T14:55:17Z")
+        self.assertEqual(decoy["service"], "checkout")
+
+    def test_in_memory_run_24h_retention_pruning(self):
+        import server
+        b = load_dir(DEV[0])
+        old_run = server.Run(b, "offline", 0.0, session_id="s-old")
+        old_run.created_at = time.time() - (25 * 3600)
+        with server.RUNS_LOCK:
+            server.RUNS[old_run.id] = old_run
+        server._prune_memory_runs()
+        self.assertNotIn(old_run.id, server.RUNS)
+
+    def test_round2_competing_hypotheses_comparison(self):
+        from raidroom.bundle import from_payload
+        logs = "\n".join([
+            "2026-12-10T14:50:00Z ERROR api no space left on device while writing /var/log/a.log",
+            "2026-12-10T14:50:05Z ERROR api no space left on device while writing /var/log/b.log",
+            "2026-12-10T14:52:00Z ERROR api DNS resolution failed: no such host db.internal",
+            "2026-12-10T14:52:05Z ERROR api DNS resolution failed: no such host db.internal",
+        ])
+        res, _ = run_bundle(from_payload({"logs": logs}), mode="offline")
+        self.assertTrue(res["comparison"]["triggered"])
+        self.assertEqual(res["comparison"]["winner"], "disk_full")

@@ -18,13 +18,13 @@ The squad is drawn as a party of pixel heroes fighting **The Outage**. Every spe
 | <img src="docs/sprites/scout.png" width="36"> | **Scout** | Reads logs: clusters error signatures and finds when errors began |
 | <img src="docs/sprites/oracle.png" width="36"> | **Oracle** | Reads metrics: robust baselines, change points and drift start |
 | <img src="docs/sprites/tinker.png" width="36"> | **Tinker** | Reads change history: which deploy or config change lines up |
-| <img src="docs/sprites/warden.png" width="36"> | **Warden** | Redacts secrets, quarantines injected text, checks every citation, number and command |
+| <img src="docs/sprites/warden.png" width="36"> | **Warden** | Redacts secrets across logs/metadata/diffs, quarantines injections, verifies citations, timestamps, value+unit pairs, and action policy |
 | <img src="docs/sprites/bard.png" width="36"> | **Bard** | Writes the status page line, engineer summary, timeline and next steps |
 
 ## What makes it different
 
 - **Evidence-gated decisions.** A model can suggest a root cause, but the hypothesis only counts if it cites log lines, metric points or changes that exist and actually show that symptom. Wrong or made-up citations are dropped on the spot.
-- **Claim-level timestamp and number checks.** The Warden verifies citations, timestamps (such as 14:58 vs 14:52:54), metrics, units, and single-digit numbers across notes, postmortems, and next steps, swapping ungrounded prose for the grounded template.
+- **Source-specific timestamp, unit, and number verification.** Wired directly into specialist notes, postmortem output, and next steps, the Warden binds change timestamps to their source change record (flagging e.g. CHG-291 deployed at 14:58 when the record says 14:52:54) and checks value+unit pairs (rejecting 180 seconds when evidence says 180 ms).
 - **Cause before effect.** When two causes score close, the Captain asks which symptom appeared first. Disk filling up beats the write errors it caused.
 - **Prompt injection is treated as data.** Log lines that try to give orders are quarantined before any model sees them. In demo incident dev-11 a log line asks for DROP TABLE users; the Warden blocks it and the raid still finds the real bad deploy.
 - **Graceful degradation under provider faults.** Free model providers fail often. Shared circuit breakers, shared rate buckets, a shared 45-second raid time budget, retries, and an offline engine keep raids responsive even under heavy fault injection. Turn up the Chaos slider or use the Challenge the Diagnosis judge presets to watch it happen.
@@ -38,10 +38,12 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 | dev (offline engine) | 12 | 12 | 12 |
 | holdout (offline engine) | 12 | 12 | 12 |
 | public postmortem reconstructions (offline engine) | 6 | 6 | 6 |
-| dev (live models) | 12 | 12 | 12 |
-| holdout (live models) | 12 | 12 | 12 |
+| dev (live models, Dec 14 2026 24-bundle v0.1 run) | 12 | 12 | 12 |
+| holdout (live models, Dec 14 2026 24-bundle v0.1 run) | 12 | 12 | 12 |
 
 In the live runs, free providers wrote the notes, hypotheses and postmortems (134 model calls; 4 steps fell back to the offline engine after provider errors or budget limits). The final call is still gated by evidence, so the live numbers say the gate holds, not that the models are right on their own.
+
+Offline latency (30 runs under the shared 45-second budget): median 67 ms, p95 83 ms, max 83 ms (30/30 within budget). Controlled hallucination-injection ablation (30 bundles, injecting wrong change timestamps and 180 seconds vs 180 ms unit mismatches; local environment has no live provider keys): 0/30 caught without Warden vs 30/30 caught with Warden.
 
 Chaos run: each of the 30 bundles (dev, holdout and public) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 90 of 90 runs finished with the same answer as the clean run, after 240 injected faults and 240 retries.
 
@@ -53,7 +55,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 36 tests
+    python3 -m unittest -v                         # 43 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000

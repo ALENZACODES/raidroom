@@ -225,7 +225,7 @@ class Router:
                     validate(obj)
                     p.breaker.ok()
                     return obj, {"provider": p.name, "attempts": attempts}
-                except ValueError as e:
+                except (ValueError, KeyError, TypeError, AttributeError) as e:
                     self._bump("invalid_json")
                     self.emit(agent, "retry", "%s returned invalid JSON for %s (%s)" % (p.name, task, e), {"provider": p.name})
                     if tries < 2:

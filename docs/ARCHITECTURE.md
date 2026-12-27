@@ -60,7 +60,7 @@ The squad is stateless apart from the run record, so more web instances can sit 
 ## 6. How to test it
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                 # 36 tests, no network needed
+    python3 -m unittest -v                 # 43 tests, no network needed
     python3 -m raidroom eval               # accuracy on 30 bundles (12 dev, 12 holdout, 6 public postmortem reconstructions) plus the chaos run
     python3 -m raidroom run scenarios/dev/dev-11
     PORT=8000 python3 server.py            # open http://localhost:8000
@@ -82,4 +82,7 @@ For live models, set COHERE_API_KEY, ZAI_API_KEY or OPENROUTER_API_KEY (any one 
 - **Claim-level verification:** Warden verifies citations, timestamps (`HH:MM` / `HH:MM:SS`), units, and single-digit numbers across notes, postmortem summaries, and `next_steps`.
 - **Privacy & persistence:** Warden redacts secrets, emails, card numbers, and IPv4 addresses across logs, incident metadata, and change diffs before tools or models run. Runs are stored in SQLite WAL mode isolated by browser session (`X-Session-Id`), retained for 24 hours, and deletable via `DELETE /api/runs/<id>`. Live model mode requires explicit `provider_consent: true`.
 - **Live connectors & judge presets:** Built-in `urllib.request` connectors fetch live GitHub deployments vs commits (`/api/connectors/github`) and Prometheus `query_range` metrics (`/api/connectors/prometheus`, with SSRF protection). The UI includes 4 "Challenge the diagnosis" judge presets (misleading change, missing metric, conflicting symptoms, model failure), a Skip button, immediate result rendering, and a Reduced Motion toggle.
-- **Verification:** 36 unit/integration tests pass (`python3 -m unittest`); offline eval scores 12/12 on `dev`, 12/12 on `holdout`, 6/6 on `public`, and 90/90 on 30% chaos fault injection (240 faults injected, 240 retries) under the shared 45-second budget.
+- **Verification:** 43 unit/integration tests pass (`python3 -m unittest`); offline eval scores 12/12 on `dev`, 12/12 on `holdout`, 6/6 on `public`, and 90/90 on 30% chaos fault injection (240 faults injected, 240 retries) under the shared 45-second budget.
+
+- **Round 2 competing-hypothesis comparison & source-specific postmortem checks:** When the top two hypotheses score within 25%, Captain runs a targeted second investigation round comparing first-seen timestamps, metric corroboration, and matched changes, returning a structured `comparison` object rendered in the Evidence tab. Postmortem prose and `next_steps` pass through `verify_postmortem_sources` (catching change-timestamp mismatches like 14:58 vs 14:52:54) and unit-aware value checks (catching 180 seconds vs 180 ms). Generic HTTP 5xx lines alone without a code exception, matching deploy, or metric anomaly return `inconclusive`.
+- **Latency & ablation:** Under the shared 45 s raid budget, the 30-bundle offline eval runs in 67 ms median / 83 ms p95 (30/30 within budget). Controlled hallucination-injection ablation catches 30/30 injected timestamp/unit errors with Warden vs 0/30 without.
