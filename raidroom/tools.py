@@ -201,12 +201,17 @@ def symptom_hits(text):
     return [cat for cat, pats in SYMPTOMS.items() if any(re.search(p, t) for p in pats)]
 
 
-def score_categories(log_res, metric_res):
+def score_categories(log_res, metric_res, target_service=None):
     scores = defaultdict(float)
     support = defaultdict(list)
+    affected = set()
+    if target_service:
+        affected.add(target_service)
     for s in log_res["signatures"]:
         if log_res["onset"] and s["new_after_onset"] < 0.6:
             continue
+        if s.get("service"):
+            affected.add(s["service"])
         for cat in symptom_hits(s["sample"] + " " + s["signature"]):
             w = math.log1p(s["count"]) * (1.0 if s["level"] in ("ERROR", "FATAL", "CRITICAL") else 0.7)
             if cat == "bad_deploy":
@@ -214,6 +219,9 @@ def score_categories(log_res, metric_res):
             scores[cat] += w
             support[cat] += s["evidence"][:2]
     for a in metric_res:
+        msvc = a.get("service") or ""
+        if affected and msvc and msvc not in affected:
+            continue  # ignore metric anomalies on unrelated services
         for cat, pairs in CORROBORATE.items():
             if (a["metric"], a["direction"]) in pairs and cat in scores:
                 scores[cat] += 2.0

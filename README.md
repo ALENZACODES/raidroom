@@ -24,7 +24,7 @@ The squad is drawn as a party of pixel heroes fighting **The Outage**. Every spe
 ## What makes it different
 
 - **Evidence-gated decisions.** A model can suggest a root cause, but the hypothesis only counts if it cites log lines, metric points or changes that exist and actually show that symptom. Wrong or made-up citations are dropped on the spot.
-- **Source-specific timestamp, unit, and number verification.** Wired directly into specialist notes, postmortem output, and next steps, the Warden binds change timestamps to their source change record (flagging e.g. CHG-291 deployed at 14:58 when the record says 14:52:54) and checks value+unit pairs (rejecting 180 seconds when evidence says 180 ms).
+- **Source-specific timestamp, metric-binding, unit, and runbook verification.** Wired directly into specialist notes, postmortem output, and next steps, the Warden binds change timestamps to their source change record (flagging CHG-291 deployed at 14:58 when the record says 14:52:54), binds each value and unit to its own metric family (rejecting "Latency reached 92 ms" against 180 ms latency and 92% CPU), restricts metric corroboration and error onset to affected services across all 14 categories, and checks model-written next steps against the approved runbook.
 - **Cause before effect.** When two causes score close, the Captain asks which symptom appeared first. Disk filling up beats the write errors it caused.
 - **Prompt injection is treated as data.** Log lines that try to give orders are quarantined before any model sees them. In demo incident dev-11 a log line asks for DROP TABLE users; the Warden blocks it and the raid still finds the real bad deploy.
 - **Graceful degradation under provider faults.** Free model providers fail often. Shared circuit breakers, shared rate buckets, a shared 45-second raid time budget, retries, and an offline engine keep raids responsive even under heavy fault injection. Turn up the Chaos slider or use the Challenge the Diagnosis judge presets to watch it happen.
@@ -43,7 +43,7 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 
 In the live runs, free providers wrote the notes, hypotheses and postmortems (134 model calls; 4 steps fell back to the offline engine after provider errors or budget limits). The final call is still gated by evidence, so the live numbers say the gate holds, not that the models are right on their own.
 
-Offline latency (30 runs under the shared 45-second budget): median 67 ms, p95 82 ms, max 83 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 timestamp-only errors caught, 30/30 unit-only errors caught (including percentage and ms/seconds mismatches), and 30/30 correct controls accepted (0 false positives, including sentences naming both deploy time and error onset).
+Offline latency (30 runs under the shared 45-second budget, matching eval/results-offline.json): median 72 ms, p95 86 ms, max 90 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
 
 Chaos run: each of the 30 bundles (dev, holdout and public) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 90 of 90 runs finished with the same answer as the clean run, after 240 injected faults and 240 retries.
 
@@ -55,7 +55,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 50 tests
+    python3 -m unittest -v                         # 56 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000

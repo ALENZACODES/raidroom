@@ -181,7 +181,8 @@ class Squad:
 
         if not svc and lres["erroring_services"]:
             svc = lres["erroring_services"][0][0]
-        onset = lres["onset"] or (mres[0]["onset"] if mres else None)
+        rel_mres = [a for a in mres if not svc or not a.get("service") or a.get("service") == svc]
+        onset = lres["onset"] or (rel_mres[0]["onset"] if rel_mres else None)
         services = {svc} | {s for s, _ in lres["erroring_services"][:2]}
         ranked = []
         if b.changes:
@@ -197,7 +198,7 @@ class Squad:
         with ThreadPoolExecutor(max_workers=3) as ex:
             if b.logs:
                 top = sigs[:3]
-                facts = "\n".join("%s %s count %d first=%s ids=%s: %s" % (s["service"], s["level"], s["count"], tools.hhmm(s["first_ts"]), ",".join(s["evidence"][:2]), s["sample"]) for s in top)
+                facts = "\n".join("%s %s %d lines first=%s ids=%s: %s" % (s["service"], s["level"], s["count"], tools.hhmm(s["first_ts"]), ",".join(s["evidence"][:2]), s["sample"]) for s in top)
                 off = "Top new signature: %s on %s, %d lines since %s." % (top[0]["sample"][:120], top[0]["service"], top[0]["count"], tools.hhmm(lres["onset"])) if top else "No warning or error lines found."
                 jobs.append(ex.submit(self.note, "scout", "log analyst", "onset=%s\n%s" % (tools.hhmm(lres["onset"]), facts), [s["evidence"][0] for s in top[:2]], off))
             if b.metrics:
@@ -212,7 +213,7 @@ class Squad:
             notes = [j.result() for j in jobs]
 
         # Captain: rule scores, then hypotheses
-        scores, support = tools.score_categories(lres, mres)
+        scores, support = tools.score_categories(lres, mres, target_service=svc)
         rank = sorted(scores.items(), key=lambda kv: -kv[1])
         self.emit("captain", "tool_result", "Rule scores: " + ", ".join("%s %.1f" % (k, v) for k, v in rank[:4]) if rank else "No category matched", {"scores": scores})
         comparison = {"triggered": False, "candidates": [], "winner": None, "reason": None}
@@ -303,7 +304,7 @@ class Squad:
         rules_top = rank[0][0] if rank else None
         choice, why = rules_top, "rule scores"
         err_sigs = [s for s in sigs if s["level"] in ("ERROR", "FATAL", "CRITICAL")]
-        if not err_sigs and not mres:
+        if not err_sigs and not rel_mres:
             choice, why = "no_incident", "no error lines or metric anomalies detected"
         elif not rank or (rank[0][1] < 1.2 and not any(e.startswith("M:") for e in support.get(rank[0][0], []))):
             choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
@@ -350,7 +351,7 @@ class Squad:
 
         # Tinker: link a change using diff-to-symptom ranking (abstain if inconclusive/no_incident or ambiguous)
         drift = None
-        for a_m in mres:
+        for a_m in rel_mres:
             if (a_m["metric"], a_m["direction"]) in tools.CORROBORATE.get(choice or "", []):
                 drift = a_m["drift_start"] if drift is None else min(drift, a_m["drift_start"])
         culprit = tools.link_change(choice, ranked, onset, drift, log_signatures=sigs) if choice not in (None, "no_incident", "inconclusive") else None
@@ -416,8 +417,11 @@ class Squad:
         checked_steps = []
         for step in [str(s)[:160] for s in pobj.get("next_steps", [])][:6]:
             bad_step = guard.ungrounded_numbers(step, corpus) + guard.verify_postmortem_sources(step, culprit, tools.hhmm(onset), self.evidence)
+            ok_rb, rb_why = guard.verify_next_step(step, actions, choice, culprit_kind=culprit_kind)
             if bad_step:
                 self.emit("warden", "guard", "Dropped next step with ungrounded number/timestamp (%s)" % ", ".join(bad_step[:3]))
+            elif not ok_rb:
+                self.emit("warden", "guard", "Dropped next step not permitted by runbook (%s): %s" % (rb_why, step[:80]))
             else:
                 checked_steps.append(step)
         pobj["next_steps"] = checked_steps or off_steps

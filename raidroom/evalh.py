@@ -39,12 +39,16 @@ def score(path, **kw):
 
 def _run_paired_ablation(paths):
     """Real paired verification tests across all labelled bundles:
-    - timestamp_only_error: wrong deploy time (onset time attributed to deploy) -> Warden catch rate.
-    - unit_only_error: wrong unit ('180 seconds' vs '180 ms', or '92 ms' vs '92%') -> Warden catch rate.
-    - correct_control: accurate sentence naming BOTH real deploy time AND error onset + exact unit -> acceptance rate (0 false positives).
+    - timestamp_elsewhere_caught: wrong deploy timestamp using the error-onset timestamp that ALSO appears in the evidence.
+    - unit_only_error_caught: wrong unit ('180 seconds' vs '180 ms').
+    - metric_value_swap_caught: cross-metric swap ('Latency reached 92 ms' vs 180 ms latency and 92% cpu).
+    - percentage_swap_caught: percentage swap ('CPU hit 180%' vs 180 ms latency and 92% cpu).
+    - cross_service_mixup_blocked: 1 api disk error + unrelated mailer disk_pct spike stays inconclusive.
+    - correct_control_accepted: accurate sentence naming BOTH real deploy time AND error onset + exact units & metrics (0 false positives).
     """
+    from .bundle import from_payload
     n = len(paths)
-    ts_caught = unit_caught = ctrl_accepted = 0
+    ts_elsewhere = unit_caught = metric_swap = pct_swap = xsvc_blocked = ctrl_accepted = 0
     for p in paths:
         b = load_dir(p)
         res, _ = run_bundle(b, mode="offline", deadline_s=DEFAULT_DEADLINE_S)
@@ -52,32 +56,48 @@ def _run_paired_ablation(paths):
         c_obj = next((c for c in b.changes if c.get("id") == cid), {"id": cid, "ts": "2026-12-10T14:52:54Z"})
         real_ts = (c_obj.get("ts") or "2026-12-10T14:52:54Z")[11:16]
         onset_hm = str(res.get("onset") or "2026-12-10T14:58:00Z")[11:16]
-        wrong_ts = "23:59" if real_ts != "23:59" else "22:58"
-        corpus = "Change %s landed at %s. Errors began at %s. Latency p95_latency_ms 180 ms, cpu 92%%." % (cid, c_obj.get("ts", ""), onset_hm)
+        if onset_hm == real_ts:
+            onset_hm = "14:59" if real_ts != "14:59" else "14:58"
+        corpus = "Change %s landed at %s. Errors began at %s. Latency p95_latency_ms 180 ms, cpu_pct 92%%." % (cid, c_obj.get("ts", ""), onset_hm)
         ev_map = {"C:" + cid: "%s %s" % (cid, c_obj.get("ts", ""))}
 
-        # 1. Timestamp-only error
-        bad_ts_sent = "Change %s deployed at %s." % (cid, wrong_ts)
-        if guard.ungrounded_numbers(bad_ts_sent, corpus) or guard.verify_postmortem_sources(bad_ts_sent, c_obj, onset_hm, ev_map):
-            ts_caught += 1
+        # 1. Wrong timestamp that appears elsewhere in evidence (onset time attributed to deploy)
+        bad_ts_sent = "Change %s deployed at %s." % (cid, onset_hm)
+        if guard.verify_postmortem_sources(bad_ts_sent, c_obj, onset_hm, ev_map):
+            ts_elsewhere += 1
 
-        # 2. Unit-only error (180 seconds when evidence has 180 ms)
-        bad_unit_sent = "Latency reached 180 seconds."
-        if guard.ungrounded_numbers(bad_unit_sent, corpus):
+        # 2. Unit-only error (180 seconds vs 180 ms)
+        if guard.ungrounded_numbers("Latency reached 180 seconds.", corpus):
             unit_caught += 1
 
-        # 3. Correct control (names BOTH real deploy time and error onset + exact units)
+        # 3. Metric-value swap (Latency reached 92 ms vs 180 ms latency & 92% cpu)
+        if guard.ungrounded_numbers("Latency reached 92 ms.", corpus):
+            metric_swap += 1
+
+        # 4. Percentage swap (CPU hit 180% vs 180 ms latency & 92% cpu)
+        if guard.ungrounded_numbers("CPU hit 180%.", corpus):
+            pct_swap += 1
+
+        # 5. Cross-service mix-up (1 api disk error + unrelated mailer disk_pct spike -> inconclusive)
+        mrows = ["ts,service,metric,value"] + ["2026-12-10T14:%02d:00Z,mailer,disk_pct,%.1f" % (40 + m, 98.0 if m >= 15 else 50.0) for m in range(20)]
+        xb = from_payload({"incident": {"service": "api"}, "logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device", "metrics": "\n".join(mrows)})
+        xres, _ = run_bundle(xb, mode="offline", deadline_s=DEFAULT_DEADLINE_S)
+        if xres["category"] == "inconclusive":
+            xsvc_blocked += 1
+
+        # 6. Correct control (names BOTH deploy time and onset + exact units & metrics)
         ok_sent = "Change %s landed at %s and errors began at %s with 180 ms latency and 92%% cpu." % (cid, real_ts, onset_hm)
-        u_iss = guard.ungrounded_numbers(ok_sent, corpus)
-        s_iss = guard.verify_postmortem_sources(ok_sent, c_obj, onset_hm, ev_map)
-        if not u_iss and not s_iss:
+        if not guard.ungrounded_numbers(ok_sent, corpus) and not guard.verify_postmortem_sources(ok_sent, c_obj, onset_hm, ev_map):
             ctrl_accepted += 1
 
     return {
         "n": n,
         "live_keys_present": any(os.environ.get(k) for k in ("COHERE_API_KEY", "ZAI_API_KEY", "OPENROUTER_API_KEY")),
-        "timestamp_only_error_caught": ts_caught,
+        "timestamp_elsewhere_caught": ts_elsewhere,
         "unit_only_error_caught": unit_caught,
+        "metric_value_swap_caught": metric_swap,
+        "percentage_swap_caught": pct_swap,
+        "cross_service_mixup_blocked": xsvc_blocked,
         "correct_control_accepted": ctrl_accepted,
         "false_positives": n - ctrl_accepted,
     }
@@ -121,9 +141,10 @@ def run_eval(a):
     if not a.live and all_paths:
         abl = _run_paired_ablation(all_paths)
         report["ablation"] = abl
-        lines.append("paired   timestamp-only caught %d/%d | unit-only caught %d/%d | correct control accepted %d/%d (false positives %d; live_keys=%s)" % (
-            abl["timestamp_only_error_caught"], abl["n"], abl["unit_only_error_caught"], abl["n"],
-            abl["correct_control_accepted"], abl["n"], abl["false_positives"], abl["live_keys_present"]))
+        lines.append("paired   ts-elsewhere %d/%d | unit %d/%d | metric-swap %d/%d | pct-swap %d/%d | x-service %d/%d | control %d/%d (fp %d; live_keys=%s)" % (
+            abl["timestamp_elsewhere_caught"], abl["n"], abl["unit_only_error_caught"], abl["n"],
+            abl["metric_value_swap_caught"], abl["n"], abl["percentage_swap_caught"], abl["n"],
+            abl["cross_service_mixup_blocked"], abl["n"], abl["correct_control_accepted"], abl["n"], abl["false_positives"], abl["live_keys_present"]))
     if not a.live and a.chaos_runs:
         paths = sorted(glob.glob(os.path.join(ROOT, "*", "*")))
         runs = same = faults = retries = 0

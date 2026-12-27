@@ -239,6 +239,125 @@ class ServerTests(unittest.TestCase):
         self.assertEqual(self.req("/../server.py")[0], 404)
 
 
+
+    def test_p0_1_unrelated_service_metric_does_not_corroborate_any_category(self):
+        # P0-1: 1 api disk error + unrelated mailer disk_pct spike must stay inconclusive (not disk_full 0.95)
+        mrows = ["ts,service,metric,value"] + [
+            "2026-12-10T14:%02d:00Z,mailer,disk_pct,%.1f" % (40 + m, 98.0 if m >= 15 else 50.0) for m in range(20)
+        ]
+        b = from_payload({
+            "incident": {"service": "api"},
+            "logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device",
+            "metrics": "\n".join(mrows),
+        })
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLess(res["confidence"], 0.6)
+
+        # Also verify across multiple other categories in score_categories directly
+        cases = [
+            ("disk_full", "2026-12-10T14:58:00Z ERROR api no space left on device", "disk_pct", 98.0),
+            ("memory_leak", "2026-12-10T14:58:00Z ERROR api OutOfMemoryError heap usage critical", "mem_pct", 96.0),
+            ("db_pool_exhaustion", "2026-12-10T14:58:00Z ERROR api pool exhausted acquiring connection", "db_conn_in_use", 99.0),
+            ("cache_stampede", "2026-12-10T14:58:00Z ERROR api cache miss storm rebuilding cache", "cpu_pct", 96.0),
+            ("upstream_rate_limit", "2026-12-10T14:58:00Z ERROR api upstream returned 429 too many requests", "upstream_429", 180.0),
+            ("queue_backlog", "2026-12-10T14:58:00Z ERROR api consumer lag growing queue depth exceeded", "queue_depth", 5000.0),
+            ("thread_pool_exhaustion", "2026-12-10T14:58:00Z ERROR api thread pool exhausted rejected execution", "active_threads", 256.0),
+            ("feature_flag_rollout", "2026-12-10T14:58:00Z ERROR api canary flag rollout percentage invalid", "error_rate_pct", 25.0),
+            ("network_partition", "2026-12-10T14:58:00Z ERROR api split brain quorum lost heartbeat timeout", "packet_loss_pct", 45.0),
+        ]
+        for cat, logline, metric, peak in cases:
+            m_unrel = [{"ts": "2026-12-10T14:%02d:00Z" % (40 + m), "service": "mailer", "metric": metric, "value": peak if m >= 15 else 10.0} for m in range(20)]
+            m_rel = [{"ts": "2026-12-10T14:%02d:00Z" % (40 + m), "service": "api", "metric": metric, "value": peak if m >= 15 else 10.0} for m in range(20)]
+            lr = tools.log_scan([logline])
+            sc_unrel, _ = tools.score_categories(lr, tools.metric_scan(m_unrel), target_service="api")
+            sc_rel, _ = tools.score_categories(lr, tools.metric_scan(m_rel), target_service="api")
+            self.assertGreater(sc_rel.get(cat, 0.0), sc_unrel.get(cat, 0.0) + 1.5, "Unrelated service metric corroborated %s" % cat)
+
+    def test_p0_2_model_next_steps_checked_against_approved_runbook(self):
+        # P0-2: Mocked live model returns 'Roll back' and 'Restart all pods' on a disk_full incident with no linked deployment
+        b = load_dir("scenarios/dev/dev-05")
+        b.changes = []
+
+        class MockRouter:
+            def __init__(self):
+                self.live = True
+                self.providers = []
+                self.stats = {"calls": 0, "fallbacks": 0, "template_replacements": 0}
+                self.used = ["mock"]
+                self.fallbacks = 0
+                self.calls = 0
+
+            def ask(self, agent, task, system, user, validate, fallback, **kw):
+                self.calls += 1
+                if agent == "bard":
+                    return {
+                        "status_update": "Investigating disk full errors on service volume.",
+                        "summary": "Disk full on service volume.",
+                        "timeline": ["Errors began on service volume."],
+                        "next_steps": [
+                            "Roll back the latest deployment immediately.",
+                            "Restart all pods across the cluster.",
+                        ],
+                    }, {"provider": "mock", "model": "mock", "latency_ms": 5, "fallback": False}
+                return fallback(), {"provider": "offline", "model": "deterministic", "latency_ms": 0, "fallback": False}
+
+        from raidroom.agents import Squad
+        sq = Squad(b, mode="live")
+        sq.router = MockRouter()
+        res = sq.run()
+        joined = " ".join(res["postmortem"]["next_steps"]).lower()
+        self.assertNotIn("roll back", joined)
+        self.assertNotIn("restart all pods", joined)
+        self.assertTrue(any("not permitted by runbook" in e.get("text", "").lower() for e in sq.events))
+
+    def test_p1_3_metric_value_unit_binding(self):
+        # P1-3: 'Latency reached 92 ms' must fail against evidence with 180 ms latency and 92% CPU
+        corpus = "Latency p95_latency_ms 180 ms, cpu_pct 92%."
+        self.assertTrue(guard.ungrounded_numbers("Latency reached 92 ms.", corpus))
+        self.assertTrue(guard.ungrounded_numbers("CPU hit 180%.", corpus))
+        self.assertEqual(guard.ungrounded_numbers("Latency reached 180 ms and CPU hit 92%.", corpus), [])
+
+    def test_p1_4_onset_only_from_related_service(self):
+        # P1-4: Unrelated service metric spike must never supply incident onset
+        mrows = ["ts,service,metric,value"]
+        for m in range(20):
+            mrows.append("2026-12-10T14:%02d:00Z,mailer,cpu_pct,%.1f" % (40 + m, 99.0 if m >= 8 else 20.0))
+            mrows.append("2026-12-10T14:%02d:00Z,api,cpu_pct,%.1f" % (40 + m, 98.0 if m >= 16 else 20.0))
+        b = from_payload({"incident": {"service": "api"}, "logs": "2026-12-10T14:40:00Z INFO api healthcheck ok", "metrics": "\n".join(mrows)})
+        res, _ = run_bundle(b, mode="offline")
+        self.assertIsNotNone(res["onset"])
+        self.assertIn("14:56", res["onset"])
+
+        # If ONLY mailer spikes and api has no errors/metrics, onset must be None (no_incident)
+        mrows2 = ["ts,service,metric,value"] + [
+            "2026-12-10T14:%02d:00Z,mailer,cpu_pct,%.1f" % (40 + m, 99.0 if m >= 8 else 20.0) for m in range(20)
+        ]
+        b2 = from_payload({"incident": {"service": "api"}, "logs": "2026-12-10T14:40:00Z INFO api healthcheck ok", "metrics": "\n".join(mrows2)})
+        res2, _ = run_bundle(b2, mode="offline")
+        self.assertEqual(res2["category"], "no_incident")
+        self.assertIsNone(res2["onset"])
+
+    def test_p1_6_conflicting_symptoms_triggers_round2_on_all_public_bundles(self):
+        import server as srv
+        for p in sorted(glob.glob("scenarios/public/*")):
+            b = load_dir(p)
+            b2, _ = srv._apply_challenge("conflicting_symptoms", b, 0.0)
+            res, _ = run_bundle(b2, mode="offline")
+            self.assertTrue(res["comparison"]["triggered"], "Round 2 did not trigger on %s" % p)
+
+    def test_p2_8_offline_note_template_no_spurious_guard_warning(self):
+        # P2-8: Uploaded logs must not trigger a false Warden number-check warning on Scout's offline note
+        lines = [
+            "2026-12-10T14:58:%02dZ ERROR api connection pool exhausted waiting for db slot" % i
+            for i in range(7)
+        ]
+        b = from_payload({"incident": {"service": "api"}, "logs": "\n".join(lines)})
+        _, events = run_bundle(b, mode="offline")
+        scout_guard = [e for e in events if e.get("agent") == "warden" and e.get("kind") == "guard" and "scout" in e.get("summary", "").lower()]
+        self.assertEqual(scout_guard, [], "Spurious Warden guard warning on offline note: %s" % scout_guard)
+
+
 if __name__ == "__main__":
     unittest.main()
 

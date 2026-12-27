@@ -138,23 +138,25 @@ def _apply_challenge(preset, bundle, chaos):
         target_sc = top_sc * 0.90
         best_extra = []
         best_ratio = 0.0
+        # Anchor competing errors 1 minute after detected log onset (so they count as new_after_onset >= 0.6)
+        _t_anchor = (_lr["onset"] + timedelta(minutes=1)) if _lr.get("onset") else t_base
         for n_sigs in (1, 2, 3, 4, 5, 6):
-            for per_sig in (15, 35, 60):
+            for per_sig in (6, 12, 20, 35, 60):
                 cand = []
                 idx_t = 0
                 for tmpl in templates[:n_sigs]:
                     for _ in range(per_sig):
-                        cand.append("%s.000Z ERROR %s %s" % ((t_base + timedelta(seconds=idx_t)).strftime("%Y-%m-%dT%H:%M:%S"), svc, tmpl))
+                        cand.append("%s.000Z ERROR %s %s" % ((_t_anchor + timedelta(seconds=idx_t)).strftime("%Y-%m-%dT%H:%M:%S"), svc, tmpl))
                         idx_t += 1
-                _sc2, _ = _tools.score_categories(_tools.log_scan(list(bundle.logs) + cand), _mr)
+                _sc2, _ = _tools.score_categories(_tools.log_scan(list(bundle.logs) + cand), _mr, target_service=svc)
                 vals = sorted(_sc2.values(), reverse=True)
                 ratio = (vals[1] / vals[0]) if len(vals) >= 2 and vals[0] > 0 else 0.0
                 if ratio > best_ratio:
                     best_ratio = ratio
                     best_extra = cand
-                if ratio >= 0.80:
+                if ratio >= 0.82:
                     break
-            if best_ratio >= 0.80:
+            if best_ratio >= 0.82:
                 break
         extra = best_extra
         bundle.logs = list(bundle.logs) + extra

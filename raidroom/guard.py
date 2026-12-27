@@ -175,7 +175,102 @@ def ungrounded_numbers(text, corpus):
             continue
         if n not in bad and not any(b.startswith(n + " ") for b in bad):
             bad.append(n)
+    for mb in _check_metric_value_binding(text, corpus):
+        if mb not in bad:
+            bad.append(mb)
     return bad
+
+
+
+METRIC_FAMILIES = {
+    "latency": r"\b(latency|p95|p99|p50|response\s+time|dur|duration|p95_latency_ms)\b",
+    "cpu": r"\b(cpu|cpu_pct|processor)\b",
+    "memory": r"\b(mem|memory|mem_pct|heap|ram|rss)\b",
+    "disk": r"\b(disk|disk_pct|storage|volume|enospc)\b",
+    "error_rate": r"\b(error\s+rate|error_rate|error_rate_pct|5xx\s+rate)\b",
+    "cache_hit": r"\b(cache\s+hit|cache_hit|cache_hit_pct|hit\s+ratio)\b",
+    "queue": r"\b(queue|queue_depth|consumer_lag|backlog|lag)\b",
+    "threads": r"\b(thread|threads|active_threads|worker\s+pool)\b",
+    "packet_loss": r"\b(packet\s+loss|packet_loss_pct)\b",
+}
+
+
+def _metric_values_in_corpus(corpus):
+    """Map each metric family mentioned in corpus to numeric values bound to that metric (stopping at clause/metric boundaries)."""
+    clean = TS_RE.sub(" ", corpus or "")
+    by_fam = {k: set() for k in METRIC_FAMILIES}
+    for cl in re.split(r"(?:[,;.!?\n]|\band\b|\bwhile\b)", clean, flags=re.I):
+        cl = cl.strip()
+        if not cl:
+            continue
+        fams = [f for f, pat in METRIC_FAMILIES.items() if re.search(pat, cl, re.I)]
+        if len(fams) == 1:
+            fam = fams[0]
+            for v in NUM.findall(cl):
+                vn = v.replace(",", "")
+                by_fam[fam].add(vn)
+                if "." in vn:
+                    by_fam[fam].add(vn.split(".")[0])
+        elif len(fams) > 1:
+            hits = []
+            for f in fams:
+                for m in re.finditer(METRIC_FAMILIES[f], cl, re.I):
+                    hits.append((m.start(), m.end(), f))
+            hits.sort()
+            for i, (st, en, f) in enumerate(hits):
+                nxt = hits[i + 1][0] if i + 1 < len(hits) else len(cl)
+                for v in NUM.findall(cl[st:nxt]):
+                    vn = v.replace(",", "")
+                    by_fam[f].add(vn)
+                    if "." in vn:
+                        by_fam[f].add(vn.split(".")[0])
+    return by_fam
+
+
+def _check_metric_value_binding(text, corpus):
+    """Reject cross-metric value swaps such as 'Latency reached 92 ms' when evidence has 180 ms latency and 92% CPU."""
+    clean_t = TS_RE.sub(" ", text or "")
+    by_fam = _metric_values_in_corpus(corpus)
+    issues = []
+    clauses = [cl.strip() for cl in re.split(r"(?:[.!?;,]|\band\b|\bwhile\b)", clean_t, flags=re.I) if cl.strip()]
+    for cl in clauses:
+        fams = [f for f, pat in METRIC_FAMILIES.items() if re.search(pat, cl, re.I)]
+        if len(fams) != 1:
+            continue
+        fam = fams[0]
+        if not by_fam[fam]:
+            continue
+        for val, unit in UNIT_NUM.findall(cl):
+            v = val.replace(",", "")
+            if v not in by_fam[fam] and (v.split(".")[0] not in by_fam[fam]):
+                tag = "%s %s (%s mismatch)" % (v, _canon_unit(unit), fam)
+                if tag not in issues:
+                    issues.append(tag)
+    return issues
+
+
+def verify_next_step(step, actions, category, culprit_kind=None):
+    """Verify a model-written next_step against the approved runbook/actions for this category."""
+    low = (step or "").lower().strip()
+    if not low:
+        return False, "empty step"
+    for p in DENY:
+        if re.search(p, low):
+            return False, "matches deny rule"
+    cmds = " ".join((a.get("command") or "").lower() for a in (actions or []) if a.get("verdict") != "blocked")
+    if re.search(r"\b(roll\s*back|rollback|rollout\s+undo|previous\s+release|undo\s+deploy)\b", low):
+        if "rollout undo" not in cmds and culprit_kind != "deploy":
+            return False, "rollback not permitted without a matched deployment"
+    if re.search(r"\b(restart\s+(all\s+)?pods?|restart\s+(the\s+)?(service|cluster|nodes?)|kill\s+pods?|bounce\s+pods?)\b", low):
+        if "restart" not in cmds:
+            return False, "pod/service restart not in approved runbook for %s" % (category or "this category")
+    if re.search(r"\bscale\s+(up|out|down|replicas|deploy)\b", low):
+        if "kubectl scale" not in cmds:
+            return False, "scaling not in approved runbook for %s" % (category or "this category")
+    if re.search(r"\b(revert\s+config|configctl\s+revert|disable\s+flag|flip\s+flag|flagctl)\b", low):
+        if "configctl" not in cmds and "flagctl" not in cmds:
+            return False, "config/flag mutation not in approved runbook for %s" % (category or "this category")
+    return True, None
 
 
 def verify_claim_against_sources(claim_text, cited_ids, evidence_map):
