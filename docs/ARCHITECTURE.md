@@ -63,7 +63,7 @@ Scout and Oracle run in parallel threads. Tinker waits for the onset time from t
 - **Paired verification checks (30/30 each, 0 false positives):** wrong timestamps appearing elsewhere in evidence (30/30), unit-only errors (30/30), metric-value swaps (30/30), percentage swaps (30/30), cross-service metric mix-ups blocked (30/30), and accurate controls accepted (30/30).
 - **Chaos resilience:** 90/90 runs at 30 percent injected fault rate finished with the same answer (240 faults injected, 240 retries).
 - **Challenge presets:** All 4 judge presets (misleading change, missing metric, conflicting symptoms, model failure) work across the catalog, with `conflicting_symptoms` triggering Round 2 on 30/30 bundles.
-- **Live 30-bundle Render benchmark (`eval/results-live-30.json`):** 30/30 completed with 0 errors, 30/30 root cause and culprit change (12/12 `dev`, 12/12 `holdout`, 6/6 `public`), 30/30 within the 45 s hard budget (min 6.2 s, median 11.6 s, p95 43.8 s via `raidroom.evalh._percentile`, max 43.8 s; 164 sent model calls, 10 retries, 50 fallbacks, 8 offline answers, 18 Warden template replacements audited into 9 true errors caught and 9 false rejections, 7 safely fixed).
+- **Live 30-bundle Render benchmark (`eval/results-live-30.json`):** 30/30 completed with 0 errors, 30/30 root cause and culprit change (12/12 `dev`, 12/12 `holdout`, 6/6 `public`), 30/30 within the 45 s hard budget (min 1.0 s, median 10.7 s, p95 27.2 s via `raidroom.evalh._percentile`, max 43.8 s; 141 sent model calls, 12 retries, 110 fallbacks, 42 offline answers, 6 Warden template replacements audited into 5 true model errors caught and 1 false rejection).
 - **Test suite:** 63 unit, integration and server tests (`python3 -m unittest -v`).
 
 ## 6. How to run it
