@@ -10,6 +10,8 @@ import urllib.error
 import urllib.request
 
 DEFAULT_DEADLINE_S = 45.0
+DEFAULT_CALL_TIMEOUT_S = 11.0
+BUDGET_RESERVE_S = 1.2
 
 
 class ProviderError(Exception):
@@ -153,6 +155,24 @@ class Chaos:
         return self.rnd.choice(["timeout", "429", "garbled"])
 
 
+def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait):
+    """Run provider.complete on a daemon thread and abandon it if hard_wait expires."""
+    box = {}
+    def _worker():
+        try:
+            box["res"] = provider.complete(system, user, timeout=call_timeout)
+        except Exception as exc:
+            box["err"] = exc
+    t = threading.Thread(target=_worker, daemon=True)
+    t.start()
+    t.join(timeout=max(0.05, hard_wait))
+    if t.is_alive():
+        raise ProviderError("hard deadline exceeded (%.1fs)" % hard_wait, retryable=False)
+    if "err" in box:
+        raise box["err"]
+    return box.get("res", "")
+
+
 class Router:
     def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=12, deadline_s=DEFAULT_DEADLINE_S, deadline=None):
         self.mode = mode
@@ -172,7 +192,7 @@ class Router:
         with self.lock:
             self.stats[k] += 1
 
-    def ask(self, agent, task, system, user, validate, offline_fn, timeout=18.0):
+    def ask(self, agent, task, system, user, validate, offline_fn, timeout=DEFAULT_CALL_TIMEOUT_S):
         avail = [p for p in self.providers if p.available]
         if self.mode == "offline" or not avail:
             attempts = 0
@@ -192,9 +212,14 @@ class Router:
             if not p.breaker.allow():
                 self.emit(agent, "fallback", "Skipping %s (circuit breaker open)" % p.name, {"provider": p.name})
                 continue
+            if self.remaining_s() <= BUDGET_RESERVE_S + 0.5:
+                self.emit(agent, "fallback", "Shared raid time budget (%.0fs) exhausted; using offline engine" % self.deadline_s)
+                self._bump("fallbacks")
+                self._bump("offline_answers")
+                return offline_fn(), {"provider": "offline", "attempts": attempts}
             for tries in range(3):
                 rem = self.remaining_s()
-                if rem <= 1.0:
+                if rem <= BUDGET_RESERVE_S + 0.5:
                     self.emit(agent, "fallback", "Shared raid time budget (%.0fs) exhausted; using offline engine" % self.deadline_s)
                     self._bump("fallbacks")
                     self._bump("offline_answers")
@@ -219,8 +244,9 @@ class Router:
                         else:
                             raise ProviderError("injected " + fault, retryable=True)
                     else:
-                        call_timeout = max(2.0, min(timeout, rem - 0.5))
-                        raw = p.complete(system, user, timeout=call_timeout)
+                        hard_wait = min(timeout, max(0.2, rem - BUDGET_RESERVE_S))
+                        call_timeout = max(0.5, hard_wait)
+                        raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait)
                     obj = extract_json(raw)
                     validate(obj)
                     p.breaker.ok()
@@ -228,7 +254,7 @@ class Router:
                 except (ValueError, KeyError, TypeError, AttributeError) as e:
                     self._bump("invalid_json")
                     self.emit(agent, "retry", "%s returned invalid JSON for %s (%s)" % (p.name, task, e), {"provider": p.name})
-                    if tries < 2:
+                    if tries < 2 and self.remaining_s() > BUDGET_RESERVE_S + 1.0:
                         self._bump("retries")
                         continue
                     p.breaker.fail()

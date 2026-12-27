@@ -358,6 +358,35 @@ class ServerTests(unittest.TestCase):
         self.assertEqual(scout_guard, [], "Spurious Warden guard warning on offline note: %s" % scout_guard)
 
 
+
+    def test_hard_deadline_abandons_slow_provider_under_budget(self):
+        import time as _time
+        from raidroom.agents import Squad
+        from raidroom.llm import Breaker, Bucket
+
+        class SlowProvider:
+            name = "slow-mock"
+            available = True
+            def __init__(self):
+                self.breaker = Breaker()
+                self.bucket = Bucket(60)
+            def complete(self, system, user, timeout):
+                _time.sleep(10.0)
+                return "{}"
+
+        b = load_dir("scenarios/dev/dev-01")
+        sq = Squad(b, mode="live", deadline_s=2.5)
+        sq.router.providers = [SlowProvider()]
+        t0 = _time.time()
+        res = sq.run()
+        elapsed = _time.time() - t0
+        self.assertLess(elapsed, 2.5, "Run exceeded hard deadline: %.2fs" % elapsed)
+        self.assertEqual(res["category"], "bad_deploy")
+        self.assertGreaterEqual(res["stats"]["fallbacks"], 1)
+        self.assertGreaterEqual(res["stats"]["offline_answers"], 1)
+        self.assertTrue(any("deadline" in e.get("text", "").lower() or "budget" in e.get("text", "").lower() for e in sq.events))
+
+
 if __name__ == "__main__":
     unittest.main()
 
