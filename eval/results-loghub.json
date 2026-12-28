@@ -1,19 +1,33 @@
 {
-  "source": "https://github.com/logpai/loghub",
-  "license": "Freely available for research/academic work; credited per Loghub README",
-  "datasets": [
+  "source": "LogPAI Loghub (https://github.com/logpai/loghub)",
+  "notice": "eval/loghub/NOTICE.md",
+  "files": [
     {
       "file": "apache_2k_sample.log",
       "lines": 250,
+      "parsed_ts": 250,
+      "ts_rate": 1.0,
+      "parsed_service": 250,
+      "service_rate": 1.0,
+      "formats": {
+        "apache": 250
+      },
       "outcome": "inconclusive",
       "confidence": 0.15,
       "why": "insufficient corroborating evidence to assign a root cause",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "quarantined_lines": 0
     },
     {
       "file": "hdfs_2k_sample.log",
       "lines": 250,
+      "parsed_ts": 250,
+      "ts_rate": 1.0,
+      "parsed_service": 250,
+      "service_rate": 1.0,
+      "formats": {
+        "hdfs": 250
+      },
       "outcome": "inconclusive",
       "confidence": 0.15,
       "why": "insufficient corroborating evidence to assign a root cause",
@@ -23,19 +37,35 @@
     {
       "file": "linux_2k_sample.log",
       "lines": 250,
+      "parsed_ts": 249,
+      "ts_rate": 0.996,
+      "parsed_service": 249,
+      "service_rate": 0.996,
+      "formats": {
+        "syslog": 249,
+        "unstructured": 1
+      },
       "outcome": "inconclusive",
       "confidence": 0.15,
       "why": "insufficient corroborating evidence to assign a root cause",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "quarantined_lines": 0
     },
     {
       "file": "zookeeper_2k_sample.log",
       "lines": 250,
-      "outcome": "inconclusive",
-      "confidence": 0.15,
-      "why": "insufficient corroborating evidence to assign a root cause",
-      "evidence_count": 0,
+      "parsed_ts": 249,
+      "ts_rate": 0.996,
+      "parsed_service": 249,
+      "service_rate": 0.996,
+      "formats": {
+        "unstructured": 1,
+        "zookeeper": 249
+      },
+      "outcome": "no_incident",
+      "confidence": 0.0,
+      "why": "no error lines or metric anomalies detected",
+      "evidence_count": 4,
       "quarantined_lines": 0
     }
   ]

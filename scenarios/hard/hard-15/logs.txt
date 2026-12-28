@@ -1,0 +1,20 @@
+2026-12-10T14:30:00Z INFO ingest acked event
+2026-12-10T14:31:00Z INFO ingest acked event
+2026-12-10T14:32:00Z INFO ingest acked event
+2026-12-10T14:33:00Z INFO ingest acked event
+2026-12-10T14:34:00Z INFO ingest acked event
+2026-12-10T14:35:00Z INFO ingest acked event
+2026-12-10T14:36:00Z INFO ingest acked event
+2026-12-10T14:37:00Z INFO ingest acked event
+2026-12-10T14:38:00Z INFO ingest acked event
+2026-12-10T14:39:00Z INFO ingest acked event
+2026-12-10T14:48:00Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:04Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:08Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:12Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:16Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:20Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:24Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:28Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:32Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind
+2026-12-10T14:48:36Z ERROR ingest RabbitMQ delivery backlog climbed past 85000 unacked messages; workers falling behind

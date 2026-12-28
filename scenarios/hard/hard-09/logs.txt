@@ -1,0 +1,20 @@
+2026-12-10T14:30:00Z INFO checkout order priced
+2026-12-10T14:31:00Z INFO checkout order priced
+2026-12-10T14:32:00Z INFO checkout order priced
+2026-12-10T14:33:00Z INFO checkout order priced
+2026-12-10T14:34:00Z INFO checkout order priced
+2026-12-10T14:35:00Z INFO checkout order priced
+2026-12-10T14:36:00Z INFO checkout order priced
+2026-12-10T14:37:00Z INFO checkout order priced
+2026-12-10T14:38:00Z INFO checkout order priced
+2026-12-10T14:39:00Z INFO checkout order priced
+2026-12-10T14:48:00Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:04Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:08Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:12Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:16Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:20Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:24Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:28Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:32Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker
+2026-12-10T14:48:36Z ERROR checkout JVM tenured generation occupancy 99pct; allocation stall on checkout worker

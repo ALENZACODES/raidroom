@@ -50,8 +50,93 @@ def _parse_json_log(s, i, raw):
         lvl_raw = "ERROR" if re.search(r"err|fail|crit|fatal", lvl_raw, re.I) else "INFO"
     svc = str(obj.get("service") or obj.get("svc") or obj.get("component") or obj.get("logger") or "?").strip() or "?"
     msg = str(obj.get("msg") or obj.get("message") or obj.get("error") or obj.get("text") or s)[:400]
-    return {"id": "L%d" % i, "ts": parse_ts(str(ts_raw)), "level": lvl_raw, "service": svc, "msg": msg, "raw": raw}
+    return {"id": "L%d" % i, "ts": parse_ts(str(ts_raw)), "level": lvl_raw, "service": svc, "format": "jsonl", "msg": msg, "raw": raw}
 
+
+
+APACHE_RE = re.compile(r"^\[[A-Za-z]{3}\s+([A-Za-z]{3}\s+\d{1,2}\s+\d\d:\d\d:\d\d\s+\d{4})\]\s+\[([a-zA-Z]+)\]\s+(.*)$")
+HDFS_RE = re.compile(r"^(\d{6})\s+(\d{6})\s+\d+\s+(TRACE|DEBUG|INFO|WARN|WARNING|ERROR|FATAL|CRITICAL)\s+([^:\s]+):\s*(.*)$")
+SYSLOG_RE = re.compile(r"^([A-Za-z]{3}\s+\d{1,2}\s+\d\d:\d\d:\d\d)\s+\S+\s+([A-Za-z0-9_./-]+?)(?:\([^)]*\))?(?:\[\d+\])?:\s*(.*)$")
+ZK_RE = re.compile(r"^(\d{4}-\d\d-\d\d)\s+(\d\d:\d\d:\d\d),\d+\s+-\s+(TRACE|DEBUG|INFO|WARN|WARNING|ERROR|FATAL|CRITICAL)\s+\[([^\]]+)\]\s+-\s*(.*)$")
+
+
+def _infer_level(msg):
+    low = (msg or "").lower()
+    if re.search(r"\b(fatal|panic|crit|emergency|segfault|oom|out of memory)\b", low):
+        return "FATAL"
+    if re.search(r"\b(error|err|fail|failed|failure|denied|refused|exception|corrupt|timeout|timed out|unable)\b", low):
+        return "ERROR"
+    if re.search(r"\b(warn|warning|invalid|unknown|retry|slow|deprecated)\b", low):
+        return "WARN"
+    return "INFO"
+
+
+def _parse_real_log_formats(s, i, raw):
+    # 1. Apache error log: [Sun Dec 04 04:47:44 2005] [error] mod_jk ...
+    m = APACHE_RE.match(s)
+    if m:
+        ts = None
+        try:
+            ts = dt.datetime.strptime(m.group(1), "%b %d %H:%M:%S %Y")
+        except ValueError:
+            pass
+        lvl_map = {"notice": "INFO", "info": "INFO", "debug": "DEBUG", "warn": "WARN", "warning": "WARN", "error": "ERROR", "crit": "CRITICAL", "alert": "CRITICAL", "emerg": "FATAL"}
+        lvl = lvl_map.get(m.group(2).lower(), "INFO")
+        msg = m.group(3)
+        comp = "mod_jk" if "mod_jk" in msg or "jk2_" in msg else "httpd"
+        return {"id": "L%d" % i, "ts": ts, "level": lvl, "service": "apache", "component": comp, "format": "apache", "msg": msg, "raw": raw}
+
+    # 2. HDFS log: 081109 203615 148 INFO dfs.DataNode$PacketResponder: ...
+    m = HDFS_RE.match(s)
+    if m:
+        ts = None
+        try:
+            ts = dt.datetime.strptime(m.group(1) + m.group(2), "%y%m%d%H%M%S")
+        except ValueError:
+            pass
+        lvl = "WARN" if m.group(3) == "WARNING" else m.group(3)
+        comp = m.group(4)
+        svc = "hdfs-datanode" if "DataNode" in comp else ("hdfs-namenode" if "Name" in comp or "FSNamesystem" in comp else "hdfs")
+        return {"id": "L%d" % i, "ts": ts, "level": lvl, "service": svc, "component": comp, "format": "hdfs", "msg": m.group(5), "raw": raw}
+
+    # 3. ZooKeeper / log4j: 2015-07-29 17:41:44,747 - INFO [QuorumPeer...:FastLeaderElection@774] - ...
+    m = ZK_RE.match(s)
+    if m:
+        ts = parse_ts(m.group(1) + "T" + m.group(2))
+        lvl = "WARN" if m.group(3) == "WARNING" else m.group(3)
+        bracket = m.group(4)
+        comp = bracket.split(":")[-1].split("@")[0].strip() or "zookeeper"
+        return {"id": "L%d" % i, "ts": ts, "level": lvl, "service": "zookeeper", "component": comp, "format": "zookeeper", "msg": m.group(5), "raw": raw}
+
+    # 4. Linux syslog: Jun 14 15:16:01 combo sshd(pam_unix)[19939]: ...
+    m = SYSLOG_RE.match(s)
+    if m:
+        ts = None
+        try:
+            ts = dt.datetime.strptime("2005 " + m.group(1), "%Y %b %d %H:%M:%S")
+        except ValueError:
+            pass
+        comp = m.group(2).strip()
+        msg = m.group(3)
+        return {"id": "L%d" % i, "ts": ts, "level": _infer_level(msg), "service": comp, "component": comp, "format": "syslog", "msg": msg, "raw": raw}
+
+    return None
+
+
+def log_parse_stats(lines):
+    recs = parse_logs(lines)
+    total = len(recs)
+    parsed_ts = sum(1 for r in recs if r.get("ts") is not None)
+    parsed_svc = sum(1 for r in recs if r.get("service") and r["service"] != "?")
+    fmts = Counter(r.get("format", "other") for r in recs)
+    return {
+        "total_lines": total,
+        "parsed_ts": parsed_ts,
+        "parsed_service": parsed_svc,
+        "ts_rate": round(parsed_ts / total, 4) if total else 0.0,
+        "service_rate": round(parsed_svc / total, 4) if total else 0.0,
+        "formats": dict(fmts),
+    }
 
 def parse_logs(lines):
     out = []
@@ -65,10 +150,14 @@ def parse_logs(lines):
             continue
         m = LINE_RE.match(s)
         if m:
-            out.append({"id": "L%d" % i, "ts": parse_ts(m.group(1)), "level": m.group(2).replace("WARNING", "WARN"), "service": m.group(3), "msg": m.group(4), "raw": raw})
+            out.append({"id": "L%d" % i, "ts": parse_ts(m.group(1)), "level": m.group(2).replace("WARNING", "WARN"), "service": m.group(3), "format": "iso_text", "msg": m.group(4), "raw": raw})
         else:
-            lvl = "ERROR" if re.search(r"error|exception|fatal|fail|critical", s, re.I) else ("WARN" if re.search(r"\bwarn", s, re.I) else "INFO")
-            out.append({"id": "L%d" % i, "ts": None, "level": lvl, "service": "?", "msg": s[:400], "raw": raw})
+            rrec = _parse_real_log_formats(s, i, raw)
+            if rrec is not None:
+                out.append(rrec)
+            else:
+                lvl = "ERROR" if re.search(r"error|exception|fatal|fail|critical", s, re.I) else ("WARN" if re.search(r"\bwarn", s, re.I) else "INFO")
+                out.append({"id": "L%d" % i, "ts": None, "level": lvl, "service": "?", "format": "unstructured", "msg": s[:400], "raw": raw})
     return out
 
 
@@ -378,7 +467,7 @@ def link_change(category, ranked_changes, onset, drift_start=None, log_signature
     return top_c
 
 
-def focused_log_scan(lines, onset, service=None, window_min=5):
+def focused_log_scan(lines, onset, service=None, window_min=5, target_categories=None):
     """Round 2 narrow-window log scan around onset on the primary service to surface corroborating evidence."""
     recs = parse_logs(lines)
     lo = (onset - dt.timedelta(minutes=2)) if onset else None
@@ -392,15 +481,19 @@ def focused_log_scan(lines, onset, service=None, window_min=5):
         if lo and hi and r["ts"] and not (lo <= r["ts"] <= hi):
             continue
         for cat in symptom_hits(r["msg"]):
+            if target_categories and cat not in target_categories:
+                continue
             hits_by_cat[cat].append({"id": r["id"], "ts": r["ts"], "service": r["service"], "level": r["level"], "msg": r["msg"][:180]})
     return dict(hits_by_cat)
 
 
-def focused_metric_scan(rows, service, onset, z_thresh=4.0):
+def focused_metric_scan(rows, service, onset, z_thresh=4.0, target_metrics=None):
     """Round 2 higher-sensitivity metric scan (z > 4.0) restricted to the primary service around onset."""
     out = []
     for (svc, metric), pts in _series(rows).items():
         if service and svc and svc != service:
+            continue
+        if target_metrics and metric not in target_metrics:
             continue
         if len(pts) < 12:
             continue

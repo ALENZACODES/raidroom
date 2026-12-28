@@ -187,15 +187,17 @@ def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait
 
 
 class Router:
-    def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=18, deadline_s=DEFAULT_DEADLINE_S, deadline=None):
+    def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=18, deadline_s=DEFAULT_DEADLINE_S, deadline=None, call_timeout=DEFAULT_CALL_TIMEOUT_S):
         self.mode = mode
         self.chaos = Chaos(chaos, seed)
         self.emit = emit or (lambda *a, **k: None)
         self.providers = list(providers) if providers is not None else (default_providers() if mode == "live" else [])
         self.max_calls = max_calls
         self.deadline_s = float(deadline_s)
+        self.call_timeout = float(call_timeout)
         self.deadline = float(deadline) if deadline is not None else (time.time() + self.deadline_s)
         self.lock = threading.Lock()
+        self.live_dead = False
         self.stats = {"model_calls": 0, "live_answers": 0, "retries": 0, "fallbacks": 0, "invalid_json": 0, "injected_faults": 0, "offline_answers": 0}
 
     def remaining_s(self):
@@ -205,9 +207,15 @@ class Router:
         with self.lock:
             self.stats[k] += 1
 
-    def ask(self, agent, task, system, user, validate, offline_fn, timeout=DEFAULT_CALL_TIMEOUT_S, max_tokens=None):
+    def ask(self, agent, task, system, user, validate, offline_fn, timeout=None, max_tokens=None):
+        timeout = self.call_timeout if timeout is None else timeout
         avail = [p for p in self.providers if p.available]
-        if self.mode == "offline" or not avail:
+        if self.mode == "offline" or not avail or self.live_dead:
+            if self.live_dead and self.mode == "live":
+                self._bump("fallbacks")
+                self._bump("offline_answers")
+                self.emit(agent, "fallback", "Live providers unavailable; switched immediately to offline engine", {"provider": "offline", "fast_fail": True})
+                return offline_fn(), {"provider": "offline", "attempts": 0}
             attempts = 0
             for _ in range(3):
                 attempts += 1
@@ -299,7 +307,9 @@ class Router:
                 self._bump("fallbacks")
                 self.emit(agent, "fallback", "Falling back from %s to %s" % (p.name, avail[idx + 1].name), {"from": p.name, "to": avail[idx + 1].name})
 
+        if not any(p.breaker.allow() for p in avail):
+            self.live_dead = True
         self._bump("fallbacks")
         self._bump("offline_answers")
-        self.emit(agent, "fallback", "All live providers unavailable; using offline engine")
+        self.emit(agent, "fallback", "All live providers unavailable; switched immediately to offline engine", {"provider": "offline", "fast_fail": self.live_dead})
         return offline_fn(), {"provider": "offline", "attempts": attempts}

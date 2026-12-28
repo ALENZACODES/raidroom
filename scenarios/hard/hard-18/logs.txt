@@ -1,0 +1,20 @@
+2026-12-10T14:30:00Z INFO router reload ok
+2026-12-10T14:31:00Z INFO router reload ok
+2026-12-10T14:32:00Z INFO router reload ok
+2026-12-10T14:33:00Z INFO router reload ok
+2026-12-10T14:34:00Z INFO router reload ok
+2026-12-10T14:35:00Z INFO router reload ok
+2026-12-10T14:36:00Z INFO router reload ok
+2026-12-10T14:37:00Z INFO router reload ok
+2026-12-10T14:38:00Z INFO router reload ok
+2026-12-10T14:39:00Z INFO router reload ok
+2026-12-10T14:48:00Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:04Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:08Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:12Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:16Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:20Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:24Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:28Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:32Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted
+2026-12-10T14:48:36Z ERROR router Invalid YAML value for upstream_timeout_ms after ops-settings push; boot aborted

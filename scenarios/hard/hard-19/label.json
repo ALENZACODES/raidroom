@@ -1,0 +1,6 @@
+{
+  "category": "bad_deploy",
+  "culprit_change": "CHG-H19",
+  "split": "held_out",
+  "twist": "novel_wording"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "hard-13",
+  "title": "Storage WAL writes failing",
+  "service": "storage",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

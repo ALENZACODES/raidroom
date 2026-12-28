@@ -1,0 +1,26 @@
+2026-12-10T14:30:00Z INFO orders saved order
+2026-12-10T14:31:00Z INFO orders saved order
+2026-12-10T14:32:00Z INFO orders saved order
+2026-12-10T14:33:00Z INFO orders saved order
+2026-12-10T14:34:00Z INFO orders saved order
+2026-12-10T14:35:00Z INFO orders saved order
+2026-12-10T14:36:00Z INFO orders saved order
+2026-12-10T14:37:00Z INFO orders saved order
+2026-12-10T14:38:00Z INFO orders saved order
+2026-12-10T14:39:00Z INFO orders saved order
+2026-12-10T14:48:00Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:04Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:08Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:12Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:16Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:20Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:24Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:28Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:32Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:48:36Z ERROR orders HikariCP borrow waiter timed out after 30000ms; zero idle DB sessions
+2026-12-10T14:46:00Z ERROR analytics high cpu during nightly rollup
+2026-12-10T14:46:05Z ERROR analytics high cpu during nightly rollup
+2026-12-10T14:46:10Z ERROR analytics high cpu during nightly rollup
+2026-12-10T14:46:15Z ERROR analytics high cpu during nightly rollup
+2026-12-10T14:46:20Z ERROR analytics high cpu during nightly rollup
+2026-12-10T14:46:25Z ERROR analytics high cpu during nightly rollup

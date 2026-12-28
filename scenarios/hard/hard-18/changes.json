@@ -1,0 +1,10 @@
+[
+  {
+    "id": "CHG-H18",
+    "ts": "2026-12-10T14:44:00Z",
+    "kind": "config",
+    "service": "router",
+    "summary": "adjust upstream timeout",
+    "diff": "upstream_timeout_ms: 2500 -> -1"
+  }
+]

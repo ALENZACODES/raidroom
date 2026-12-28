@@ -1,5 +1,6 @@
 {
   "category": "db_pool_exhaustion",
   "culprit_change": "CHG-H01",
-  "twist": "novel_wording_plus_distractor"
+  "twist": "novel_wording_plus_distractor",
+  "split": "dev_hard"
 }

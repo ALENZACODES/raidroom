@@ -1,5 +1,6 @@
 {
   "category": "dns_failure",
   "culprit_change": "CHG-H05",
-  "twist": "multiservice_error_distractor"
+  "twist": "multiservice_error_distractor",
+  "split": "dev_hard"
 }

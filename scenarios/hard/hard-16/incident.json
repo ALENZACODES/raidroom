@@ -1,0 +1,6 @@
+{
+  "id": "hard-16",
+  "title": "RPC event loop saturation",
+  "service": "rpc",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

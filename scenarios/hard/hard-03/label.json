@@ -1,5 +1,6 @@
 {
   "category": "memory_leak",
   "culprit_change": "CHG-H03",
-  "twist": "round2_competing_hypotheses"
+  "twist": "round2_competing_hypotheses",
+  "split": "dev_hard"
 }

@@ -1,0 +1,6 @@
+{
+  "id": "hard-09",
+  "title": "Checkout worker memory pressure",
+  "service": "checkout",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

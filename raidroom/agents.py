@@ -68,7 +68,7 @@ def _build_spans(events):
 
 
 class Squad:
-    def __init__(self, bundle, mode="offline", chaos=0.0, seed=None, on_event=None, deadline_s=45.0):
+    def __init__(self, bundle, mode="offline", chaos=0.0, seed=None, on_event=None, deadline_s=45.0, call_timeout=None):
         self.b = bundle
         self.mode = mode
         self.events = []
@@ -78,7 +78,7 @@ class Squad:
         self.deadline = self.t0 + self.deadline_s
         self.lock = threading.Lock()
         self.on_event = on_event
-        self.router = Router(mode=mode, chaos=chaos, seed=seed, emit=self.emit, deadline_s=self.deadline_s, deadline=self.deadline)
+        self.router = Router(mode=mode, chaos=chaos, seed=seed, emit=self.emit, deadline_s=self.deadline_s, deadline=self.deadline, **({"call_timeout": call_timeout} if call_timeout is not None else {}))
         self.verified = set()
 
     # blackboard ---------------------------------------------------------
@@ -221,10 +221,15 @@ class Squad:
         primary = tools.primary_service(lres, target_service=svc)
         primary_sigs = [s for s in sigs if not primary or not s.get("service") or s.get("service") == primary]
         if len(rank) >= 2 and rank[1][1] >= 0.75 * rank[0][1]:
-            # Real Round 2: gather new evidence (narrower onset log window + higher-sensitivity metric query on primary)
-            self.emit("captain", "plan", "Round 2 investigation: gathering focused onset logs and secondary metrics on %s for %s vs %s" % (primary or "service", rank[0][0], rank[1][0]))
-            r2_logs = tools.focused_log_scan(clean_lines, onset, service=primary, window_min=5)
-            r2_mets = tools.focused_metric_scan(b.metrics, primary, onset, z_thresh=4.0) if b.metrics else []
+            # Hypothesis-directed Round 2: target the discriminating metrics and log signatures that separate top1 vs top2
+            c1_k, c2_k = rank[0][0], rank[1][0]
+            before_winner = c1_k
+            m1 = {m for m, _ in tools.CORROBORATE.get(c1_k, [])}
+            m2 = {m for m, _ in tools.CORROBORATE.get(c2_k, [])}
+            disc_metrics = sorted((m1 ^ m2) or (m1 | m2))
+            self.emit("captain", "plan", "Round 2 investigation: targeting discriminating metrics %s and onset logs on %s for %s vs %s" % (",".join(disc_metrics) or "all", primary or "service", c1_k, c2_k))
+            r2_logs = tools.focused_log_scan(clean_lines, onset, service=primary, window_min=5, target_categories=(c1_k, c2_k))
+            r2_mets = tools.focused_metric_scan(b.metrics, primary, onset, z_thresh=3.5, target_metrics=disc_metrics or None) if b.metrics else []
             new_ev_ids = []
             for cat_k in (rank[0][0], rank[1][0]):
                 for hit in r2_logs.get(cat_k, [])[:2]:
@@ -266,7 +271,7 @@ class Squad:
                 ca, cb = cb, ca
                 reason = "%s appeared earlier on %s (%s vs %s)%s" % (ca["category"], primary or "service", tools.hhmm(ca["first_seen"]), tools.hhmm(cb["first_seen"]), ev_note)
                 self.emit("captain", "decision", "Round 2 result: %s leads (%s)" % (ca["category"], reason))
-            elif cb["metric_corroborated"] and not ca["metric_corroborated"] and (cb["matched_change"] or cb["focused_log_hits"] > ca["focused_log_hits"]):
+            elif cb["metric_corroborated"] and not ca["metric_corroborated"]:
                 rank[0], rank[1] = rank[1], rank[0]
                 ca, cb = cb, ca
                 reason = "%s gained Round 2 metric corroboration%s" % (ca["category"], ev_note)
@@ -274,7 +279,7 @@ class Squad:
             else:
                 self.emit("captain", "decision", "Round 2 confirmed %s over %s (%s)" % (ca["category"], cb["category"], reason))
             ca["verdict"], cb["verdict"] = "winner", "runner_up"
-            comparison = {"triggered": True, "candidates": [ca, cb], "winner": ca["category"], "reason": reason, "new_evidence": new_ev_ids}
+            comparison = {"triggered": True, "candidates": [ca, cb], "before_winner": before_winner, "after_winner": ca["category"], "verdict_changed": ca["category"] != before_winner, "discriminating_metrics": disc_metrics, "winner": ca["category"], "reason": reason, "new_evidence": new_ev_ids}
         cats = list(tools.CATEGORY_NAMES)
 
         def offline_h():
@@ -295,7 +300,8 @@ class Squad:
         facts = "Notes:\n" + "\n".join(n[0] for n in notes) + "\nEvidence:\n" + "\n".join("%s: %s" % (k, self.evidence[k][:200]) for k in list(self.verified)[:12]) + \
                 "\nChanges:\n" + "\n".join("%s: %s" % (c["evidence"], self.evidence[c["evidence"]][:160]) for c in ranked[:4])
         system = ("You are Captain, lead of an incident response squad. Pick up to 3 root-cause hypotheses from this list: %s. %s "
-                  "Shape: {\"hypotheses\": [{\"category\": \"...\", \"statement\": \"one sentence\", \"evidence\": [\"ids\"], \"confidence\": 0.0}]}") % (", ".join(cats), DATA_RULE)
+                  "Include verbatim_phrase: an exact substring copied from the cited log lines. "
+                  "Shape: {\"hypotheses\": [{\"category\": \"...\", \"statement\": \"one sentence\", \"evidence\": [\"ids\"], \"verbatim_phrase\": \"exact log substring\", \"confidence\": 0.0}]}") % (", ".join(cats), DATA_RULE)
         hobj, hmeta = self.router.ask("captain", "hypotheses", system, "<data>\n%s\n</data>" % facts, validate_h, offline_h)
         verified = []
         rejected = []
@@ -305,7 +311,31 @@ class Squad:
             ok, bad = guard.check_citations([str(x) for x in h.get("evidence", [])], self.evidence)
             ok = [i for i in ok if i not in quarantined]
             supports = [i for i in ok if h["category"] in tools.symptom_hits(self.evidence[i]) or
-                        any(i.startswith("M:%s@" % m) for m, _ in tools.CORROBORATE.get(h["category"], []))]
+                        any(i.startswith("M:%s@" % m) or (":%s@" % m) in i for m, _ in tools.CORROBORATE.get(h["category"], []))]
+            # Model-proposed evidence path: when rules miss novel wording, verify verbatim_phrase in >=2 primary-service ERROR/WARN lines clustering at onset
+            model_proposed_ok = False
+            vphrase = re.sub(r"\s+", " ", str(h.get("verbatim_phrase") or "")).strip()
+            if not supports and hmeta.get("provider") != "offline" and len(vphrase) >= 6:
+                rec_by_id = {r["id"]: r for r in lres.get("records", [])}
+                matched_recs = []
+                for eid in ok:
+                    if not eid.startswith("L"):
+                        continue
+                    r = rec_by_id.get(eid)
+                    if not r:
+                        continue
+                    if r["level"] not in ("ERROR", "FATAL", "CRITICAL", "WARN", "WARNING"):
+                        continue
+                    if primary and r.get("service") and r["service"] != "?" and r["service"] != primary:
+                        continue
+                    if vphrase.lower() in re.sub(r"\s+", " ", r["msg"] + " " + self.evidence.get(eid, "")).lower():
+                        matched_recs.append(r)
+                if len(matched_recs) >= 2:
+                    ts_vals = [r["ts"] for r in matched_recs if r.get("ts")]
+                    span_ok = (not ts_vals) or ((max(ts_vals) - min(ts_vals)).total_seconds() <= 600)
+                    if span_ok:
+                        model_proposed_ok = True
+                        supports = [r["id"] for r in matched_recs]
             if not conf_ok:
                 passed, rej_reason = False, "invalid confidence %r (must be between 0 and 1)" % (raw_conf,)
             elif not ok:
@@ -320,18 +350,24 @@ class Squad:
                 "VERIFIED" if passed else "REJECTED", (" (" + rej_reason + ")") if rej_reason else ""),
                 {"category": h["category"], "statement": stmt, "supports": supports, "missing": bad, "passed": passed, "reason": rej_reason})
             if passed:
-                verified.append({**h, "confidence": float(raw_conf), "evidence": ok})
+                verified.append({**h, "confidence": float(raw_conf), "evidence": ok, "model_proposed": model_proposed_ok})
             else:
                 rejected.append({"category": h.get("category"), "statement": stmt, "evidence": list(h.get("evidence", [])), "confidence": raw_conf, "reason": rej_reason})
         self.emit("captain", "hypothesis", " | ".join("%s (%.2f)" % (h["category"], float(h["confidence"])) for h in verified) or "none verified", {"verified": verified, "rejected": rejected, **hmeta})
 
         rules_top = rank[0][0] if rank else None
         choice, why = rules_top, "rule scores"
+        diagnosis_source = "rules_verified"
         err_sigs = [s for s in sigs if s["level"] in ("ERROR", "FATAL", "CRITICAL")]
         if not err_sigs and not rel_mres:
             choice, why = "no_incident", "no error lines or metric anomalies detected"
         elif not rank or (rank[0][1] < 1.2 and not any(e.startswith("M:") for e in support.get(rank[0][0], []))):
-            choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
+            mp = next((vh for vh in verified if vh.get("model_proposed")), None)
+            if mp:
+                choice, why = mp["category"], "model-proposed diagnosis verified by verbatim phrase across primary-service error lines"
+                diagnosis_source = "model_proposed"
+            else:
+                choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
         elif choice == "bad_deploy":
             has_code_exc = any(
                 re.search(r"(?i)(nullpointer|typeerror|cannot read propert|undefined|exception at|traceback|keyerror|attributeerror|segfault|panic:)", s["sample"])
@@ -358,7 +394,11 @@ class Squad:
         if choice == "no_incident":
             conf = 0.0
         elif choice == "inconclusive":
+            diagnosis_source = "inconclusive"
             conf = round(min(0.45, (rank[0][1] / 3.0) if rank else 0.15), 2)
+        elif diagnosis_source == "model_proposed":
+            mp0 = next((vh for vh in verified if vh.get("model_proposed")), None)
+            conf = round(min(0.78, max(0.58, float(mp0["confidence"]) * 0.8 if mp0 else 0.65)), 2)
         elif choice:
             top_score = scores.get(choice, 0.0)
             second_score = rank[1][1] if len(rank) > 1 else 0.0
@@ -427,7 +467,7 @@ class Squad:
             has_claims = isinstance(o.get("claims"), list) and len(o.get("claims")) > 0
             has_prose = isinstance(o.get("status_update"), str) and o["status_update"].strip() and isinstance(o.get("summary"), str) and o["summary"].strip()
             if not (has_claims or has_prose):
-                raise ValueError("missing claims or status_update/summary")
+                raise ValueError("missing typed claims array")
             if not isinstance(o.get("next_steps", []), list):
                 raise ValueError("next_steps must be a list")
 
@@ -438,8 +478,8 @@ class Squad:
             "\n".join("%s: %s" % (aid, title) for aid, title in allowed_steps.items()))
         system = ("You are Bard, who emits structured incident claims for verification. %s Shape: "
                   "{\"claims\": [{\"claim_type\": \"onset|metric_change|culprit_change|log_symptom\", "
-                  "\"subject\": \"service\", \"metric\": \"\", \"value\": null, \"unit\": \"\", \"time\": \"HH:MM\", "
-                  "\"evidence_id\": \"L#/M:.../C:...\", \"detail\": \"short text\"}], "
+                  "\"subject\": \"<exact service name>\", \"metric\": \"\", \"value\": null, \"unit\": \"\", \"time\": \"HH:MM\", "
+                  "\"evidence_id\": \"L#/M:.../C:...\", \"detail\": \"<exact verbatim substring from cited line>\"}], "
                   "\"action_ids\": [\"ids from allowed_action_ids only\"]}. "
                   "Every claim must cite an exact evidence_id from the data; use exact source timestamps (do not put onset time on culprit_change).") % DATA_RULE
         if choice in ("no_incident", "inconclusive"):
@@ -450,13 +490,21 @@ class Squad:
                                           lambda: {"status_update": off_status, "summary": off_summary, "claims": off_claims, "action_ids": list(allowed_steps.keys()), "next_steps": off_steps})
 
         verified_claims, rejected_claims = ([], [])
+        bard_prov = pmeta.get("provider", "offline")
         if isinstance(pobj.get("claims"), list) and pobj.get("claims"):
             verified_claims, rejected_claims = guard.verify_structured_claims(
-                pobj["claims"], self.evidence, culprit, onset, rel_mres, primary, allowed_steps
+                pobj["claims"], self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider=bard_prov
             )
             for rc in rejected_claims:
                 self.emit("warden", "guard", "Rejected structured claim (%s)" % rc["reason"])
             if verified_claims:
+                have_types = {c["claim_type"] for c in verified_claims}
+                for oc in off_claims:
+                    if oc["claim_type"] in ("onset", "log_symptom", "culprit_change") and oc["claim_type"] not in have_types:
+                        oc_v, _ = guard.verify_structured_claims([oc], self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider="offline")
+                        if oc_v:
+                            verified_claims.append(oc_v[0])
+                            have_types.add(oc["claim_type"])
                 r_status, r_summary = guard.render_postmortem_from_claims(
                     verified_claims, choice, name, primary or svc, culprit, onset, off_status, off_summary
                 )
@@ -464,7 +512,16 @@ class Squad:
             elif not (pobj.get("status_update") and pobj.get("summary")):
                 pobj["status_update"], pobj["summary"] = off_status, off_summary
         elif choice not in ("no_incident", "inconclusive"):
-            verified_claims, _ = guard.verify_structured_claims(off_claims, self.evidence, culprit, onset, rel_mres, primary, allowed_steps)
+            if bard_prov not in ("offline", "template"):
+                rejected_claims.append({"claim": {"raw_prose": True}, "reason": "prose-only model reply without typed claims", "provider": bard_prov})
+            else:
+                verified_claims, _ = guard.verify_structured_claims(off_claims, self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider="offline")
+        sc_by_prov = {
+            "model_verified": sum(1 for c in verified_claims if c.get("provider") not in (None, "offline", "template")),
+            "model_rejected": sum(1 for c in rejected_claims if c.get("provider") not in (None, "offline", "template")),
+            "offline_verified": sum(1 for c in verified_claims if c.get("provider") in (None, "offline", "template")),
+            "offline_rejected": sum(1 for c in rejected_claims if c.get("provider") in (None, "offline", "template")),
+        }
 
         corpus = (facts + " " + " ".join(n[0] for n in notes) + " " + self.corpus(evid) + " "
                   + json.dumps(_jsonable(b.incident)) + " " + json.dumps(_jsonable(culprit or {})))
@@ -508,7 +565,7 @@ class Squad:
         spans = _build_spans(self.events)
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
-                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "structured_claims": {"verified": verified_claims, "rejected": rejected_claims},
+                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "diagnosis_source": diagnosis_source, "structured_claims": {"verified": verified_claims, "rejected": rejected_claims, "by_provider": sc_by_prov},
                   "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})

@@ -507,7 +507,7 @@ def policy(action):
     return "needs_approval", "command not on the read-only allow list"
 
 
-def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, primary_svc, allowed_steps):
+def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, primary_svc, allowed_steps, provider="offline"):
     """Verify each structured claim field against real evidence before deterministic prose rendering.
     Claim schema: {claim_type, subject, metric, value, unit, time, evidence_id, detail}."""
     verified = []
@@ -561,7 +561,7 @@ def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, pri
             if not culprit_id or ev_id != ("C:" + culprit_id):
                 rejected.append({"claim": raw, "reason": "culprit_change %s does not match linked culprit %s" % (ev_id, culprit_id or "none")})
                 continue
-            if tm and culprit_ts and not _ts_grounded(tm, culprit_ts, allow_round=False):
+            if tm and culprit_ts and not _ts_grounded(tm, culprit_ts, allow_round=True):
                 rejected.append({"claim": raw, "reason": "culprit_change time %s does not match source %s" % (tm, culprit_ts[0])})
                 continue
             verified.append({
@@ -618,12 +618,27 @@ def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, pri
             if not ev_id.startswith("L"):
                 rejected.append({"claim": raw, "reason": "log_symptom must cite an L... evidence ID"})
                 continue
-            bad_d = ungrounded_numbers(detail, ev_text) + check_prose_actions(detail, [], None)
-            if bad_d:
-                rejected.append({"claim": raw, "reason": "log_symptom detail failed check: %s" % "; ".join(bad_d[:3])})
-                continue
-            verified.append({"claim_type": "log_symptom", "subject": primary_svc or subj, "evidence_id": ev_id, "detail": detail or ev_text[:140]})
+            norm_ev = re.sub(r"\s+", " ", ev_text).strip()
+            norm_det = re.sub(r"\s+", " ", detail).strip()
+            if norm_det:
+                if len(norm_det) < 6 or norm_det.lower() not in norm_ev.lower():
+                    rejected.append({"claim": raw, "reason": "log_symptom detail is not a verbatim substring of cited line %s" % ev_id})
+                    continue
+                bad_d = ungrounded_numbers(norm_det, ev_text) + check_prose_actions(norm_det, [], None)
+                if bad_d:
+                    rejected.append({"claim": raw, "reason": "log_symptom detail failed check: %s" % "; ".join(bad_d[:3])})
+                    continue
+                use_det = norm_det
+            else:
+                # Derive directly from cited log record
+                parts_ev = norm_ev.split(" ", 3)
+                use_det = (parts_ev[3] if len(parts_ev) == 4 else norm_ev)[:140]
+            verified.append({"claim_type": "log_symptom", "subject": primary_svc or subj, "evidence_id": ev_id, "detail": use_det})
 
+    for vc in verified:
+        vc.setdefault("provider", provider)
+    for rc in rejected:
+        rc.setdefault("provider", provider)
     return verified, rejected
 
 
@@ -637,9 +652,10 @@ def render_postmortem_from_claims(verified_claims, choice, name, svc, culprit, o
     met_cs = [c for c in verified_claims if c["claim_type"] == "metric_change"][:2]
     log_c = next((c for c in verified_claims if c["claim_type"] == "log_symptom"), None)
 
+    eff_culp_id = (culp_c["change_id"] if culp_c else (culprit.get("id") if isinstance(culprit, dict) else None))
     status = "%s is degraded due to %s%s. Review recommended actions before applying changes." % (
         svc_label, name.lower(),
-        (" following change %s" % culp_c["change_id"]) if culp_c else "",
+        (" following change %s" % eff_culp_id) if eff_culp_id else "",
     )
     parts = []
     if onset_c and onset_c.get("time"):
@@ -657,6 +673,10 @@ def render_postmortem_from_claims(verified_claims, choice, name, svc, culprit, o
     if culp_c:
         when = ("at %s" % culp_c["time"]) if culp_c.get("time") else "before onset"
         parts.append("Change %s (%s) landed %s (%s)." % (culp_c["change_id"], culp_c["detail"], when, culp_c["evidence_id"]))
-    elif not culprit:
+    elif isinstance(culprit, dict) and culprit.get("id"):
+        cts = _extract_timestamps(str(culprit.get("ts", "")))
+        when = ("at %s" % cts[0][:5]) if cts else "before onset"
+        parts.append("Change %s (%s) landed %s (C:%s)." % (culprit["id"], culprit.get("diff") or culprit.get("summary") or culprit.get("kind", "change"), when, culprit["id"]))
+    else:
         parts.append("No recent change in the window clearly explains the incident.")
     return status, " ".join(parts) if parts else off_summary

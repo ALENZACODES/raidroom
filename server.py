@@ -184,7 +184,7 @@ def _owns_run(run, sid):
 
 
 class Run:
-    def __init__(self, bundle, mode, chaos, session_id=""):
+    def __init__(self, bundle, mode, chaos, session_id="", quality_mode=False):
         self.id = uuid.uuid4().hex[:12]
         self.created_at = time.time()
         self.session_id = str(session_id or "")
@@ -192,7 +192,7 @@ class Run:
         self.events, self.result, self.error, self.done = [], None, None, False
         self.cv = threading.Condition()
         self.mode = mode
-        self.squad = Squad(bundle, mode=mode, chaos=chaos, on_event=self.push, deadline_s=SERVER_RAID_DEADLINE_S)
+        self.squad = Squad(bundle, mode=mode, chaos=chaos, on_event=self.push, deadline_s=(95.0 if quality_mode else SERVER_RAID_DEADLINE_S), call_timeout=(28.0 if quality_mode else None))
 
     def push(self, ev):
         with self.cv:
@@ -452,7 +452,7 @@ class H(BaseHTTPRequestHandler):
             return self._json(400, {"error": str(e)})
         _prune_memory_runs()
         sid = self._session_id() or ("s-" + uuid.uuid4().hex[:12])
-        run = Run(bundle, mode, chaos, session_id=sid)
+        run = Run(bundle, mode, chaos, session_id=sid, quality_mode=bool(body.get("quality_mode")))
         with RUNS_LOCK:
             RUNS[run.id] = run
             while len(RUNS) > MAX_RUNS:

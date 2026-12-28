@@ -1,0 +1,6 @@
+{
+  "id": "hard-12",
+  "title": "Edge mTLS handshakes failing",
+  "service": "edge",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

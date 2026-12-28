@@ -1,0 +1,6 @@
+{
+  "id": "hard-14",
+  "title": "Catalog origin overload after key eviction",
+  "service": "catalog",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

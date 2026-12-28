@@ -1,5 +1,6 @@
 {
   "category": "feature_flag_rollout",
   "culprit_change": "CHG-H04",
-  "twist": "jsonl_logs"
+  "twist": "jsonl_logs",
+  "split": "dev_hard"
 }

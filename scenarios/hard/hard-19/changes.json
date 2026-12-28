@@ -1,0 +1,10 @@
+[
+  {
+    "id": "CHG-H19",
+    "ts": "2026-12-10T14:45:00Z",
+    "kind": "deploy",
+    "service": "billing",
+    "summary": "billing v9.2.1",
+    "diff": "refactor tax rounding in BillingCalculator"
+  }
+]

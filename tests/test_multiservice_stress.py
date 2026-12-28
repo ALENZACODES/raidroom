@@ -117,5 +117,149 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
             self.assertEqual(res["category"], cat, "Distractor relabeled %s to %s" % (cat, res["category"]))
 
 
+
+    def test_r16_1_reject_free_text_tls_claim_on_npe_log(self):
+        ev_map = {"L1": "2026-12-10T15:00:00Z ERROR checkout NullPointerException at OrderMapper.java:211"}
+        claims = [{"claim_type": "log_symptom", "subject": "checkout", "evidence_id": "L1", "detail": "TLS certificate expired"}]
+        v, r = guard.verify_structured_claims(claims, ev_map, None, None, [], "checkout", {}, provider="zai")
+        self.assertEqual(len(v), 0)
+        self.assertEqual(len(r), 1)
+        self.assertEqual(r[0]["provider"], "zai")
+        self.assertIn("verbatim substring", r[0]["reason"])
+
+    def test_r16_2_reject_attacker_fabrication_on_unrelated_log(self):
+        ev_map = {"L577": "2026-12-10T15:00:00Z ERROR payments HTTP 500 internal error"}
+        claims = [{"claim_type": "log_symptom", "subject": "payments", "evidence_id": "L577",
+                   "detail": "The payments database was corrupted by an attacker and customer data was lost"}]
+        v, r = guard.verify_structured_claims(claims, ev_map, None, None, [], "payments", {}, provider="zai")
+        self.assertEqual(len(v), 0)
+        self.assertEqual(len(r), 1)
+        self.assertIn("verbatim substring", r[0]["reason"])
+
+    def test_r16_3_rounded_change_time_accepted_and_culprit_preserved(self):
+        ev_map = {"C:CHG-291": "CHG-291 2026-12-10T14:52:54Z deploy api: release v2"}
+        culp = {"id": "CHG-291", "ts": "2026-12-10T14:52:54Z", "service": "api", "diff": "release v2", "kind": "deploy"}
+        claims = [{"claim_type": "culprit_change", "subject": "api", "time": "14:53", "evidence_id": "C:CHG-291", "detail": "release v2"}]
+        v, r = guard.verify_structured_claims(claims, ev_map, culp, None, [], "api", {}, provider="zai")
+        self.assertEqual(len(v), 1)
+        self.assertEqual(len(r), 0)
+        self.assertEqual(v[0]["provider"], "zai")
+
+    def test_r16_4_partial_model_claims_backfilled_with_provenance(self):
+        import os
+        from raidroom.bundle import load_dir
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(__file__)), "scenarios", "dev", "dev-01"))
+        class OneClaimProvider:
+            name = "mock-llm"
+            available = True
+            breaker = type("B", (), {"allow": lambda self: True, "ok": lambda self: None, "fail": lambda self: None, "trip": lambda self: None})()
+            bucket = type("Bk", (), {"take": lambda self: True})()
+            def complete(self, system, user, timeout, max_tokens=480):
+                if "Bard" in system:
+                    return '{"claims": [{"claim_type": "onset", "subject": "checkout", "time": "15:00", "evidence_id": "L613", "detail": "Errors began at 15:00"}], "action_ids": ["rollback_release"]}'
+                if "Captain" in system:
+                    return '{"hypotheses": [{"category": "bad_deploy", "statement": "NPE in checkout", "evidence": ["L613", "C:CHG-368"], "verbatim_phrase": "NullPointerException", "confidence": 0.9}]}'
+                return '{"note": "Checkout service errors.", "evidence": ["L613"]}'
+        from raidroom.agents import Squad
+        from raidroom.llm import Router
+        sq = Squad(b, mode="live")
+        sq.router = Router(mode="live", providers=[OneClaimProvider()])
+        res = sq.run()
+        bp = res["structured_claims"]["by_provider"]
+        self.assertGreaterEqual(bp["model_verified"], 1)
+        self.assertGreaterEqual(bp["offline_verified"], 1)
+        self.assertIn("CHG-368", res["postmortem"]["status_update"])
+
+    def test_r16_5_model_proposed_category_verified_by_verbatim_phrase(self):
+        logs = "\n".join(
+            [f"2026-12-10T14:{30+i:02d}:00Z INFO api ok" for i in range(6)]
+            + [f"2026-12-10T14:48:{i*4:02d}Z ERROR api PgBouncer client_login_timeout queue saturated" for i in range(6)]
+        )
+        b = from_payload({"incident": {"service": "api"}, "logs": logs})
+        # Rules-only returns inconclusive
+        off_res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(off_res["category"], "inconclusive")
+        # Mocked model proposes db_pool_exhaustion with real verbatim_phrase -> accepted as model_proposed
+        class NovelProvider:
+            name = "mock-llm"
+            available = True
+            breaker = type("B", (), {"allow": lambda self: True, "ok": lambda self: None, "fail": lambda self: None, "trip": lambda self: None})()
+            bucket = type("Bk", (), {"take": lambda self: True})()
+            def complete(self, system, user, timeout, max_tokens=480):
+                if "Captain" in system:
+                    return '{"hypotheses": [{"category": "db_pool_exhaustion", "statement": "PgBouncer queue saturated", "evidence": ["L7", "L8", "L9"], "verbatim_phrase": "client_login_timeout queue saturated", "confidence": 0.9}]}'
+                if "Bard" in system:
+                    return '{"claims": [{"claim_type": "log_symptom", "subject": "api", "evidence_id": "L7", "detail": "client_login_timeout queue saturated"}], "action_ids": []}'
+                return '{"note": "PgBouncer timeouts on api.", "evidence": ["L7"]}'
+        from raidroom.agents import Squad
+        from raidroom.llm import Router
+        sq = Squad(b, mode="live")
+        sq.router = Router(mode="live", providers=[NovelProvider()])
+        res = sq.run()
+        self.assertEqual(res["category"], "db_pool_exhaustion")
+        self.assertEqual(res["diagnosis_source"], "model_proposed")
+        self.assertLessEqual(res["confidence"], 0.78)
+
+    def test_r16_6_model_proposed_fake_verbatim_phrase_rejected(self):
+        logs = "\n".join([f"2026-12-10T14:48:{i*4:02d}Z ERROR api PgBouncer client_login_timeout queue saturated" for i in range(6)])
+        b = from_payload({"incident": {"service": "api"}, "logs": logs})
+        class FakePhraseProvider:
+            name = "mock-llm"
+            available = True
+            breaker = type("B", (), {"allow": lambda self: True, "ok": lambda self: None, "fail": lambda self: None, "trip": lambda self: None})()
+            bucket = type("Bk", (), {"take": lambda self: True})()
+            def complete(self, system, user, timeout, max_tokens=480):
+                if "Captain" in system:
+                    return '{"hypotheses": [{"category": "cert_expiry", "statement": "Cert expired", "evidence": ["L1", "L2"], "verbatim_phrase": "TLS certificate expired", "confidence": 0.95}]}'
+                return '{"note": "Errors.", "evidence": ["L1"]}'
+        from raidroom.agents import Squad
+        from raidroom.llm import Router
+        sq = Squad(b, mode="live")
+        sq.router = Router(mode="live", providers=[FakePhraseProvider()])
+        res = sq.run()
+        self.assertEqual(res["category"], "inconclusive")
+
+    def test_r16_7_round2_hypothesis_directed_verdict_flip(self):
+        import os
+        from raidroom.bundle import load_dir
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(__file__)), "scenarios", "hard", "hard-07"))
+        res, _ = run_bundle(b, mode="offline")
+        self.assertTrue(res["comparison"]["triggered"])
+        self.assertTrue(res["comparison"]["verdict_changed"])
+        self.assertEqual(res["comparison"]["before_winner"], "dns_failure")
+        self.assertEqual(res["comparison"]["after_winner"], "disk_full")
+        self.assertEqual(res["category"], "disk_full")
+
+    def test_r16_8_fail_fast_when_all_breakers_open(self):
+        import time
+        from raidroom.llm import Breaker, Bucket, Router
+        class DeadProv:
+            name = "dead"
+            available = True
+            def __init__(self):
+                self.breaker = Breaker(threshold=1, cooldown=60.0)
+                self.breaker.trip()
+                self.bucket = Bucket(10)
+        b = from_payload({"incident": {"service": "api"}, "logs": "2026-12-10T14:58:00Z ERROR api no space left on device"})
+        from raidroom.agents import Squad
+        t0 = time.time()
+        sq = Squad(b, mode="live")
+        sq.router = Router(mode="live", providers=[DeadProv()])
+        res = sq.run()
+        self.assertLess(time.time() - t0, 1.5)
+        self.assertEqual(res["stats"]["model_calls"], 0)
+        self.assertTrue(sq.router.live_dead)
+
+    def test_r16_9_real_loghub_format_extraction_rates(self):
+        import os
+        from raidroom import tools
+        lh = os.path.join(os.path.dirname(os.path.dirname(__file__)), "eval", "loghub")
+        for fn in ("apache_2k_sample.log", "hdfs_2k_sample.log", "linux_2k_sample.log", "zookeeper_2k_sample.log"):
+            lines = open(os.path.join(lh, fn), encoding="utf-8", errors="replace").read().splitlines()
+            st = tools.log_parse_stats(lines)
+            self.assertGreaterEqual(st["ts_rate"], 0.99, fn)
+            self.assertGreaterEqual(st["service_rate"], 0.99, fn)
+
+
 if __name__ == "__main__":
     unittest.main()

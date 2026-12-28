@@ -1,0 +1,6 @@
+{
+  "id": "hard-19",
+  "title": "Billing startup crash after v9.2.1",
+  "service": "billing",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "hard-20",
+  "title": "Generic 503s on orders with unrelated audit OOM",
+  "service": "orders",
+  "opened_at": "2026-12-10T14:52:00Z"
+}
