@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 
 DEFAULT_DEADLINE_S = 45.0
-DEFAULT_CALL_TIMEOUT_S = 18.0
+DEFAULT_CALL_TIMEOUT_S = 14.0
 BUDGET_RESERVE_S = 1.2
 
 
@@ -259,7 +259,7 @@ class Router:
                             raise ProviderError("injected " + fault, retryable=True)
                     else:
                         sem = getattr(p, "sem", None)
-                        acquired = sem.acquire(timeout=min(22.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
+                        acquired = sem.acquire(timeout=min(12.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
                         if not acquired:
                             raise ProviderError("concurrency limit wait timeout", retryable=True)
                         try:
@@ -298,8 +298,3 @@ class Router:
             if idx < len(avail) - 1:
                 self._bump("fallbacks")
                 self.emit(agent, "fallback", "Falling back from %s to %s" % (p.name, avail[idx + 1].name), {"from": p.name, "to": avail[idx + 1].name})
-
-        self._bump("fallbacks")
-        self._bump("offline_answers")
-        self.emit(agent, "fallback", "All live providers unavailable; using offline engine")
-        return offline_fn(), {"provider": "offline", "attempts": attempts}

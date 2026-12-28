@@ -19,6 +19,8 @@ from raidroom.connectors import (
     fetch_prometheus_metrics,
 )
 from raidroom.llm import DEFAULT_DEADLINE_S, default_providers
+
+SERVER_RAID_DEADLINE_S = 40.0  # Internal cap so end-to-end HTTP + polling always stays under the 45 s budget
 from raidroom.store import DEFAULT_RETENTION_HOURS, SQLiteRunStore
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
