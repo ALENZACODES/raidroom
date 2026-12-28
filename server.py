@@ -192,7 +192,7 @@ class Run:
         self.events, self.result, self.error, self.done = [], None, None, False
         self.cv = threading.Condition()
         self.mode = mode
-        self.squad = Squad(bundle, mode=mode, chaos=chaos, on_event=self.push, deadline_s=DEFAULT_DEADLINE_S)
+        self.squad = Squad(bundle, mode=mode, chaos=chaos, on_event=self.push, deadline_s=SERVER_RAID_DEADLINE_S)
 
     def push(self, ev):
         with self.cv:

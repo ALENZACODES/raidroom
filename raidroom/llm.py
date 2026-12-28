@@ -298,3 +298,8 @@ class Router:
             if idx < len(avail) - 1:
                 self._bump("fallbacks")
                 self.emit(agent, "fallback", "Falling back from %s to %s" % (p.name, avail[idx + 1].name), {"from": p.name, "to": avail[idx + 1].name})
+
+        self._bump("fallbacks")
+        self._bump("offline_answers")
+        self.emit(agent, "fallback", "All live providers unavailable; using offline engine")
+        return offline_fn(), {"provider": "offline", "attempts": attempts}
