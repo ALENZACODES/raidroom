@@ -134,6 +134,7 @@ def default_providers():
     with _SHARED_LOCK:
         if _SHARED_PROVIDERS is None:
             _SHARED_PROVIDERS = [
+                OpenAICompat("local-openai", os.environ.get("LOCAL_LLM_URL", "http://127.0.0.1:8099/v1"), os.environ.get("LOCAL_LLM_MODEL", "qwen2.5-3b-instruct"), "LOCAL_LLM_URL", rpm=120, max_conc=2),
                 OpenAICompat("gemini", "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash-lite", "GEMINI_API_KEY", rpm=15, max_conc=3),
                 OpenAICompat("sambanova", "https://api.sambanova.ai/v1", "Meta-Llama-3.3-70B-Instruct", "SAMBANOVA_API_KEY", rpm=20, max_conc=2),
                 OpenAICompat("siliconflow", "https://api.siliconflow.com/v1", "Qwen/Qwen2.5-7B-Instruct", "SILICONFLOW_API_KEY", rpm=20, max_conc=2),

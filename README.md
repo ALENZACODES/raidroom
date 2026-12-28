@@ -44,13 +44,13 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 
 In the paced live 30-bundle benchmark against the deployed Render API (`eval/results-live-30.json`), 30/30 completed with 0 HTTP errors, 30/30 root cause and culprit change right, and 30/30 within the hard 45-second raid budget (server-side deadline capped at 40 s, 14 s per-call timeout: median 1.6 s, p95 38.5 s, max 38.7 s via `raidroom.evalh._percentile`). Across 150 total agent steps, 0/30 raids were fully model-run, 7/30 were partial live (20 live answers from Z.ai `glm-4.5-flash`), and 23/30 fell back to the offline engine (130 offline step answers): free-tier probing confirmed Gemini, SambaNova and SiliconFlow keys returned HTTP 402 (credits depleted / payment required, left unset on Render to keep cost at $0), Cohere and OpenRouter returned HTTP 429 (monthly trial / daily free caps), and Z.ai served live calls at `max_conc=2`. Structured claims produced 122 verified claims, 2 rejected claims, and 1 Warden template replacement on `public/pub-06` (culprit_change: subject service does not match primary service checkout-api or cited evidence; onset: subject service does not match primary service checkout-api or cited evidence; Warden caught both and fell back cleanly).
 
-Offline latency (30 runs under the shared 45-second budget, matching `eval/results-offline.json`): median 69 ms, p95 79 ms, max 97 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
+Offline latency (30 runs under the shared 45-second budget, matching `eval/results-offline.json`): median 69 ms, p95 98 ms, max 99 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
 
-Hard 6-bundle comparison (`scenarios/hard/`, `eval/results-hard.json`): rules-only scored 4/6 and live models plus verification scored 4/6 (0 fully model-run, 1 partial live, 5 offline fallback under free-tier limits; 2 template replacements). Both modes solved competing Round 2 hypotheses (`hard-03`), JSON-lines logs (`hard-04`), multi-service error distractors (`hard-05`), and generic 502s with an unrelated mailer exception (`hard-06`), while honestly returning `inconclusive` on `hard-01` and `hard-02` where novel wording had no deterministic symptom match.
+Hard 20-bundle evaluation (`scenarios/hard/`, `eval/results-hard.json`; 10 `dev_hard` + 10 unseen `held_out` novel-wording cases, labels written before evaluation): rules-only scored 8/20 (6/10 `dev_hard`, 2/10 `held_out`; hypothesis-directed Round 2 triggered on 2 cases and flipped the verdict on 2/2, including `hard-07` from `dns_failure` to `disk_full`). In a separate local open-weights quality benchmark (`Qwen2.5-1.5B-Instruct-Q4_K_M` via `llama.cpp`, $0, 180 s deadline, not the 45 s Render latency run), 19/20 raids were fully model-run, 1/20 partial, and 0/20 offline-only, scoring 8/20 (6/10 `dev_hard`, 2/10 `held_out`): Warden rejected 11 malformed or non-verbatim model-written claims across 6 template replacements and leaked 0 ungrounded claims. A 4-bundle local standard quality subset (`eval/results-quality-local.json`) scored 4/4 accuracy (2/4 full, 2/4 partial; 4 model-written claims rejected, 10 offline-verified claims, 2 replacements).
 
-Real public logs (`eval/loghub/`, `eval/results-loghub.json`): 4 unmodified 250-line excerpts from the LogPAI Loghub collection (Apache, HDFS, Linux, Zookeeper; credited in `eval/loghub/NOTICE.md`). All 4 returned `inconclusive` (confidence 0.15, 0 hallucinated root causes) because none contained a matching outage-symptom cluster.
+Real public logs (`eval/loghub/`, `eval/results-loghub.json`): 4 unmodified 250-line excerpts from the LogPAI Loghub collection (Apache, HDFS, Linux syslog, ZooKeeper log4j; credited in `eval/loghub/NOTICE.md`). Format-specific parsers extracted timestamps and service/component on 998/1,000 lines (99.8%: Apache 250/250, HDFS 250/250, Linux 249/250, ZooKeeper 249/250). Apache, HDFS and Linux returned `inconclusive` (0.15) and ZooKeeper returned `no_incident` (0.0) with 0 hallucinated root causes.
 
-Chaos run: each of the 36 bundles (dev, holdout, public and hard) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 108 of 108 runs finished with the same answer as the clean run, after 276 injected faults and 276 retries.
+Chaos run: each of the 50 bundles (dev, holdout, public and hard) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 150 of 150 runs finished with the same answer as the clean run, after 311 injected faults and 311 retries.
 
 
 The dev and holdout bundles are synthetic (scenarios/gen.py). The public set contains 4 reconstructions modeled on published engineering postmortems (Cloudflare 2019 WAF regex backtracking, GitHub 2018 MySQL network partition, Fastly 2021 VCL config push, AWS Kinesis 2020 OS thread limit) plus 2 common production failure patterns (Kafka consumer lag, canary feature-flag rollout). RaidRoom covers 14 root-cause categories total.
@@ -60,7 +60,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 77 tests
+    python3 -m unittest -v                         # 86 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000
@@ -74,7 +74,7 @@ Click "Your logs" in the page, or POST to /api/run:
     curl -X POST https://raidroom.onrender.com/api/run -H 'Content-Type: application/json' \
       -d '{"logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device", "github_repo": "ALENZACODES/raidroom"}'
 
-Log lines are read as plain text (ISO time, level, service, message) or JSON-lines (common fields such as ts/timestamp, level/severity, service/component, msg/message). Metrics are CSV with ts,service,metric,value. Changes are a JSON list of {id, ts, kind, service, summary, diff}. Logs alone are enough.
+Log lines are read as ISO plain text, JSON-lines, Apache error logs, HDFS logs, Linux syslog, or ZooKeeper/log4j logs. Metrics are CSV with ts,service,metric,value. Changes are a JSON list of {id, ts, kind, service, summary, diff}. Logs alone are enough.
 
 ## How it is built
 
