@@ -260,8 +260,35 @@ function finish() {
   if (res.comparison && res.comparison.triggered) {
     cmpHtml = "<li><b>round 2 comparison</b> (" + esc(res.comparison.reason || "") + "): " + res.comparison.candidates.map(c => esc(c.category_name) + " [score " + c.rule_score + ", " + (c.metric_corroborated ? "metric yes" : "metric no") + ", change " + esc(c.matched_change || "none") + " -> " + esc(c.verdict.toUpperCase()) + "]").join(" vs ") + "</li>";
   }
-  $("evid").innerHTML = cmpHtml + res.evidence.map(e => "<li><label style=\"cursor:pointer\"><input type=\"checkbox\" class=\"evChk\" data-id=\"" + esc(e.id) + "\" checked> <b>" + esc(e.id) + "</b> " + esc(e.text) + "</label></li>").join("") + (res.evidence.length ? "<li style=\"list-style:none;margin-top:6px\"><button id=\"rerunEv\" class=\"btn\">Rerun without unchecked evidence</button></li>" : "") + (res.quarantined.length ? "<li><b>quarantined</b> " + esc(res.quarantined.join(", ")) + " (untrusted text, never sent to a model)</li>" : "");
-  if ($("rerunEv")) $("rerunEv").onclick = () => { const ex = [...document.querySelectorAll(".evChk")].filter(c => !c.checked).map(c => c.dataset.id); startRun({scenario: $("scenario").value, mode, chaos: $("chaos").value / 100, exclude_evidence: ex}); };
+  if ($("leadCard")) {
+    const ml = res.model_lead;
+    if (ml && ml.category_name) {
+      $("leadCard").classList.remove("hidden");
+      $("leadCard").innerHTML = "<div style=\"font-weight:700;color:#ffd23f;margin-bottom:4px\">LEAD ONLY: " + esc(ml.category_name) + "</div>" +
+        (ml.verbatim_phrase ? "<div><b>Cited phrase:</b> &ldquo;" + esc(ml.verbatim_phrase) + "&rdquo; (" + esc((ml.evidence || []).join(", ") || "no IDs") + ")</div>" : "") +
+        "<div style=\"color:#d4cef2;margin-top:3px\">" + esc(ml.reason || ml.advisory || "Not promoted: lacks category-specific corroboration.") + "</div>";
+    } else {
+      $("leadCard").classList.add("hidden"); $("leadCard").innerHTML = "";
+    }
+  }
+  const prevEx = (lastBody && Array.isArray(lastBody.exclude_evidence)) ? lastBody.exclude_evidence : [];
+  $("evid").innerHTML = cmpHtml +
+    (prevEx.length ? "<li style=\"color:#ffd23f\"><b>excluded so far:</b> " + esc(prevEx.join(", ")) + " <button id=\"resetEv\" class=\"ghost\" style=\"margin-left:6px;padding:2px 6px;font-size:11px\">Reset exclusions</button></li>" : "") +
+    res.evidence.map(e => "<li><label style=\"cursor:pointer\"><input type=\"checkbox\" class=\"evChk\" data-id=\"" + esc(e.id) + "\" checked> <b>" + esc(e.id) + "</b>" + (e.id.startsWith("M:") ? " <span style=\"color:#ffd23f;font-size:11px\">(removes whole series)</span>" : "") + " " + esc(e.text) + "</label></li>").join("") +
+    (res.evidence.length ? "<li style=\"list-style:none;margin-top:6px\"><button id=\"rerunEv\" class=\"btn\">Rerun without unchecked evidence</button></li>" : "") +
+    (res.quarantined.length ? "<li><b>quarantined</b> " + esc(res.quarantined.join(", ")) + " (untrusted text, never sent to a model)</li>" : "");
+  if ($("rerunEv")) $("rerunEv").onclick = () => {
+    const unchecked = [...document.querySelectorAll(".evChk")].filter(c => !c.checked).map(c => c.dataset.id);
+    const mergedEx = [...new Set([...prevEx, ...unchecked])];
+    const base = lastBody ? Object.assign({}, lastBody) : {scenario: $("scenario").value, mode, chaos: $("chaos").value / 100};
+    base.exclude_evidence = mergedEx;
+    startRun(base);
+  };
+  if ($("resetEv")) $("resetEv").onclick = () => {
+    const base = lastBody ? Object.assign({}, lastBody) : {scenario: $("scenario").value, mode, chaos: $("chaos").value / 100};
+    delete base.exclude_evidence;
+    startRun(base);
+  };
   const p = res.postmortem;
   $("post").innerHTML = "<h4>STATUS PAGE</h4><p>" + esc(p.status_update) + "</p><h4>FOR ENGINEERS</h4><p>" + esc(p.summary) + "</p><h4>TIMELINE</h4><ul>" + res.timeline.map(t => "<li>" + esc(t.ts.slice(11, 16)) + " UTC " + esc(t.event) + (t.evidence ? " [" + esc(t.evidence) + "]" : "") + "</li>").join("") + "</ul><h4>NEXT STEPS</h4><ul>" + (p.next_steps || []).map(s => "<li>" + esc(s) + "</li>").join("") + "</ul>";
   const s = res.stats;
@@ -283,9 +310,10 @@ function reset() {
   for (const id in AG) { const a = AG[id]; a.bubble = null; a.xp = 0; walk(id, "home"); }
   if (activeES) { activeES.close(); activeES = null; }
   lastRun = null;
-  if (!CAPTURE) { feed.innerHTML = ""; $("evid").innerHTML = ""; $("post").textContent = "Raid in progress..."; if ($("traceTimeline")) $("traceTimeline").innerHTML = ""; $("traceStats").innerHTML = ""; $("lootBody").classList.add("hidden"); $("lootEmpty").classList.remove("hidden"); $("lootEmpty").textContent = "Raid in progress..."; document.querySelectorAll(".hero .xp i").forEach(i => i.style.width = "0"); }
+  if (!CAPTURE) { feed.innerHTML = ""; $("evid").innerHTML = ""; $("post").textContent = "Raid in progress..."; if ($("leadCard")) { $("leadCard").classList.add("hidden"); $("leadCard").innerHTML = ""; } if ($("traceTimeline")) $("traceTimeline").innerHTML = ""; $("traceStats").innerHTML = ""; $("lootBody").classList.add("hidden"); $("lootEmpty").classList.remove("hidden"); $("lootEmpty").textContent = "Raid in progress..."; document.querySelectorAll(".hero .xp i").forEach(i => i.style.width = "0"); }
 }
 async function startRun(body) {
+  lastBody = Object.assign({}, body);
   reset();
   if (!CAPTURE) { $("err").classList.add("hidden"); $("raid").disabled = true; $("raidPaste").disabled = true; }
   if (body.mode === "live" && $("consentChk")) body.provider_consent = !!$("consentChk").checked;

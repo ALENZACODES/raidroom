@@ -2,6 +2,7 @@
 import json
 import os
 import unittest
+from unittest import mock
 
 from raidroom import guard, tools
 from raidroom.agents import Squad, run_bundle
@@ -147,7 +148,7 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
 
     def test_r16_4_partial_model_claims_backfilled_with_provenance(self):
         import os
-        from raidroom.bundle import load_dir
+        from raidroom.bundle import load_dir, Bundle
         b = load_dir(os.path.join(os.path.dirname(os.path.dirname(__file__)), "scenarios", "dev", "dev-01"))
         class OneClaimProvider:
             name = "mock-llm"
@@ -361,6 +362,116 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
         import server
         ids = {s["id"] for s in server.scenarios()}
         self.assertIn("hard/hard-07", ids)
+
+
+
+    def test_r18_1_hard11_plus_disk_spike_stays_inconclusive(self):
+        from raidroom.bundle import load_dir
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scenarios", "hard", "hard-11"))
+        b.metrics = list(b.metrics) + [
+            {"ts": "2026-10-12T10:00:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 45.0},
+            {"ts": "2026-10-12T10:01:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 46.0},
+            {"ts": "2026-10-12T10:02:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 97.5},
+            {"ts": "2026-10-12T10:03:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 98.5},
+        ]
+        ev_disk = {"hypotheses": [{"category": "disk_full", "statement": "Disk full", "confidence": 0.78, "evidence": ["L1", "L2"], "verbatim_phrase": "checkout-api"}]}
+        def fake_ask(role, system, user, validate=None, timeout=10, response_format=None):
+            if role == "captain":
+                return ev_disk, {"provider": "mock-live", "model": "mock"}
+            return {"summary": "ok", "claims": [], "action_ids": []}, {"provider": "mock-live", "model": "mock"}
+        with mock.patch("raidroom.agents.Router.ask", side_effect=fake_ask):
+            res, _ = run_bundle(b, mode="live")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLessEqual(res["confidence"], 0.45)
+
+    def test_r18_2_hard20_decoy_plus_disk_spike_stays_inconclusive(self):
+        from raidroom.bundle import load_dir
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scenarios", "hard", "hard-20"))
+        b.metrics = list(b.metrics) + [
+            {"ts": "2026-10-12T10:00:00Z", "service": "payments", "metric": "disk_pct", "value": 40.0},
+            {"ts": "2026-10-12T10:01:00Z", "service": "payments", "metric": "disk_pct", "value": 41.0},
+            {"ts": "2026-10-12T10:02:00Z", "service": "payments", "metric": "disk_pct", "value": 96.0},
+            {"ts": "2026-10-12T10:03:00Z", "service": "payments", "metric": "disk_pct", "value": 98.0},
+        ]
+        ev_disk = {"hypotheses": [{"category": "disk_full", "statement": "Disk full", "confidence": 0.78, "evidence": ["L1", "L2"], "verbatim_phrase": "payments"}]}
+        def fake_ask(role, system, user, validate=None, timeout=10, response_format=None):
+            if role == "captain":
+                return ev_disk, {"provider": "mock-live", "model": "mock"}
+            return {"summary": "ok", "claims": [], "action_ids": []}, {"provider": "mock-live", "model": "mock"}
+        with mock.patch("raidroom.agents.Router.ask", side_effect=fake_ask):
+            res, _ = run_bundle(b, mode="live")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLessEqual(res["confidence"], 0.45)
+
+    def test_r18_3_two_generic_errors_plus_latency_spike_stays_lead_only(self):
+        from raidroom.bundle import Bundle
+        b = Bundle(
+            incident={"title": "Generic errors with latency spike", "severity": "sev2", "service": "api"},
+            logs=[
+                "2026-10-12T10:00:00Z INFO api healthy",
+                "2026-10-12T10:01:00Z ERROR api request failed for user 1",
+                "2026-10-12T10:01:05Z ERROR api request failed for user 2",
+            ],
+            metrics=[
+                {"ts": "2026-10-12T10:00:00Z", "service": "api", "metric": "p95_latency_ms", "value": 40.0},
+                {"ts": "2026-10-12T10:00:30Z", "service": "api", "metric": "p95_latency_ms", "value": 42.0},
+                {"ts": "2026-10-12T10:01:00Z", "service": "api", "metric": "p95_latency_ms", "value": 950.0},
+                {"ts": "2026-10-12T10:01:30Z", "service": "api", "metric": "p95_latency_ms", "value": 1100.0},
+            ],
+            changes=[],
+        )
+        for cat in ("db_pool_exhaustion", "thread_pool_exhaustion", "feature_flag_rollout"):
+            def fake_ask(role, system, user, validate=None, timeout=10, response_format=None, _c=cat):
+                if role == "captain":
+                    return {"hypotheses": [{"category": _c, "statement": "guess", "confidence": 0.76, "evidence": ["L2", "L3"], "verbatim_phrase": "request failed"}]}, {"provider": "mock-live", "model": "mock"}
+                return {"summary": "ok", "claims": [], "action_ids": []}, {"provider": "mock-live", "model": "mock"}
+            with mock.patch("raidroom.agents.Router.ask", side_effect=fake_ask):
+                res, evs = run_bundle(b, mode="live")
+            self.assertEqual(res["category"], "inconclusive", f"{cat} promoted on generic errors + latency spike")
+            self.assertLessEqual(res["confidence"], 0.45)
+            self.assertIsNotNone(res.get("model_lead"))
+            for ev in evs:
+                if ev.get("agent") == "warden" and ev.get("kind") == "verify":
+                    self.assertNotIn("-> VERIFIED", ev.get("text", ""))
+
+    def test_r18_4_log_service_attribution_rejects_mailer_attributed_to_api(self):
+        from raidroom import guard
+        ev_map = {"L1": "2026-10-12T10:01:00Z ERROR mailer tls handshake failed: certificate has expired"}
+        claims = [{"claim_type": "log_symptom", "subject": "api", "evidence_id": "L1", "detail": "certificate has expired"}]
+        ver, rej = guard.verify_structured_claims(
+            claims, ev_map, None, None, [], "api", {}, provider="mock-live", log_services={"L1": "mailer"}
+        )
+        self.assertEqual(len(ver), 0)
+        self.assertEqual(len(rej), 1)
+        self.assertIn("mailer", rej[0]["reason"])
+
+    def test_r18_5_pasted_input_evidence_removal_preserves_input_and_exclusions(self):
+        import server
+        from raidroom.bundle import Bundle
+        pasted = Bundle(
+            incident={"title": "Pasted TLS incident", "severity": "sev2", "service": "api"},
+            logs=[
+                "2026-10-12T10:00:00Z ERROR api x509 certificate has expired on edge",
+                "2026-10-12T10:00:05Z ERROR api x509 certificate has expired on edge",
+                "2026-10-12T10:00:10Z ERROR api request failed",
+            ],
+            metrics=[
+                {"ts": "2026-10-12T10:00:00Z", "service": "api", "metric": "disk_pct", "value": 40.0},
+                {"ts": "2026-10-12T10:00:10Z", "service": "api", "metric": "disk_pct", "value": 98.0},
+            ],
+            changes=[],
+        )
+        trimmed = server._apply_exclude_evidence(pasted, ["L1", "M:api:disk_pct@10:00:10"])
+        self.assertEqual(trimmed.logs[0], "")
+        self.assertEqual(len([x for x in trimmed.logs if x.strip()]), 2)
+        self.assertEqual(len(trimmed.metrics), 0)
+        js = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web", "app.js")).read()
+        self.assertIn("lastBody = Object.assign({}, body);", js)
+        self.assertIn("(removes whole series)", js)
+        self.assertIn("LEAD ONLY", js)
+        ids = {s["id"]: s["title"] for s in server.scenarios()}
+        self.assertIn("hard/hard-11", ids)
+        self.assertIn("Live models", ids["hard/hard-11"])
 
 
 if __name__ == "__main__":

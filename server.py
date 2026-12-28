@@ -53,6 +53,11 @@ def scenarios():
         with open(h07_p, encoding="utf-8") as fh:
             inc = json.load(fh)
         out.append({"id": "hard/hard-07", "title": (inc.get("title") or "Round 2 DNS to disk full flip") + " [Round 2 flip preset]", "service": inc.get("service"), "set": "hard"})
+    h11_p = os.path.join(SCEN, "hard", "hard-11", "incident.json")
+    if os.path.isfile(h11_p):
+        with open(h11_p, encoding="utf-8") as fh:
+            inc = json.load(fh)
+        out.append({"id": "hard/hard-11", "title": (inc.get("title") or "Novel-wording DB pool incident") + " [Lead preset - needs Live models]", "service": inc.get("service"), "set": "hard"})
     return out
 
 

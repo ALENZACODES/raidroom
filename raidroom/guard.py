@@ -507,7 +507,7 @@ def policy(action):
     return "needs_approval", "command not on the read-only allow list"
 
 
-def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, primary_svc, allowed_steps, provider="offline"):
+def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, primary_svc, allowed_steps, provider="offline", log_services=None):
     """Verify each structured claim field against real evidence before deterministic prose rendering.
     Claim schema: {claim_type, subject, metric, value, unit, time, evidence_id, detail}."""
     verified = []
@@ -618,6 +618,16 @@ def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, pri
             if not ev_id.startswith("L"):
                 rejected.append({"claim": raw, "reason": "log_symptom must cite an L... evidence ID"})
                 continue
+            line_svc = (log_services or {}).get(ev_id)
+            if not line_svc:
+                m_svc = re.match(r"^(?:\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2}\S*\s+)?(?:ERROR|WARN|WARNING|FATAL|CRITICAL|INFO)\s+([A-Za-z0-9._-]+)\b", ev_text.strip())
+                if m_svc:
+                    line_svc = m_svc.group(1)
+            if line_svc and line_svc != "?":
+                claimed_svc = subj or primary_svc or ""
+                if claimed_svc and line_svc.lower() != claimed_svc.lower():
+                    rejected.append({"claim": raw, "reason": "log line %s belongs to service %s, not claimed subject %s" % (ev_id, line_svc, claimed_svc)})
+                    continue
             norm_ev = re.sub(r"\s+", " ", ev_text).strip()
             norm_det = re.sub(r"\s+", " ", detail).strip()
             if norm_det:

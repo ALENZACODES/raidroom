@@ -288,6 +288,11 @@ CORROBORATE = {
     "feature_flag_rollout": [("error_rate_pct", "up"), ("p95_latency_ms", "up")],
     "network_partition": [("packet_loss_pct", "up"), ("replication_lag_s", "up")],
 }
+SHARED_METRICS = {("p95_latency_ms", "up"), ("cpu_pct", "up"), ("error_rate_pct", "up")}
+SPECIFIC_CORROBORATE = {
+    k: [pair for pair in v if pair not in SHARED_METRICS]
+    for k, v in CORROBORATE.items()
+}
 CATEGORY_NAMES = {
     "bad_deploy": "Bad deploy", "config_change": "Bad config change", "db_pool_exhaustion": "Database pool exhaustion",
     "cert_expiry": "Expired TLS certificate", "disk_full": "Disk full", "memory_leak": "Memory leak",

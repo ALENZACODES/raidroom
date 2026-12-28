@@ -317,8 +317,14 @@ class Squad:
             conf_ok = (not isinstance(raw_conf, bool)) and isinstance(raw_conf, (int, float)) and (0.0 <= float(raw_conf) <= 1.0)
             ok, bad = guard.check_citations([str(x) for x in h.get("evidence", [])], self.evidence)
             ok = [i for i in ok if i not in quarantined]
-            supports = [i for i in ok if h["category"] in tools.symptom_hits(self.evidence[i]) or
-                        any(i.startswith("M:%s@" % m) or (":%s@" % m) in i for m, _ in tools.CORROBORATE.get(h["category"], []))]
+            spec_cor = tools.SPECIFIC_CORROBORATE.get(h["category"], [])
+            lex_supports = [i for i in ok if h["category"] in tools.symptom_hits(self.evidence[i])]
+            spec_met_supports = [i for i in ok if any(i.startswith("M:%s@" % m) or (":%s@" % m) in i for m, _ in spec_cor)]
+            # Shared latency/CPU/error_rate metrics alone cannot support a category; require lexicon match or category-specific metric (with lexicon for live proposals)
+            if hmeta.get("provider") != "offline":
+                supports = lex_supports + (spec_met_supports if lex_supports else [])
+            else:
+                supports = lex_supports + spec_met_supports
             # Model-proposed evidence path: when rules miss novel wording, verify verbatim_phrase in >=2 primary-service ERROR/WARN lines clustering at onset
             model_proposed_ok = False
             vphrase = re.sub(r"\s+", " ", str(h.get("verbatim_phrase") or "")).strip()
@@ -358,10 +364,13 @@ class Squad:
             else:
                 passed, rej_reason = True, None
             stmt = str(h.get("statement") or "")[:240]
+            is_lead_only = bool(passed and model_proposed_ok and h["category"] not in tools.symptom_hits(vphrase))
+            verdict_tag = "LEAD ONLY" if is_lead_only else ("VERIFIED" if passed else "REJECTED")
+            lead_note = " (uncorroborated lead; lacks category-specific lexicon and metric corroboration)" if is_lead_only else ((" (" + rej_reason + ")") if rej_reason else "")
             self.emit("warden", "verify", "%s: %d cited, %d exist, %d support it -> %s%s" % (
                 h["category"], len(h.get("evidence", [])), len(ok), len(supports),
-                "VERIFIED" if passed else "REJECTED", (" (" + rej_reason + ")") if rej_reason else ""),
-                {"category": h["category"], "statement": stmt, "supports": supports, "missing": bad, "passed": passed, "reason": rej_reason})
+                verdict_tag, lead_note),
+                {"category": h["category"], "statement": stmt, "supports": supports, "missing": bad, "passed": passed and not is_lead_only, "lead_only": is_lead_only, "reason": rej_reason or (lead_note.strip(" ()") if is_lead_only else None)})
             if passed:
                 verified.append({**h, "confidence": float(raw_conf), "evidence": ok, "model_proposed": model_proposed_ok})
             else:
@@ -386,14 +395,21 @@ class Squad:
                 vph = str(mp.get("verbatim_phrase") or "")
                 cat_m = mp["category"]
                 has_cat_lex = cat_m in tools.symptom_hits(vph)
-                has_cat_met = any((m["metric"], m["direction"]) in tools.CORROBORATE.get(cat_m, []) for m in rel_mres)
-                if (has_cat_lex or has_cat_met) and float(mp.get("confidence", 0.0)) >= 0.4:
-                    choice, why = cat_m, "model-proposed diagnosis corroborated by category-specific evidence"
+                spec_pairs = tools.SPECIFIC_CORROBORATE.get(cat_m, [])
+                has_cat_spec_met = any((m["metric"], m["direction"]) in spec_pairs for m in rel_mres) if spec_pairs else True
+                if has_cat_lex and has_cat_spec_met and float(mp.get("confidence", 0.0)) >= 0.4:
+                    choice, why = cat_m, "model-proposed diagnosis corroborated by category-specific lexicon and metric evidence"
                     diagnosis_source = "model_proposed"
                 else:
+                    miss_parts = []
+                    if not has_cat_lex:
+                        miss_parts.append("no matching category signature phrase in cited logs")
+                    if spec_pairs and not has_cat_spec_met:
+                        miss_parts.append("no category-specific metric corroboration")
+                    reason_str = "Not promoted: " + "; ".join(miss_parts) if miss_parts else "Not promoted: confidence below promotion threshold"
                     choice, why = "inconclusive", "model-suggested lead (%s) lacks category-specific corroboration; outcome remains inconclusive" % tools.CATEGORY_NAMES.get(cat_m, cat_m)
                     diagnosis_source = "inconclusive"
-                    model_lead = {"category": cat_m, "category_name": tools.CATEGORY_NAMES.get(cat_m, cat_m), "verbatim_phrase": vph, "evidence": mp.get("evidence", []), "advisory": "Unverified model-suggested lead only; read-only investigation recommended."}
+                    model_lead = {"category": cat_m, "category_name": tools.CATEGORY_NAMES.get(cat_m, cat_m), "verbatim_phrase": vph, "evidence": mp.get("evidence", []), "reason": reason_str, "advisory": "Lead only (not a verified diagnosis); read-only investigation recommended."}
             else:
                 choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
         elif choice == "bad_deploy":
@@ -556,14 +572,14 @@ class Squad:
         if isinstance(pobj.get("claims"), list) and pobj.get("claims"):
             verified_claims, rejected_claims = guard.verify_structured_claims(
                 pobj["claims"], self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider=bard_prov
-            )
+            , log_services={r["id"]: r.get("service") for r in lres.get("records", [])})
             for rc in rejected_claims:
                 self.emit("warden", "guard", "Rejected structured claim (%s)" % rc["reason"])
             if verified_claims:
                 have_types = {c["claim_type"] for c in verified_claims}
                 for oc in off_claims:
                     if oc["claim_type"] in ("onset", "log_symptom", "culprit_change") and oc["claim_type"] not in have_types:
-                        oc_v, _ = guard.verify_structured_claims([oc], self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider="offline")
+                        oc_v, _ = guard.verify_structured_claims([oc], self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider="offline", log_services={r["id"]: r.get("service") for r in lres.get("records", [])})
                         if oc_v:
                             verified_claims.append(oc_v[0])
                             have_types.add(oc["claim_type"])
@@ -577,7 +593,7 @@ class Squad:
             if bard_prov not in ("offline", "template"):
                 rejected_claims.append({"claim": {"raw_prose": True}, "reason": "prose-only model reply without typed claims", "provider": bard_prov})
             else:
-                verified_claims, _ = guard.verify_structured_claims(off_claims, self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider="offline")
+                verified_claims, _ = guard.verify_structured_claims(off_claims, self.evidence, culprit, onset, rel_mres, primary, allowed_steps, provider="offline", log_services={r["id"]: r.get("service") for r in lres.get("records", [])})
         sc_by_prov = {
             "model_verified": sum(1 for c in verified_claims if c.get("provider") not in (None, "offline", "template")),
             "model_rejected": sum(1 for c in rejected_claims if c.get("provider") not in (None, "offline", "template")),
