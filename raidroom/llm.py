@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 
 DEFAULT_DEADLINE_S = 45.0
-DEFAULT_CALL_TIMEOUT_S = 11.0
+DEFAULT_CALL_TIMEOUT_S = 16.0
 BUDGET_RESERVE_S = 1.2
 
 
@@ -89,7 +89,7 @@ class OpenAICompat:
 
     def complete(self, system, user, timeout):
         d = _post(self.base + "/chat/completions",
-                  {**self.extra, "model": self.model, "temperature": 0.2, "max_tokens": 900,
+                  {**self.extra, "model": self.model, "temperature": 0.2, "max_tokens": 650,
                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
                   {"Authorization": "Bearer " + os.environ[self.key_env]}, timeout)
         try:
@@ -248,7 +248,7 @@ class Router:
                             raise ProviderError("injected " + fault, retryable=True)
                     else:
                         sem = getattr(p, "sem", None)
-                        acquired = sem.acquire(timeout=min(14.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
+                        acquired = sem.acquire(timeout=min(22.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
                         if not acquired:
                             raise ProviderError("concurrency limit wait timeout", retryable=True)
                         try:
