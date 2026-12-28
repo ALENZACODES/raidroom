@@ -1,0 +1,10 @@
+[
+  {
+    "id": "CHG-H03",
+    "ts": "2026-12-10T14:35:00Z",
+    "kind": "deploy",
+    "service": "worker",
+    "summary": "Cache session objects in heap map",
+    "diff": "sessionCache.retainAll(payload) unbounded heap map"
+  }
+]

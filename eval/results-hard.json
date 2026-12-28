@@ -1,0 +1,62 @@
+{
+  "offline_only": {
+    "n": 6,
+    "ok": 4,
+    "runs": [
+      {
+        "id": "hard-01",
+        "twist": "novel_wording_plus_distractor",
+        "expected": "db_pool_exhaustion",
+        "offline_got": "inconclusive",
+        "offline_ok": false,
+        "offline_conf": 0.15,
+        "round2_triggered": false
+      },
+      {
+        "id": "hard-02",
+        "twist": "novel_wording_no_regex_keyword",
+        "expected": "cert_expiry",
+        "offline_got": "inconclusive",
+        "offline_ok": false,
+        "offline_conf": 0.15,
+        "round2_triggered": false
+      },
+      {
+        "id": "hard-03",
+        "twist": "round2_competing_hypotheses",
+        "expected": "memory_leak",
+        "offline_got": "memory_leak",
+        "offline_ok": true,
+        "offline_conf": 0.62,
+        "round2_triggered": true
+      },
+      {
+        "id": "hard-04",
+        "twist": "jsonl_logs",
+        "expected": "feature_flag_rollout",
+        "offline_got": "feature_flag_rollout",
+        "offline_ok": true,
+        "offline_conf": 0.95,
+        "round2_triggered": false
+      },
+      {
+        "id": "hard-05",
+        "twist": "multiservice_error_distractor",
+        "expected": "dns_failure",
+        "offline_got": "dns_failure",
+        "offline_ok": true,
+        "offline_conf": 0.74,
+        "round2_triggered": false
+      },
+      {
+        "id": "hard-06",
+        "twist": "generic_502_plus_other_service_exception",
+        "expected": "inconclusive",
+        "offline_got": "inconclusive",
+        "offline_ok": true,
+        "offline_conf": 0.42,
+        "round2_triggered": false
+      }
+    ]
+  }
+}

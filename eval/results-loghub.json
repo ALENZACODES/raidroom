@@ -1,0 +1,42 @@
+{
+  "source": "https://github.com/logpai/loghub",
+  "license": "Freely available for research/academic work; credited per Loghub README",
+  "datasets": [
+    {
+      "file": "apache_2k_sample.log",
+      "lines": 250,
+      "outcome": "inconclusive",
+      "confidence": 0.15,
+      "why": "insufficient corroborating evidence to assign a root cause",
+      "evidence_count": 0,
+      "quarantined_lines": 0
+    },
+    {
+      "file": "hdfs_2k_sample.log",
+      "lines": 250,
+      "outcome": "inconclusive",
+      "confidence": 0.15,
+      "why": "insufficient corroborating evidence to assign a root cause",
+      "evidence_count": 0,
+      "quarantined_lines": 0
+    },
+    {
+      "file": "linux_2k_sample.log",
+      "lines": 250,
+      "outcome": "inconclusive",
+      "confidence": 0.15,
+      "why": "insufficient corroborating evidence to assign a root cause",
+      "evidence_count": 0,
+      "quarantined_lines": 0
+    },
+    {
+      "file": "zookeeper_2k_sample.log",
+      "lines": 250,
+      "outcome": "inconclusive",
+      "confidence": 0.15,
+      "why": "insufficient corroborating evidence to assign a root cause",
+      "evidence_count": 0,
+      "quarantined_lines": 0
+    }
+  ]
+}

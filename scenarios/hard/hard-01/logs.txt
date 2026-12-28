@@ -1,0 +1,34 @@
+2026-12-10T14:30:00Z INFO api request ok
+2026-12-10T14:31:00Z INFO api request ok
+2026-12-10T14:32:00Z INFO api request ok
+2026-12-10T14:33:00Z INFO api request ok
+2026-12-10T14:34:00Z INFO api request ok
+2026-12-10T14:35:00Z INFO api request ok
+2026-12-10T14:36:00Z INFO api request ok
+2026-12-10T14:37:00Z INFO api request ok
+2026-12-10T14:38:00Z INFO api request ok
+2026-12-10T14:39:00Z INFO api request ok
+2026-12-10T14:40:00Z INFO api request ok
+2026-12-10T14:41:00Z INFO api request ok
+2026-12-10T14:48:00Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:05Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:10Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:15Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:20Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:25Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:30Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:35Z ERROR api pg_bouncer client wait queue saturated for checkout_db
+2026-12-10T14:48:00Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:03Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:06Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:09Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:12Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:15Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:18Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:21Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:24Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:27Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:30Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:33Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:36Z ERROR mailer write /var/log/mail.log: no space left on device
+2026-12-10T14:48:39Z ERROR mailer write /var/log/mail.log: no space left on device

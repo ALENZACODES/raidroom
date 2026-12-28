@@ -1,0 +1,6 @@
+{
+  "id": "hard-05",
+  "title": "API DNS failure with louder worker disk_full distractor",
+  "service": "api",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

@@ -1,0 +1,22 @@
+2026-12-10T14:30:00Z INFO gateway request ok
+2026-12-10T14:31:00Z INFO gateway request ok
+2026-12-10T14:32:00Z INFO gateway request ok
+2026-12-10T14:33:00Z INFO gateway request ok
+2026-12-10T14:34:00Z INFO gateway request ok
+2026-12-10T14:35:00Z INFO gateway request ok
+2026-12-10T14:36:00Z INFO gateway request ok
+2026-12-10T14:37:00Z INFO gateway request ok
+2026-12-10T14:38:00Z INFO gateway request ok
+2026-12-10T14:39:00Z INFO gateway request ok
+2026-12-10T14:40:00Z INFO gateway request ok
+2026-12-10T14:41:00Z INFO gateway request ok
+2026-12-10T14:48:00Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:05Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:10Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:15Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:20Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:25Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:30Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:35Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:40Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded
+2026-12-10T14:48:45Z ERROR gateway PKIX path validation failed: leaf notAfter=2026-12-10T14:45:00Z exceeded

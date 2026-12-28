@@ -1,0 +1,10 @@
+[
+  {
+    "id": "CHG-H05",
+    "ts": "2026-12-10T14:44:00Z",
+    "kind": "config",
+    "service": "api",
+    "summary": "Update resolv.conf nameserver",
+    "diff": "dns nameserver 10.0.0.53 -> 10.0.0.99"
+  }
+]

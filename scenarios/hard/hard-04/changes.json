@@ -1,0 +1,10 @@
+[
+  {
+    "id": "CHG-H04",
+    "ts": "2026-12-10T14:45:00Z",
+    "kind": "config",
+    "service": "checkout",
+    "summary": "Bump canary flag rollout to 100%",
+    "diff": "flag checkout.new_tax rollout_pct: 5 -> 100"
+  }
+]

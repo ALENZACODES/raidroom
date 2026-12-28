@@ -389,7 +389,7 @@ def verify_next_step(step, actions, category, culprit_kind=None):
 
 
 
-def check_prose_actions(text, actions, category, culprit_kind=None):
+def check_prose_actions(text, actions, category, culprit_kind=None, recorded_actions=None):
     """Check status_update, summary, and any prose for unapproved action claims or false execution claims."""
     low = (text or "").lower()
     if not low.strip():
@@ -397,6 +397,10 @@ def check_prose_actions(text, actions, category, culprit_kind=None):
     issues = []
     cmds = " ".join((a.get("command") or "").lower() for a in (actions or []) if a.get("verdict") != "blocked")
     aids = {a.get("id") for a in (actions or []) if a.get("verdict") != "blocked" and a.get("id")}
+    # Reject past-tense remediation claims unless recorded_actions proves the action actually occurred
+    if not recorded_actions:
+        if re.search(r"\b((?:we|team|system|operator|automation)\s+(?:rolled\s+back|reverted|restarted|scaled|disabled)|(?:release|deployment|deploy|change|config|flag)\s+(?:was|has\s+been)\s+(?:rolled\s+back|reverted|redeployed|disabled)|(?:pods?|service|cluster|nodes?|workers?|replicas?)\s+(?:were|was|have\s+been)\s+(?:restarted|scaled|bounced|killed))\b", low):
+            issues.append("prose claims past-tense remediation without recorded execution evidence")
     # Never claim automated execution or in-progress remediation (RaidRoom is recommendations only)
     if re.search(r"\b(rollback\s+is\s+(underway|in\s+progress)|rolling\s+back\s+now|fix\s+is\s+(underway|in\s+progress)|remediation\s+(applied|executed)|automatically\s+(rolled\s+back|restarted|scaled|reverted))\b", low):
         issues.append("prose claims remediation is underway or executed (recommendations only)")
@@ -427,7 +431,7 @@ def verify_claim_against_sources(claim_text, cited_ids, evidence_map):
     return {"ok_ids": ok, "bad_ids": bad_ids, "ungrounded": bad_vals, "passed": bool(ok) and not bad_ids and not bad_vals}
 
 
-EVID_ID_RE = re.compile(r"\b(L\d+|M:[A-Za-z0-9_]+@[0-9T:Z-]+|C:[A-Za-z0-9_-]+)\b")
+EVID_ID_RE = re.compile(r"\b(?:L\d+|C:[A-Za-z0-9_.-]+|M:[A-Za-z0-9_.-]+:[A-Za-z0-9_]+@\d\d:\d\d(?::\d\d)?|M:[A-Za-z0-9_]+@\d\d:\d\d(?::\d\d)?)\b")
 CHANGE_VERB_RE = re.compile(r"(?i)\b(deploy(?:ed|ment)?|landed|pushed|released|change|commit|rollout|config)\b")
 
 
@@ -501,3 +505,158 @@ def policy(action):
     if any(low.startswith(s) for s in READ_ONLY_PREFIX):
         return "allowed", "read-only diagnostic command"
     return "needs_approval", "command not on the read-only allow list"
+
+
+def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, primary_svc, allowed_steps):
+    """Verify each structured claim field against real evidence before deterministic prose rendering.
+    Claim schema: {claim_type, subject, metric, value, unit, time, evidence_id, detail}."""
+    verified = []
+    rejected = []
+    m_by_ev = {a["evidence"]: a for a in (rel_mres or []) if a.get("evidence")}
+    culprit_id = culprit.get("id") if isinstance(culprit, dict) else None
+    culprit_ts = _extract_timestamps(str(culprit.get("ts", ""))) if isinstance(culprit, dict) else []
+    onset_hm = onset.strftime("%H:%M") if hasattr(onset, "strftime") else (str(onset or "")[:5] if onset else None)
+
+    for raw in (claims or [])[:12]:
+        if not isinstance(raw, dict):
+            rejected.append({"claim": raw, "reason": "claim is not an object"})
+            continue
+        ctype = str(raw.get("claim_type") or "").strip().lower()
+        ev_id = str(raw.get("evidence_id") or "").strip()
+        subj = str(raw.get("subject") or raw.get("service") or "").strip()
+        metric = str(raw.get("metric") or "").strip()
+        val = raw.get("value")
+        unit = _canon_unit(str(raw.get("unit") or "").strip())
+        tm = str(raw.get("time") or "").strip()
+        detail = str(raw.get("detail") or "").strip()[:180]
+
+        if ctype not in ("onset", "metric_change", "culprit_change", "log_symptom", "action_recommendation"):
+            rejected.append({"claim": raw, "reason": "unknown claim_type: %s" % ctype})
+            continue
+        if ctype == "action_recommendation":
+            aid = ev_id or detail
+            if aid in (allowed_steps or {}):
+                verified.append({"claim_type": ctype, "subject": primary_svc or subj, "evidence_id": aid, "detail": allowed_steps[aid]})
+            else:
+                rejected.append({"claim": raw, "reason": "action_recommendation %s not in approved allowlist" % aid})
+            continue
+        if not ev_id or ev_id not in (evidence_map or {}):
+            rejected.append({"claim": raw, "reason": "evidence_id %s not found in verified evidence" % (ev_id or "<missing>")})
+            continue
+        ev_text = evidence_map[ev_id]
+        if subj and primary_svc and subj != primary_svc and (subj not in ev_text):
+            rejected.append({"claim": raw, "reason": "subject %s does not match primary service %s or cited evidence" % (subj, primary_svc)})
+            continue
+
+        if ctype == "onset":
+            if not onset_hm:
+                rejected.append({"claim": raw, "reason": "onset claim without detected onset"})
+                continue
+            if tm and not _ts_grounded(tm, [onset_hm]):
+                rejected.append({"claim": raw, "reason": "onset time %s does not match %s" % (tm, onset_hm)})
+                continue
+            verified.append({"claim_type": "onset", "subject": primary_svc or subj, "time": onset_hm, "evidence_id": ev_id, "detail": detail or ("Errors began at %s" % onset_hm)})
+
+        elif ctype == "culprit_change":
+            if not culprit_id or ev_id != ("C:" + culprit_id):
+                rejected.append({"claim": raw, "reason": "culprit_change %s does not match linked culprit %s" % (ev_id, culprit_id or "none")})
+                continue
+            if tm and culprit_ts and not _ts_grounded(tm, culprit_ts, allow_round=False):
+                rejected.append({"claim": raw, "reason": "culprit_change time %s does not match source %s" % (tm, culprit_ts[0])})
+                continue
+            verified.append({
+                "claim_type": "culprit_change",
+                "subject": culprit.get("service") or primary_svc or subj,
+                "time": culprit_ts[0][:5] if culprit_ts else "",
+                "evidence_id": ev_id,
+                "detail": culprit.get("diff") or culprit.get("summary") or detail,
+                "minutes_before_onset": culprit.get("minutes_before_onset"),
+                "change_id": culprit_id,
+            })
+
+        elif ctype == "metric_change":
+            m_obj = m_by_ev.get(ev_id)
+            if not m_obj:
+                rejected.append({"claim": raw, "reason": "metric_change %s is not a related-service metric anomaly" % ev_id})
+                continue
+            if metric and metric.lower() != m_obj["metric"].lower():
+                rejected.append({"claim": raw, "reason": "metric %s does not match cited %s" % (metric, m_obj["metric"])})
+                continue
+            if val is not None and str(val).strip() != "":
+                try:
+                    fv = float(str(val).replace(",", ""))
+                    if abs(fv - float(m_obj["peak"])) > 0.51 and abs(fv - float(m_obj["baseline"])) > 0.51:
+                        rejected.append({"claim": raw, "reason": "value %s does not match cited metric baseline %.4g / peak %.4g" % (val, m_obj["baseline"], m_obj["peak"])})
+                        continue
+                except ValueError:
+                    rejected.append({"claim": raw, "reason": "non-numeric metric value %s" % val})
+                    continue
+            if unit:
+                mname = m_obj["metric"].lower()
+                if mname.endswith("_ms") and unit != "ms":
+                    rejected.append({"claim": raw, "reason": "unit %s does not match %s" % (unit, m_obj["metric"])})
+                    continue
+                if mname.endswith("_pct") and unit != "%":
+                    rejected.append({"claim": raw, "reason": "unit %s does not match %s" % (unit, m_obj["metric"])})
+                    continue
+                if mname.endswith("_s") and unit != "s":
+                    rejected.append({"claim": raw, "reason": "unit %s does not match %s" % (unit, m_obj["metric"])})
+                    continue
+            verified.append({
+                "claim_type": "metric_change",
+                "subject": m_obj["service"] or primary_svc,
+                "metric": m_obj["metric"],
+                "baseline": m_obj["baseline"],
+                "value": m_obj["peak"],
+                "direction": m_obj["direction"],
+                "unit": unit,
+                "time": m_obj["onset"].strftime("%H:%M") if hasattr(m_obj.get("onset"), "strftime") else "",
+                "evidence_id": ev_id,
+            })
+
+        elif ctype == "log_symptom":
+            if not ev_id.startswith("L"):
+                rejected.append({"claim": raw, "reason": "log_symptom must cite an L... evidence ID"})
+                continue
+            bad_d = ungrounded_numbers(detail, ev_text) + check_prose_actions(detail, [], None)
+            if bad_d:
+                rejected.append({"claim": raw, "reason": "log_symptom detail failed check: %s" % "; ".join(bad_d[:3])})
+                continue
+            verified.append({"claim_type": "log_symptom", "subject": primary_svc or subj, "evidence_id": ev_id, "detail": detail or ev_text[:140]})
+
+    return verified, rejected
+
+
+def render_postmortem_from_claims(verified_claims, choice, name, svc, culprit, onset, off_status, off_summary):
+    """Deterministically render status_update and summary strictly from verified structured claims."""
+    if choice in ("no_incident", "inconclusive") or not verified_claims:
+        return off_status, off_summary
+    svc_label = svc or "The service"
+    onset_c = next((c for c in verified_claims if c["claim_type"] == "onset"), None)
+    culp_c = next((c for c in verified_claims if c["claim_type"] == "culprit_change"), None)
+    met_cs = [c for c in verified_claims if c["claim_type"] == "metric_change"][:2]
+    log_c = next((c for c in verified_claims if c["claim_type"] == "log_symptom"), None)
+
+    status = "%s is degraded due to %s%s. Review recommended actions before applying changes." % (
+        svc_label, name.lower(),
+        (" following change %s" % culp_c["change_id"]) if culp_c else "",
+    )
+    parts = []
+    if onset_c and onset_c.get("time"):
+        parts.append("Errors began at %s (%s)." % (onset_c["time"], onset_c["evidence_id"]))
+    elif onset:
+        parts.append("Errors began at %s." % (onset.strftime("%H:%M") if hasattr(onset, "strftime") else str(onset)))
+    if log_c and log_c.get("detail"):
+        parts.append("Primary symptom on %s: %s (%s)." % (log_c.get("subject") or svc_label, log_c["detail"].rstrip("."), log_c["evidence_id"]))
+    for mc in met_cs:
+        u = (" " + mc["unit"]) if mc.get("unit") and mc["unit"] != "%" else (mc.get("unit") or "")
+        parts.append("%s %s from %.4g%s to %.4g%s at %s (%s)." % (
+            mc["metric"], "rose" if mc.get("direction") == "up" else "fell",
+            mc["baseline"], u, mc["value"], u, mc.get("time") or "?", mc["evidence_id"],
+        ))
+    if culp_c:
+        when = ("at %s" % culp_c["time"]) if culp_c.get("time") else "before onset"
+        parts.append("Change %s (%s) landed %s (%s)." % (culp_c["change_id"], culp_c["detail"], when, culp_c["evidence_id"]))
+    elif not culprit:
+        parts.append("No recent change in the window clearly explains the incident.")
+    return status, " ".join(parts) if parts else off_summary

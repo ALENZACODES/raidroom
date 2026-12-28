@@ -1,0 +1,22 @@
+{"ts":"2026-12-10T14:30:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:31:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:32:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:33:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:34:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:35:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:36:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:37:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:38:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:39:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:40:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:41:00Z","level":"INFO","service":"checkout","msg":"order ok"}
+{"ts":"2026-12-10T14:48:00Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:05Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:10Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:15Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:20Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:25Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:30Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:35Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:40Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}
+{"ts":"2026-12-10T14:48:45Z","level":"ERROR","service":"checkout","msg":"canary flag rollout percentage targeting rule failed"}

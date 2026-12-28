@@ -1,0 +1,46 @@
+2026-12-10T14:30:00Z INFO worker job done
+2026-12-10T14:31:00Z INFO worker job done
+2026-12-10T14:32:00Z INFO worker job done
+2026-12-10T14:33:00Z INFO worker job done
+2026-12-10T14:34:00Z INFO worker job done
+2026-12-10T14:35:00Z INFO worker job done
+2026-12-10T14:36:00Z INFO worker job done
+2026-12-10T14:37:00Z INFO worker job done
+2026-12-10T14:38:00Z INFO worker job done
+2026-12-10T14:39:00Z INFO worker job done
+2026-12-10T14:40:00Z INFO worker job done
+2026-12-10T14:41:00Z INFO worker job done
+2026-12-10T14:47:00Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:05Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:10Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:15Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:20Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:25Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:30Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:47:35Z ERROR worker OutOfMemoryError heap usage critical gc overhead
+2026-12-10T14:49:00Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:02Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:04Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:06Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:08Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:10Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:12Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:14Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:16Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:18Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:20Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:22Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:24Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:26Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:28Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:30Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:32Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:34Z ERROR worker worker pool rejected execution no idle workers
+2026-12-10T14:49:01Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:04Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:07Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:10Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:13Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:16Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:19Z ERROR worker executor queue full pthread_create failed
+2026-12-10T14:49:22Z ERROR worker executor queue full pthread_create failed

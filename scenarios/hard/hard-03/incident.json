@@ -1,0 +1,6 @@
+{
+  "id": "hard-03",
+  "title": "Competing memory leak vs thread pool exhaustion (Round 2 focused scan)",
+  "service": "worker",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

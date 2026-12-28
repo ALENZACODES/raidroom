@@ -1,0 +1,121 @@
+"""Committed multi-service stress suite & tests for P0s A1-A4, Structured Claims (B), Real Round 2 (C), and JSONL logs (D)."""
+import json
+import os
+import unittest
+
+from raidroom import guard, tools
+from raidroom.agents import Squad, run_bundle
+from raidroom.bundle import from_payload, load_dir
+
+
+class UpgradeAndMultiServiceStressTests(unittest.TestCase):
+    def test_a1_other_service_exception_does_not_turn_api_502s_into_bad_deploy(self):
+        # A-1: 7 api 502s + 1 mailer NullPointerException must stay inconclusive (not bad_deploy)
+        b = load_dir("scenarios/hard/hard-06")
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "inconclusive")
+
+    def test_a2_citation_parser_reads_service_qualified_metric_ids_and_catches_mismatch(self):
+        # A-2: Mocked 97% claim citing M:api:mem_pct@14:56:00 (which showed 85%) must fail
+        ev_map = {"M:api:mem_pct@14:56:00": "mem_pct rose from 40 to 85 at 14:56"}
+        issues = guard.verify_postmortem_sources(
+            "Memory hit 97% (M:api:mem_pct@14:56:00).",
+            None,
+            "14:56",
+            ev_map,
+        )
+        self.assertTrue(issues, "Expected mismatch on 97% vs 85% for M:api:mem_pct@14:56:00")
+        ok_issues = guard.verify_postmortem_sources(
+            "Memory hit 85% (M:api:mem_pct@14:56:00).",
+            None,
+            "14:56",
+            ev_map,
+        )
+        self.assertEqual(ok_issues, [])
+
+    def test_a3_past_tense_action_claims_rejected_without_recorded_evidence(self):
+        # A-3: Past-tense remediation claims must be rejected when no recorded execution exists
+        for prose in (
+            "We rolled back the deployment to restore service.",
+            "The release was reverted and pods were restarted.",
+            "Config was reverted and replicas were scaled up.",
+        ):
+            issues = guard.check_prose_actions(prose, [], "disk_full", culprit_kind=None)
+            self.assertTrue(issues, "Expected past-tense rejection for: %s" % prose)
+
+    def test_a4_round2_first_appearance_filtered_by_primary_service(self):
+        # A-4: Earlier mailer disk error must NOT switch Round 2 winner from api DNS to disk_full
+        b = load_dir("scenarios/hard/hard-05")
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "dns_failure")
+
+    def test_b_structured_claims_verification_and_deterministic_rendering(self):
+        # B: Verify structured claims reject bad metric values and onset-on-change times, and render verified claims only
+        b = load_dir("scenarios/dev/dev-01")
+        res, _ = run_bundle(b, mode="offline")
+        sc = res.get("structured_claims") or {}
+        self.assertTrue(sc.get("verified"), "Offline mode must emit verified structured claims")
+        self.assertEqual(sc.get("rejected"), [])
+
+        # Mock live model returning one valid claim and two bad claims (wrong metric peak & onset time on culprit)
+        ev_map = {e["id"]: e["text"] for e in res["evidence"]}
+        cid = res["culprit_change"]
+        bad_claims = [
+            {"claim_type": "culprit_change", "subject": "checkout", "time": "15:00", "evidence_id": "C:" + cid, "detail": "bad time"},
+            {"claim_type": "metric_change", "subject": "checkout", "metric": "p95_latency_ms", "value": 9999, "unit": "ms", "evidence_id": next(k for k in ev_map if k.startswith("M:"))},
+            {"claim_type": "onset", "subject": "checkout", "time": "15:00", "evidence_id": next(k for k in ev_map if k.startswith("L"))},
+        ]
+        culprit_obj = next(c for c in b.changes if c["id"] == cid)
+        rel_mres = tools.metric_scan(b.metrics)
+        ver, rej = guard.verify_structured_claims(bad_claims, ev_map, culprit_obj, tools.parse_ts(res["onset"]), rel_mres, "checkout", {})
+        self.assertEqual(len(ver), 1)
+        self.assertEqual(len(rej), 2)
+
+    def test_c_real_round2_gathers_new_evidence_and_records_in_comparison(self):
+        b = load_dir("scenarios/hard/hard-03")
+        res, _ = run_bundle(b, mode="offline")
+        self.assertTrue(res["comparison"]["triggered"])
+        self.assertEqual(res["comparison"]["winner"], "memory_leak")
+        self.assertIn("new_evidence", res["comparison"])
+
+    def test_d1_jsonl_logs_parsed_end_to_end(self):
+        b = load_dir("scenarios/hard/hard-04")
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "feature_flag_rollout")
+        self.assertEqual(res["culprit_change"], "CHG-H04")
+
+    def test_d_multiservice_stress_all_14_categories_isolated_from_distractor_service(self):
+        # Stress test across all 14 categories: primary service has real errors while distractor service has louder disk_full errors + disk_pct spike
+        samples = [
+            ("cert_expiry", "tls handshake failed: certificate has expired"),
+            ("disk_full", "write /var/log/app.log: no space left on device"),
+            ("memory_leak", "OutOfMemoryError heap usage critical gc overhead"),
+            ("db_pool_exhaustion", "HikariPool connection is not available pool exhausted"),
+            ("dns_failure", "dns resolution failed: no such host db.internal"),
+            ("upstream_rate_limit", "upstream returned 429 too many requests rate limit"),
+            ("cache_stampede", "cache miss storm hit ratio collapsed rebuilding cache"),
+            ("clock_skew", "jwt iat not yet valid clock skew ntp drift"),
+            ("config_change", "invalid config reload unknown variant falling back to safe defaults"),
+            ("bad_deploy", "NullPointerException in OrderMapper.toDto exception at line 42"),
+            ("queue_backlog", "kafka consumer lag exceeded queue depth backlog growing"),
+            ("thread_pool_exhaustion", "worker pool rejected execution no idle workers"),
+            ("feature_flag_rollout", "canary flag rollout percentage targeting rule mismatch"),
+            ("network_partition", "split brain quorum lost peer unreachable packet loss"),
+        ]
+        mrows = ["ts,service,metric,value"] + [
+            "2026-12-10T14:%02d:00Z,distractor,disk_pct,%.1f" % (30 + m, 99.0 if m >= 15 else 40.0) for m in range(25)
+        ]
+        for cat, msg in samples:
+            distractor_msg = "dns resolution failed: no such host" if cat == "disk_full" else "no space left on device"
+            logs = (
+                ["2026-12-10T14:%02d:00Z INFO primary ok" % (30 + i) for i in range(10)]
+                + ["2026-12-10T14:48:%02dZ ERROR primary %s" % (i * 3, msg) for i in range(8)]
+                + ["2026-12-10T14:46:%02dZ ERROR distractor %s" % (i * 2, distractor_msg) for i in range(15)]
+            )
+            b = from_payload({"incident": {"service": "primary"}, "logs": "\n".join(logs), "metrics": "\n".join(mrows)})
+            res, _ = run_bundle(b, mode="offline")
+            self.assertEqual(res["category"], cat, "Distractor relabeled %s to %s" % (cat, res["category"]))
+
+
+if __name__ == "__main__":
+    unittest.main()

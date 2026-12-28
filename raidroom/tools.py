@@ -1,5 +1,6 @@
 """Deterministic tools the agents call. Every result carries evidence ids that point at real input."""
 import datetime as dt
+import json
 import math
 import re
 from collections import Counter, defaultdict
@@ -32,15 +33,42 @@ def normalize(msg):
     return m[:180]
 
 
+def _parse_json_log(s, i, raw):
+    if not (s.startswith("{") and s.endswith("}")):
+        return None
+    try:
+        obj = json.loads(s)
+    except (ValueError, TypeError):
+        return None
+    if not isinstance(obj, dict):
+        return None
+    ts_raw = obj.get("ts") or obj.get("timestamp") or obj.get("time") or obj.get("@timestamp") or ""
+    lvl_raw = str(obj.get("level") or obj.get("severity") or obj.get("lvl") or "INFO").upper()
+    if lvl_raw == "WARNING":
+        lvl_raw = "WARN"
+    if lvl_raw not in ("TRACE", "DEBUG", "INFO", "WARN", "ERROR", "FATAL", "CRITICAL"):
+        lvl_raw = "ERROR" if re.search(r"err|fail|crit|fatal", lvl_raw, re.I) else "INFO"
+    svc = str(obj.get("service") or obj.get("svc") or obj.get("component") or obj.get("logger") or "?").strip() or "?"
+    msg = str(obj.get("msg") or obj.get("message") or obj.get("error") or obj.get("text") or s)[:400]
+    return {"id": "L%d" % i, "ts": parse_ts(str(ts_raw)), "level": lvl_raw, "service": svc, "msg": msg, "raw": raw}
+
+
 def parse_logs(lines):
     out = []
     for i, raw in enumerate(lines, start=1):
-        m = LINE_RE.match(raw.strip())
+        s = raw.strip()
+        if not s:
+            continue
+        jrec = _parse_json_log(s, i, raw)
+        if jrec:
+            out.append(jrec)
+            continue
+        m = LINE_RE.match(s)
         if m:
             out.append({"id": "L%d" % i, "ts": parse_ts(m.group(1)), "level": m.group(2).replace("WARNING", "WARN"), "service": m.group(3), "msg": m.group(4), "raw": raw})
-        elif raw.strip():
-            lvl = "ERROR" if re.search(r"error|exception|fatal|fail", raw, re.I) else "INFO"
-            out.append({"id": "L%d" % i, "ts": None, "level": lvl, "service": "?", "msg": raw.strip()[:400], "raw": raw})
+        else:
+            lvl = "ERROR" if re.search(r"error|exception|fatal|fail|critical", s, re.I) else ("WARN" if re.search(r"\bwarn", s, re.I) else "INFO")
+            out.append({"id": "L%d" % i, "ts": None, "level": lvl, "service": "?", "msg": s[:400], "raw": raw})
     return out
 
 
@@ -348,3 +376,49 @@ def link_change(category, ranked_changes, onset, drift_start=None, log_signature
         if (top_total - sec_total) < 0.15 and abs(top_match - sec_match) < 0.2:
             return None
     return top_c
+
+
+def focused_log_scan(lines, onset, service=None, window_min=5):
+    """Round 2 narrow-window log scan around onset on the primary service to surface corroborating evidence."""
+    recs = parse_logs(lines)
+    lo = (onset - dt.timedelta(minutes=2)) if onset else None
+    hi = (onset + dt.timedelta(minutes=window_min)) if onset else None
+    hits_by_cat = defaultdict(list)
+    for r in recs:
+        if r["level"] not in LEVELS_BAD:
+            continue
+        if service and r["service"] not in (service, "?"):
+            continue
+        if lo and hi and r["ts"] and not (lo <= r["ts"] <= hi):
+            continue
+        for cat in symptom_hits(r["msg"]):
+            hits_by_cat[cat].append({"id": r["id"], "ts": r["ts"], "service": r["service"], "level": r["level"], "msg": r["msg"][:180]})
+    return dict(hits_by_cat)
+
+
+def focused_metric_scan(rows, service, onset, z_thresh=4.0):
+    """Round 2 higher-sensitivity metric scan (z > 4.0) restricted to the primary service around onset."""
+    out = []
+    for (svc, metric), pts in _series(rows).items():
+        if service and svc and svc != service:
+            continue
+        if len(pts) < 12:
+            continue
+        nb = max(8, len(pts) * 3 // 10)
+        base = sorted(v for _, v in pts[:nb])
+        med = base[len(base) // 2]
+        mad = sorted(abs(v - med) for v in base)[len(base) // 2]
+        scale = max(1.4826 * mad, 0.02 * abs(med), 0.5)
+        z = [(v - med) / scale for _, v in pts]
+        for i in range(nb, len(pts) - 1):
+            if abs(z[i]) > z_thresh and abs(z[i + 1]) > z_thresh and (z[i + 1] > 0) == (z[i] > 0):
+                if onset and abs((pts[i][0] - onset).total_seconds()) > 900:
+                    continue
+                vals = [v for _, v in pts[i:]]
+                peak = max(vals) if z[i] > 0 else min(vals)
+                out.append({"service": svc, "metric": metric, "direction": "up" if z[i] > 0 else "down",
+                            "baseline": round(med, 2), "peak": round(peak, 2), "onset": pts[i][0], "drift_start": pts[i][0],
+                            "evidence": "M:%s:%s@%s" % (svc or "unknown", metric, pts[i][0].strftime("%H:%M:%S")),
+                            "text": "%s %s from %.4g to %.4g at %s (focused z>%.0f)" % (metric, "rose" if z[i] > 0 else "fell", med, peak, hhmm(pts[i][0]), z_thresh)})
+                break
+    return out

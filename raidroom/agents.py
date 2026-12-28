@@ -190,7 +190,7 @@ class Squad:
             self.emit("tinker", "tool_call", "change_scan(%d changes, onset %s)" % (len(b.changes), tools.hhmm(onset)))
             ranked = tools.change_scan(b.changes, onset, services)
             for c in ranked:
-                self.evidence[c["evidence"]] = "%s %s %s: %s (%s)" % (c["id"], c["kind"], c["service"], c["summary"], c["diff"])
+                self.evidence[c["evidence"]] = "%s %s %s: %s (%s)" % (c["id"] + " " + c.get("ts", ""), c["kind"], c["service"], c["summary"], c["diff"])
             self.emit("tinker", "tool_result", "%d change(s) landed in the 3 hours before onset" % len(ranked),
                       {"ranked": [{k: c[k] for k in ("id", "kind", "service", "summary", "minutes_before_onset", "score")} for c in ranked[:5]]})
 
@@ -218,40 +218,63 @@ class Squad:
         rank = sorted(scores.items(), key=lambda kv: -kv[1])
         self.emit("captain", "tool_result", "Rule scores: " + ", ".join("%s %.1f" % (k, v) for k, v in rank[:4]) if rank else "No category matched", {"scores": scores})
         comparison = {"triggered": False, "candidates": [], "winner": None, "reason": None}
+        primary = tools.primary_service(lres, target_service=svc)
+        primary_sigs = [s for s in sigs if not primary or not s.get("service") or s.get("service") == primary]
         if len(rank) >= 2 and rank[1][1] >= 0.75 * rank[0][1]:
-            # Round 2 targeted investigation comparing the top two competing hypotheses across logs, metrics, and changes
+            # Real Round 2: gather new evidence (narrower onset log window + higher-sensitivity metric query on primary)
+            self.emit("captain", "plan", "Round 2 investigation: gathering focused onset logs and secondary metrics on %s for %s vs %s" % (primary or "service", rank[0][0], rank[1][0]))
+            r2_logs = tools.focused_log_scan(clean_lines, onset, service=primary, window_min=5)
+            r2_mets = tools.focused_metric_scan(b.metrics, primary, onset, z_thresh=4.0) if b.metrics else []
+            new_ev_ids = []
+            for cat_k in (rank[0][0], rank[1][0]):
+                for hit in r2_logs.get(cat_k, [])[:2]:
+                    if hit["id"] not in self.verified:
+                        self.add_evidence(hit["id"], "%s %s: %s" % (hit["level"], hit["service"], hit["msg"]), "scout")
+                        new_ev_ids.append(hit["id"])
+            for am in r2_mets:
+                if am["evidence"] not in self.verified:
+                    self.add_evidence(am["evidence"], am["text"], "oracle")
+                    new_ev_ids.append(am["evidence"])
+                    if am not in rel_mres:
+                        rel_mres.append(am)
+
             def _inspect_candidate(cat, sc):
-                log_ts = [s["first_ts"] for s in sigs if cat in tools.symptom_hits(s["sample"]) and s["first_ts"]]
+                log_ts = [s["first_ts"] for s in primary_sigs if cat in tools.symptom_hits(s["sample"]) and s["first_ts"]]
+                r2_hits = r2_logs.get(cat, [])
+                for h in r2_hits:
+                    if h.get("ts"):
+                        log_ts.append(h["ts"])
                 met_ts = [a["drift_start"] for a in rel_mres if (a["metric"], a["direction"]) in tools.CORROBORATE.get(cat, [])]
                 all_ts = log_ts + met_ts
                 fs = min(all_ts) if all_ts else None
-                chg = tools.link_change(cat, ranked, onset, min(met_ts) if met_ts else None, log_signatures=sigs)
+                chg = tools.link_change(cat, ranked, onset, min(met_ts) if met_ts else None, log_signatures=primary_sigs)
                 return {
                     "category": cat,
                     "category_name": tools.CATEGORY_NAMES.get(cat, cat),
                     "rule_score": round(sc, 2),
                     "first_seen": fs,
+                    "focused_log_hits": len(r2_hits),
                     "metric_corroborated": bool(met_ts),
                     "matched_change": chg["id"] if chg else None,
                 }
             ca = _inspect_candidate(rank[0][0], rank[0][1])
             cb = _inspect_candidate(rank[1][0], rank[1][1])
-            self.emit("captain", "plan", "Round 2 investigation: comparing competing hypotheses %s (%.1f) vs %s (%.1f)" % (ca["category"], ca["rule_score"], cb["category"], cb["rule_score"]))
-            reason = "higher rule score"
+            ev_note = (" (new Round 2 evidence: %s)" % ", ".join(new_ev_ids[:4])) if new_ev_ids else ""
+            reason = "higher rule score" + ev_note
             if ca["first_seen"] and cb["first_seen"] and cb["first_seen"] < ca["first_seen"]:
                 rank[0], rank[1] = rank[1], rank[0]
                 ca, cb = cb, ca
-                reason = "%s appeared earlier (%s vs %s)" % (ca["category"], tools.hhmm(ca["first_seen"]), tools.hhmm(cb["first_seen"]))
+                reason = "%s appeared earlier on %s (%s vs %s)%s" % (ca["category"], primary or "service", tools.hhmm(ca["first_seen"]), tools.hhmm(cb["first_seen"]), ev_note)
                 self.emit("captain", "decision", "Round 2 result: %s leads (%s)" % (ca["category"], reason))
-            elif cb["metric_corroborated"] and not ca["metric_corroborated"] and cb["matched_change"] and not ca["matched_change"]:
+            elif cb["metric_corroborated"] and not ca["metric_corroborated"] and (cb["matched_change"] or cb["focused_log_hits"] > ca["focused_log_hits"]):
                 rank[0], rank[1] = rank[1], rank[0]
                 ca, cb = cb, ca
-                reason = "%s has both metric corroboration and a matched change (%s)" % (ca["category"], ca["matched_change"])
+                reason = "%s gained Round 2 metric corroboration%s" % (ca["category"], ev_note)
                 self.emit("captain", "decision", "Round 2 result: %s leads (%s)" % (ca["category"], reason))
             else:
                 self.emit("captain", "decision", "Round 2 confirmed %s over %s (%s)" % (ca["category"], cb["category"], reason))
             ca["verdict"], cb["verdict"] = "winner", "runner_up"
-            comparison = {"triggered": True, "candidates": [ca, cb], "winner": ca["category"], "reason": reason}
+            comparison = {"triggered": True, "candidates": [ca, cb], "winner": ca["category"], "reason": reason, "new_evidence": new_ev_ids}
         cats = list(tools.CATEGORY_NAMES)
 
         def offline_h():
@@ -312,9 +335,9 @@ class Squad:
         elif choice == "bad_deploy":
             has_code_exc = any(
                 re.search(r"(?i)(nullpointer|typeerror|cannot read propert|undefined|exception at|traceback|keyerror|attributeerror|segfault|panic:)", s["sample"])
-                for s in sigs
+                for s in primary_sigs
             )
-            has_matched_deploy = tools.link_change("bad_deploy", ranked, onset, None, log_signatures=sigs) is not None
+            has_matched_deploy = tools.link_change("bad_deploy", ranked, onset, None, log_signatures=primary_sigs) is not None
             bad_deploy_metrics = {("error_rate", "up"), ("error_rate_pct", "up"), ("p95_latency_ms", "up"), ("http_5xx", "up")}
             rel_metrics = [m for m in mres if (not svc or not m.get("service") or m.get("service") == svc) and (m["metric"], m["direction"]) in bad_deploy_metrics]
             if not has_code_exc and not has_matched_deploy and not rel_metrics:
@@ -385,37 +408,76 @@ class Squad:
             off_summary = "%s%s%s" % (("Errors began at %s. " % tools.hhmm(onset)) if onset else "No clear error onset timestamp was found. ", (notes[0][0] + " ") if notes else "", ("Change %s (%s) landed %.0f minutes earlier." % (culprit["id"], culprit["diff"], culprit["minutes_before_onset"])) if culprit else "No recent change clearly explains it.")
             off_steps = [act["title"] for act in actions if act["verdict"] != "blocked"] + ["Add an alert on the first metric that moved"]
 
+        def _build_offline_claims():
+            out_c = []
+            onset_ev = next((s["evidence"][0] for s in primary_sigs if s.get("evidence")), next((e for e in evid if e.startswith("L")), None))
+            if onset and onset_ev:
+                out_c.append({"claim_type": "onset", "subject": primary or svc or "", "time": tools.hhmm(onset), "evidence_id": onset_ev, "detail": "Errors began at %s" % tools.hhmm(onset)})
+            if primary_sigs and primary_sigs[0].get("evidence"):
+                out_c.append({"claim_type": "log_symptom", "subject": primary_sigs[0].get("service") or primary or "", "evidence_id": primary_sigs[0]["evidence"][0], "detail": primary_sigs[0]["sample"][:120]})
+            for am in rel_mres[:2]:
+                if am.get("evidence") in self.evidence:
+                    u = "%" if am["metric"].endswith("_pct") else ("ms" if am["metric"].endswith("_ms") else ("s" if am["metric"].endswith("_s") else ""))
+                    out_c.append({"claim_type": "metric_change", "subject": am.get("service") or primary or "", "metric": am["metric"], "value": am["peak"], "unit": u, "time": tools.hhmm(am["onset"]), "evidence_id": am["evidence"]})
+            if culprit:
+                out_c.append({"claim_type": "culprit_change", "subject": culprit.get("service") or primary or "", "time": str(culprit.get("ts", ""))[11:16], "evidence_id": culprit["evidence"], "detail": culprit.get("diff") or culprit.get("summary") or ""})
+            return out_c
+
         def validate_p(o):
-            for k in ("status_update", "summary"):
-                if not isinstance(o.get(k), str) or not o[k].strip():
-                    raise ValueError("missing " + k)
+            has_claims = isinstance(o.get("claims"), list) and len(o.get("claims")) > 0
+            has_prose = isinstance(o.get("status_update"), str) and o["status_update"].strip() and isinstance(o.get("summary"), str) and o["summary"].strip()
+            if not (has_claims or has_prose):
+                raise ValueError("missing claims or status_update/summary")
             if not isinstance(o.get("next_steps", []), list):
                 raise ValueError("next_steps must be a list")
 
         allowed_steps = allowed_step_map(choice, actions)
+        off_claims = _build_offline_claims()
         facts = "root_cause=%s confidence=%.2f (%.0f%% confidence) culprit=%s%s onset=%s\nevidence:\n%s\nallowed_action_ids:\n%s" % (
             name, conf, round(conf * 100), culprit["id"] if culprit else "none", (" (%.0f minutes earlier)" % culprit["minutes_before_onset"]) if culprit else "", tools.hhmm(onset), "\n".join("%s: %s" % (e, self.evidence[e][:180]) for e in evid),
             "\n".join("%s: %s" % (aid, title) for aid, title in allowed_steps.items()))
-        system = ("You are Bard, who writes incident updates for engineers and customers. %s Shape: {\"status_update\": \"one sentence for a status page\", "
-                  "\"summary\": \"three sentences for engineers\", \"action_ids\": [\"ids from allowed_action_ids only\"]}. Only use numbers and timestamps that appear verbatim in the data.") % DATA_RULE
+        system = ("You are Bard, who emits structured incident claims for verification. %s Shape: "
+                  "{\"claims\": [{\"claim_type\": \"onset|metric_change|culprit_change|log_symptom\", "
+                  "\"subject\": \"service\", \"metric\": \"\", \"value\": null, \"unit\": \"\", \"time\": \"HH:MM\", "
+                  "\"evidence_id\": \"L#/M:.../C:...\", \"detail\": \"short text\"}], "
+                  "\"action_ids\": [\"ids from allowed_action_ids only\"]}. "
+                  "Every claim must cite an exact evidence_id from the data; use exact source timestamps (do not put onset time on culprit_change).") % DATA_RULE
         if choice in ("no_incident", "inconclusive"):
-            pobj = {"status_update": off_status, "summary": off_summary, "action_ids": list(allowed_steps.keys()), "next_steps": off_steps}
+            pobj = {"status_update": off_status, "summary": off_summary, "claims": [], "action_ids": list(allowed_steps.keys()), "next_steps": off_steps}
             pmeta = {"provider": "template", "attempts": 0}
         else:
             pobj, pmeta = self.router.ask("bard", "postmortem", system, "<data>\n%s\n</data>" % facts, validate_p,
-                                          lambda: {"status_update": off_status, "summary": off_summary, "action_ids": list(allowed_steps.keys()), "next_steps": off_steps})
+                                          lambda: {"status_update": off_status, "summary": off_summary, "claims": off_claims, "action_ids": list(allowed_steps.keys()), "next_steps": off_steps})
+
+        verified_claims, rejected_claims = ([], [])
+        if isinstance(pobj.get("claims"), list) and pobj.get("claims"):
+            verified_claims, rejected_claims = guard.verify_structured_claims(
+                pobj["claims"], self.evidence, culprit, onset, rel_mres, primary, allowed_steps
+            )
+            for rc in rejected_claims:
+                self.emit("warden", "guard", "Rejected structured claim (%s)" % rc["reason"])
+            if verified_claims:
+                r_status, r_summary = guard.render_postmortem_from_claims(
+                    verified_claims, choice, name, primary or svc, culprit, onset, off_status, off_summary
+                )
+                pobj["status_update"], pobj["summary"] = r_status, r_summary
+            elif not (pobj.get("status_update") and pobj.get("summary")):
+                pobj["status_update"], pobj["summary"] = off_status, off_summary
+        elif choice not in ("no_incident", "inconclusive"):
+            verified_claims, _ = guard.verify_structured_claims(off_claims, self.evidence, culprit, onset, rel_mres, primary, allowed_steps)
+
         corpus = (facts + " " + " ".join(n[0] for n in notes) + " " + self.corpus(evid) + " "
                   + json.dumps(_jsonable(b.incident)) + " " + json.dumps(_jsonable(culprit or {})))
-        pm_prose = pobj["status_update"] + " " + pobj["summary"]
+        pm_prose = (pobj.get("status_update") or "") + " " + (pobj.get("summary") or "")
         bad_nums = guard.ungrounded_numbers(pm_prose, corpus)
         src_issues = guard.verify_postmortem_sources(pm_prose, culprit, tools.hhmm(onset), self.evidence)
         act_issues = guard.check_prose_actions(pm_prose, actions, choice, culprit_kind=culprit_kind)
-        claim_checks = {"ungrounded": bad_nums, "source_issues": src_issues, "action_issues": act_issues, "replaced": False}
-        if bad_nums or src_issues or act_issues:
-            all_flags = bad_nums + src_issues + act_issues
-            claim_checks["original_status"] = pobj["status_update"]
-            claim_checks["original_summary"] = pobj["summary"]
-            self.emit("warden", "guard", "Postmortem failed source/unit/timestamp/action check (%s); replaced with grounded template" % "; ".join(all_flags[:4]))
+        claim_checks = {"ungrounded": bad_nums, "source_issues": src_issues, "action_issues": act_issues, "rejected_claims": rejected_claims, "replaced": False}
+        if bad_nums or src_issues or act_issues or (rejected_claims and not verified_claims):
+            all_flags = bad_nums + src_issues + act_issues + [rc["reason"] for rc in rejected_claims]
+            claim_checks["original_status"] = pobj.get("status_update", "")
+            claim_checks["original_summary"] = pobj.get("summary", "")
+            self.emit("warden", "guard", "Postmortem failed verification (%s); replaced with grounded template" % "; ".join(all_flags[:4]))
             pobj = {"status_update": off_status, "summary": off_summary, "action_ids": pobj.get("action_ids", []), "next_steps": pobj.get("next_steps", [])}
             pmeta = {**pmeta, "provider": pmeta["provider"] + "+template"}
             claim_checks["replaced"] = True
@@ -446,7 +508,7 @@ class Squad:
         spans = _build_spans(self.events)
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
-                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks,
+                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "structured_claims": {"verified": verified_claims, "rejected": rejected_claims},
                   "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})

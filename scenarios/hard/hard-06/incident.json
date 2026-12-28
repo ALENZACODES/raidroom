@@ -1,0 +1,6 @@
+{
+  "id": "hard-06",
+  "title": "Generic API 502s with unrelated mailer exception",
+  "service": "api",
+  "opened_at": "2026-12-10T14:52:00Z"
+}
