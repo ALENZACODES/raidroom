@@ -8,12 +8,12 @@ RaidRoom takes one incident bundle (logs, metrics, change history) and returns a
 
 | Agent | Owns | Tools | Writes to the blackboard |
 | --- | --- | --- | --- |
-| Captain | plan, routing, decision | symptom catalog (14 categories), rule scores, Round 2 tie break | plan, hypotheses, comparison, decision |
+| Captain | plan, routing, decision | symptom catalog (14 categories), primary-service-scoped rule scores, Round 2 focused log/metric re-scan | plan, hypotheses, comparison (with new_evidence), decision |
 | Scout | logs | log_scan | signatures, error onset, log evidence (L ids) |
 | Oracle | metrics | metric_scan | anomalies, drift start, metric evidence (M ids) |
 | Tinker | change history | change_scan, link_change | ranked changes, culprit (C ids) |
-| Warden | safety and truth | redact, injection_lines, check_citations, ungrounded_numbers, verify_postmortem_sources, verify_next_step, policy | guard, verify and action events |
-| Bard | communication | none, writes from verified facts | status update, summary, timeline, next steps |
+| Warden | safety and truth | redact, injection_lines, check_citations (including M:svc:metric@HH:MM:SS), verify_structured_claims, render_postmortem_from_claims, ungrounded_numbers, verify_postmortem_sources, check_prose_actions (past-tense execution guard), verify_next_step, policy | guard, verify and action events |
+| Bard | communication | structured claims verified by Warden, deterministic prose renderer | structured_claims, status update, summary, timeline, next steps |
 
 Scout and Oracle run in parallel threads. Tinker waits for the onset time from them (taken only from related service logs or metrics, never from an unrelated service spike). The three specialist notes are also requested in parallel, so a live raid makes about five model calls and runs under a shared 45-second raid time budget with process-wide shared provider circuit breakers and token buckets.
 
@@ -82,3 +82,9 @@ For live models, set `COHERE_API_KEY`, `ZAI_API_KEY`, or `OPENROUTER_API_KEY` (a
 - Anything outside the 14 symptom categories returns low confidence or `inconclusive`.
 - Runbook commands are recommendations only; RaidRoom never executes mutations against infrastructure.
 - Scaling beyond a single web instance would move the SQLite WAL store and process-local rate buckets to a shared external store (such as Postgres and Redis) and stream large log uploads instead of buffering up to 2 MB in memory.
+
+## 6. Structured claims, Round 2 evidence gathering and utility benchmarks
+
+- **Structured claims and deterministic rendering.** Bard returns each postmortem claim as typed JSON fields (`claim_type`, `subject`, `metric`, `value`, `unit`, `time`, `evidence_id`, `detail`). The Warden verifies every field against the cited evidence before rendering `status_update` and `summary` deterministically from verified claims only, keeping regex prose checks (including unrecorded past-tense execution checks) as a backup layer.
+- **Real Round 2 evidence gathering.** When the top two hypotheses score within 25 percent, the Captain runs a narrower onset-window log scan (`focused_log_scan`) and a lower-threshold metric scan (`focused_metric_scan`) scoped to the primary service, adding newly discovered evidence IDs to the blackboard and recording `new_evidence` in `comparison`.
+- **Log formats and real-log evaluation.** `parse_logs` accepts both plain text logs and JSON-lines logs. The repo includes 77 unit and multi-service stress tests, a 6-bundle hard set (`eval/results-hard.json`: 4/6 rules-only, 4/6 live models + verification), 4 unmodified LogPAI Loghub excerpts (`eval/results-loghub.json`: 4/4 honest `inconclusive`), and a paced 30-bundle live Render run (`eval/results-live-30.json`: 30/30 accuracy, 30/30 within 45 s, 22 live answers across 8/30 raids, 0 template replacements).

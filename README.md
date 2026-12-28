@@ -42,11 +42,15 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 | holdout (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 12 | 12 | 12 |
 | public (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 6 | 6 | 6 |
 
-In the live 30-bundle benchmark run sequentially against the deployed Render API (`eval/results-live-30.json`), free providers wrote the notes, hypotheses and postmortems: 30/30 completed with 0 HTTP errors, 30/30 root cause and culprit change right, 30/30 within the hard 45-second raid budget (min 11 ms, median 9.0 s, p95 37.2 s via raidroom.evalh._percentile, max 43.8 s), 126 sent live model calls, 13 retries, 99 provider fallbacks, 61 offline step answers (19 of 30 live raids had at least one offline-engine step when free provider circuit breakers or rate buckets engaged; in the prior b5d5b9e run 20 of 30 had an offline step with a 3 true-error / 2 false-rejection / 1 borderline split), and 6 Warden template replacements (audited against raw logs: 2 true model errors where onset time was put on the change, 3 false rejections, and 1 borderline untyped-unit flag). The final call is still gated by evidence, so the live numbers show the gate holds under real provider latency and faults.
+In the paced live 30-bundle benchmark against the deployed Render API (`eval/results-live-30.json`), 30/30 completed with 0 HTTP errors, 30/30 root cause and culprit change right, and 30/30 within the hard 45-second raid budget (median 1.5 s, p95 44.6 s, max 44.7 s via `raidroom.evalh._percentile`). Across 150 total agent steps, 8/30 raids executed live model calls (22 live answers from Z.ai `glm-4.5-flash`, 128 offline-engine fallback answers, 0/30 fully model-run raids: Cohere and OpenRouter free-tier keys returned HTTP 429 and Z.ai required serialized `max_conc=1` calls, fitting up to 4 live agent calls inside the 45-second budget before the 5th fell back cleanly). Structured claims rendered 126 verified claims, 0 rejected claims, and 0 Warden template replacements (0 ungrounded numbers, 0 source-citation errors, 0 unrecorded execution claims on the regex backup audit).
 
-Offline latency (30 runs under the shared 45-second budget, matching eval/results-offline.json): median 70 ms, p95 84 ms, max 89 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
+Offline latency (30 runs under the shared 45-second budget, matching `eval/results-offline.json`): median 69 ms, p95 79 ms, max 97 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
 
-Chaos run: each of the 30 bundles (dev, holdout and public) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 90 of 90 runs finished with the same answer as the clean run, after 240 injected faults and 240 retries.
+Hard 6-bundle comparison (`scenarios/hard/`, `eval/results-hard.json`): rules-only scored 4/6 and live models plus verification scored 4/6 (0 template replacements). Both modes solved competing Round 2 hypotheses (`hard-03`), JSON-lines logs (`hard-04`), multi-service error distractors (`hard-05`), and generic 502s with an unrelated mailer exception (`hard-06`), while honestly returning `inconclusive` on `hard-01` and `hard-02` where novel wording had no deterministic symptom match.
+
+Real public logs (`eval/loghub/`, `eval/results-loghub.json`): 4 unmodified 250-line excerpts from the LogPAI Loghub collection (Apache, HDFS, Linux, Zookeeper; credited in `eval/loghub/NOTICE.md`). All 4 returned `inconclusive` (confidence 0.15, 0 hallucinated root causes) because none contained a matching outage-symptom cluster.
+
+Chaos run: each of the 36 bundles (dev, holdout, public and hard) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 108 of 108 runs finished with the same answer as the clean run, after 276 injected faults and 276 retries.
 
 
 The dev and holdout bundles are synthetic (scenarios/gen.py). The public set contains 4 reconstructions modeled on published engineering postmortems (Cloudflare 2019 WAF regex backtracking, GitHub 2018 MySQL network partition, Fastly 2021 VCL config push, AWS Kinesis 2020 OS thread limit) plus 2 common production failure patterns (Kafka consumer lag, canary feature-flag rollout). RaidRoom covers 14 root-cause categories total.
@@ -56,7 +60,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 69 tests
+    python3 -m unittest -v                         # 77 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000
@@ -70,7 +74,7 @@ Click "Your logs" in the page, or POST to /api/run:
     curl -X POST https://raidroom.onrender.com/api/run -H 'Content-Type: application/json' \
       -d '{"logs": "2026-12-10T14:58:00Z ERROR api write /var/log/app.log: no space left on device", "github_repo": "ALENZACODES/raidroom"}'
 
-Log lines are read as ISO time, level, service, message. Metrics are CSV with ts,service,metric,value. Changes are a JSON list of {id, ts, kind, service, summary, diff}. Logs alone are enough.
+Log lines are read as plain text (ISO time, level, service, message) or JSON-lines (common fields such as ts/timestamp, level/severity, service/component, msg/message). Metrics are CSV with ts,service,metric,value. Changes are a JSON list of {id, ts, kind, service, summary, diff}. Logs alone are enough.
 
 ## How it is built
 

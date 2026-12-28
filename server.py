@@ -283,7 +283,12 @@ class H(BaseHTTPRequestHandler):
                 if os.path.exists(fn):
                     with open(fn, encoding="utf-8") as fh:
                         d = json.load(fh)
-                    out[k] = {"sets": {s: {kk: v[kk] for kk in ("n", "category_ok", "change_ok", "both_ok")} for s, v in d["sets"].items()}, "chaos": d.get("chaos"), "summary": d.get("summary"), "date_utc": d.get("date_utc")}
+                    out[k] = {"sets": {s: {kk: v[kk] for kk in ("n", "category_ok", "change_ok", "both_ok")} for s, v in d["sets"].items()}, "chaos": d.get("chaos"), "paired": d.get("paired"), "summary": d.get("summary"), "date_utc": d.get("date_utc")}
+            for extra_k, extra_fn in (("hard", "results-hard.json"), ("loghub", "results-loghub.json")):
+                ep = os.path.join(ROOT, "eval", extra_fn)
+                if os.path.exists(ep):
+                    with open(ep, encoding="utf-8") as fh:
+                        out[extra_k] = json.load(fh)
             return self._json(200, out)
         if p == "/api/runs":
             return self._json(200, {"runs": STORE.list_recent(25, session_id=sid), "retention_hours": STORE.retention_hours})
