@@ -1,6 +1,6 @@
 {
-  "date_utc": "2026-12-27T23:49:48Z",
-  "commit": "b5d5b9e",
+  "date_utc": "2026-12-28T00:19:06Z",
+  "commit": "48307bb",
   "endpoint": "https://raidroom.onrender.com/api/run",
   "budget_s": 45,
   "call_timeout_s": 11,
@@ -32,59 +32,48 @@
     "change_ok": 30,
     "both_ok": 30,
     "within_45s": 30,
-    "min_ms": 981,
-    "median_ms": 10703,
-    "p95_ms": 27243,
-    "max_ms": 43803,
-    "total_model_calls": 141,
-    "total_retries": 12,
-    "total_fallbacks": 110,
-    "total_offline_answers": 42,
+    "runs_with_offline_step": 19,
+    "min_ms": 11,
+    "median_ms": 9003,
+    "p95_ms": 37244,
+    "max_ms": 43802,
+    "total_model_calls": 126,
+    "total_retries": 13,
+    "total_fallbacks": 99,
+    "total_offline_answers": 61,
     "total_template_replacements": 6
   },
   "replacement_audit": [
+    {
+      "scenario": "dev/dev-01",
+      "ungrounded": [
+        "0.4 %",
+        "18.94 %"
+      ],
+      "source_issues": [],
+      "action_issues": [],
+      "original_status": "We are investigating an issue with the checkout service that started at 15:00, likely caused by a recent deployment.",
+      "original_summary": "A deployment (CHG-368) at 14:55 introduced a NullPointerException in OrderMapper.toDto, causing a spike in p95 latency from 178.2ms to 444.6ms and error rate from 0.4% to 18.94% at 15:00. Errors are observed in edge-gw logs for /api/session, /api/search, and /api/prices endpoints. The issue is attributed to a refactor in the order DTO mapping, specifically the removal of a null check on the discount field.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp/action check (0.4 %; 18.94 %); replaced with grounded template"
+      ],
+      "classification": "borderline",
+      "why": "Model wrote '0.4% to 18.94%' for error_rate metric whose CSV column has no percentage unit suffix"
+    },
     {
       "scenario": "dev/dev-02",
       "ungrounded": [],
       "source_issues": [
         "CHG-474 timestamp 15:00 does not match source 14:57:18"
       ],
-      "original_status": "A bad config change caused increased error rates and slow requests, now identified and ready for resolution.",
-      "original_summary": "A config change (CHG-474) introduced a typo in the payments retry policy at 15:00, causing the payments service to fall back to safe defaults and triggering slow requests and a rise in error rates. The issue was identified with 90% confidence, with logs showing an invalid config value and warnings about slow requests. The system is awaiting resolution through a config revert or metric alert addition.",
+      "action_issues": [],
+      "original_status": "A bad config change caused increased errors and slow requests, now identified and awaiting resolution.",
+      "original_summary": "A config change (CHG-474) at 15:00 introduced a typo in the payments retry policy, causing the system to fall back to safe defaults. This resulted in a spike in error rates from 0.3 to 10.05 and slow requests observed at 15:06 and 15:24. The issue is confirmed with 90% confidence, and the culprit is the invalid config value 'exponentail' for payments.retry_policy.",
       "guard_events": [
-        "Postmortem failed source/unit/timestamp check (CHG-474 timestamp 15:00 does not match source 14:57:18); replaced with grounded template"
+        "Postmortem failed source/unit/timestamp/action check (CHG-474 timestamp 15:00 does not match source 14:57:18); replaced with grounded template"
       ],
       "classification": "true_error",
       "why": "Model put the error-onset time (15:00) on change CHG-474, which actually landed at 14:57:18"
-    },
-    {
-      "scenario": "dev/dev-08",
-      "ungrounded": [
-        "8.46 %",
-        "1200"
-      ],
-      "source_issues": [],
-      "original_status": "Experiencing upstream rate limiting from payment provider causing increased error rates and slow requests.",
-      "original_summary": "At 15:01, our payment provider started returning 429 Too Many Requests, causing error rates to spike to 8.46% and upstream 429 errors to reach 147.3. This led to slow requests in catalog and orders services with durations over 1200ms. The system is backing off for 30 seconds as indicated by the logs.",
-      "guard_events": [
-        "Postmortem failed source/unit/timestamp check (8.46 %; 1200); replaced with grounded template"
-      ],
-      "classification": "true_error",
-      "why": "Model fabricated '1200ms' (not in evidence) and added '%' to untyped error_rate 8.46"
-    },
-    {
-      "scenario": "dev/dev-10",
-      "ungrounded": [
-        "312"
-      ],
-      "source_issues": [],
-      "original_status": "We are investigating an issue causing slow requests and JWT rejections due to a time offset problem.",
-      "original_summary": "A time offset of 312 seconds caused JWT rejections and slow requests starting at 14:50. The root cause is suspected to be CHG-278, which disabled the chronyd service on worker nodes. Error rate increased from 0.3 to 31.7 at 14:50, correlating with the onset of the issue.",
-      "guard_events": [
-        "Postmortem failed source/unit/timestamp check (312); replaced with grounded template"
-      ],
-      "classification": "true_error",
-      "why": "Model fabricated '312 seconds' time offset (not in evidence)"
     },
     {
       "scenario": "dev/dev-11",
@@ -93,15 +82,31 @@
         "19.08 %"
       ],
       "source_issues": [
-        "CHG-291 timestamp 14:58 does not match source 14:52:54"
+        "CHG-291 timestamp 14:53 does not match source 14:52:54"
       ],
-      "original_status": "We are experiencing elevated error rates and latency in the authentication service following a recent deployment.",
-      "original_summary": "The incident was caused by a NullPointerException in OrderMapper.toDto at 14:58:00.239Z after deploying CHG-291 at 14:58. This led to a spike in p95 latency from 180.7 to 444.8 ms and error rate from 0.4% to 19.08% across multiple API endpoints.",
+      "action_issues": [],
+      "original_status": "We are investigating an issue causing increased latency and errors in the auth service, likely due to a recent deployment.",
+      "original_summary": "A deployment (CHG-291) at 14:53 triggered a spike in p95 latency from 180.7ms to 444.8ms and error rate from 0.4% to 19.08% at 14:58. Logs show a NullPointerException in OrderMapper.java:72, and multiple 500 errors from the edge gateway. The deployment removed a null check on the discount field, which appears to be the root cause.",
       "guard_events": [
-        "Postmortem failed source/unit/timestamp check (0.4 %; 19.08 %; CHG-291 timestamp 14:58 does not match source 14:52:54); replaced with grounded template"
+        "Postmortem failed source/unit/timestamp/action check (0.4 %; 19.08 %; CHG-291 timestamp 14:53 does not match source 14:52:54); replaced with grounded template"
       ],
-      "classification": "true_error",
-      "why": "Model put the error-onset time (14:58) on deployment CHG-291, which actually deployed at 14:52:54"
+      "classification": "false_rejection",
+      "why": "Model rounded CHG-291 deploy time 14:52:54 by 6s to 14:53 (exact-minute change check flagged it) and added '%' to untyped error_rate"
+    },
+    {
+      "scenario": "holdout/hold-01",
+      "ungrounded": [],
+      "source_issues": [
+        "CHG-351 timestamp 14:53 does not match source 14:47:01"
+      ],
+      "action_issues": [],
+      "original_status": "We are investigating an issue causing errors and increased latency in the billing service, which started at 14:53.",
+      "original_summary": "A bad deploy (CHG-351) at 14:47 caused the billing service to start returning 502 Bad Gateway errors at 14:53. The error rate rose from 0.4 to 18.94, and p95 latency increased from 179.6 to 444.6. Logs show a TypeError in cart.js related to the new pricing payload.",
+      "guard_events": [
+        "Postmortem failed source/unit/timestamp/action check (CHG-351 timestamp 14:53 does not match source 14:47:01); replaced with grounded template"
+      ],
+      "classification": "false_rejection",
+      "why": "Model accurately named both deploy time 14:47 and onset 14:53 in one clause without a separator before 'caused'"
     },
     {
       "scenario": "holdout/hold-02",
@@ -109,56 +114,37 @@
       "source_issues": [
         "CHG-412 timestamp 15:00 does not match source 14:56:47"
       ],
-      "original_status": "A bad config change caused errors and slow requests, now identified and ready for resolution.",
-      "original_summary": "A config change (CHG-412) at 15:00 introduced an unknown variant 'v3' in the 'new_tax_engine' feature flag, causing errors and slow requests. The error rate rose from 0.3 to 10.04 at 15:00. Warnings about slow requests were logged at 15:14 and 15:17.",
+      "action_issues": [],
+      "original_status": "We are investigating an issue causing slow requests and increased error rates since 15:00, likely due to a recent configuration change.",
+      "original_summary": "A configuration change (CHG-412) at 15:00 introduced an unknown variant 'v3' in the 'new_tax_engine' feature flag, causing the shipping service to reject requests. This resulted in slow requests to /api/search and /api/cart, and an error rate spike from 0.3 to 10.04. The issue is attributed to a bad config change with 90% confidence.",
       "guard_events": [
-        "Postmortem failed source/unit/timestamp check (CHG-412 timestamp 15:00 does not match source 14:56:47); replaced with grounded template"
+        "Postmortem failed source/unit/timestamp/action check (CHG-412 timestamp 15:00 does not match source 14:56:47); replaced with grounded template"
       ],
       "classification": "true_error",
       "why": "Model put the error-onset time (15:00) on change CHG-412, which actually landed at 14:56:47"
     },
     {
-      "scenario": "holdout/hold-09",
+      "scenario": "public/pub-06",
       "ungrounded": [
-        "5 s (cpu mismatch)"
+        "3 min (error_rate mismatch)"
       ],
       "source_issues": [],
-      "original_status": "We are experiencing elevated latencies due to a cache stampede caused by a recent configuration change, and are working on a fix.",
-      "original_summary": "A cache stampede occurred at 14:54, triggered by a cache TTL reduction from 3600 to 5 seconds in CHG-263. This caused a spike in CPU usage to 101.4%, a drop in cache hit rate to 3.76%, and increased p95 latency to 2750ms. The inventory database became overloaded while attempting to rebuild the cache.",
+      "action_issues": [],
+      "original_status": "Investigating elevated error rates in checkout-api after feature flag rollout.",
+      "original_summary": "Error rate in checkout-api spiked from 0.5% to 40.2% at 13:50 following a feature flag rollout (CHG-FLG-621) that increased the checkout.new_pricing flag from 5% to 100%. The incident has a 95% confidence level of being caused by this feature flag change. The flag was changed 3 minutes before the error rate increase.",
       "guard_events": [
-        "Postmortem failed source/unit/timestamp check (5 s (cpu mismatch)); replaced with grounded template"
+        "Postmortem failed source/unit/timestamp/action check (3 min (error_rate mismatch)); replaced with grounded template"
       ],
       "classification": "false_rejection",
-      "why": "Period after digit in 'CHG-263.' did not split the sentence, merging '5 seconds' with the next sentence's CPU metric"
+      "why": "Model accurately wrote '3 minutes before the error rate increase', and '3 min' was matched against the error_rate metric family"
     }
   ],
   "runs": [
     {
       "scenario": "dev/dev-01",
       "set": "dev",
-      "duration_ms": 43803,
-      "wall_ms": 44136,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 8,
-      "retries": 1,
-      "fallbacks": 3,
-      "offline_answers": 1,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "offline",
-        "openrouter",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "dev/dev-02",
-      "set": "dev",
-      "duration_ms": 7925,
-      "wall_ms": 8702,
+      "duration_ms": 9150,
+      "wall_ms": 9869,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -167,6 +153,27 @@
       "retries": 0,
       "fallbacks": 0,
       "offline_answers": 0,
+      "had_offline_step": false,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "dev/dev-02",
+      "set": "dev",
+      "duration_ms": 7354,
+      "wall_ms": 8108,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 1,
       "providers": [
         "cohere",
@@ -176,8 +183,8 @@
     {
       "scenario": "dev/dev-03",
       "set": "dev",
-      "duration_ms": 7373,
-      "wall_ms": 8275,
+      "duration_ms": 8856,
+      "wall_ms": 9076,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -186,6 +193,7 @@
       "retries": 0,
       "fallbacks": 0,
       "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 0,
       "providers": [
         "cohere"
@@ -194,34 +202,37 @@
     {
       "scenario": "dev/dev-04",
       "set": "dev",
-      "duration_ms": 6203,
-      "wall_ms": 7039,
+      "duration_ms": 13485,
+      "wall_ms": 14168,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
       "model_calls": 5,
       "retries": 0,
-      "fallbacks": 0,
+      "fallbacks": 1,
       "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 0,
       "providers": [
-        "cohere"
+        "cohere",
+        "zai"
       ]
     },
     {
       "scenario": "dev/dev-05",
       "set": "dev",
-      "duration_ms": 16720,
-      "wall_ms": 17182,
+      "duration_ms": 28046,
+      "wall_ms": 28581,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 5,
+      "model_calls": 7,
       "retries": 0,
       "fallbacks": 6,
       "offline_answers": 2,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -233,16 +244,17 @@
     {
       "scenario": "dev/dev-06",
       "set": "dev",
-      "duration_ms": 27243,
-      "wall_ms": 28104,
+      "duration_ms": 27465,
+      "wall_ms": 28313,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
       "model_calls": 6,
-      "retries": 1,
-      "fallbacks": 2,
+      "retries": 0,
+      "fallbacks": 3,
       "offline_answers": 1,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -254,110 +266,93 @@
     {
       "scenario": "dev/dev-07",
       "set": "dev",
-      "duration_ms": 4934,
-      "wall_ms": 5727,
+      "duration_ms": 7619,
+      "wall_ms": 8222,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 4,
+      "model_calls": 5,
       "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 1,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 0,
       "providers": [
-        "cohere",
-        "offline",
-        "openrouter",
-        "zai"
+        "cohere"
       ]
     },
     {
       "scenario": "dev/dev-08",
       "set": "dev",
-      "duration_ms": 9124,
-      "wall_ms": 9948,
+      "duration_ms": 4823,
+      "wall_ms": 6019,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
       "model_calls": 3,
       "retries": 0,
-      "fallbacks": 5,
+      "fallbacks": 4,
       "offline_answers": 2,
-      "template_replacements": 1,
+      "had_offline_step": true,
+      "template_replacements": 0,
       "providers": [
         "cohere",
         "offline",
         "openrouter",
-        "zai",
-        "zai+template"
+        "zai"
       ]
     },
     {
       "scenario": "dev/dev-09",
       "set": "dev",
-      "duration_ms": 15195,
-      "wall_ms": 15777,
+      "duration_ms": 5486,
+      "wall_ms": 6345,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 5,
+      "model_calls": 2,
       "retries": 0,
-      "fallbacks": 1,
-      "offline_answers": 0,
+      "fallbacks": 6,
+      "offline_answers": 3,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
+        "offline",
+        "openrouter",
         "zai"
       ]
     },
     {
       "scenario": "dev/dev-10",
       "set": "dev",
-      "duration_ms": 10102,
-      "wall_ms": 10805,
+      "duration_ms": 4585,
+      "wall_ms": 5463,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 5,
+      "model_calls": 2,
       "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 1,
+      "fallbacks": 6,
+      "offline_answers": 3,
+      "had_offline_step": true,
+      "template_replacements": 0,
       "providers": [
         "cohere",
-        "cohere+template",
+        "offline",
+        "openrouter",
         "zai"
       ]
     },
     {
       "scenario": "dev/dev-11",
       "set": "dev",
-      "duration_ms": 10550,
-      "wall_ms": 11223,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 5,
-      "retries": 0,
-      "fallbacks": 3,
-      "offline_answers": 0,
-      "template_replacements": 1,
-      "providers": [
-        "cohere",
-        "zai",
-        "zai+template"
-      ]
-    },
-    {
-      "scenario": "dev/dev-12",
-      "set": "dev",
-      "duration_ms": 10857,
-      "wall_ms": 11763,
+      "duration_ms": 14692,
+      "wall_ms": 15474,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -366,44 +361,7 @@
       "retries": 0,
       "fallbacks": 2,
       "offline_answers": 0,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-01",
-      "set": "holdout",
-      "duration_ms": 18387,
-      "wall_ms": 18872,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 5,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-02",
-      "set": "holdout",
-      "duration_ms": 22923,
-      "wall_ms": 23108,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 7,
-      "retries": 0,
-      "fallbacks": 2,
-      "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 1,
       "providers": [
         "cohere",
@@ -412,18 +370,81 @@
       ]
     },
     {
-      "scenario": "holdout/hold-03",
-      "set": "holdout",
-      "duration_ms": 23500,
-      "wall_ms": 24630,
+      "scenario": "dev/dev-12",
+      "set": "dev",
+      "duration_ms": 43802,
+      "wall_ms": 44673,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 8,
+      "model_calls": 7,
       "retries": 2,
+      "fallbacks": 5,
+      "offline_answers": 2,
+      "had_offline_step": true,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "offline",
+        "openrouter",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-01",
+      "set": "holdout",
+      "duration_ms": 9292,
+      "wall_ms": 9578,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "had_offline_step": false,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-02",
+      "set": "holdout",
+      "duration_ms": 7506,
+      "wall_ms": 7920,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "had_offline_step": false,
+      "template_replacements": 1,
+      "providers": [
+        "cohere",
+        "cohere+template"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-03",
+      "set": "holdout",
+      "duration_ms": 15989,
+      "wall_ms": 16397,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
       "fallbacks": 3,
       "offline_answers": 1,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -435,29 +456,8 @@
     {
       "scenario": "holdout/hold-04",
       "set": "holdout",
-      "duration_ms": 15705,
-      "wall_ms": 16649,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 5,
-      "retries": 0,
-      "fallbacks": 3,
-      "offline_answers": 1,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "offline",
-        "openrouter",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-05",
-      "set": "holdout",
-      "duration_ms": 13237,
-      "wall_ms": 13991,
+      "duration_ms": 15944,
+      "wall_ms": 16858,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -466,59 +466,79 @@
       "retries": 0,
       "fallbacks": 1,
       "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 0,
       "providers": [
         "cohere",
+        "zai"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-05",
+      "set": "holdout",
+      "duration_ms": 37244,
+      "wall_ms": 38056,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 7,
+      "retries": 1,
+      "fallbacks": 4,
+      "offline_answers": 1,
+      "had_offline_step": true,
+      "template_replacements": 0,
+      "providers": [
+        "cohere",
+        "offline",
+        "openrouter",
         "zai"
       ]
     },
     {
       "scenario": "holdout/hold-06",
       "set": "holdout",
-      "duration_ms": 18206,
-      "wall_ms": 18851,
-      "within_45s": true,
-      "cat_ok": true,
-      "chg_ok": true,
-      "both_ok": true,
-      "model_calls": 8,
-      "retries": 2,
-      "fallbacks": 3,
-      "offline_answers": 1,
-      "template_replacements": 0,
-      "providers": [
-        "cohere",
-        "offline",
-        "openrouter",
-        "zai"
-      ]
-    },
-    {
-      "scenario": "holdout/hold-07",
-      "set": "holdout",
-      "duration_ms": 15533,
-      "wall_ms": 15716,
+      "duration_ms": 8096,
+      "wall_ms": 8985,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
       "model_calls": 5,
       "retries": 0,
-      "fallbacks": 4,
-      "offline_answers": 1,
+      "fallbacks": 0,
+      "offline_answers": 0,
+      "had_offline_step": false,
+      "template_replacements": 0,
+      "providers": [
+        "cohere"
+      ]
+    },
+    {
+      "scenario": "holdout/hold-07",
+      "set": "holdout",
+      "duration_ms": 12449,
+      "wall_ms": 13152,
+      "within_45s": true,
+      "cat_ok": true,
+      "chg_ok": true,
+      "both_ok": true,
+      "model_calls": 5,
+      "retries": 0,
+      "fallbacks": 1,
+      "offline_answers": 0,
+      "had_offline_step": false,
       "template_replacements": 0,
       "providers": [
         "cohere",
-        "offline",
-        "openrouter",
         "zai"
       ]
     },
     {
       "scenario": "holdout/hold-08",
       "set": "holdout",
-      "duration_ms": 14911,
-      "wall_ms": 15737,
+      "duration_ms": 15877,
+      "wall_ms": 16382,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
@@ -527,6 +547,7 @@
       "retries": 0,
       "fallbacks": 3,
       "offline_answers": 1,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -538,20 +559,20 @@
     {
       "scenario": "holdout/hold-09",
       "set": "holdout",
-      "duration_ms": 16025,
-      "wall_ms": 16715,
+      "duration_ms": 34777,
+      "wall_ms": 35875,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
       "model_calls": 8,
       "retries": 2,
-      "fallbacks": 3,
-      "offline_answers": 1,
-      "template_replacements": 1,
+      "fallbacks": 7,
+      "offline_answers": 3,
+      "had_offline_step": true,
+      "template_replacements": 0,
       "providers": [
         "cohere",
-        "cohere+template",
         "offline",
         "openrouter",
         "zai"
@@ -560,16 +581,17 @@
     {
       "scenario": "holdout/hold-10",
       "set": "holdout",
-      "duration_ms": 1907,
-      "wall_ms": 2460,
+      "duration_ms": 546,
+      "wall_ms": 984,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 2,
+      "model_calls": 0,
       "retries": 0,
-      "fallbacks": 6,
-      "offline_answers": 3,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -581,16 +603,17 @@
     {
       "scenario": "holdout/hold-11",
       "set": "holdout",
-      "duration_ms": 5065,
-      "wall_ms": 5765,
+      "duration_ms": 614,
+      "wall_ms": 949,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 2,
+      "model_calls": 0,
       "retries": 0,
-      "fallbacks": 6,
-      "offline_answers": 3,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -602,16 +625,17 @@
     {
       "scenario": "holdout/hold-12",
       "set": "holdout",
-      "duration_ms": 4664,
-      "wall_ms": 5463,
+      "duration_ms": 615,
+      "wall_ms": 939,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 2,
+      "model_calls": 0,
       "retries": 0,
-      "fallbacks": 6,
-      "offline_answers": 3,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -623,16 +647,17 @@
     {
       "scenario": "public/pub-01",
       "set": "public",
-      "duration_ms": 981,
-      "wall_ms": 1671,
+      "duration_ms": 11,
+      "wall_ms": 1136,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 1,
+      "model_calls": 0,
       "retries": 0,
-      "fallbacks": 8,
-      "offline_answers": 4,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -644,16 +669,17 @@
     {
       "scenario": "public/pub-02",
       "set": "public",
-      "duration_ms": 1165,
-      "wall_ms": 1678,
+      "duration_ms": 23,
+      "wall_ms": 939,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 1,
+      "model_calls": 0,
       "retries": 0,
-      "fallbacks": 8,
-      "offline_answers": 4,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -665,16 +691,17 @@
     {
       "scenario": "public/pub-03",
       "set": "public",
-      "duration_ms": 3863,
-      "wall_ms": 4734,
+      "duration_ms": 14,
+      "wall_ms": 924,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 2,
+      "model_calls": 0,
       "retries": 0,
-      "fallbacks": 6,
-      "offline_answers": 3,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -686,16 +713,17 @@
     {
       "scenario": "public/pub-04",
       "set": "public",
-      "duration_ms": 16973,
-      "wall_ms": 17737,
+      "duration_ms": 28,
+      "wall_ms": 964,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 11,
-      "retries": 4,
-      "fallbacks": 6,
-      "offline_answers": 2,
+      "model_calls": 0,
+      "retries": 0,
+      "fallbacks": 5,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -707,16 +735,17 @@
     {
       "scenario": "public/pub-05",
       "set": "public",
-      "duration_ms": 1135,
-      "wall_ms": 1697,
+      "duration_ms": 12155,
+      "wall_ms": 12534,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 2,
-      "retries": 0,
-      "fallbacks": 6,
-      "offline_answers": 3,
+      "model_calls": 12,
+      "retries": 6,
+      "fallbacks": 8,
+      "offline_answers": 5,
+      "had_offline_step": true,
       "template_replacements": 0,
       "providers": [
         "cohere",
@@ -728,28 +757,31 @@
     {
       "scenario": "public/pub-06",
       "set": "public",
-      "duration_ms": 1005,
-      "wall_ms": 1674,
+      "duration_ms": 20745,
+      "wall_ms": 21588,
       "within_45s": true,
       "cat_ok": true,
       "chg_ok": true,
       "both_ok": true,
-      "model_calls": 1,
-      "retries": 0,
-      "fallbacks": 8,
-      "offline_answers": 4,
-      "template_replacements": 0,
+      "model_calls": 7,
+      "retries": 2,
+      "fallbacks": 4,
+      "offline_answers": 2,
+      "had_offline_step": true,
+      "template_replacements": 1,
       "providers": [
         "cohere",
         "offline",
         "openrouter",
-        "zai"
+        "zai",
+        "zai+template"
       ]
     }
   ],
   "replacement_audit_summary": {
     "total": 6,
-    "true_errors": 5,
-    "false_rejections": 1
+    "true_errors": 2,
+    "false_rejections": 3,
+    "borderline": 1
   }
 }

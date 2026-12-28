@@ -59,17 +59,17 @@ Scout and Oracle run in parallel threads. Tinker waits for the onset time from t
 
 - **30 incident bundles:** 12 `dev` + 12 `holdout` synthetic bundles (`scenarios/gen.py`) covering distinct services, timings and wording, plus 6 `public` bundles (`scenarios/public/`: 4 reconstructions modeled on published engineering postmortems and 2 common production failure patterns).
 - **14 root-cause categories:** `bad_deploy`, `config_change`, `db_pool_exhaustion`, `cert_expiry`, `disk_full`, `memory_leak`, `dns_failure`, `upstream_rate_limit`, `cache_stampede`, `clock_skew`, `queue_backlog`, `thread_pool_exhaustion`, `feature_flag_rollout`, and `network_partition` (plus `inconclusive` and `no_incident`).
-- **Offline eval (`eval/results-offline.json`):** 12/12 `dev`, 12/12 `holdout`, 6/6 `public` (30/30 root cause and culprit change). Median latency 71 ms, p95 90 ms, max 111 ms (30/30 within the 45 s budget, 0 fallbacks, 0 template replacements).
+- **Offline eval (`eval/results-offline.json`):** 12/12 `dev`, 12/12 `holdout`, 6/6 `public` (30/30 root cause and culprit change). Median latency 70 ms, p95 84 ms, max 89 ms (30/30 within the 45 s budget, 0 fallbacks, 0 template replacements).
 - **Paired verification checks (30/30 each, 0 false positives):** wrong timestamps appearing elsewhere in evidence (30/30), unit-only errors (30/30), metric-value swaps (30/30), percentage swaps (30/30), cross-service metric mix-ups blocked (30/30), and accurate controls accepted (30/30).
 - **Chaos resilience:** 90/90 runs at 30 percent injected fault rate finished with the same answer (240 faults injected, 240 retries).
 - **Challenge presets:** All 4 judge presets (misleading change, missing metric, conflicting symptoms, model failure) work across the catalog, with `conflicting_symptoms` triggering Round 2 on 30/30 bundles.
-- **Live 30-bundle Render benchmark (`eval/results-live-30.json`):** 30/30 completed with 0 errors, 30/30 root cause and culprit change (12/12 `dev`, 12/12 `holdout`, 6/6 `public`), 30/30 within the 45 s hard budget (min 1.0 s, median 10.7 s, p95 27.2 s via `raidroom.evalh._percentile`, max 43.8 s; 141 sent model calls, 12 retries, 110 fallbacks, 42 offline answers, 6 Warden template replacements audited into 5 true model errors caught and 1 false rejection).
-- **Test suite:** 63 unit, integration and server tests (`python3 -m unittest -v`).
+- **Live 30-bundle Render benchmark (`eval/results-live-30.json`):** 30/30 completed with 0 errors, 30/30 root cause and culprit change (12/12 `dev`, 12/12 `holdout`, 6/6 `public`), 30/30 within the 45 s hard budget (min 11 ms, median 9.0 s, p95 37.2 s via `raidroom.evalh._percentile`, max 43.8 s; 126 sent model calls, 13 retries, 99 fallbacks, 61 offline step answers with 19 of 30 raids having at least one offline-engine step; 6 Warden template replacements audited against raw logs: 2 true errors, 3 false rejections, 1 borderline).
+- **Test suite:** 69 unit, integration and server tests (`python3 -m unittest -v`).
 
 ## 6. How to run it
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 63 tests, no network needed
+    python3 -m unittest -v                         # 69 tests, no network needed
     python3 -m raidroom eval --set all --chaos-runs 3
     python3 -m raidroom run scenarios/dev/dev-11
     PORT=8000 python3 server.py                    # open http://localhost:8000

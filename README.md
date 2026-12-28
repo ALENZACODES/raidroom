@@ -42,9 +42,9 @@ Numbers from python3 -m raidroom eval on the bundles in this repo:
 | holdout (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 12 | 12 | 12 |
 | public (live models, Dec 27 2026 Render run, eval/results-live-30.json) | 6 | 6 | 6 |
 
-In the live 30-bundle benchmark run sequentially against the deployed Render API (`eval/results-live-30.json`), free providers wrote the notes, hypotheses and postmortems: 30/30 completed with 0 HTTP errors, 30/30 root cause and culprit change right, 30/30 within the hard 45-second raid budget (min 1.0 s, median 10.7 s, p95 27.2 s via raidroom.evalh._percentile, max 43.8 s), 141 sent live model calls, 12 retries, 110 provider fallbacks, 42 offline step answers, and 6 Warden template replacements (audited: 5 true model errors caught, including 3 where the model put the error-onset time on the culprit change and 2 fabricated numbers, plus 1 false rejection). The final call is still gated by evidence, so the live numbers show the gate holds under real provider latency and faults.
+In the live 30-bundle benchmark run sequentially against the deployed Render API (`eval/results-live-30.json`), free providers wrote the notes, hypotheses and postmortems: 30/30 completed with 0 HTTP errors, 30/30 root cause and culprit change right, 30/30 within the hard 45-second raid budget (min 11 ms, median 9.0 s, p95 37.2 s via raidroom.evalh._percentile, max 43.8 s), 126 sent live model calls, 13 retries, 99 provider fallbacks, 61 offline step answers (19 of 30 live raids had at least one offline-engine step when free provider circuit breakers or rate buckets engaged; in the prior b5d5b9e run 20 of 30 had an offline step with a 3 true-error / 2 false-rejection / 1 borderline split), and 6 Warden template replacements (audited against raw logs: 2 true model errors where onset time was put on the change, 3 false rejections, and 1 borderline untyped-unit flag). The final call is still gated by evidence, so the live numbers show the gate holds under real provider latency and faults.
 
-Offline latency (30 runs under the shared 45-second budget, matching eval/results-offline.json): median 71 ms, p95 90 ms, max 111 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
+Offline latency (30 runs under the shared 45-second budget, matching eval/results-offline.json): median 70 ms, p95 84 ms, max 89 ms (30/30 within budget, 0 fallbacks, 0 template replacements). Paired verification tests across all 30 bundles (offline; no live provider keys set locally): 30/30 wrong timestamps appearing elsewhere in evidence caught, 30/30 unit-only errors caught, 30/30 metric-value swaps caught, 30/30 percentage swaps caught, 30/30 cross-service metric mix-ups blocked, and 30/30 correct controls accepted (0 false positives).
 
 Chaos run: each of the 30 bundles (dev, holdout and public) raided 3 times with 30 percent of calls failing on purpose (timeouts, 429s, garbled replies). 90 of 90 runs finished with the same answer as the clean run, after 240 injected faults and 240 retries.
 
@@ -56,7 +56,7 @@ The dev and holdout bundles are synthetic (scenarios/gen.py). The public set con
 Python 3.10 or newer. No packages to install.
 
     git clone https://github.com/ALENZACODES/raidroom && cd raidroom
-    python3 -m unittest -v                         # 63 tests
+    python3 -m unittest -v                         # 69 tests
     python3 -m raidroom run scenarios/dev/dev-11   # one raid in the terminal
     python3 -m raidroom eval                       # accuracy and chaos run
     PORT=8000 python3 server.py                    # http://localhost:8000
