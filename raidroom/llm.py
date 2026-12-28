@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 
 DEFAULT_DEADLINE_S = 45.0
-DEFAULT_CALL_TIMEOUT_S = 16.0
+DEFAULT_CALL_TIMEOUT_S = 18.0
 BUDGET_RESERVE_S = 1.2
 
 
@@ -39,6 +39,11 @@ class Breaker:
             self.fails += 1
             if self.fails >= self.threshold:
                 self.opened = time.time()
+
+    def trip(self):
+        with self.lock:
+            self.fails = self.threshold
+            self.opened = time.time()
 
     @property
     def state(self):
@@ -87,9 +92,9 @@ class OpenAICompat:
     def available(self):
         return bool(os.environ.get(self.key_env))
 
-    def complete(self, system, user, timeout):
+    def complete(self, system, user, timeout, max_tokens=480):
         d = _post(self.base + "/chat/completions",
-                  {**self.extra, "model": self.model, "temperature": 0.2, "max_tokens": 650,
+                  {**self.extra, "model": self.model, "temperature": 0.2, "max_tokens": max_tokens,
                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
                   {"Authorization": "Bearer " + os.environ[self.key_env]}, timeout)
         try:
@@ -109,7 +114,7 @@ class Cohere:
     def available(self):
         return bool(os.environ.get(self.key_env))
 
-    def complete(self, system, user, timeout):
+    def complete(self, system, user, timeout, max_tokens=480):
         d = _post("https://api.cohere.com/v2/chat",
                   {"model": self.model, "temperature": 0.2, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
                   {"Authorization": "Bearer " + os.environ[self.key_env]}, timeout)
@@ -129,7 +134,10 @@ def default_providers():
     with _SHARED_LOCK:
         if _SHARED_PROVIDERS is None:
             _SHARED_PROVIDERS = [
-                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=25, extra={"thinking": {"type": "disabled"}}, max_conc=1),
+                OpenAICompat("gemini", "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash-lite", "GEMINI_API_KEY", rpm=15, max_conc=3),
+                OpenAICompat("sambanova", "https://api.sambanova.ai/v1", "Meta-Llama-3.3-70B-Instruct", "SAMBANOVA_API_KEY", rpm=20, max_conc=2),
+                OpenAICompat("siliconflow", "https://api.siliconflow.com/v1", "Qwen/Qwen2.5-7B-Instruct", "SILICONFLOW_API_KEY", rpm=20, max_conc=2),
+                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=30, extra={"thinking": {"type": "disabled"}}, max_conc=2),
                 Cohere(),
                 OpenAICompat("openrouter", "https://openrouter.ai/api/v1", "nvidia/nemotron-3.5-lightning:free", "OPENROUTER_API_KEY", rpm=10, max_conc=2),
             ]
@@ -157,12 +165,15 @@ class Chaos:
         return self.rnd.choice(["timeout", "429", "garbled"])
 
 
-def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait):
+def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait, max_tokens=480):
     """Run provider.complete on a daemon thread and abandon it if hard_wait expires."""
     box = {}
     def _worker():
         try:
-            box["res"] = provider.complete(system, user, timeout=call_timeout)
+            try:
+                box["res"] = provider.complete(system, user, timeout=call_timeout, max_tokens=max_tokens)
+            except TypeError:
+                box["res"] = provider.complete(system, user, timeout=call_timeout)
         except Exception as exc:
             box["err"] = exc
     t = threading.Thread(target=_worker, daemon=True)
@@ -194,7 +205,7 @@ class Router:
         with self.lock:
             self.stats[k] += 1
 
-    def ask(self, agent, task, system, user, validate, offline_fn, timeout=DEFAULT_CALL_TIMEOUT_S):
+    def ask(self, agent, task, system, user, validate, offline_fn, timeout=DEFAULT_CALL_TIMEOUT_S, max_tokens=None):
         avail = [p for p in self.providers if p.available]
         if self.mode == "offline" or not avail:
             attempts = 0
@@ -255,7 +266,8 @@ class Router:
                             rem2 = self.remaining_s()
                             hard_wait = min(timeout, max(0.2, rem2 - BUDGET_RESERVE_S))
                             call_timeout = max(0.5, hard_wait)
-                            raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait)
+                            mt = max_tokens if max_tokens is not None else (240 if task == "note" else 480)
+                            raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait, max_tokens=mt)
                         finally:
                             if sem and acquired:
                                 sem.release()
@@ -273,9 +285,12 @@ class Router:
                     p.breaker.fail()
                     break
                 except ProviderError as e:
-                    p.breaker.fail()
+                    if any(code in str(e) for code in ("HTTP 401", "HTTP 402", "HTTP 403")):
+                        p.breaker.trip()
+                    else:
+                        p.breaker.fail()
                     self.emit(agent, "retry", "%s failed on %s: %s" % (p.name, task, e), {"provider": p.name})
-                    if e.retryable and tries < 2 and self.remaining_s() > 3.0:
+                    if e.retryable and tries < 1 and self.remaining_s() > 3.0:
                         self._bump("retries")
                         time.sleep(min(1.2, self.remaining_s() / 10.0))
                         continue
