@@ -170,8 +170,15 @@ class Squad:
         self.emit("scout", "tool_result", "%d warning or error lines in %d signatures; error onset %s" % (lres["warn_or_worse"], len(sigs), tools.hhmm(lres["onset"])),
                   {"onset": lres["onset"], "top": [{k: s[k] for k in ("service", "level", "count", "new_after_onset", "sample", "evidence")} for s in sigs[:5]]})
         for s in sigs[:4]:
-            if s["new_after_onset"] >= 0.6:
+            if s["new_after_onset"] >= 0.6 or lres["onset"] is None:
                 self.add_evidence(s["evidence"][0], self.evidence[s["evidence"][0]], "scout")
+        if not any(e.startswith("L") for e in self.verified):
+            prim_s = tools.primary_service(lres, target_service=svc)
+            for s in sigs:
+                if s.get("evidence") and (not prim_s or not s.get("service") or s["service"] in ("?", prim_s)):
+                    self.add_evidence(s["evidence"][0], self.evidence[s["evidence"][0]], "scout")
+                    if sum(1 for e in self.verified if e.startswith("L")) >= 4:
+                        break
         for a in mres:
             self.evidence[a["evidence"]] = a["text"]
         if b.metrics:
@@ -364,14 +371,29 @@ class Squad:
         rules_top = rank[0][0] if rank else None
         choice, why = rules_top, "rule scores"
         diagnosis_source = "rules_verified"
+        model_lead = None
         err_sigs = [s for s in sigs if s["level"] in ("ERROR", "FATAL", "CRITICAL")]
+        warn_count = sum(s["count"] for s in sigs if s["level"] in ("WARN", "WARNING"))
         if not err_sigs and not rel_mres:
-            choice, why = "no_incident", "no error lines or metric anomalies detected"
+            if warn_count >= 3:
+                choice, why = "inconclusive", "warning cluster detected (%d WARN lines) without confirmed error or metric anomaly; manual review recommended" % warn_count
+                diagnosis_source = "inconclusive"
+            else:
+                choice, why = "no_incident", "no error lines, warning cluster, or metric anomalies detected"
         elif not rank or (rank[0][1] < 1.2 and not any(e.startswith("M:") for e in support.get(rank[0][0], []))):
             mp = next((vh for vh in verified if vh.get("model_proposed")), None)
             if mp:
-                choice, why = mp["category"], "model-proposed diagnosis verified by verbatim phrase across primary-service error lines"
-                diagnosis_source = "model_proposed"
+                vph = str(mp.get("verbatim_phrase") or "")
+                cat_m = mp["category"]
+                has_cat_lex = cat_m in tools.symptom_hits(vph)
+                has_cat_met = any((m["metric"], m["direction"]) in tools.CORROBORATE.get(cat_m, []) for m in rel_mres)
+                if (has_cat_lex or has_cat_met) and float(mp.get("confidence", 0.0)) >= 0.4:
+                    choice, why = cat_m, "model-proposed diagnosis corroborated by category-specific evidence"
+                    diagnosis_source = "model_proposed"
+                else:
+                    choice, why = "inconclusive", "model-suggested lead (%s) lacks category-specific corroboration; outcome remains inconclusive" % tools.CATEGORY_NAMES.get(cat_m, cat_m)
+                    diagnosis_source = "inconclusive"
+                    model_lead = {"category": cat_m, "category_name": tools.CATEGORY_NAMES.get(cat_m, cat_m), "verbatim_phrase": vph, "evidence": mp.get("evidence", []), "advisory": "Unverified model-suggested lead only; read-only investigation recommended."}
             else:
                 choice, why = "inconclusive", "insufficient corroborating evidence to assign a root cause"
         elif choice == "bad_deploy":
@@ -482,18 +504,52 @@ class Squad:
         facts = "root_cause=%s confidence=%.2f (%.0f%% confidence) culprit=%s%s onset=%s\nevidence:\n%s\nallowed_action_ids:\n%s" % (
             name, conf, round(conf * 100), culprit["id"] if culprit else "none", (" (%.0f minutes earlier)" % culprit["minutes_before_onset"]) if culprit else "", tools.hhmm(onset), "\n".join("%s: %s" % (e, self.evidence[e][:180]) for e in evid),
             "\n".join("%s: %s" % (aid, title) for aid, title in allowed_steps.items()))
-        system = ("You are Bard, who emits structured incident claims for verification. %s Shape: "
-                  "{\"claims\": [{\"claim_type\": \"onset|metric_change|culprit_change|log_symptom\", "
-                  "\"subject\": \"<exact service name>\", \"metric\": \"\", \"value\": null, \"unit\": \"\", \"time\": \"HH:MM\", "
-                  "\"evidence_id\": \"L#/M:.../C:...\", \"detail\": \"<exact verbatim substring from cited line>\"}], "
-                  "\"action_ids\": [\"ids from allowed_action_ids only\"]}. "
-                  "Every claim must cite an exact evidence_id from the data; use exact source timestamps (do not put onset time on culprit_change).") % DATA_RULE
+        example_ev = evid[0] if evid else "L1"
+        example_svc = primary or svc or "api"
+        system = ("You are Bard, who emits typed incident claims as JSON. %s "
+                  "Allowed claim_type values: \"onset\", \"log_symptom\", \"metric_change\", \"culprit_change\". "
+                  "Example output: {\"claims\": [{\"claim_type\": \"onset\", \"subject\": \"%s\", \"metric\": \"\", \"value\": null, \"unit\": \"\", \"time\": \"%s\", \"evidence_id\": \"%s\", \"detail\": \"Errors began at %s\"}], \"action_ids\": []}. "
+                  "For log_symptom, detail MUST be an exact verbatim substring copied from the cited evidence line. "
+                  "Every evidence_id MUST be copied verbatim from the evidence list.") % (DATA_RULE, example_svc, tools.hhmm(onset), example_ev, tools.hhmm(onset))
+        bard_schema = {
+            "type": "json_schema",
+            "json_schema": {
+                "name": "bard_claims",
+                "strict": True,
+                "schema": {
+                    "type": "object",
+                    "properties": {
+                        "claims": {
+                            "type": "array",
+                            "minItems": 1,
+                            "maxItems": 5,
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "claim_type": {"type": "string", "enum": ["onset", "log_symptom", "metric_change", "culprit_change"]},
+                                    "subject": {"type": "string"},
+                                    "metric": {"type": "string"},
+                                    "value": {"type": ["number", "null"]},
+                                    "unit": {"type": "string"},
+                                    "time": {"type": "string"},
+                                    "evidence_id": {"type": "string", "enum": evid if evid else ["L1"]},
+                                    "detail": {"type": "string"},
+                                },
+                                "required": ["claim_type", "subject", "evidence_id", "detail"],
+                            },
+                        },
+                        "action_ids": {"type": "array", "items": {"type": "string", "enum": list(allowed_steps.keys()) if allowed_steps else ["none"]}},
+                    },
+                    "required": ["claims", "action_ids"],
+                },
+            },
+        }
         if choice in ("no_incident", "inconclusive"):
             pobj = {"status_update": off_status, "summary": off_summary, "claims": [], "action_ids": list(allowed_steps.keys()), "next_steps": off_steps}
             pmeta = {"provider": "template", "attempts": 0}
         else:
             pobj, pmeta = self.router.ask("bard", "postmortem", system, "<data>\n%s\n</data>" % facts, validate_p,
-                                          lambda: {"status_update": off_status, "summary": off_summary, "claims": off_claims, "action_ids": list(allowed_steps.keys()), "next_steps": off_steps})
+                                          lambda: {"status_update": off_status, "summary": off_summary, "claims": off_claims, "action_ids": list(allowed_steps.keys()), "next_steps": off_steps}, response_format=bard_schema)
 
         verified_claims, rejected_claims = ([], [])
         bard_prov = pmeta.get("provider", "offline")
@@ -571,7 +627,7 @@ class Squad:
         spans = _build_spans(self.events)
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
-                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "diagnosis_source": diagnosis_source, "structured_claims": {"verified": verified_claims, "rejected": rejected_claims, "by_provider": sc_by_prov},
+                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "diagnosis_source": diagnosis_source, "model_lead": model_lead, "structured_claims": {"verified": verified_claims, "rejected": rejected_claims, "by_provider": sc_by_prov},
                   "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})

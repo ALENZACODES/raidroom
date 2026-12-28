@@ -47,6 +47,12 @@ def scenarios():
             with open(p, encoding="utf-8") as fh:
                 inc = json.load(fh)
             out.append({"id": "%s/%s" % (s, n), "title": inc.get("title"), "service": inc.get("service"), "set": s})
+    # Expose hard-07 as a judge preset demonstrating Round 2 DNS -> disk_full flip
+    h07_p = os.path.join(SCEN, "hard", "hard-07", "incident.json")
+    if os.path.isfile(h07_p):
+        with open(h07_p, encoding="utf-8") as fh:
+            inc = json.load(fh)
+        out.append({"id": "hard/hard-07", "title": (inc.get("title") or "Round 2 DNS to disk full flip") + " [Round 2 flip preset]", "service": inc.get("service"), "set": "hard"})
     return out
 
 
@@ -64,6 +70,35 @@ def allow(ip, limit=20, per=60.0):
     q.append(now)
     return True
 
+
+
+def _apply_exclude_evidence(bundle, excluded):
+    """Remove judge-unchecked evidence IDs (L#, M:svc:metric@..., C:CHG-...) before rerunning."""
+    ex = {str(x).strip() for x in (excluded or []) if str(x).strip()}
+    if not ex:
+        return bundle
+    ex_lines = set()
+    ex_metrics = set()
+    ex_changes = set()
+    for eid in ex:
+        if eid.startswith("L") and eid[1:].isdigit():
+            ex_lines.add(int(eid[1:]))
+        elif eid.startswith("C:"):
+            ex_changes.add(eid[2:])
+        elif eid.startswith("M:"):
+            core = eid[2:].split("@", 1)[0]
+            if ":" in core:
+                sv, mn = core.split(":", 1)
+                ex_metrics.add((sv, mn))
+            else:
+                ex_metrics.add((None, core))
+    if ex_lines:
+        bundle.logs = [("" if (i + 1) in ex_lines else l) for i, l in enumerate(bundle.logs)]
+    if ex_metrics:
+        bundle.metrics = [r for r in bundle.metrics if (r.get("service"), r.get("metric")) not in ex_metrics and (None, r.get("metric")) not in ex_metrics]
+    if ex_changes:
+        bundle.changes = [c for c in bundle.changes if c.get("id") not in ex_changes]
+    return bundle
 
 def _apply_challenge(preset, bundle, chaos):
     """Apply one of the 4 'Challenge the diagnosis' judge presets to test robustness."""
@@ -448,6 +483,8 @@ class H(BaseHTTPRequestHandler):
                     bundle.metrics = list(bundle.metrics) + rows
             if body.get("challenge"):
                 bundle, chaos = _apply_challenge(body["challenge"], bundle, chaos)
+            if body.get("exclude_evidence"):
+                bundle = _apply_exclude_evidence(bundle, body["exclude_evidence"])
         except (BundleError, ConnectorError) as e:
             return self._json(400, {"error": str(e)})
         _prune_memory_runs()

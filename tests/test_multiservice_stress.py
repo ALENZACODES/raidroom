@@ -196,9 +196,11 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
         sq = Squad(b, mode="live")
         sq.router = Router(mode="live", providers=[NovelProvider()])
         res = sq.run()
-        self.assertEqual(res["category"], "db_pool_exhaustion")
-        self.assertEqual(res["diagnosis_source"], "model_proposed")
-        self.assertLessEqual(res["confidence"], 0.78)
+        # Without category-specific lexicon/metric corroboration, model proposal stays an inconclusive lead (conf <= 0.45)
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLessEqual(res["confidence"], 0.45)
+        self.assertIsNotNone(res.get("model_lead"))
+        self.assertEqual(res["model_lead"]["category"], "db_pool_exhaustion")
 
     def test_r16_6_model_proposed_fake_verbatim_phrase_rejected(self):
         logs = "\n".join([f"2026-12-10T14:48:{i*4:02d}Z ERROR api PgBouncer client_login_timeout queue saturated" for i in range(6)])
@@ -259,6 +261,106 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
             st = tools.log_parse_stats(lines)
             self.assertGreaterEqual(st["ts_rate"], 0.99, fn)
             self.assertGreaterEqual(st["service_rate"], 0.99, fn)
+
+
+
+    def test_r17_1_generic_request_failed_cannot_promote_any_category(self):
+        from raidroom import tools
+        from raidroom.agents import Squad
+        from raidroom.llm import Router
+        logs = "\n".join([f"2026-12-10T14:48:{i*5:02d}Z ERROR api request failed" for i in range(5)])
+        b = from_payload({"incident": {"service": "api"}, "logs": logs})
+        for cat in tools.CATEGORY_NAMES:
+            class GenericProv:
+                name = "mock-llm"
+                available = True
+                breaker = type("B", (), {"allow": lambda self: True, "ok": lambda self: None, "fail": lambda self: None, "trip": lambda self: None})()
+                bucket = type("Bk", (), {"take": lambda self: True})()
+                def complete(self, system, user, timeout, max_tokens=480, response_format=None):
+                    if "Captain" in system:
+                        return '{"hypotheses": [{"category": "%s", "statement": "guess", "evidence": ["L1", "L2"], "verbatim_phrase": "request failed", "confidence": 0.0}]}' % cat
+                    return '{"note": "Errors.", "evidence": ["L1"]}'
+            sq = Squad(b, mode="live")
+            sq.router = Router(mode="live", providers=[GenericProv()])
+            res = sq.run()
+            self.assertEqual(res["category"], "inconclusive", f"generic request failed promoted {cat}")
+            self.assertLessEqual(res["confidence"], 0.45)
+            for act in res["actions"]:
+                self.assertNotEqual(act.get("verdict"), "needs_approval")
+
+    def test_r17_2_wrong_category_real_phrase_stays_inconclusive_lead(self):
+        import os
+        from raidroom.bundle import load_dir
+        from raidroom.agents import Squad
+        from raidroom.llm import Router
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(__file__)), "scenarios", "hard", "hard-11"))
+        class WrongCatProv:
+            name = "mock-llm"
+            available = True
+            breaker = type("B", (), {"allow": lambda self: True, "ok": lambda self: None, "fail": lambda self: None, "trip": lambda self: None})()
+            bucket = type("Bk", (), {"take": lambda self: True})()
+            def complete(self, system, user, timeout, max_tokens=480, response_format=None):
+                if "Captain" in system:
+                    return '{"hypotheses": [{"category": "cert_expiry", "statement": "cert expired", "evidence": ["L11", "L12"], "verbatim_phrase": "HikariCP borrow waiter timed out", "confidence": 0.9}]}'
+                return '{"note": "Errors.", "evidence": ["L11"]}'
+        sq = Squad(b, mode="live")
+        sq.router = Router(mode="live", providers=[WrongCatProv()])
+        res = sq.run()
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertLessEqual(res["confidence"], 0.45)
+        self.assertEqual(res["model_lead"]["category"], "cert_expiry")
+        self.assertFalse(any("renew" in s.lower() and "cert" in s.lower() for s in res["postmortem"]["next_steps"]))
+
+    def test_r17_3_hard20_decoy_stays_inconclusive(self):
+        import os
+        from raidroom.bundle import load_dir
+        from raidroom.agents import Squad
+        from raidroom.llm import Router
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(__file__)), "scenarios", "hard", "hard-20"))
+        for cat, phrase in [("disk_full", "gateway returned HTTP 503"), ("dns_failure", "upstream")]:
+            class DecoyProv:
+                name = "mock-llm"
+                available = True
+                breaker = type("B", (), {"allow": lambda self: True, "ok": lambda self: None, "fail": lambda self: None, "trip": lambda self: None})()
+                bucket = type("Bk", (), {"take": lambda self: True})()
+                def complete(self, system, user, timeout, max_tokens=480, response_format=None):
+                    if "Captain" in system:
+                        return '{"hypotheses": [{"category": "%s", "statement": "decoy", "evidence": ["L11", "L12"], "verbatim_phrase": "%s", "confidence": 0.9}]}' % (cat, phrase)
+                    return '{"note": "Errors.", "evidence": ["L11"]}'
+            sq = Squad(b, mode="live")
+            sq.router = Router(mode="live", providers=[DecoyProv()])
+            res = sq.run()
+            self.assertEqual(res["category"], "inconclusive")
+            self.assertLessEqual(res["confidence"], 0.45)
+
+    def test_r17_4_captain_receives_primary_error_ids_when_onset_none(self):
+        # Uniform error stream with no baseline -> onset is None, yet primary L IDs must still be supplied
+        logs = "\n".join([f"2026-12-10T14:{30+i:02d}:00Z ERROR orders HikariCP borrow waiter timed out" for i in range(6)])
+        b = from_payload({"incident": {"service": "orders"}, "logs": logs})
+        res, _ = run_bundle(b, mode="offline")
+        self.assertTrue(any(e["id"].startswith("L") for e in res["evidence"]))
+
+    def test_r17_5_warn_storm_returns_inconclusive_not_no_incident(self):
+        logs = "\n".join([f"2015-07-29 19:04:{10+i:02d},000 - WARN  [SendWorker:1:QuorumCnxManager@688] - Send worker leaving thread" for i in range(12)])
+        b = from_payload({"incident": {"title": "zk warns"}, "logs": logs})
+        res, _ = run_bundle(b, mode="offline")
+        self.assertEqual(res["category"], "inconclusive")
+        self.assertNotEqual(res["category"], "no_incident")
+
+    def test_r17_6_exclude_evidence_ablation_flips_hard07(self):
+        import os, server
+        from raidroom.bundle import load_dir
+        p = os.path.join(os.path.dirname(os.path.dirname(__file__)), "scenarios", "hard", "hard-07")
+        res_full, _ = run_bundle(load_dir(p), mode="offline")
+        self.assertEqual(res_full["category"], "disk_full")
+        b_abl = server._apply_exclude_evidence(load_dir(p), ["M:api:disk_pct@14:48:00"])
+        res_abl, _ = run_bundle(b_abl, mode="offline")
+        self.assertEqual(res_abl["category"], "dns_failure")
+
+    def test_r17_7_hard07_exposed_in_server_scenarios(self):
+        import server
+        ids = {s["id"] for s in server.scenarios()}
+        self.assertIn("hard/hard-07", ids)
 
 
 if __name__ == "__main__":

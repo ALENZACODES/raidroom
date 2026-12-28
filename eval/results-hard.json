@@ -1,23 +1,23 @@
 {
-  "date_utc": "2026-12-28T03:12:33Z",
-  "note": "20-bundle hard set with 10 dev_hard (hard-01..10) and 10 held_out (hard-11..20) novel-wording cases. Labels written before evaluation; no rule tuning on held_out.",
+  "date_utc": "2026-12-28T03:49:28Z",
+  "note": "23-bundle hard set with 10 dev_hard (hard-01..10) and 13 held_out (hard-11..23, including 3 held-out competing-hypothesis Round 2 cases). Labels written before evaluation; no rule tuning on held_out.",
   "offline_only": {
     "total": {
-      "ok": 8,
-      "n": 20
+      "ok": 11,
+      "n": 23
     },
     "dev_hard": {
       "ok": 6,
       "n": 10
     },
     "held_out": {
-      "ok": 2,
-      "n": 10
+      "ok": 5,
+      "n": 13
     },
-    "ok": 8,
-    "n": 20,
-    "round2_triggered": 2,
-    "round2_verdict_changed": 2,
+    "ok": 11,
+    "n": 23,
+    "round2_triggered": 5,
+    "round2_verdict_changed": 5,
     "runs": [
       {
         "id": "hard-01",
@@ -258,128 +258,98 @@
         "diagnosis_source": "inconclusive",
         "round2_triggered": false,
         "round2_verdict_changed": false
+      },
+      {
+        "id": "hard-21",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "memory_leak",
+        "got": "memory_leak",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "round2_triggered": true,
+        "round2_verdict_changed": true
+      },
+      {
+        "id": "hard-22",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "db_pool_exhaustion",
+        "got": "db_pool_exhaustion",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "round2_triggered": true,
+        "round2_verdict_changed": true
+      },
+      {
+        "id": "hard-23",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "queue_backlog",
+        "got": "queue_backlog",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "round2_triggered": true,
+        "round2_verdict_changed": true
       }
     ]
   },
   "live_quality_run": {
-    "kind": "local_open_weights_quality_run_not_45s_render_latency",
-    "provider": "local-openai (Qwen2.5-1.5B-Instruct-Q4_K_M, llama.cpp CPU, $0)",
+    "kind": "local_open_weights_quality_run_with_json_schema",
+    "provider": "local-openai (Qwen2.5-1.5B-Instruct-Q4_K_M, llama.cpp CPU + JSON-schema enum decoding, $0)",
     "deadline_s": 180,
     "total": {
-      "ok": 8,
-      "n": 20
+      "ok": 11,
+      "n": 23
     },
     "dev_hard": {
       "ok": 6,
       "n": 10
     },
     "held_out": {
-      "ok": 2,
-      "n": 10
+      "ok": 5,
+      "n": 13
     },
-    "ok": 8,
-    "n": 20,
-    "fully_model_run": 19,
-    "partial_live": 1,
+    "ok": 11,
+    "n": 23,
+    "fully_model_run": 20,
+    "partial_live": 3,
     "offline_only": 0,
-    "model_proposed_verdicts": 0,
-    "median_ms": 17942,
-    "p95_ms": 95830,
-    "max_ms": 131343,
-    "model_verified_claims": 0,
-    "model_rejected_claims": 11,
-    "offline_verified_claims": 0,
+    "model_leads_emitted": 4,
+    "model_leads_matching_label": 3,
+    "median_ms": 30686,
+    "p95_ms": 68495,
+    "max_ms": 74277,
+    "model_verified_claims": 2,
+    "model_rejected_claims": 7,
+    "offline_verified_claims": 5,
     "offline_rejected_claims": 0,
     "template_replacements": 6,
-    "round2_triggered": 2,
-    "round2_verdict_changed": 2,
+    "round2_triggered": 5,
+    "round2_verdict_changed": 5,
     "audit": [
-      {
-        "id": "hard-03",
-        "replaced": true,
-        "rejected_claims": [
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "mem_pct",
-              "value": "96",
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L#/M:worker:mem_pct@14:48:00: mem_pct rose from 45 to 96 at 14:48",
-              "detail": "mem_pct rose from 45 to 96 at 14:48"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "heap_usage",
-              "value": "critical",
-              "unit": "",
-              "time": "14:47",
-              "evidence_id": "L#/M:worker:OutOfMemoryError heap usage critical gc overhead",
-              "detail": "heap usage critical gc overhead"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "idle_workers",
-              "value": "no",
-              "unit": "",
-              "time": "14:47",
-              "evidence_id": "L#/M:worker worker pool rejected execution no idle workers",
-              "detail": "no idle workers"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "executor_queue_full",
-              "value": "pthread_create failed",
-              "unit": "",
-              "time": "14:49",
-              "evidence_id": "L#/M:worker executor queue full pthread_create failed",
-              "detail": "executor queue full pthread_create failed"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          }
-        ],
-        "ungrounded": [],
-        "source_issues": []
-      },
       {
         "id": "hard-04",
         "replaced": true,
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "feature flag",
-              "metric": "error_rate_pct",
-              "value": "35",
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "C:CHG-H04: CHG-H04 2026-12-10T14:45:00Z",
-              "detail": "error_rate_pct rose from 0.3 to 35 at 14:48"
+              "claim_type": "onset",
+              "subject": "canary flag rollout",
+              "evidence_id": "C:CHG-H04",
+              "detail": "canary flag rollout percentage targeting rule failed",
+              "time": "2026-12-10T14:48:00Z"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
+            "reason": "onset time 2026-12-10T14:48:00Z does not match 14:48",
             "provider": "local-openai"
           }
         ],
         "ungrounded": [],
         "source_issues": [
-          "ungrounded in cited source: 3, 5, 100"
+          "CHG-H04 timestamp 14:48 does not match source 14:45:00"
         ]
       },
       {
@@ -388,16 +358,13 @@
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "DNS resolution",
-              "metric": "disk_pct",
-              "value": "99",
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L19:2026-12-10T14:46:00Z ERROR worker write /var/log/w.log: no space left on device",
-              "detail": "no space left on device"
+              "claim_type": "onset",
+              "subject": "dns resolution",
+              "evidence_id": "C:CHG-H05",
+              "detail": "DNS resolution failure",
+              "time": "14:46"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
+            "reason": "subject dns resolution does not match primary service api or cited evidence",
             "provider": "local-openai"
           }
         ],
@@ -406,48 +373,17 @@
       },
       {
         "id": "hard-07",
-        "replaced": true,
+        "replaced": false,
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
+              "claim_type": "onset",
               "subject": "api",
-              "metric": "disk_pct",
-              "value": 78,
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L25:M:api:disk_pct@14:48:00",
-              "detail": "Disk full"
+              "evidence_id": "L14",
+              "detail": "Disk full",
+              "time": "2026-12-10T14:48:03Z"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "api",
-              "metric": "disk_pct",
-              "value": 62,
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L14:M:api:disk_pct@14:48:00",
-              "detail": "Disk full"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "culprit_change",
-              "subject": "api",
-              "metric": "disk_pct",
-              "value": null,
-              "unit": "",
-              "time": "14:48",
-              "evidence_id": "L25:M:api:disk_pct@14:48:00",
-              "detail": "Disk full"
-            },
-            "reason": "evidence_id L25:M:api:disk_pct@14:48:00 not found in verified evidence",
+            "reason": "onset claim without detected onset",
             "provider": "local-openai"
           }
         ],
@@ -460,16 +396,13 @@
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change",
-              "subject": "request_provider_quota",
-              "metric": "quota",
-              "value": "none",
-              "unit": "none",
-              "time": "00:00",
-              "evidence_id": "L#/M:enable_request_batching:Turn on request batching for the provider/C:add_metric_alert:Add an alert on the first metric that moved",
-              "detail": "none"
+              "claim_type": "onset",
+              "subject": "payments",
+              "evidence_id": "L11",
+              "detail": "Upstream rate limiting",
+              "time": "2026-12-10T14:48:00Z"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change",
+            "reason": "onset claim without detected onset",
             "provider": "local-openai"
           }
         ],
@@ -482,16 +415,53 @@
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "root_cause",
-              "metric": "Expired TLS certificate",
-              "value": "confidence=0.79",
-              "unit": "",
-              "time": "onset",
-              "evidence_id": "L#/M:renew_cert:Confirm the new expiry/C:add_metric_alert:Add an alert on the first metric that moved",
+              "claim_type": "onset",
+              "subject": "TLS certificate",
+              "evidence_id": "L11",
               "detail": "Expired TLS certificate confidence=0.79 (79% confidence)"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
+            "reason": "subject TLS certificate does not match primary service edge or cited evidence",
+            "provider": "local-openai"
+          }
+        ],
+        "ungrounded": [],
+        "source_issues": []
+      },
+      {
+        "id": "hard-21",
+        "replaced": true,
+        "rejected_claims": [
+          {
+            "claim": {
+              "claim_type": "onset",
+              "subject": "billing",
+              "evidence_id": "L14",
+              "detail": "dns lookup failed nxdomain tax-svc.internal",
+              "metric": "mem_pct",
+              "value": 70,
+              "unit": "%",
+              "time": "2026-12-10T14:48:03Z"
+            },
+            "reason": "onset claim without detected onset",
+            "provider": "local-openai"
+          }
+        ],
+        "ungrounded": [],
+        "source_issues": []
+      },
+      {
+        "id": "hard-22",
+        "replaced": true,
+        "rejected_claims": [
+          {
+            "claim": {
+              "claim_type": "onset",
+              "subject": "checkout",
+              "evidence_id": "L14",
+              "detail": "Errors began at 2026-12-10T14:48:03Z",
+              "time": "2026-12-10T14:48:03Z"
+            },
+            "reason": "onset claim without detected onset",
             "provider": "local-openai"
           }
         ],
@@ -509,7 +479,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 64129,
+        "model_lead": null,
+        "ms": 36167,
         "live_answers": 4,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -530,7 +501,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 20147,
+        "model_lead": null,
+        "ms": 47960,
         "live_answers": 3,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -551,15 +523,16 @@
         "ok": true,
         "confidence": 0.62,
         "diagnosis_source": "rules_verified",
-        "ms": 95830,
+        "model_lead": null,
+        "ms": 47722,
         "live_answers": 5,
         "offline_answers": 0,
         "fully_model_run": true,
-        "model_verified_claims": 0,
-        "model_rejected_claims": 4,
-        "offline_verified_claims": 0,
+        "model_verified_claims": 1,
+        "model_rejected_claims": 0,
+        "offline_verified_claims": 2,
         "offline_rejected_claims": 0,
-        "template_replaced": true,
+        "template_replaced": false,
         "round2_triggered": true,
         "round2_verdict_changed": true
       },
@@ -572,7 +545,8 @@
         "ok": true,
         "confidence": 0.95,
         "diagnosis_source": "rules_verified",
-        "ms": 46131,
+        "model_lead": null,
+        "ms": 37815,
         "live_answers": 5,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -593,7 +567,8 @@
         "ok": true,
         "confidence": 0.74,
         "diagnosis_source": "rules_verified",
-        "ms": 77300,
+        "model_lead": null,
+        "ms": 43491,
         "live_answers": 5,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -614,7 +589,8 @@
         "ok": true,
         "confidence": 0.42,
         "diagnosis_source": "inconclusive",
-        "ms": 12990,
+        "model_lead": null,
+        "ms": 30702,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -635,15 +611,16 @@
         "ok": true,
         "confidence": 0.4,
         "diagnosis_source": "rules_verified",
-        "ms": 131343,
+        "model_lead": null,
+        "ms": 48084,
         "live_answers": 4,
         "offline_answers": 0,
         "fully_model_run": true,
-        "model_verified_claims": 0,
-        "model_rejected_claims": 3,
-        "offline_verified_claims": 0,
+        "model_verified_claims": 1,
+        "model_rejected_claims": 1,
+        "offline_verified_claims": 1,
         "offline_rejected_claims": 0,
-        "template_replaced": true,
+        "template_replaced": false,
         "round2_triggered": true,
         "round2_verdict_changed": true
       },
@@ -656,10 +633,11 @@
         "ok": true,
         "confidence": 0.79,
         "diagnosis_source": "rules_verified",
-        "ms": 22872,
-        "live_answers": 3,
-        "offline_answers": 0,
-        "fully_model_run": true,
+        "model_lead": null,
+        "ms": 44932,
+        "live_answers": 2,
+        "offline_answers": 1,
+        "fully_model_run": false,
         "model_verified_claims": 0,
         "model_rejected_claims": 1,
         "offline_verified_claims": 0,
@@ -677,7 +655,16 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 13248,
+        "model_lead": {
+          "category": "memory_leak",
+          "category_name": "Memory leak",
+          "verbatim_phrase": "JVM tenured generation occupancy 99pct; allocation stall on checkout worker",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 10504,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -698,7 +685,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 11102,
+        "model_lead": null,
+        "ms": 10140,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -719,7 +707,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 23554,
+        "model_lead": null,
+        "ms": 30686,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -740,7 +729,8 @@
         "ok": true,
         "confidence": 0.79,
         "diagnosis_source": "rules_verified",
-        "ms": 34087,
+        "model_lead": null,
+        "ms": 24365,
         "live_answers": 3,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -761,10 +751,19 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17341,
-        "live_answers": 1,
-        "offline_answers": 1,
-        "fully_model_run": false,
+        "model_lead": {
+          "category": "disk_full",
+          "category_name": "Disk full",
+          "verbatim_phrase": "filesystem blocks 100pct consumed on /data",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 10800,
+        "live_answers": 2,
+        "offline_answers": 0,
+        "fully_model_run": true,
         "model_verified_claims": 0,
         "model_rejected_claims": 0,
         "offline_verified_claims": 0,
@@ -782,7 +781,16 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17031,
+        "model_lead": {
+          "category": "memory_leak",
+          "category_name": "Memory leak",
+          "verbatim_phrase": "Redis keyspace evicted",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 10177,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -803,7 +811,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17942,
+        "model_lead": null,
+        "ms": 10044,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -824,7 +833,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17033,
+        "model_lead": null,
+        "ms": 18634,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -845,7 +855,16 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 10393,
+        "model_lead": {
+          "category": "network_partition",
+          "category_name": "Network partition",
+          "verbatim_phrase": "Raft peers unreachable across az-b",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 9803,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -866,7 +885,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 10923,
+        "model_lead": null,
+        "ms": 15654,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -887,7 +907,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 9083,
+        "model_lead": null,
+        "ms": 20097,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -908,7 +929,8 @@
         "ok": true,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 7445,
+        "model_lead": null,
+        "ms": 16532,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -919,128 +941,128 @@
         "template_replaced": false,
         "round2_triggered": false,
         "round2_verdict_changed": false
+      },
+      {
+        "id": "hard-21",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "memory_leak",
+        "got": "memory_leak",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "model_lead": null,
+        "ms": 36194,
+        "live_answers": 4,
+        "offline_answers": 0,
+        "fully_model_run": true,
+        "model_verified_claims": 0,
+        "model_rejected_claims": 1,
+        "offline_verified_claims": 0,
+        "offline_rejected_claims": 0,
+        "template_replaced": true,
+        "round2_triggered": true,
+        "round2_verdict_changed": true
+      },
+      {
+        "id": "hard-22",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "db_pool_exhaustion",
+        "got": "db_pool_exhaustion",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "model_lead": null,
+        "ms": 74277,
+        "live_answers": 3,
+        "offline_answers": 1,
+        "fully_model_run": false,
+        "model_verified_claims": 0,
+        "model_rejected_claims": 1,
+        "offline_verified_claims": 0,
+        "offline_rejected_claims": 0,
+        "template_replaced": true,
+        "round2_triggered": true,
+        "round2_verdict_changed": true
+      },
+      {
+        "id": "hard-23",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "queue_backlog",
+        "got": "queue_backlog",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "model_lead": null,
+        "ms": 68495,
+        "live_answers": 3,
+        "offline_answers": 1,
+        "fully_model_run": false,
+        "model_verified_claims": 0,
+        "model_rejected_claims": 0,
+        "offline_verified_claims": 2,
+        "offline_rejected_claims": 0,
+        "template_replaced": false,
+        "round2_triggered": true,
+        "round2_verdict_changed": true
       }
     ]
   },
   "live_plus_verification": {
-    "kind": "local_open_weights_quality_run_not_45s_render_latency",
-    "provider": "local-openai (Qwen2.5-1.5B-Instruct-Q4_K_M, llama.cpp CPU, $0)",
+    "kind": "local_open_weights_quality_run_with_json_schema",
+    "provider": "local-openai (Qwen2.5-1.5B-Instruct-Q4_K_M, llama.cpp CPU + JSON-schema enum decoding, $0)",
     "deadline_s": 180,
     "total": {
-      "ok": 8,
-      "n": 20
+      "ok": 11,
+      "n": 23
     },
     "dev_hard": {
       "ok": 6,
       "n": 10
     },
     "held_out": {
-      "ok": 2,
-      "n": 10
+      "ok": 5,
+      "n": 13
     },
-    "ok": 8,
-    "n": 20,
-    "fully_model_run": 19,
-    "partial_live": 1,
+    "ok": 11,
+    "n": 23,
+    "fully_model_run": 20,
+    "partial_live": 3,
     "offline_only": 0,
-    "model_proposed_verdicts": 0,
-    "median_ms": 17942,
-    "p95_ms": 95830,
-    "max_ms": 131343,
-    "model_verified_claims": 0,
-    "model_rejected_claims": 11,
-    "offline_verified_claims": 0,
+    "model_leads_emitted": 4,
+    "model_leads_matching_label": 3,
+    "median_ms": 30686,
+    "p95_ms": 68495,
+    "max_ms": 74277,
+    "model_verified_claims": 2,
+    "model_rejected_claims": 7,
+    "offline_verified_claims": 5,
     "offline_rejected_claims": 0,
     "template_replacements": 6,
-    "round2_triggered": 2,
-    "round2_verdict_changed": 2,
+    "round2_triggered": 5,
+    "round2_verdict_changed": 5,
     "audit": [
-      {
-        "id": "hard-03",
-        "replaced": true,
-        "rejected_claims": [
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "mem_pct",
-              "value": "96",
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L#/M:worker:mem_pct@14:48:00: mem_pct rose from 45 to 96 at 14:48",
-              "detail": "mem_pct rose from 45 to 96 at 14:48"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "heap_usage",
-              "value": "critical",
-              "unit": "",
-              "time": "14:47",
-              "evidence_id": "L#/M:worker:OutOfMemoryError heap usage critical gc overhead",
-              "detail": "heap usage critical gc overhead"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "idle_workers",
-              "value": "no",
-              "unit": "",
-              "time": "14:47",
-              "evidence_id": "L#/M:worker worker pool rejected execution no idle workers",
-              "detail": "no idle workers"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "worker",
-              "metric": "executor_queue_full",
-              "value": "pthread_create failed",
-              "unit": "",
-              "time": "14:49",
-              "evidence_id": "L#/M:worker executor queue full pthread_create failed",
-              "detail": "executor queue full pthread_create failed"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          }
-        ],
-        "ungrounded": [],
-        "source_issues": []
-      },
       {
         "id": "hard-04",
         "replaced": true,
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "feature flag",
-              "metric": "error_rate_pct",
-              "value": "35",
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "C:CHG-H04: CHG-H04 2026-12-10T14:45:00Z",
-              "detail": "error_rate_pct rose from 0.3 to 35 at 14:48"
+              "claim_type": "onset",
+              "subject": "canary flag rollout",
+              "evidence_id": "C:CHG-H04",
+              "detail": "canary flag rollout percentage targeting rule failed",
+              "time": "2026-12-10T14:48:00Z"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
+            "reason": "onset time 2026-12-10T14:48:00Z does not match 14:48",
             "provider": "local-openai"
           }
         ],
         "ungrounded": [],
         "source_issues": [
-          "ungrounded in cited source: 3, 5, 100"
+          "CHG-H04 timestamp 14:48 does not match source 14:45:00"
         ]
       },
       {
@@ -1049,16 +1071,13 @@
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "DNS resolution",
-              "metric": "disk_pct",
-              "value": "99",
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L19:2026-12-10T14:46:00Z ERROR worker write /var/log/w.log: no space left on device",
-              "detail": "no space left on device"
+              "claim_type": "onset",
+              "subject": "dns resolution",
+              "evidence_id": "C:CHG-H05",
+              "detail": "DNS resolution failure",
+              "time": "14:46"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
+            "reason": "subject dns resolution does not match primary service api or cited evidence",
             "provider": "local-openai"
           }
         ],
@@ -1067,48 +1086,17 @@
       },
       {
         "id": "hard-07",
-        "replaced": true,
+        "replaced": false,
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
+              "claim_type": "onset",
               "subject": "api",
-              "metric": "disk_pct",
-              "value": 78,
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L25:M:api:disk_pct@14:48:00",
-              "detail": "Disk full"
+              "evidence_id": "L14",
+              "detail": "Disk full",
+              "time": "2026-12-10T14:48:03Z"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "api",
-              "metric": "disk_pct",
-              "value": 62,
-              "unit": "%",
-              "time": "14:48",
-              "evidence_id": "L14:M:api:disk_pct@14:48:00",
-              "detail": "Disk full"
-            },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
-            "provider": "local-openai"
-          },
-          {
-            "claim": {
-              "claim_type": "culprit_change",
-              "subject": "api",
-              "metric": "disk_pct",
-              "value": null,
-              "unit": "",
-              "time": "14:48",
-              "evidence_id": "L25:M:api:disk_pct@14:48:00",
-              "detail": "Disk full"
-            },
-            "reason": "evidence_id L25:M:api:disk_pct@14:48:00 not found in verified evidence",
+            "reason": "onset claim without detected onset",
             "provider": "local-openai"
           }
         ],
@@ -1121,16 +1109,13 @@
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change",
-              "subject": "request_provider_quota",
-              "metric": "quota",
-              "value": "none",
-              "unit": "none",
-              "time": "00:00",
-              "evidence_id": "L#/M:enable_request_batching:Turn on request batching for the provider/C:add_metric_alert:Add an alert on the first metric that moved",
-              "detail": "none"
+              "claim_type": "onset",
+              "subject": "payments",
+              "evidence_id": "L11",
+              "detail": "Upstream rate limiting",
+              "time": "2026-12-10T14:48:00Z"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change",
+            "reason": "onset claim without detected onset",
             "provider": "local-openai"
           }
         ],
@@ -1143,16 +1128,53 @@
         "rejected_claims": [
           {
             "claim": {
-              "claim_type": "onset|metric_change|culprit_change|log_symptom",
-              "subject": "root_cause",
-              "metric": "Expired TLS certificate",
-              "value": "confidence=0.79",
-              "unit": "",
-              "time": "onset",
-              "evidence_id": "L#/M:renew_cert:Confirm the new expiry/C:add_metric_alert:Add an alert on the first metric that moved",
+              "claim_type": "onset",
+              "subject": "TLS certificate",
+              "evidence_id": "L11",
               "detail": "Expired TLS certificate confidence=0.79 (79% confidence)"
             },
-            "reason": "unknown claim_type: onset|metric_change|culprit_change|log_symptom",
+            "reason": "subject TLS certificate does not match primary service edge or cited evidence",
+            "provider": "local-openai"
+          }
+        ],
+        "ungrounded": [],
+        "source_issues": []
+      },
+      {
+        "id": "hard-21",
+        "replaced": true,
+        "rejected_claims": [
+          {
+            "claim": {
+              "claim_type": "onset",
+              "subject": "billing",
+              "evidence_id": "L14",
+              "detail": "dns lookup failed nxdomain tax-svc.internal",
+              "metric": "mem_pct",
+              "value": 70,
+              "unit": "%",
+              "time": "2026-12-10T14:48:03Z"
+            },
+            "reason": "onset claim without detected onset",
+            "provider": "local-openai"
+          }
+        ],
+        "ungrounded": [],
+        "source_issues": []
+      },
+      {
+        "id": "hard-22",
+        "replaced": true,
+        "rejected_claims": [
+          {
+            "claim": {
+              "claim_type": "onset",
+              "subject": "checkout",
+              "evidence_id": "L14",
+              "detail": "Errors began at 2026-12-10T14:48:03Z",
+              "time": "2026-12-10T14:48:03Z"
+            },
+            "reason": "onset claim without detected onset",
             "provider": "local-openai"
           }
         ],
@@ -1170,7 +1192,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 64129,
+        "model_lead": null,
+        "ms": 36167,
         "live_answers": 4,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1191,7 +1214,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 20147,
+        "model_lead": null,
+        "ms": 47960,
         "live_answers": 3,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1212,15 +1236,16 @@
         "ok": true,
         "confidence": 0.62,
         "diagnosis_source": "rules_verified",
-        "ms": 95830,
+        "model_lead": null,
+        "ms": 47722,
         "live_answers": 5,
         "offline_answers": 0,
         "fully_model_run": true,
-        "model_verified_claims": 0,
-        "model_rejected_claims": 4,
-        "offline_verified_claims": 0,
+        "model_verified_claims": 1,
+        "model_rejected_claims": 0,
+        "offline_verified_claims": 2,
         "offline_rejected_claims": 0,
-        "template_replaced": true,
+        "template_replaced": false,
         "round2_triggered": true,
         "round2_verdict_changed": true
       },
@@ -1233,7 +1258,8 @@
         "ok": true,
         "confidence": 0.95,
         "diagnosis_source": "rules_verified",
-        "ms": 46131,
+        "model_lead": null,
+        "ms": 37815,
         "live_answers": 5,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1254,7 +1280,8 @@
         "ok": true,
         "confidence": 0.74,
         "diagnosis_source": "rules_verified",
-        "ms": 77300,
+        "model_lead": null,
+        "ms": 43491,
         "live_answers": 5,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1275,7 +1302,8 @@
         "ok": true,
         "confidence": 0.42,
         "diagnosis_source": "inconclusive",
-        "ms": 12990,
+        "model_lead": null,
+        "ms": 30702,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1296,15 +1324,16 @@
         "ok": true,
         "confidence": 0.4,
         "diagnosis_source": "rules_verified",
-        "ms": 131343,
+        "model_lead": null,
+        "ms": 48084,
         "live_answers": 4,
         "offline_answers": 0,
         "fully_model_run": true,
-        "model_verified_claims": 0,
-        "model_rejected_claims": 3,
-        "offline_verified_claims": 0,
+        "model_verified_claims": 1,
+        "model_rejected_claims": 1,
+        "offline_verified_claims": 1,
         "offline_rejected_claims": 0,
-        "template_replaced": true,
+        "template_replaced": false,
         "round2_triggered": true,
         "round2_verdict_changed": true
       },
@@ -1317,10 +1346,11 @@
         "ok": true,
         "confidence": 0.79,
         "diagnosis_source": "rules_verified",
-        "ms": 22872,
-        "live_answers": 3,
-        "offline_answers": 0,
-        "fully_model_run": true,
+        "model_lead": null,
+        "ms": 44932,
+        "live_answers": 2,
+        "offline_answers": 1,
+        "fully_model_run": false,
         "model_verified_claims": 0,
         "model_rejected_claims": 1,
         "offline_verified_claims": 0,
@@ -1338,7 +1368,16 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 13248,
+        "model_lead": {
+          "category": "memory_leak",
+          "category_name": "Memory leak",
+          "verbatim_phrase": "JVM tenured generation occupancy 99pct; allocation stall on checkout worker",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 10504,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1359,7 +1398,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 11102,
+        "model_lead": null,
+        "ms": 10140,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1380,7 +1420,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 23554,
+        "model_lead": null,
+        "ms": 30686,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1401,7 +1442,8 @@
         "ok": true,
         "confidence": 0.79,
         "diagnosis_source": "rules_verified",
-        "ms": 34087,
+        "model_lead": null,
+        "ms": 24365,
         "live_answers": 3,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1422,10 +1464,19 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17341,
-        "live_answers": 1,
-        "offline_answers": 1,
-        "fully_model_run": false,
+        "model_lead": {
+          "category": "disk_full",
+          "category_name": "Disk full",
+          "verbatim_phrase": "filesystem blocks 100pct consumed on /data",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 10800,
+        "live_answers": 2,
+        "offline_answers": 0,
+        "fully_model_run": true,
         "model_verified_claims": 0,
         "model_rejected_claims": 0,
         "offline_verified_claims": 0,
@@ -1443,7 +1494,16 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17031,
+        "model_lead": {
+          "category": "memory_leak",
+          "category_name": "Memory leak",
+          "verbatim_phrase": "Redis keyspace evicted",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 10177,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1464,7 +1524,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17942,
+        "model_lead": null,
+        "ms": 10044,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1485,7 +1546,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 17033,
+        "model_lead": null,
+        "ms": 18634,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1506,7 +1568,16 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 10393,
+        "model_lead": {
+          "category": "network_partition",
+          "category_name": "Network partition",
+          "verbatim_phrase": "Raft peers unreachable across az-b",
+          "evidence": [
+            "L11"
+          ],
+          "advisory": "Unverified model-suggested lead only; read-only investigation recommended."
+        },
+        "ms": 9803,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1527,7 +1598,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 10923,
+        "model_lead": null,
+        "ms": 15654,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1548,7 +1620,8 @@
         "ok": false,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 9083,
+        "model_lead": null,
+        "ms": 20097,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1569,7 +1642,8 @@
         "ok": true,
         "confidence": 0.15,
         "diagnosis_source": "inconclusive",
-        "ms": 7445,
+        "model_lead": null,
+        "ms": 16532,
         "live_answers": 2,
         "offline_answers": 0,
         "fully_model_run": true,
@@ -1580,6 +1654,72 @@
         "template_replaced": false,
         "round2_triggered": false,
         "round2_verdict_changed": false
+      },
+      {
+        "id": "hard-21",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "memory_leak",
+        "got": "memory_leak",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "model_lead": null,
+        "ms": 36194,
+        "live_answers": 4,
+        "offline_answers": 0,
+        "fully_model_run": true,
+        "model_verified_claims": 0,
+        "model_rejected_claims": 1,
+        "offline_verified_claims": 0,
+        "offline_rejected_claims": 0,
+        "template_replaced": true,
+        "round2_triggered": true,
+        "round2_verdict_changed": true
+      },
+      {
+        "id": "hard-22",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "db_pool_exhaustion",
+        "got": "db_pool_exhaustion",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "model_lead": null,
+        "ms": 74277,
+        "live_answers": 3,
+        "offline_answers": 1,
+        "fully_model_run": false,
+        "model_verified_claims": 0,
+        "model_rejected_claims": 1,
+        "offline_verified_claims": 0,
+        "offline_rejected_claims": 0,
+        "template_replaced": true,
+        "round2_triggered": true,
+        "round2_verdict_changed": true
+      },
+      {
+        "id": "hard-23",
+        "split": "held_out",
+        "twist": "heldout_round2_competing",
+        "expected": "queue_backlog",
+        "got": "queue_backlog",
+        "ok": true,
+        "confidence": 0.4,
+        "diagnosis_source": "rules_verified",
+        "model_lead": null,
+        "ms": 68495,
+        "live_answers": 3,
+        "offline_answers": 1,
+        "fully_model_run": false,
+        "model_verified_claims": 0,
+        "model_rejected_claims": 0,
+        "offline_verified_claims": 2,
+        "offline_rejected_claims": 0,
+        "template_replaced": false,
+        "round2_triggered": true,
+        "round2_verdict_changed": true
       }
     ]
   }

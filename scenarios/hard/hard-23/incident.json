@@ -1,0 +1,6 @@
+{
+  "id": "hard-23",
+  "title": "Ingest errors with competing thread pool and queue signals",
+  "service": "ingest",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "hard-22",
+  "title": "Checkout errors with competing cache and DB pool signals",
+  "service": "checkout",
+  "opened_at": "2026-12-10T14:52:00Z"
+}

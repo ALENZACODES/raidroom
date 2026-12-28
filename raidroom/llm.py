@@ -92,10 +92,12 @@ class OpenAICompat:
     def available(self):
         return bool(os.environ.get(self.key_env))
 
-    def complete(self, system, user, timeout, max_tokens=480):
-        d = _post(self.base + "/chat/completions",
-                  {**self.extra, "model": self.model, "temperature": 0.2, "max_tokens": max_tokens,
-                   "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
+    def complete(self, system, user, timeout, max_tokens=480, response_format=None):
+        payload = {**self.extra, "model": self.model, "temperature": 0.2, "max_tokens": max_tokens,
+                   "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if response_format is not None and self.name == "local-openai":
+            payload["response_format"] = response_format
+        d = _post(self.base + "/chat/completions", payload,
                   {"Authorization": "Bearer " + os.environ[self.key_env]}, timeout)
         try:
             return d["choices"][0]["message"]["content"] or ""
@@ -166,15 +168,18 @@ class Chaos:
         return self.rnd.choice(["timeout", "429", "garbled"])
 
 
-def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait, max_tokens=480):
+def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait, max_tokens=480, response_format=None):
     """Run provider.complete on a daemon thread and abandon it if hard_wait expires."""
     box = {}
     def _worker():
         try:
             try:
-                box["res"] = provider.complete(system, user, timeout=call_timeout, max_tokens=max_tokens)
+                box["res"] = provider.complete(system, user, timeout=call_timeout, max_tokens=max_tokens, response_format=response_format)
             except TypeError:
-                box["res"] = provider.complete(system, user, timeout=call_timeout)
+                try:
+                    box["res"] = provider.complete(system, user, timeout=call_timeout, max_tokens=max_tokens)
+                except TypeError:
+                    box["res"] = provider.complete(system, user, timeout=call_timeout)
         except Exception as exc:
             box["err"] = exc
     t = threading.Thread(target=_worker, daemon=True)
@@ -208,7 +213,7 @@ class Router:
         with self.lock:
             self.stats[k] += 1
 
-    def ask(self, agent, task, system, user, validate, offline_fn, timeout=None, max_tokens=None):
+    def ask(self, agent, task, system, user, validate, offline_fn, timeout=None, max_tokens=None, response_format=None):
         timeout = self.call_timeout if timeout is None else timeout
         avail = [p for p in self.providers if p.available]
         if self.mode == "offline" or not avail or self.live_dead:
@@ -276,7 +281,7 @@ class Router:
                             hard_wait = min(timeout, max(0.2, rem2 - BUDGET_RESERVE_S))
                             call_timeout = max(0.5, hard_wait)
                             mt = max_tokens if max_tokens is not None else (240 if task == "note" else 480)
-                            raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait, max_tokens=mt)
+                            raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait, max_tokens=mt, response_format=response_format)
                         finally:
                             if sem and acquired:
                                 sem.release()

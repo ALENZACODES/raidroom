@@ -31,7 +31,7 @@
       "outcome": "inconclusive",
       "confidence": 0.15,
       "why": "insufficient corroborating evidence to assign a root cause",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "quarantined_lines": 0
     },
     {
@@ -62,9 +62,9 @@
         "unstructured": 1,
         "zookeeper": 249
       },
-      "outcome": "no_incident",
-      "confidence": 0.0,
-      "why": "no error lines or metric anomalies detected",
+      "outcome": "inconclusive",
+      "confidence": 0.15,
+      "why": "warning cluster detected (199 WARN lines) without confirmed error or metric anomaly; manual review recommended",
       "evidence_count": 4,
       "quarantined_lines": 0
     }
