@@ -168,71 +168,86 @@
     ]
   },
   "live_plus_verification": {
-    "ran_at": "2026-12-28T00:45:25Z",
+    "ran_at": "2026-12-28T01:45:14Z",
     "target": "https://raidroom.onrender.com",
     "n": 6,
     "ok": 4,
-    "template_replacements": 0,
+    "fully_model_run": 0,
+    "partial_live": 1,
+    "offline_only": 5,
+    "template_replacements": 2,
     "runs": [
       {
         "id": "hard-01",
         "expected": "db_pool_exhaustion",
         "live_got": "inconclusive",
         "live_ok": false,
+        "live_answers": 3,
+        "offline_answers": 1,
         "verified_claims": 0,
         "rejected_claims": 0,
         "template_replaced": false,
-        "ms": 33030
+        "ms": 28447
       },
       {
         "id": "hard-02",
         "expected": "cert_expiry",
         "live_got": "inconclusive",
         "live_ok": false,
+        "live_answers": 0,
+        "offline_answers": 3,
         "verified_claims": 0,
         "rejected_claims": 0,
         "template_replaced": false,
-        "ms": 31011
+        "ms": 18291
       },
       {
         "id": "hard-03",
         "expected": "memory_leak",
         "live_got": "memory_leak",
         "live_ok": true,
+        "live_answers": 0,
+        "offline_answers": 5,
         "verified_claims": 4,
         "rejected_claims": 0,
-        "template_replaced": false,
-        "ms": 45171
+        "template_replaced": true,
+        "ms": 1327
       },
       {
         "id": "hard-04",
         "expected": "feature_flag_rollout",
         "live_got": "feature_flag_rollout",
         "live_ok": true,
+        "live_answers": 0,
+        "offline_answers": 5,
         "verified_claims": 4,
         "rejected_claims": 0,
         "template_replaced": false,
-        "ms": 44571
+        "ms": 1778
       },
       {
         "id": "hard-05",
         "expected": "dns_failure",
         "live_got": "dns_failure",
         "live_ok": true,
+        "live_answers": 0,
+        "offline_answers": 5,
         "verified_claims": 3,
         "rejected_claims": 0,
-        "template_replaced": false,
-        "ms": 11775
+        "template_replaced": true,
+        "ms": 1324
       },
       {
         "id": "hard-06",
         "expected": "inconclusive",
         "live_got": "inconclusive",
         "live_ok": true,
+        "live_answers": 0,
+        "offline_answers": 2,
         "verified_claims": 0,
         "rejected_claims": 0,
         "template_replaced": false,
-        "ms": 32376
+        "ms": 1537
       }
     ],
     "note": "Both rules-only (4/6) and live models + verification (4/6) abstain honestly as inconclusive on hard-01 and hard-02 because novel log phrasing without deterministic symptom matches is blocked by the evidence gate rather than guessed."
