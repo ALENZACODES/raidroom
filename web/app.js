@@ -253,7 +253,7 @@ function finish() {
   $("conf").textContent = pct + "%"; $("ring").style.background = "conic-gradient(#4cff8f " + (pct * 3.6) + "deg,#241c52 0deg)";
   $("rcName").textContent = res.category_name;
   $("rcChange").textContent = res.culprit_change ? "culprit change " + res.culprit_change : "no change to blame";
-  $("status").textContent = res.postmortem.status_update;
+  $("status").textContent = res.postmortem.status_update + (res.inferred_service ? " (Primary service inferred as " + res.inferred_service + ")" : "");
   if ($("advisory") && res.advisory_notice) $("advisory").textContent = res.advisory_notice;
   $("acts").innerHTML = res.actions.map(a => "<div class=act><span>" + esc(a.command) + "</span><span class='v " + a.verdict + "'>" + a.verdict.replace("_", " ").toUpperCase() + "</span></div>").join("");
   let cmpHtml = "";
@@ -267,6 +267,9 @@ function finish() {
       $("leadCard").innerHTML = "<div style=\"font-weight:700;color:#ffd23f;margin-bottom:4px\">LEAD ONLY: " + esc(ml.category_name) + "</div>" +
         (ml.verbatim_phrase ? "<div><b>Cited phrase:</b> &ldquo;" + esc(ml.verbatim_phrase) + "&rdquo; (" + esc((ml.evidence || []).join(", ") || "no IDs") + ")</div>" : "") +
         "<div style=\"color:#d4cef2;margin-top:3px\">" + esc(ml.reason || ml.advisory || "Not promoted: lacks category-specific corroboration.") + "</div>";
+    } else if (res.mode === "live" && res.category === "inconclusive" && res.hypothesis_provider === "offline") {
+      $("leadCard").classList.remove("hidden");
+      $("leadCard").innerHTML = "<div style=\"font-weight:700;color:#b8b0e8\">NO LIVE LEAD THIS RUN</div><div style=\"color:#d4cef2;margin-top:3px\">Live model did not answer, so no lead this run. Recorded leads are in the Proof tab.</div>";
     } else {
       $("leadCard").classList.add("hidden"); $("leadCard").innerHTML = "";
     }

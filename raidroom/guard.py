@@ -628,6 +628,9 @@ def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, pri
                 if claimed_svc and line_svc.lower() != claimed_svc.lower():
                     rejected.append({"claim": raw, "reason": "log line %s belongs to service %s, not claimed subject %s" % (ev_id, line_svc, claimed_svc)})
                     continue
+                if primary_svc and line_svc.lower() != primary_svc.lower():
+                    rejected.append({"claim": raw, "reason": "log line %s belongs to secondary service %s, not primary service %s" % (ev_id, line_svc, primary_svc)})
+                    continue
             norm_ev = re.sub(r"\s+", " ", ev_text).strip()
             norm_det = re.sub(r"\s+", " ", detail).strip()
             if norm_det:
@@ -643,7 +646,7 @@ def verify_structured_claims(claims, evidence_map, culprit, onset, rel_mres, pri
                 # Derive directly from cited log record
                 parts_ev = norm_ev.split(" ", 3)
                 use_det = (parts_ev[3] if len(parts_ev) == 4 else norm_ev)[:140]
-            verified.append({"claim_type": "log_symptom", "subject": primary_svc or subj, "evidence_id": ev_id, "detail": use_det})
+            verified.append({"claim_type": "log_symptom", "subject": (line_svc if (line_svc and line_svc != "?") else None) or subj or primary_svc, "evidence_id": ev_id, "detail": use_det})
 
     for vc in verified:
         vc.setdefault("provider", provider)

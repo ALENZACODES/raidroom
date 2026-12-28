@@ -186,8 +186,11 @@ class Squad:
             for a in mres[:4]:
                 self.add_evidence(a["evidence"], a["text"], "oracle")
 
+        inferred_svc = None
         if not svc and lres["erroring_services"]:
             svc = lres["erroring_services"][0][0]
+            if len(lres["erroring_services"]) > 1:
+                inferred_svc = svc
         aff_svcs = tools.affected_services(lres, target_service=svc)
         rel_mres = [a for a in mres if not aff_svcs or not a.get("service") or a.get("service") in aff_svcs]
         onset = lres["onset"] or (rel_mres[0]["onset"] if rel_mres else None)
@@ -372,7 +375,7 @@ class Squad:
                 verdict_tag, lead_note),
                 {"category": h["category"], "statement": stmt, "supports": supports, "missing": bad, "passed": passed and not is_lead_only, "lead_only": is_lead_only, "reason": rej_reason or (lead_note.strip(" ()") if is_lead_only else None)})
             if passed:
-                verified.append({**h, "confidence": float(raw_conf), "evidence": ok, "model_proposed": model_proposed_ok})
+                verified.append({**h, "confidence": float(raw_conf), "evidence": ok, "model_proposed": model_proposed_ok, "lead_only": is_lead_only})
             else:
                 rejected.append({"category": h.get("category"), "statement": stmt, "evidence": list(h.get("evidence", [])), "confidence": raw_conf, "reason": rej_reason})
         self.emit("captain", "hypothesis", " | ".join("%s (%.2f)" % (h["category"], float(h["confidence"])) for h in verified) or "none verified", {"verified": verified, "rejected": rejected, **hmeta})
@@ -425,13 +428,19 @@ class Squad:
         elif verified and hmeta.get("provider") == "offline":
             why = "offline engine, rule scores"
         elif verified:
-            mtop = verified[0]["category"]
-            if mtop == rules_top:
-                why = "model and rules agree"
-            elif scores.get(mtop, 0) >= 0.5 * scores.get(rules_top, 0):
-                choice, why = mtop, "verified hypothesis with strong rule support"
+            non_lead = [vh for vh in verified if not vh.get("lead_only")]
+            if not non_lead:
+                why = "only lead-only model suggestions present; kept the rule leader"
             else:
-                why = "verified hypothesis had weak rule support; kept the rule leader"
+                mtop = non_lead[0]["category"]
+                if mtop == rules_top:
+                    why = "model and rules agree"
+                elif comparison.get("verdict_changed"):
+                    why = "kept Round 2 winner over competing model hypothesis"
+                elif scores.get(mtop, 0) >= 0.5 * scores.get(rules_top, 0):
+                    choice, why = mtop, "verified hypothesis with strong rule support"
+                else:
+                    why = "verified hypothesis had weak rule support; kept the rule leader"
 
         total = sum(scores.values()) or 1.0
         corroborated = any(e.startswith("M:") for e in support.get(choice or "", []))
@@ -643,7 +652,7 @@ class Squad:
         spans = _build_spans(self.events)
         result = {"incident": b.incident, "mode": self.mode, "category": choice, "category_name": name, "confidence": conf, "spans": spans,
                   "culprit_change": culprit["id"] if culprit else None, "onset": onset, "why": why,
-                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "diagnosis_source": diagnosis_source, "model_lead": model_lead, "structured_claims": {"verified": verified_claims, "rejected": rejected_claims, "by_provider": sc_by_prov},
+                  "evidence": [{"id": e, "text": self.evidence[e][:240]} for e in evid], "hypotheses": verified, "rejected_hypotheses": rejected, "comparison": comparison, "claim_checks": claim_checks, "diagnosis_source": diagnosis_source, "model_lead": model_lead, "inferred_service": inferred_svc, "hypothesis_provider": hmeta.get("provider"), "structured_claims": {"verified": verified_claims, "rejected": rejected_claims, "by_provider": sc_by_prov},
                   "actions": actions, "advisory_notice": "Recommendations only. RaidRoom never executes commands; mutating actions require explicit operator approval.", "postmortem": pobj, "timeline": timeline, "quarantined": inj,
                   "stats": {**self.router.stats, "duration_ms": int((time.time() - self.t0) * 1000), "events": len(self.events) + 1}}
         self.emit("captain", "done", "Raid complete: %s" % name, {"category": choice, "confidence": conf})

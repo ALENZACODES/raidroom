@@ -369,10 +369,8 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
         from raidroom.bundle import load_dir
         b = load_dir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scenarios", "hard", "hard-11"))
         b.metrics = list(b.metrics) + [
-            {"ts": "2026-10-12T10:00:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 45.0},
-            {"ts": "2026-10-12T10:01:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 46.0},
-            {"ts": "2026-10-12T10:02:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 97.5},
-            {"ts": "2026-10-12T10:03:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 98.5},
+            {"ts": f"2026-10-12T10:{i:02d}:00Z", "service": "checkout-api", "metric": "disk_pct", "value": 45.0 + (i % 2) if i < 8 else 96.0 + (i - 8) * 0.8}
+            for i in range(12)
         ]
         ev_disk = {"hypotheses": [{"category": "disk_full", "statement": "Disk full", "confidence": 0.78, "evidence": ["L1", "L2"], "verbatim_phrase": "checkout-api"}]}
         def fake_ask(role, system, user, validate=None, timeout=10, response_format=None):
@@ -388,10 +386,8 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
         from raidroom.bundle import load_dir
         b = load_dir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scenarios", "hard", "hard-20"))
         b.metrics = list(b.metrics) + [
-            {"ts": "2026-10-12T10:00:00Z", "service": "payments", "metric": "disk_pct", "value": 40.0},
-            {"ts": "2026-10-12T10:01:00Z", "service": "payments", "metric": "disk_pct", "value": 41.0},
-            {"ts": "2026-10-12T10:02:00Z", "service": "payments", "metric": "disk_pct", "value": 96.0},
-            {"ts": "2026-10-12T10:03:00Z", "service": "payments", "metric": "disk_pct", "value": 98.0},
+            {"ts": f"2026-10-12T10:{i:02d}:00Z", "service": "payments", "metric": "disk_pct", "value": 40.0 + (i % 2) if i < 8 else 95.5 + (i - 8) * 0.8}
+            for i in range(12)
         ]
         ev_disk = {"hypotheses": [{"category": "disk_full", "statement": "Disk full", "confidence": 0.78, "evidence": ["L1", "L2"], "verbatim_phrase": "payments"}]}
         def fake_ask(role, system, user, validate=None, timeout=10, response_format=None):
@@ -413,10 +409,8 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
                 "2026-10-12T10:01:05Z ERROR api request failed for user 2",
             ],
             metrics=[
-                {"ts": "2026-10-12T10:00:00Z", "service": "api", "metric": "p95_latency_ms", "value": 40.0},
-                {"ts": "2026-10-12T10:00:30Z", "service": "api", "metric": "p95_latency_ms", "value": 42.0},
-                {"ts": "2026-10-12T10:01:00Z", "service": "api", "metric": "p95_latency_ms", "value": 950.0},
-                {"ts": "2026-10-12T10:01:30Z", "service": "api", "metric": "p95_latency_ms", "value": 1100.0},
+                {"ts": f"2026-10-12T10:{i:02d}:00Z", "service": "api", "metric": "p95_latency_ms", "value": 40.0 + (i % 3) if i < 8 else 950.0 + (i - 8) * 80.0}
+                for i in range(12)
             ],
             changes=[],
         )
@@ -472,6 +466,34 @@ class UpgradeAndMultiServiceStressTests(unittest.TestCase):
         ids = {s["id"]: s["title"] for s in server.scenarios()}
         self.assertIn("hard/hard-11", ids)
         self.assertIn("Live models", ids["hard/hard-11"])
+
+
+
+    def test_r19_1_lead_only_never_overrides_round2_winner_on_hard07(self):
+        # Fix 1: mocked DNS lead-only proposal on hard-07 must never override the Round 2 disk_full winner
+        from raidroom.bundle import load_dir
+        b = load_dir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scenarios", "hard", "hard-07"))
+        ev_dns = {"hypotheses": [{"category": "dns_failure", "statement": "DNS failed", "confidence": 0.85, "evidence": ["L1", "L2"], "verbatim_phrase": "checkout-api"}]}
+        def fake_ask(role, *a, **kw):
+            if role == "captain":
+                return ev_dns, {"provider": "mock-live", "model": "mock"}
+            return {"summary": "ok", "claims": [], "action_ids": []}, {"provider": "mock-live", "model": "mock"}
+        with mock.patch("raidroom.agents.Router.ask", side_effect=fake_ask):
+            res, _ = run_bundle(b, mode="live")
+        self.assertEqual(res["category"], "disk_full")
+        self.assertTrue(res["comparison"]["verdict_changed"])
+
+    def test_r19_2_secondary_service_claim_not_rendered_as_primary_symptom(self):
+        # Fix 2: a correctly labeled mailer TLS claim must not pass as a symptom of primary service api
+        from raidroom import guard
+        ev_map = {"L1": "2026-10-12T10:01:00Z ERROR mailer tls handshake failed: certificate has expired"}
+        claims = [{"claim_type": "log_symptom", "subject": "mailer", "evidence_id": "L1", "detail": "certificate has expired"}]
+        ver, rej = guard.verify_structured_claims(
+            claims, ev_map, None, None, [], "api", {}, provider="mock-live", log_services={"L1": "mailer"}
+        )
+        self.assertEqual(len(ver), 0)
+        self.assertEqual(len(rej), 1)
+        self.assertIn("secondary service mailer", rej[0]["reason"])
 
 
 if __name__ == "__main__":
