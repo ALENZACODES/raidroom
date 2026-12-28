@@ -409,12 +409,13 @@ class Squad:
         pm_prose = pobj["status_update"] + " " + pobj["summary"]
         bad_nums = guard.ungrounded_numbers(pm_prose, corpus)
         src_issues = guard.verify_postmortem_sources(pm_prose, culprit, tools.hhmm(onset), self.evidence)
-        claim_checks = {"ungrounded": bad_nums, "source_issues": src_issues, "replaced": False}
-        if bad_nums or src_issues:
-            all_flags = bad_nums + src_issues
+        act_issues = guard.check_prose_actions(pm_prose, actions, choice, culprit_kind=culprit_kind)
+        claim_checks = {"ungrounded": bad_nums, "source_issues": src_issues, "action_issues": act_issues, "replaced": False}
+        if bad_nums or src_issues or act_issues:
+            all_flags = bad_nums + src_issues + act_issues
             claim_checks["original_status"] = pobj["status_update"]
             claim_checks["original_summary"] = pobj["summary"]
-            self.emit("warden", "guard", "Postmortem failed source/unit/timestamp check (%s); replaced with grounded template" % "; ".join(all_flags[:4]))
+            self.emit("warden", "guard", "Postmortem failed source/unit/timestamp/action check (%s); replaced with grounded template" % "; ".join(all_flags[:4]))
             pobj = {"status_update": off_status, "summary": off_summary, "action_ids": pobj.get("action_ids", []), "next_steps": pobj.get("next_steps", [])}
             pmeta = {**pmeta, "provider": pmeta["provider"] + "+template"}
             claim_checks["replaced"] = True
@@ -430,7 +431,14 @@ class Squad:
         if drift and onset and drift < onset:
             timeline.append({"ts": drift.strftime("%Y-%m-%dT%H:%M:%SZ"), "event": "First metric drift", "evidence": None})
         if onset:
-            timeline.append({"ts": onset.strftime("%Y-%m-%dT%H:%M:%SZ"), "event": "Error onset", "evidence": evid[0] if evid else None})
+            onset_log_ev = None
+            for s in sigs:
+                if s.get("evidence") and (not s.get("first_ts") or s["first_ts"] >= onset):
+                    onset_log_ev = s["evidence"][0]
+                    break
+            if not onset_log_ev:
+                onset_log_ev = next((e for e in evid if e.startswith("L")), None)
+            timeline.append({"ts": onset.strftime("%Y-%m-%dT%H:%M:%SZ"), "event": "Error onset", "evidence": onset_log_ev})
         if b.incident.get("opened_at"):
             timeline.append({"ts": b.incident["opened_at"], "event": "Alert fired", "evidence": None})
         timeline.sort(key=lambda x: x["ts"])

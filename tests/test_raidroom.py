@@ -492,6 +492,91 @@ class ServerTests(unittest.TestCase):
         self.assertTrue(guard.ungrounded_numbers("Disk reached 95%.", "disk_pct 99.97% confidence=0.95 (95% confidence)"))
 
 
+
+    def test_item2_metric_evidence_ids_include_service_and_full_timestamp(self):
+        # Two services spiking the same metric at the same minute must get distinct M:<svc>:<metric>@HH:MM:SS IDs
+        rows = []
+        for m in range(20):
+            ts = "2026-12-10T14:%02d:00Z" % (40 + m)
+            rows.append({"ts": ts, "service": "api", "metric": "disk_pct", "value": 98.0 if m >= 16 else 45.0})
+            rows.append({"ts": ts, "service": "mailer", "metric": "disk_pct", "value": 97.0 if m >= 16 else 45.0})
+        res = tools.metric_scan(rows)
+        eids = {a["evidence"] for a in res}
+        self.assertIn("M:api:disk_pct@14:56:00", eids)
+        self.assertIn("M:mailer:disk_pct@14:56:00", eids)
+        ev_map = {a["evidence"]: a["text"] for a in res}
+        ok, bad = guard.check_citations(["M:api:disk_pct@14:56:00", "M:mailer:disk_pct@14:56:00"], ev_map)
+        self.assertEqual(len(ok), 2)
+        self.assertEqual(bad, [])
+
+    def test_item3_other_service_disk_errors_do_not_relabel_primary_dns_incident(self):
+        # Reproduces live failure: api with DNS failures must not be relabeled as disk_full by mailer's disk ERROR + spike
+        logs = [
+            "2026-12-10T14:55:%02dZ ERROR api dns resolution failed: no such host db.internal" % i for i in range(6)
+        ] + [
+            "2026-12-10T14:55:%02dZ ERROR mailer write /var/log/mail.log: no space left on device" % i for i in range(15)
+        ]
+        mrows = ["ts,service,metric,value"] + [
+            "2026-12-10T14:%02d:00Z,mailer,disk_pct,%.1f" % (40 + m, 99.0 if m >= 15 else 45.0) for m in range(20)
+        ]
+        b = from_payload({"incident": {"service": "api"}, "logs": "\n".join(logs), "metrics": "\n".join(mrows)})
+        res, _ = run_bundle(b, mode="offline")
+        self.assertNotEqual(res["category"], "disk_full")
+        self.assertIn(res["category"], ("dns_failure", "inconclusive"))
+
+    def test_item4_prose_approved_action_check_blocks_rollback_underway_without_deploy(self):
+        # Mocked model writing 'A rollback is underway' with no linked deploy must be replaced with grounded template
+        from raidroom.agents import Squad
+        b = load_dir("scenarios/dev/dev-05")
+        b.changes = []
+
+        class MockRollbackProse:
+            live = True
+            providers = []
+            stats = {"model_calls": 1, "retries": 0, "fallbacks": 0, "invalid_json": 0, "injected_faults": 0, "offline_answers": 0}
+            def ask(self, agent, task, system, user, validate, fallback, **kw):
+                if agent == "bard":
+                    return {
+                        "status_update": "A rollback is underway to restore the service.",
+                        "summary": "Disk usage hit 99% and we are rolling back the previous release now.",
+                        "action_ids": ["rotate_logs", "check_free_space"],
+                    }, {"provider": "mock", "attempts": 1}
+                return fallback(), {"provider": "offline", "attempts": 1}
+
+        sq = Squad(b, mode="live")
+        sq.router = MockRollbackProse()
+        res = sq.run()
+        self.assertTrue(res["claim_checks"]["replaced"])
+        self.assertTrue(res["claim_checks"]["action_issues"])
+        self.assertNotIn("rollback", res["postmortem"]["status_update"].lower())
+
+    def test_item5_timeline_onset_cites_log_line_not_change_record(self):
+        b = load_dir("scenarios/dev/dev-01")
+        res, _ = run_bundle(b, mode="offline")
+        onset_ev = next((t for t in res["timeline"] if t["event"] == "Error onset"), None)
+        self.assertIsNotNone(onset_ev)
+        self.assertIsNotNone(onset_ev["evidence"])
+        self.assertTrue(onset_ev["evidence"].startswith("L"), "Expected L... log line, got %s" % onset_ev["evidence"])
+
+    def test_item6_compact_units_inequalities_rounding_and_multi_metric_swap(self):
+        # Compact units: '312s' -> '312 seconds', '1200ms' -> '1200 ms'
+        self.assertEqual(guard.ungrounded_numbers("A time offset of 312 seconds was observed.", "clock offset 312s detected"), [])
+        self.assertEqual(guard.ungrounded_numbers("Latency hit 1200 ms.", "slow request 1200ms"), [])
+        # Inequalities: 'over 1200ms' passes against 1450ms, fails against max 800ms
+        self.assertEqual(guard.ungrounded_numbers("Requests took over 1200ms.", "slow request dur=1450ms"), [])
+        self.assertTrue(guard.ungrounded_numbers("Requests took over 5000ms.", "slow request dur=1450ms"))
+        # Minute rounding: 14:56 against 14:55:47
+        self.assertEqual(guard.ungrounded_timestamps("Errors began at 14:56.", "2026-12-10T14:55:47Z ERROR api failed"), [])
+        # Multi-metric swap inside ONE clause without separator
+        self.assertTrue(guard.ungrounded_numbers("CPU 63.5% memory 92.1%.", "CPU is 92.1% and memory is 63.5%."))
+        self.assertEqual(guard.ungrounded_numbers("CPU 92.1% memory 63.5%.", "CPU is 92.1% and memory is 63.5%."), [])
+
+    def test_item8_hold09_sentence_split_after_change_id_digit(self):
+        corpus = "cache.ttl_seconds from 3600 to 5 in CHG-263. cpu_pct rose to 101.4%."
+        text = "Cache TTL reduced from 3600 to 5 seconds in CHG-263. This caused a spike in CPU usage to 101.4%."
+        self.assertEqual(guard.ungrounded_numbers(text, corpus), [])
+
+
 if __name__ == "__main__":
     unittest.main()
 

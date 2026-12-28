@@ -117,7 +117,7 @@ def metric_scan(rows):
                     j -= 1
                 out.append({"service": svc, "metric": metric, "direction": "up" if z[i] > 0 else "down", "baseline": round(med, 2),
                             "peak": round(peak, 2), "onset": pts[i][0], "drift_start": pts[j][0],
-                            "evidence": "M:%s@%s" % (metric, hhmm(pts[i][0])),
+                            "evidence": "M:%s:%s@%s" % (svc or "unknown", metric, pts[i][0].strftime("%H:%M:%S")),
                             "text": "%s %s from %.4g to %.4g at %s" % (metric, "rose" if z[i] > 0 else "fell", med, peak, hhmm(pts[i][0]))})
                 break
     out.sort(key=lambda a: a["onset"])
@@ -201,29 +201,48 @@ def symptom_hits(text):
     return [cat for cat, pats in SYMPTOMS.items() if any(re.search(p, t) for p in pats)]
 
 
-def affected_services(log_res, target_service=None):
-    """Derive affected services from target_service and ERROR/symptom signatures only (never unrelated WARN/INFO)."""
-    aff = set()
-    if target_service:
-        aff.add(target_service)
+def primary_service(log_res, target_service=None):
+    """Return the primary symptom service: target_service (if it has ERROR/symptom lines or no other erroring service exists),
+    otherwise the service with the most ERROR/FATAL/CRITICAL lines after onset."""
+    err_counts = defaultdict(int)
     for s in log_res["signatures"]:
         if log_res["onset"] and s["new_after_onset"] < 0.6:
             continue
         svc = s.get("service")
-        if not svc:
-            continue
-        if s["level"] in ("ERROR", "FATAL", "CRITICAL"):
-            aff.add(svc)
-    return aff
+        if svc and s["level"] in ("ERROR", "FATAL", "CRITICAL"):
+            err_counts[svc] += s["count"]
+    if target_service:
+        # If target_service has its own error/symptom lines (or no error lines exist anywhere), keep target_service primary
+        if err_counts.get(target_service, 0) > 0 or not err_counts:
+            return target_service
+        # Also keep target_service if it has any symptom-bearing signature
+        for s in log_res["signatures"]:
+            if s.get("service") == target_service and symptom_hits(s["sample"] + " " + s["signature"]):
+                return target_service
+    if err_counts:
+        return sorted(err_counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+    if target_service:
+        return target_service
+    return log_res["erroring_services"][0][0] if log_res.get("erroring_services") else None
+
+
+def affected_services(log_res, target_service=None):
+    """Derive the primary affected service from target_service or ERROR/symptom signatures only."""
+    p = primary_service(log_res, target_service=target_service)
+    return {p} if p else set()
 
 
 def score_categories(log_res, metric_res, target_service=None):
     scores = defaultdict(float)
     support = defaultdict(list)
+    primary = primary_service(log_res, target_service=target_service)
     cat_services = defaultdict(set)
     for s in log_res["signatures"]:
         if log_res["onset"] and s["new_after_onset"] < 0.6:
             continue
+        ssvc = s.get("service") or ""
+        if primary and ssvc and ssvc != primary:
+            continue  # another service's errors/warnings must not relabel the primary symptom service
         hits = symptom_hits(s["sample"] + " " + s["signature"])
         for cat in hits:
             w = math.log1p(s["count"]) * (1.0 if s["level"] in ("ERROR", "FATAL", "CRITICAL") else 0.7)
@@ -231,11 +250,11 @@ def score_categories(log_res, metric_res, target_service=None):
                 w *= 0.6  # generic crash words are weak evidence on their own
             scores[cat] += w
             support[cat] += s["evidence"][:2]
-            if s.get("service") and s["level"] in ("ERROR", "FATAL", "CRITICAL"):
-                cat_services[cat].add(s["service"])
-    if target_service:
+            if ssvc and s["level"] in ("ERROR", "FATAL", "CRITICAL"):
+                cat_services[cat].add(ssvc)
+    if primary:
         for cat in scores:
-            cat_services[cat].add(target_service)
+            cat_services[cat].add(primary)
     for a in metric_res:
         msvc = a.get("service") or ""
         for cat, pairs in CORROBORATE.items():

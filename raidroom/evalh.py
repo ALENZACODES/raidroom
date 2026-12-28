@@ -90,15 +90,15 @@ def _run_paired_ablation(paths):
             ("error_rate_pct", 28.0, 0.4, "canary flag rollout percentage invalid"),
             ("packet_loss_pct", 45.0, 0.1, "split brain quorum lost heartbeat timeout"),
         ]
-        svcs_a = ["api", "checkout", "billing", "orders", "search", "auth"]
-        svcs_b = ["mailer", "analytics", "reporting", "cron", "export", "audit"]
+        svcs_a = ["api", "checkout", "billing", "orders", "search"]
+        svcs_b = ["mailer", "analytics", "reporting", "cron", "export", "audit", "digest"]
         idx_p = paths.index(p)
         xm, xhi, xlo, xmsg = x_cases[idx_p % len(x_cases)]
-        sa, sb = svcs_a[idx_p % len(svcs_a)], svcs_b[(idx_p // 3) % len(svcs_b)]
-        mrows = ["ts,service,metric,value"] + ["2026-12-10T14:%02d:00Z,%s,%s,%.1f" % (40 + m, sb, xm, xhi if m >= 15 else xlo) for m in range(20)]
-        xlogs = ["2026-12-10T14:58:00Z ERROR %s %s" % (sa, xmsg)]
+        sa, sb = svcs_a[idx_p % len(svcs_a)], svcs_b[idx_p % len(svcs_b)]
+        mrows = ["ts,service,metric,value"] + ["2026-12-10T14:%02d:00Z,%s,%s,%.1f" % (30 + m, sb, xm, (xhi + (idx_p % 5) * 0.5) if m >= 15 else xlo) for m in range(20)]
+        xlogs = ["2026-12-10T14:%02d:00Z ERROR %s %s (req=%d)" % (45 + (idx_p % 10), sa, xmsg, 100 + idx_p)]
         if idx_p % 2 == 0:
-            xlogs.append("2026-12-10T14:58:05Z WARN %s slow background flush queued" % sb)
+            xlogs.append("2026-12-10T14:%02d:05Z WARN %s slow background flush queued (job=%d)" % (45 + (idx_p % 10), sb, 200 + idx_p))
         xb = from_payload({"incident": {"service": sa}, "logs": "\n".join(xlogs), "metrics": "\n".join(mrows)})
         xres, _ = run_bundle(xb, mode="offline", deadline_s=DEFAULT_DEADLINE_S)
         if xres["category"] == "inconclusive":

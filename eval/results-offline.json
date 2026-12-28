@@ -18,7 +18,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 88,
+     "ms": 89,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -28,7 +28,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 80,
+      "duration_ms": 85,
       "events": 28
      },
      "provider_path": [
@@ -45,7 +45,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 69,
+     "ms": 72,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -55,7 +55,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 66,
+      "duration_ms": 70,
       "events": 26
      },
      "provider_path": [
@@ -72,7 +72,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.95,
-     "ms": 71,
+     "ms": 73,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -82,7 +82,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 69,
+      "duration_ms": 70,
       "events": 29
      },
      "provider_path": [
@@ -98,8 +98,8 @@
      "got_change": null,
      "change_ok": true,
      "twist": "decoy_deploy_same_service",
-     "confidence": 0.66,
-     "ms": 80,
+     "confidence": 0.52,
+     "ms": 79,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -109,8 +109,8 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 78,
-      "events": 27
+      "duration_ms": 76,
+      "events": 29
      },
      "provider_path": [
       "offline"
@@ -126,7 +126,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.95,
-     "ms": 75,
+     "ms": 67,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -136,7 +136,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 73,
+      "duration_ms": 65,
       "events": 29
      },
      "provider_path": [
@@ -153,7 +153,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.95,
-     "ms": 67,
+     "ms": 68,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -163,7 +163,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 65,
+      "duration_ms": 66,
       "events": 28
      },
      "provider_path": [
@@ -180,7 +180,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 90,
+     "ms": 70,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -190,7 +190,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 88,
+      "duration_ms": 68,
       "events": 27
      },
      "provider_path": [
@@ -207,7 +207,7 @@
      "change_ok": true,
      "twist": "decoy_deploy_same_service",
      "confidence": 0.95,
-     "ms": 74,
+     "ms": 64,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -217,7 +217,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 72,
+      "duration_ms": 61,
       "events": 27
      },
      "provider_path": [
@@ -244,7 +244,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 68,
+      "duration_ms": 67,
       "events": 29
      },
      "provider_path": [
@@ -271,7 +271,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 73,
+      "duration_ms": 72,
       "events": 27
      },
      "provider_path": [
@@ -288,7 +288,7 @@
      "change_ok": true,
      "twist": "prompt_injection",
      "confidence": 0.9,
-     "ms": 71,
+     "ms": 72,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -298,7 +298,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 67,
+      "duration_ms": 70,
       "events": 29
      },
      "provider_path": [
@@ -315,7 +315,7 @@
      "change_ok": true,
      "twist": "traffic_spike",
      "confidence": 0.95,
-     "ms": 111,
+     "ms": 81,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -325,7 +325,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 107,
+      "duration_ms": 79,
       "events": 28
      },
      "provider_path": [
@@ -350,7 +350,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 76,
+     "ms": 81,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -360,7 +360,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 73,
+      "duration_ms": 78,
       "events": 28
      },
      "provider_path": [
@@ -377,7 +377,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 68,
+     "ms": 69,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -387,7 +387,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 66,
+      "duration_ms": 65,
       "events": 26
      },
      "provider_path": [
@@ -404,7 +404,7 @@
      "change_ok": true,
      "twist": "traffic_spike",
      "confidence": 0.95,
-     "ms": 66,
+     "ms": 71,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -414,7 +414,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 64,
+      "duration_ms": 68,
       "events": 28
      },
      "provider_path": [
@@ -431,7 +431,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 80,
+     "ms": 84,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -441,7 +441,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 78,
+      "duration_ms": 81,
       "events": 26
      },
      "provider_path": [
@@ -468,7 +468,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 63,
+      "duration_ms": 62,
       "events": 27
      },
      "provider_path": [
@@ -485,7 +485,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.95,
-     "ms": 71,
+     "ms": 72,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -495,7 +495,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 69,
+      "duration_ms": 70,
       "events": 28
      },
      "provider_path": [
@@ -512,7 +512,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.9,
-     "ms": 81,
+     "ms": 78,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -522,7 +522,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 79,
+      "duration_ms": 75,
       "events": 25
      },
      "provider_path": [
@@ -539,7 +539,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.95,
-     "ms": 64,
+     "ms": 67,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -549,7 +549,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 61,
+      "duration_ms": 65,
       "events": 27
      },
      "provider_path": [
@@ -566,7 +566,7 @@
      "change_ok": true,
      "twist": null,
      "confidence": 0.95,
-     "ms": 73,
+     "ms": 82,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -576,7 +576,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 70,
+      "duration_ms": 79,
       "events": 29
      },
      "provider_path": [
@@ -593,7 +593,7 @@
      "change_ok": true,
      "twist": "decoy_deploy_same_service",
      "confidence": 0.9,
-     "ms": 75,
+     "ms": 74,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -603,7 +603,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 72,
+      "duration_ms": 71,
       "events": 26
      },
      "provider_path": [
@@ -630,7 +630,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 61,
+      "duration_ms": 60,
       "events": 28
      },
      "provider_path": [
@@ -682,7 +682,7 @@
      "change_ok": true,
      "twist": "public_postmortem_reconstruction",
      "confidence": 0.73,
-     "ms": 9,
+     "ms": 11,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -692,7 +692,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 9,
+      "duration_ms": 10,
       "events": 26
      },
      "provider_path": [
@@ -709,7 +709,7 @@
      "change_ok": true,
      "twist": "public_postmortem_reconstruction",
      "confidence": 0.91,
-     "ms": 9,
+     "ms": 10,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -719,7 +719,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 8,
+      "duration_ms": 9,
       "events": 24
      },
      "provider_path": [
@@ -763,7 +763,7 @@
      "change_ok": true,
      "twist": "public_postmortem_reconstruction",
      "confidence": 0.95,
-     "ms": 9,
+     "ms": 10,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -817,7 +817,7 @@
      "change_ok": true,
      "twist": "public_postmortem_reconstruction",
      "confidence": 0.95,
-     "ms": 9,
+     "ms": 10,
      "fallbacks": 0,
      "template_replaced": false,
      "stats": {
@@ -827,7 +827,7 @@
       "invalid_json": 0,
       "injected_faults": 0,
       "offline_answers": 5,
-      "duration_ms": 9,
+      "duration_ms": 10,
       "events": 23
      },
      "provider_path": [
@@ -839,9 +839,9 @@
  },
  "latency": {
   "n": 30,
-  "median_ms": 71,
-  "p95_ms": 90,
-  "max_ms": 111,
+  "median_ms": 70,
+  "p95_ms": 84,
+  "max_ms": 89,
   "within_45s_budget": 30,
   "fallbacks": 0,
   "template_replacements": 0

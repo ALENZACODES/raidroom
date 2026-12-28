@@ -98,10 +98,21 @@ def _extract_timestamps(text):
     return TS_RE.findall(text or "")
 
 
-def _ts_grounded(ts, corpus_ts):
+def _ts_to_sec(ts):
+    parts = [int(x) for x in ts.split(":")]
+    return parts[0] * 3600 + parts[1] * 60 + (parts[2] if len(parts) == 3 else 0)
+
+
+def _ts_grounded(ts, corpus_ts, allow_round=True):
     for cts in corpus_ts:
         if ts == cts or cts.startswith(ts + ":") or ts.startswith(cts + ":"):
             return True
+        if allow_round and len(ts) == 5 and len(cts) == 8:
+            try:
+                if abs(_ts_to_sec(ts) - _ts_to_sec(cts)) <= 30:
+                    return True
+            except ValueError:
+                pass
     return False
 
 
@@ -165,7 +176,10 @@ def ungrounded_numbers(text, corpus):
         bad.append(ts)
     clean_text = TS_RE.sub(" ", text or "")
     clean_corpus = TS_RE.sub(" ", corpus or "")
+    corpus_pairs = set(_extract_unit_pairs(clean_corpus))
     allowed = set(x.replace(",", "") for x in NUM.findall(clean_corpus))
+    for cv, _ in corpus_pairs:
+        allowed.add(cv)
     for a in list(allowed):
         if "." in a:
             allowed.add(a.split(".")[0])
@@ -173,14 +187,33 @@ def ungrounded_numbers(text, corpus):
                 allowed.add(str(round(float(a))))
             except ValueError:
                 pass
-    corpus_pairs = set(_extract_unit_pairs(clean_corpus))
-    for val, unit in _extract_unit_pairs(clean_text):
+    ineq_grounded = set()
+    for m_u in UNIT_NUM.finditer(clean_text):
+        val = m_u.group(1).replace(",", "")
+        unit = _canon_unit(m_u.group(2))
+        if unit == "error" and val in HTTP_STATUS_CODES:
+            continue
+        pre = clean_text[max(0, m_u.start() - 18):m_u.start()].lower()
+        ok_ineq = False
+        try:
+            fv = float(val)
+            same_u = [float(cv) for cv, cu in corpus_pairs if cu == unit]
+            if re.search(r"(?:\b(?:over|above|exceeding|exceeded|more than|greater than|at least)\s*|>\s*)$", pre) and any(v >= fv for v in same_u):
+                ok_ineq = True
+            elif re.search(r"(?:\b(?:under|below|less than|at most)\s*|<\s*)$", pre) and any(v <= fv for v in same_u):
+                ok_ineq = True
+        except ValueError:
+            pass
+        if ok_ineq:
+            ineq_grounded.add(val)
+            continue
         if not _unit_pair_grounded(val, unit, corpus_pairs, clean_corpus):
             tag = ("%s %s" % (val, unit)) if val in allowed else val
             if tag not in bad:
                 bad.append(tag)
     for n in NUM.findall(clean_text):
-        if n.replace(",", "") in allowed:
+        nn = n.replace(",", "")
+        if nn in allowed or nn in ineq_grounded:
             continue
         if n not in bad and not any(b.startswith(n + " ") for b in bad):
             bad.append(n)
@@ -204,7 +237,7 @@ METRIC_FAMILIES = {
 }
 
 
-CLAUSE_SPLIT = re.compile(r"(?:[,;!?\n]|(?<!\d)\.(?!\d)|\band\b|\bwhile\b)", re.I)
+CLAUSE_SPLIT = re.compile(r"(?:[,;!?\n]|\.(?!\d)|\band\b|\bwhile\b)", re.I)
 IMPLIED_UNIT = {
     "latency": "ms",
     "cpu": "%",
@@ -270,21 +303,33 @@ def _check_metric_value_binding(text, corpus):
         if not cl:
             continue
         fams = [f for f, pat in METRIC_FAMILIES.items() if re.search(pat, cl, re.I)]
-        if len(fams) != 1:
+        if not fams:
             continue
-        fam = fams[0]
-        if not by_fam[fam]:
-            continue
-        for m_u in UNIT_NUM.finditer(cl):
-            val, unit = m_u.group(1), m_u.group(2)
-            if _canon_unit(unit) == "%" and re.match(r"\s+confidence\b", cl[m_u.end():], re.I):
+        spans = []
+        if len(fams) == 1:
+            spans.append((fams[0], cl))
+        else:
+            hits = []
+            for f in fams:
+                for m in re.finditer(METRIC_FAMILIES[f], cl, re.I):
+                    hits.append((m.start(), m.end(), f))
+            hits.sort()
+            for i, (st, en, f) in enumerate(hits):
+                nxt = hits[i + 1][0] if i + 1 < len(hits) else len(cl)
+                spans.append((f, cl[st:nxt]))
+        for fam, span in spans:
+            if not by_fam[fam]:
                 continue
-            nv = _norm_num(val)
-            cu = _canon_unit(unit)
-            if (nv, cu) not in by_fam[fam]:
-                tag = "%s %s (%s mismatch)" % (nv, cu, fam)
-                if tag not in issues:
-                    issues.append(tag)
+            for m_u in UNIT_NUM.finditer(span):
+                val, unit = m_u.group(1), m_u.group(2)
+                if _canon_unit(unit) == "%" and re.match(r"\s+confidence\b", span[m_u.end():], re.I):
+                    continue
+                nv = _norm_num(val)
+                cu = _canon_unit(unit)
+                if (nv, cu) not in by_fam[fam]:
+                    tag = "%s %s (%s mismatch)" % (nv, cu, fam)
+                    if tag not in issues:
+                        issues.append(tag)
     return issues
 
 
@@ -343,6 +388,37 @@ def verify_next_step(step, actions, category, culprit_kind=None):
     return False, (dropped[0][1] if dropped else "step not mapped to any approved runbook action ID")
 
 
+
+def check_prose_actions(text, actions, category, culprit_kind=None):
+    """Check status_update, summary, and any prose for unapproved action claims or false execution claims."""
+    low = (text or "").lower()
+    if not low.strip():
+        return []
+    issues = []
+    cmds = " ".join((a.get("command") or "").lower() for a in (actions or []) if a.get("verdict") != "blocked")
+    aids = {a.get("id") for a in (actions or []) if a.get("verdict") != "blocked" and a.get("id")}
+    # Never claim automated execution or in-progress remediation (RaidRoom is recommendations only)
+    if re.search(r"\b(rollback\s+is\s+(underway|in\s+progress)|rolling\s+back\s+now|fix\s+is\s+(underway|in\s+progress)|remediation\s+(applied|executed)|automatically\s+(rolled\s+back|restarted|scaled|reverted))\b", low):
+        issues.append("prose claims remediation is underway or executed (recommendations only)")
+    # Unapproved rollback claim without matched deploy / rollback action
+    if re.search(r"\b(roll\s*back|rollback|rollout\s+undo|redeploy\s+(the\s+)?previous|previous\s+release)\b", low):
+        if "rollout undo" not in cmds and "rollback_feature_flag" not in aids:
+            issues.append("prose mentions rollback not permitted by approved runbook")
+    # Unapproved pod/service restart claim
+    if re.search(r"\b(restart(ing|ed)?\s+(all\s+)?(pods?|the\s+service|the\s+api|cluster|nodes?)|bounce\s+pods?)\b", low):
+        if "restart" not in cmds:
+            issues.append("prose mentions pod/service restart not in approved runbook")
+    # Unapproved scaling claim
+    if re.search(r"\b(scal(e|ing|ed)\s+(up|out|down|replicas)|increas(e|ing|ed)\s+(the\s+)?replica\s+count)\b", low):
+        if "kubectl scale" not in cmds:
+            issues.append("prose mentions scaling not in approved runbook")
+    # Unapproved config/flag revert claim
+    if re.search(r"\b(revert(ing|ed)?\s+(the\s+)?config|configctl\s+revert|disabl(e|ing|ed)\s+(the\s+)?flag|flagctl)\b", low):
+        if "configctl" not in cmds and "flagctl" not in cmds:
+            issues.append("prose mentions config/flag mutation not in approved runbook")
+    return issues
+
+
 def verify_claim_against_sources(claim_text, cited_ids, evidence_map):
     """Check that every citation in a claim exists and that timestamps and value+unit pairs match its own cited sources."""
     ok, bad_ids = check_citations(cited_ids or [], evidence_map)
@@ -381,7 +457,7 @@ def verify_postmortem_sources(text, culprit, onset_str, evidence_map):
                         if onset_ts_list and not _ts_grounded(ts, onset_ts_list):
                             issues.append("onset timestamp %s does not match %s" % (ts, onset_ts_list[0]))
                     elif is_change_cl and not is_onset_cl:
-                        if not _ts_grounded(ts, culprit_ts_list):
+                        if not _ts_grounded(ts, culprit_ts_list, allow_round=False):
                             issues.append("%s timestamp %s does not match source %s" % (culprit_id, ts, culprit_ts_list[0]))
                     elif is_change_cl and is_onset_cl:
                         # Both cues in one tight clause: inspect the 35 chars immediately before this timestamp
@@ -390,7 +466,7 @@ def verify_postmortem_sources(text, culprit, onset_str, evidence_map):
                         if onset_ctx_re.search(prefix) and not CHANGE_VERB_RE.search(prefix):
                             if onset_ts_list and not _ts_grounded(ts, onset_ts_list):
                                 issues.append("onset timestamp %s does not match %s" % (ts, onset_ts_list[0]))
-                        elif not _ts_grounded(ts, culprit_ts_list):
+                        elif not _ts_grounded(ts, culprit_ts_list, allow_round=False):
                             issues.append("%s timestamp %s does not match source %s" % (culprit_id, ts, culprit_ts_list[0]))
         # 2. Explicit citation source check
         cited = EVID_ID_RE.findall(sent)
