@@ -129,7 +129,7 @@ def default_providers():
     with _SHARED_LOCK:
         if _SHARED_PROVIDERS is None:
             _SHARED_PROVIDERS = [
-                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=25, extra={"thinking": {"type": "disabled"}}, max_conc=2),
+                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=25, extra={"thinking": {"type": "disabled"}}, max_conc=1),
                 Cohere(),
                 OpenAICompat("openrouter", "https://openrouter.ai/api/v1", "nvidia/nemotron-3.5-lightning:free", "OPENROUTER_API_KEY", rpm=10, max_conc=2),
             ]
@@ -248,7 +248,7 @@ class Router:
                             raise ProviderError("injected " + fault, retryable=True)
                     else:
                         sem = getattr(p, "sem", None)
-                        acquired = sem.acquire(timeout=min(6.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
+                        acquired = sem.acquire(timeout=min(14.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
                         if not acquired:
                             raise ProviderError("concurrency limit wait timeout", retryable=True)
                         try:
@@ -277,7 +277,7 @@ class Router:
                     self.emit(agent, "retry", "%s failed on %s: %s" % (p.name, task, e), {"provider": p.name})
                     if e.retryable and tries < 2 and self.remaining_s() > 3.0:
                         self._bump("retries")
-                        time.sleep(min(0.4, self.remaining_s() / 10.0))
+                        time.sleep(min(1.2, self.remaining_s() / 10.0))
                         continue
                     break
             if idx < len(avail) - 1:
