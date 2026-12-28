@@ -317,25 +317,31 @@ class Squad:
             vphrase = re.sub(r"\s+", " ", str(h.get("verbatim_phrase") or "")).strip()
             if not supports and hmeta.get("provider") != "offline" and len(vphrase) >= 6:
                 rec_by_id = {r["id"]: r for r in lres.get("records", [])}
-                matched_recs = []
+                cited_match = []
                 for eid in ok:
                     if not eid.startswith("L"):
                         continue
                     r = rec_by_id.get(eid)
-                    if not r:
-                        continue
-                    if r["level"] not in ("ERROR", "FATAL", "CRITICAL", "WARN", "WARNING"):
+                    if not r or r["level"] not in ("ERROR", "FATAL", "CRITICAL", "WARN", "WARNING"):
                         continue
                     if primary and r.get("service") and r["service"] != "?" and r["service"] != primary:
                         continue
                     if vphrase.lower() in re.sub(r"\s+", " ", r["msg"] + " " + self.evidence.get(eid, "")).lower():
-                        matched_recs.append(r)
-                if len(matched_recs) >= 2:
-                    ts_vals = [r["ts"] for r in matched_recs if r.get("ts")]
-                    span_ok = (not ts_vals) or ((max(ts_vals) - min(ts_vals)).total_seconds() <= 600)
-                    if span_ok:
-                        model_proposed_ok = True
-                        supports = [r["id"] for r in matched_recs]
+                        cited_match.append(r)
+                if cited_match:
+                    # Verify the exact verbatim phrase recurs across >=2 primary-service ERROR/WARN lines clustering near onset
+                    cluster = [
+                        r for r in lres.get("records", [])
+                        if r["level"] in ("ERROR", "FATAL", "CRITICAL", "WARN", "WARNING")
+                        and (not primary or not r.get("service") or r["service"] in ("?", primary))
+                        and vphrase.lower() in re.sub(r"\s+", " ", r["msg"]).lower()
+                    ]
+                    if len(cluster) >= 2:
+                        ts_vals = [r["ts"] for r in cluster if r.get("ts")]
+                        span_ok = (not ts_vals) or ((max(ts_vals) - min(ts_vals)).total_seconds() <= 600)
+                        if span_ok:
+                            model_proposed_ok = True
+                            supports = [r["id"] for r in cited_match]
             if not conf_ok:
                 passed, rej_reason = False, "invalid confidence %r (must be between 0 and 1)" % (raw_conf,)
             elif not ok:
