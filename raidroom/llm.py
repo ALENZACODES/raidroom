@@ -78,9 +78,10 @@ def _post(url, body, headers, timeout):
 
 
 class OpenAICompat:
-    def __init__(self, name, base, model, key_env, rpm=20, extra=None):
+    def __init__(self, name, base, model, key_env, rpm=20, extra=None, max_conc=2):
         self.name, self.base, self.model, self.key_env, self.extra = name, base, model, key_env, extra or {}
         self.breaker, self.bucket = Breaker(), Bucket(rpm)
+        self.sem = threading.Semaphore(max_conc)
 
     @property
     def available(self):
@@ -102,6 +103,7 @@ class Cohere:
 
     def __init__(self):
         self.breaker, self.bucket = Breaker(), Bucket(10)
+        self.sem = threading.Semaphore(2)
 
     @property
     def available(self):
@@ -127,9 +129,9 @@ def default_providers():
     with _SHARED_LOCK:
         if _SHARED_PROVIDERS is None:
             _SHARED_PROVIDERS = [
+                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=25, extra={"thinking": {"type": "disabled"}}, max_conc=2),
                 Cohere(),
-                OpenAICompat("zai", "https://api.z.ai/api/paas/v4", "glm-4.5-flash", "ZAI_API_KEY", rpm=10, extra={"thinking": {"type": "disabled"}}),
-                OpenAICompat("openrouter", "https://openrouter.ai/api/v1", "nvidia/nemotron-3.5-lightning:free", "OPENROUTER_API_KEY", rpm=10),
+                OpenAICompat("openrouter", "https://openrouter.ai/api/v1", "nvidia/nemotron-3.5-lightning:free", "OPENROUTER_API_KEY", rpm=10, max_conc=2),
             ]
         return list(_SHARED_PROVIDERS)
 
@@ -174,7 +176,7 @@ def _complete_with_hard_deadline(provider, system, user, call_timeout, hard_wait
 
 
 class Router:
-    def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=12, deadline_s=DEFAULT_DEADLINE_S, deadline=None):
+    def __init__(self, mode="offline", chaos=0.0, seed=None, emit=None, providers=None, max_calls=18, deadline_s=DEFAULT_DEADLINE_S, deadline=None):
         self.mode = mode
         self.chaos = Chaos(chaos, seed)
         self.emit = emit or (lambda *a, **k: None)
@@ -183,7 +185,7 @@ class Router:
         self.deadline_s = float(deadline_s)
         self.deadline = float(deadline) if deadline is not None else (time.time() + self.deadline_s)
         self.lock = threading.Lock()
-        self.stats = {"model_calls": 0, "retries": 0, "fallbacks": 0, "invalid_json": 0, "injected_faults": 0, "offline_answers": 0}
+        self.stats = {"model_calls": 0, "live_answers": 0, "retries": 0, "fallbacks": 0, "invalid_json": 0, "injected_faults": 0, "offline_answers": 0}
 
     def remaining_s(self):
         return max(0.0, self.deadline - time.time())
@@ -245,12 +247,22 @@ class Router:
                         else:
                             raise ProviderError("injected " + fault, retryable=True)
                     else:
-                        hard_wait = min(timeout, max(0.2, rem - BUDGET_RESERVE_S))
-                        call_timeout = max(0.5, hard_wait)
-                        raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait)
+                        sem = getattr(p, "sem", None)
+                        acquired = sem.acquire(timeout=min(6.0, max(0.5, rem - BUDGET_RESERVE_S))) if sem else True
+                        if not acquired:
+                            raise ProviderError("concurrency limit wait timeout", retryable=True)
+                        try:
+                            rem2 = self.remaining_s()
+                            hard_wait = min(timeout, max(0.2, rem2 - BUDGET_RESERVE_S))
+                            call_timeout = max(0.5, hard_wait)
+                            raw = _complete_with_hard_deadline(p, system, user, call_timeout, hard_wait)
+                        finally:
+                            if sem and acquired:
+                                sem.release()
                     obj = extract_json(raw)
                     validate(obj)
                     p.breaker.ok()
+                    self._bump("live_answers")
                     return obj, {"provider": p.name, "attempts": attempts}
                 except (ValueError, KeyError, TypeError, AttributeError) as e:
                     self._bump("invalid_json")
